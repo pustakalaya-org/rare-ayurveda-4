@@ -1,0 +1,817 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-dli-ernet-240387-text/ecological-factors-and-drosophila-speciation.html">
+<link rel="prev" href="a-scaled-model-of-a-proposed-protein-structure.html">
+<link rel="next" href="the-origin-of-ohio-soils.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bde2cfe6e2"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>23. ECOLOGICAL FACTORS AND DROSOPHILA SPECIATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#231-ecological-factors-and-drosophila-speciation" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+23. ECOLOGICAL FACTORS AND DROSOPHILA SPECIATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Materia Medica Vol-ii (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="plankton-studies.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PLANKTON STUDIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sebekia-oxycephala-pentastomida-from-florida-fishes-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SEBEKIA OXYCEPHALA (PENTASTOMIDA) FROM FLORIDA FISHES AND SOME NOTES ON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-alimentary-tract-of-vespula-maculifrons-buy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ALIMENTARY TRACT OF VESPULA MACULIFRONS BUY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="quantitative-determination-of-rhythmicity-in-organisms.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. QUANTITATIVE DETERMINATION OF RHYTHMICITY IN ORGANISMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presence-of-the-ligamentum-botalli-in-the-golden-eagle.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PRESENCE OF THE LIGAMENTUM BOTALLI IN THE GOLDEN EAGLE AQUILA CHRYSAETOS (L.), THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-notices.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK NOTICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ohio-journal-of-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE OHIO JOURNAL OF SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spiders-of-the-genus-agelenopsis.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SPIDERS OF THE GENUS AGELENOPSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sensitivity-of-anemometer-cups.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE SENSITIVITY OF ANEMOMETER CUPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="butomus-umbellatus-in-america.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BUTOMUS UMBELLATUS IN AMERICA*
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-new-genus-knullana-and-two-new-species-of-leafhoppers.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. A NEW GENUS (KNULLANA) AND TWO NEW SPECIES OF LEAFHOPPERS (HOMOPTERA-CICADELLIDAE)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studies-in-human-inheritance-xx-four-sets-of-alleles-tested.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. STUDIES IN HUMAN INHERITANCE XX. FOUR SETS OF ALLELES TESTED FOR INCOMPLETE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-distribution-of-cambarus-sloani-bundy-in-ohio.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE DISTRIBUTION OF CAMBARUS SLOANI BUNDY, IN OHIO!
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-systematic-study-of-the-main-arteries-in-the-region-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. A SYSTEMATIC STUDY OF THE MAIN ARTERIES IN THE REGION OF THE HEART—AVES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-notices-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK NOTICES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ohio-journal-of-science-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE OHIO JOURNAL OF SCIENCE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address-a-present-day-examination-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. PRESIDENTIAL ADDRESS / A PRESENT DAY EXAMINATION OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="research-on-the-central-auditory-mechanisms-some-recent.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. RESEARCH ON THE CENTRAL AUDITORY MECHANISMS: SOME RECENT METHODS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-social-aspects-of-deafness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SOME SOCIAL ASPECTS OF DEAFNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-development-of-high-voltage-for-the-production-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE DEVELOPMENT OF HIGH VOLTAGE FOR THE PRODUCTION OF NEUTRONS AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-comparative-study-of-neutron-and-x-radiation-upon.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. A COMPARATIVE STUDY OF NEUTRON- AND X-RADIATION UPON BIOLOGICAL TISSUES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cancer-clinical-and-experimental-aspects.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CANCER: CLINICAL AND EXPERIMENTAL ASPECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-classification-of-nerve-fibers.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE CLASSIFICATION OF NERVE FIBERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-interaction-of-neurones.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE INTERACTION OF NEURONES!
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="encephalization-of-motor-functions-during-the-evolution-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ENCEPHALIZATION OF MOTOR FUNCTIONS DURING THE EVOLUTION OF THE PRIMATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-scaled-model-of-a-proposed-protein-structure.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. A SCALED MODEL OF A PROPOSED PROTEIN STRUCTURE!
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+23. ECOLOGICAL FACTORS AND DROSOPHILA SPECIATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ecological-factors-and-drosophila-speciation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+23. ECOLOGICAL FACTORS AND DROSOPHILA SPECIATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231-ecological-factors-and-drosophila-speciation" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 ECOLOGICAL FACTORS AND DROSOPHILA SPECIATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-of-ohio-soils.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE ORIGIN OF OHIO SOILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prehistoric-factors-in-the-development-of-the-vegetation-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. PREHISTORIC FACTORS IN THE DEVELOPMENT OF THE VEGETATION OF OHIO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aerial-traverse-an-application-of-aerial-photography-to.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE AERIAL TRAVERSE / AN APPLICATION OF AERIAL PHOTOGRAPHY TO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="postglacial-vegetation-in-the-erie-ohio-area.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. POSTGLACIAL VEGETATION IN THE ERIE-OHIO AREA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-differentiation-of-the-deciduous-forest-of-the-eastern.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE DIFFERENTIATION OF THE DECIDUOUS FOREST OF THE EASTERN UNITED STATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="recent-trends-in-horticultural-research.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. RECENT TRENDS IN HORTICULTURAL RESEARCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-notices-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK NOTICES (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="professor-john-henry-schaffner.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. PROFESSOR JOHN HENRY SCHAFFNER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ohio-journal-of-science-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE OHIO JOURNAL OF SCIENCE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ohio-academy-of-science-mostly-historical.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE OHIO ACADEMY OF SCIENCE / (Mostly Historical)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address-fifty-first-annual-meeting.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. PRESIDENTIAL ADDRESS / (Fifty-first Annual Meeting)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-to-the-revised-catalogue-of-ohio-vascular-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. ADDITIONS TO THE REVISED CATALOGUE OF OHIO VASCULAR PLANTS. Ix*
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-notices-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK NOTICES (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ohio-journal-of-science-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE OHIO JOURNAL OF SCIENCE (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="heart-and-red-blood-cells.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. HEART AND RED BLOOD CELLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inexpensive-equipment-for-the-preparation-and-concentration.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. INEXPENSIVE EQUIPMENT FOR THE PREPARATION AND CONCENTRATION OF PURE D.O OR OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-geography-of-the-bellevue-area.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THE GEOGRAPHY OF THE BELLEVUE AREA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="black-widow-spider-latrodectus-mactans-fab.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. BLACK WIDOW SPIDER / (LATRODECTUS MACTANS FAB.)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nine-new-coleoptera-plastoceridae-buprestidae-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. NINE NEW COLEOPTERA / (PLASTOCERIDAE, BUPRESTIDAE AND CERAMBYCIDAE)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hydrogen-ion-concentration-and-the-initiation-of-growth.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. HYDROGEN-ION CONCENTRATION AND THE INITIATION OF GROWTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ohio-journal-of-science-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE OHIO JOURNAL OF SCIENCE (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-fifty-first-annual-meeting-of-the-ohio.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. REPORT OF THE FIFTY-FIRST ANNUAL MEETING / OF THE OHIO ACADEMY OF SCIENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-preliminary-survey-of-mexican-psyllidae-homoptera.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. A PRELIMINARY SURVEY OF MEXICAN PSYLLIDAE / (HOMOPTERA)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studies-in-antibiosis-between-bacteria-and-fungi.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. STUDIES IN ANTIBIOSIS BETWEEN BACTERIA AND FUNGI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-physiological-activity-of-certain-alcohols-and-ethers.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE PHYSIOLOGICAL ACTIVITY OF CERTAIN ALCOHOLS AND ETHERS TO GOLDFISH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parasites-from-fish-of-buckeye-lake-ohio.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. PARASITES FROM FISH OF BUCKEYE LAKE, OHIO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="relation-of-sauger-catch-to-turbidity-in-lake-erie.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. RELATION OF SAUGER CATCH TO TURBIDITY IN LAKE ERIE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="supplementary-note-on-the-effect-of-the-1938-hurricane.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. SUPPLEMENTARY NOTE ON THE EFFECT OF THE 1938 HURRICANE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="protozoan-parasites-of-the-orthoptera-with-special.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. PROTOZOAN PARASITES OF THE ORTHOPTERA, WITH SPECIAL REFERENCE TO THOSE OF OHIO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-volume-xli.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX TO VOLUME XLI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231-ecological-factors-and-drosophila-speciation" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 ECOLOGICAL FACTORS AND DROSOPHILA SPECIATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-23-ecological-factors-and-drosophila-speciation">Chapter 23: ECOLOGICAL FACTORS AND DROSOPHILA SPECIATION<a class="headerlink" href="#chapter-23-ecological-factors-and-drosophila-speciation" title="Permanent link">&para;</a></h1>
+<h2 id="231-ecological-factors-and-drosophila-speciation">23.1 ECOLOGICAL FACTORS AND DROSOPHILA SPECIATION<a class="headerlink" href="#231-ecological-factors-and-drosophila-speciation" title="Permanent link">&para;</a></h2>
+<p>WARREN P. SPENCER,</p>
+<p>College of Wooster</p>
+<p>INTRODUCTION</p>
+<p>In 1927 there appeared H. J. Muller’s announcement of the artificial transmutation of the gene. This discovery was received with enthusiasm throughout the scientific world. Ever since the days of Darwin biological alchemists had tried in vain to induce those seemingly rare alterations in genes which were coming to be known as ‘“‘the building stones of evolution.” In the same year Charles Elton published a short book on animal ecology. It was received with little acclaim. That is not surprising. To the modern biologist ecology has seemed a bit out-moded, rather beneath the dignity of a laboratory scientist. Without detracting from the importance of Muller’s discovery, in the light of the developments of the past 13 years we venture to say that Elton comes nearer to providing the key to the process of evolution than does radiation genetics.</p>
+<p>Here is a quotation from Elton’s chapter on ecology and evolution. ‘“Many animals periodically undergo rapid increase with practically no checks at all. In fact the struggle for existence sometimes tends to disappear almost entirely. During the expansion in numbers from a minimum, almost every animal survives, or at any rate a very high proportion of them do so, and an immeasurably larger number survives than when the population remains constant. If therefore a heritable variation were to occur in the small nucleus of animals left at a minimum of numbers, it would spread very quickly and automatically, so that a very large porportion of numbers of individuals would possess it when the species had regained its normal numbers. In this way it would be possible for non-adaptive (indifferent) characters to spread in the population, and we should have a partial explanation of the puzzling facts about closely allied species, and of the existence of so many apparently non-adaptive characters in animals... . Finally what little we know about the regulation of numbers in animals enables us to say that the problem of the origin of species can only be successfully solved by the aid of work on numbers.”</p>
+<p>Two extreme views of the dynamics of evolution appear almost equally inadequate. Among paleontologists it has seemed popular to consider the evolving species as represented by one plastic individual projected indefinitely through time, molded into new form by the direct action of the surrounding environment. In contrast the theory of natural selection sets forth the premise that evolution is brought about<sup id="fnref:p197-1"><a class="footnote-ref" href="#fn:p197-1">1</a></sup> and also fluctuating arhythmically in size in response to variable arhythmic ecological factors and combinations thereof. In fact the general rule is irregularity and non-predictable variability. Thus the rise and fall of gene frequencies and the fixation or elimination of certain types are determined or conditioned by a set of variables that differ both in space and in time.</p>
+<p>SPECIATION IN DROSOPHILA</p>
+<p>To many biologists Drosophila means a small yellow fruit-fly, the species melanogaster. This, indeed, is the most famous of the lot, and used far more than any other for the investigation of genetic and cytological problems. However, the genus contains a great many other forms. From published descriptions and correspondence with collectors I have recently made out a list (certainly not complete) of 72 distinct types of Drosophila collected within the boundaries of the U.S. A. Over half of these we have had in culture in the laboratory at Wooster. Harrison Stalker and I have taken 26 species in Ohio.</p>
+<p>One of the hoary arguments of the anti-evolutionist has been that never are new species seen to arise from old ones. By defining species as that group of individuals which can breed and produce fertile offspring the argument was properly sewed up in a neat scrap of fundamentalist logic. If, however, an array of cases can be presented within a group such as Drosophila, and shown to be seriated in regard to degrees of incompatibility between parental stocks and sterility of the hybrids, the case seems to be almost as strong for the occurrence of speciation as if one might sit quietly by and watch the whole business. And some study of the situation leads to the impression that probably the only reason we don’t see the process is that we are too impatient to sit that long, or too undiscerning to see what is happening.</p>
+<p>An examination of the genus indicates that not all species are equally dissimilar in morphological and physiological characters. Sturtevant (1939) has recently made a thorough study of the living species then available to him (over 40 in all) and on the basis of 27 characters for which each form was analyzed has proposed three sub-genera. Within these sub-genera sections are recognized. Thus the genus falls into groups of what appear to be more or less closely related species. At present immunological studies are projected or in progress in certain laboratories as a further check on these relationships. Although Drosophila of many species had been worked on much earlier, five years ago hybrid crosses had been secured only in the cases of simulans by melanogaster, pseudo-obscura A by B, and both races of pseudo-obscura by miranda. Two years ago in addition azteca had been crossed to athabasca, virilis virilis to virilis americana, and affinis affinis to affinis iroquois, seven cases in all. Today 20 cases of hybridization between diverse types are known in this genus.</p>
+<p>Theoretically it would seem possible to seriate the differences or divergences between pairs of Drosophila types, so that it could be stated that these two were closely similar, a second pair more distinct, and a third even less alike, and so on. Actually in Drosophila an attempt may be made to seriate in terms of morphology, physiology and behavior, sexual reactions, gonial chromosomes, salivary chromosomes, geographical distribution, etc. A man-made scheme would no doubt see to it that all fell neatly into the same order of seriation under the several criteria mentioned. Actually by no stretch of the investigator’s best scientific imagination can this be done. A little reflection may lead to the conclusion that this is a normal state of affairs if the course of evolution is actually determined by a complex of interacting forces.</p>
+<p>Following Dobzhansky’s definition of species as that stage of the evolutionary process, ‘‘At which the once actually or potentially interbreeding array of forms becomes segregated in two or more separate arrays which are physiologically incapable of interbreeding,” we might attempt to arrange a series with regard to inter-type incompatibility and hybrid sterility. Difficulties in the way of applying the above definition of species and in seriation in this respect will appear presently. Not only do inter-group incompatibility and hybrid sterility, both factors in the physiological isolation called for by Dobzhansky’s definition, frequently if not generally differ fundamentally in their causes and operation, but there is no uniform rule in regard to their relative strength in various cases. Further, there is sometimes great variation in the incompatibility of several strains of form A with one strain of form B, though all the strains of form A are highly compatible inter-se. Both incompatibility and hybrid sterility, but particularly the former, are highly susceptible to culture conditions. Darwin (1859) in his chapter on hybridism puts the case most clearly in these words, ‘‘It is certain on the one hand, that the sterility of various species when crossed is so different in degree and graduates away so insensibly, and, on the other hand, that the fertility of pure species is so easily affected by various circumstances, that for all practical purposes it is most difficult to say where perfect fertility ends and sterility begins. I think no better evidence of this can be required than that the two most experienced observers that ever lived, namely Kélreuter and Gartner, arrived at diametrically opposite conclusions in regard to some of the very same forms. It is also most instructive to compare the evidence advanced by our best botanists on the question whether certain doubtful forms should be ranked as species or varieties, with the evidence from fertility adduced by different hybridizers, or by the same observer from experiments made during different years. It can thus be shown that neither sterility nor fertility affords any certain distinction between species and varieties.” This quotation is given not because it is from Darwin, but because it states the case with a clarity to be looked for in vain in the writings of some modern students of this subject. Quantitative tables giving in per cents the sterility, incompatibility, or fecundity of first crosses and hybrids in Drosophila speciation studies have appeared and will continue to appear (the author is guilty of having perpetrated some of them; Spencer 1940a). They give a false impression of accuracy in the quantitative measurements of factors which are actually extremely susceptible to fluctuations in the environ-<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">2</a></sup></p>
+<p>Through recent hybridization studies which have been reviewed elsewhere (Spencer, 1940b), it is becoming increasingly clear that this genus contains a vast array of recognizably distinct forms, some distantly and others closely related. However, as we seem to approach an analysis of the problems of phylogeny and to be in a position to arrange forms according to their natural affinities, disturbing questions arise. Which are the more nearly related, two stocks which have for a long time period been separated by some effectual isolating mechanism and yet which show little difference in morphology and physiology, or two forms which have more recently diverged but have undergone rapid changes in that part of the genotype which conditions morphological and physiological differences easily recognized? Are two forms living under conditions where the total metabolism of the species is low to be considered more closely related than two forms which live in the tropics even though both pairs have been effectively isolated for the same length of time? In fact the closer one approaches an analysis the less certain does an exact objective description appear possible. It would seem that the dynamic pattern of evolution projected through time could not possibly be accurately described in terms of the static pattern of evolution in space. Perhaps the sooner we realize that we are chasing a will-o’-the-wisp in attempting to arrange the forms of life in a static hierarchy of phylogenetic relationships the better. However, in the light of recent progress I should judge that we are on the verge of finding out much more about evolution than we have known. The taxonomist will continue to have an important, in many cases the most important, role to play in facilitating the study of groups of animal and plant organisms.</p>
+<p>It appears that the changes which result in evolution are primarily changes which occur in the structure of the chromatin. A point which may still be considered debatable in some circles is that these changes are discrete and sudden at their primary level, though slow cumulative effects may accrue by gradual and progressive increase in the number of theseinherited differences in two divergingstocks. It is unnecessary here to review the variety of processes, structures and charactersin living organisms which may be changed by mutation. There is evidence that mutant factors may alter the whole pattern of events in connection with mitosis, may condition increased mutability at other loci, or may favor loss or addition of whole chromosomes. We shall not enter into the controversy as to whether so-called gene mutations are inherently different from small chromosome aberrations. Certainly, and what seems more important, mutation itself may produce slight or profound effects on an organism, may involve one or many so-called loci, may in short provide all sorts of changes which in turn may be combined to give an almost incomprehensible array of permutations. These may conceivably interact with the internal and external milieu in ways innumerable.</p>
+<p>That characters by which hybridizing forms of Drosophila differ may be monogenic has already been observed. Pupa case color in Drosophila virilis virilis is gray and in virilis americana is red. A single genetic factor is involved. On the other hand it is not surprising that many of the inter-subspecific differences are multi-factorial. There is no reason at present to believe that any of the characters morphological, physiological, or psychological by which two forms of Drosophila differ are determined by any inherently different mechanism than that which conditions those mutations with which the geneticist has been dealing for some years.;</p>
+<p>If this thesis be accepted it becomes possible to examine Drosophila populations for differences in gene and chromosomal structure and to consider such differences if found as the basic pattern for the first step in evolutionary divergence. If it be possible to find populations in which single gene or chromosome variants have become fixed it is valid to assume that the case is not inherently different from that in which an ensemble of genetic differences has accumulated and become fixed. We may go further and consider variations in frequency of unfixed genes in different populations to be an earlier and necessary step in evolution. It should be kept in mind that often the mutants with which we work may play a less important role in the development of new types than some which are less conspicuous but more fundamental in the sense that they may be acting to establish an isolating mechanism or to favor the group in natural selection when this becomes a directing factor.</p>
+<p>ECOLOGY AND POPULATION MECHANICS IN DROSOPHILA HYDEI</p>
+<p>Now, it is high time we get into the field. But being laboratory biologists suppose we shift over to field work by easy stages. Maybe we can learn something in the interim, and at least we can keep from getting our feet wet the first day. I want, therefore, to introduce you to Drosophila hydei. We shall go where this beast lives, watch it feed and breed, oviposit, overcome difficulties of temperature and moisture fluctuations. We shall see the eggs dry up one day, others hatch the next day. We shall see masses of semi-liquid medium shimmering in the noon-day sun with the writhing bodies of many thousands of tiny larvae. We shall see older larvae working down below the surface of medium now beginning to dry and later pupating in huge masses in still drier conditions. We shall see hydei die overnight by the tens of thousands, and leave a cold gray and lifeless world in a week or so where once there were literally a million insects breeding and feeding to the limit of the food store. We shall follow a few survivors through perilous days and weeks and months, and see them drop off one by one. We shall finally find the hardier ones and the luckier ones again breeding and see their grandchildren by the million; stark tragedy; the arrows of outrageous fortune; rare good luck; a perfect environment and for a time unlimited expansion with all the checks off; sizzling heat and stiffening cold; larvae drowned out and others dried up and still others coming through, surviving by strange coincidence a whole series of untoward events. This is everyday life for Drosophila hydet in any town in the northern part of our United States, and in any town worthy the name there hydei will be. _ Drosophila hydei is a tropical species; there is some probability that it originated in Mexico. At least many closely related forms are to be found there. The species has worked northwards through the United States and is now well established in all parts of this country, but always breeding in and about towns and dwelling houses unless temporarily carried out into the open country with garbage or other refuse. In northern latitudes each town forms a potential focus for an “‘island”’ population. Such populations pass through several overlapping generations a year with tremendous fluctuations in population size. Even in the mildest winters in this latitude hydei does not overwinter out of doors. The only survivors are those which find refuge in houses, fruitcellars, restaurants and such places at the time of the first heavy winter freeze. I have followed the course of the hydei population in Wooster for some years. Every month of the winter this fly may be seen in certain restaurants; I have also known it to overwinter in cellars of private homes. It is a robust type, and can live in a dry room, sitting about on the walls for most of the time, provided every day or so it has access to food and moisture for a few minutes. Such an invironment is provided in restaurants; even though there is no opportunity for a winter brood of larvae the adults may carry through from autumn to spring. I have kept adults sufficiently long to be certain of this. In fact the overwintering population is generally in the adult stage. In general the size of a town or village will determine the chance of suitable places for overwintering and of these places being populated at the critical time in the autumn.</p>
+<p>Among Drosophila species hydei is not a rapid breeder, the minimum cycle from egg-laying to newly emerged adult being 14 days. To this must be added a minimum of two days for maturing of the female and four days for maturing of the male after eclosion. Thus the life cycle is 18 days for males and 16 days for females under food and temperature conditions optimum for development. - Actually the cycle under spring and summer conditions with the diurnal temperature rhythm is in the neighborhood of one month to six weeks.</p>
+<p>At this season of the year (May), even though stores of food are available only a few scattered specimens of hydei will be found outdoors. By the middle of June to the first of July thriving colonies of hydei may be observed on garbage heaps, but still the maximum populations for available food are not present. Toward late August and early September the populations will often have built up to a maximum. However, July and August are likely to be hot and dry, and stores of food unless concentrated in large heaps may dry up before a generation of hydei comes through. In Ohio the months of September, October, and November generally see the peak populations of this species built up; particularly is this true during good fruit years, and with moderate autumn precipitation keeping food supply at the proper moisture content. With the heavy freezes generally occurring in late November and early December the hydei population rapidly falls off. Sometimes the species has bred up to such enormous numbers in town that it may be trapped in nearby woods. But this is due to population pressure and not because hydei is capable of establishing itself in natural woodland habitat.</p>
+<p>Drosophila hydet is capable of withstanding extremely high temperatures in larval, pupal and adult stages. On a large citrus dump in southern California, containing tons of decaying oranges, grapefruit and lemons, and populated by an adult Drosophila population of many millions, I made a study of temperature tolerance. It had been supposed that a temperature of 30° C., applied even for a few hours, would sterilize male Drosophila. On this citrus dump millions of adult Drosophila hydei were surviving with the air temperature a few inches above the surface registering 37° C. for several hours in the heat of the day. It was difficult to determine the exact temperature of the microenvironment forming the three or four millimeter film at the moist surface where the flies were gathered. A peculiar hovering reaction was noted under these conditions. Flies when disturbed flew with extreme rapidity but always in a dense swarm only a few inches above the moist medium and settled back on it quickly. At times the temperature of the medium in which larvae were burrowing was 36° and 37° C. Here many larvae were killed but others survived and when taken into the laboratory pupated normally; the flies emerging were normal and fertile. Thus larvae were observed in great numbers at temperatures at which well over half of them were killed; day after day the survivors had been subjected to these sublethal temperature shocks. I have kept hydei in adult, larval and pupal stages in a room above my garage in Wooster where mid-day temperatures went up to 36° C. Drosophila hydet may be the dominant form in summer populations in towns because of its ability to withstand intense heat. However, all species can stand higher temperatures than was formerly supposed. The lethal and sterilizing effects of high temperatures on Drosophila have been due not so much to the direct effect of the temperature as to the gases, particularly carbon dioxide, formed in poorly ventilated culture bottles.</p>
+<p>Hydei larvae are also capable of withstanding drying up of food medium, at which time the larvae form small masses resulting in less surface loss of water. If then moist medium is again provided the larvae continue to develop although practically dormant during the drying period. The population pattern of Drosophila hydei brought about through the seasonal variations in temperature and moisture, with superimposed temporary and local fluctuations in food supply, moisture, competition with other forms, and temperature supplies the basis for the formation of local races or populations differing from others in the frequency of contained genes.</p>
+<p>In a comprehensive series of papers on the mechanics of evolution in Mendelian populations Wright (1931; 1932; 1937) has presented a statistical analysis of the rate of evolution under various hypothetical conditions. For statistical purposes it has been necessary to reduce situations to their simplest terms, far simpler in fact then natural conditions warrant. Wright (1931) states briefly the role which fluctuating conditions may play in the following terms, “A question which requires consideration is the effect of alternation of conditions, large and small size of population, severe and low selection. The effects of changes in the conditions of selection have already been touched upon. Persistence of small numbers or of severe selection for such periods of time as to bring about extensive fixation of factors compromises evolution for a long time following, there being no escape from fixation except by mutation pressure. Many thousands of generations may be required after restoration to large size and not too severe selection, before evolutionary plasticity is restored. Short time oscillations in population number or severity of selection, on the other hand, probably tend to speed up evolutionary change by causing minor changes in gene frequency.”</p>
+<p>It is possible to make a census of the genetic structure of Drosophila populations for a given year by taking a sample of the population and through inbreeding tests analyzing the genetic variability of the flies. The author (Spencer 1939) has attempted a fragmentary analysis of this sort for two widely separated Drosophila hydet populations, one living on a large citrus dump near Azusa, Southern California, and the other in the environs of Wooster, Ohio. The Azusa population is much the larger, perhaps at peak one hundred times the maximum Wooster population. The hot, dry summer at Azusa and the winter in Wooster constitute the critical reduction periods. The analysis has included the collection and examination of over 50,000 wild flies, and the rearing of over 5000 F, pair mating broods from some 1200 wild flies from the 1937, 1938, and 1989 Azusa populations, and from the 1937 and 1938 autumn Wooster populations. Inbreeding tests of 100 flies from Gatlinburg, Tennessee, have also been made. More than 180 cases of autosomal recessive mutants carried in wild flies have been found. In addition several sex-linked factors and autosomal dominants have been recorded.</p>
+<p>The 1938 Wooster population was characterized by the high concentration of a small group of mutant genes, sex-linked vermilion in 48% of males collected, nicked wings in 4 out of 331 flies tested, gray body in 12 out of 500 flies, scarlet eye in 3 out of 500 flies, and rose eye in 3 out of 331 flies. The Azusa population showed no such high concentration of specific genes. On the other hand a significantly larger number of mutant loci per 100 flies tested were to be found from Azusa than from Wooster. Azusa, Gatlinburg, and Wooster populations have each given a different lot of mutant loci with little overlapping. The samples taken were inadequate to give an accurate quantitative picture of gene frequencies with the exception of vermilion; however, these qualitative results make it possible to plan experiments for adequate quantitative tests of yearly fluctuations in specific gene frequencies.</p>
+<p>All over the United States there occur local populations of Drosophila hydei, varying in average size with the size of the towns and available food stores, undergoing periodic oscillations as well as arhythmic fluctuations due to ecological factors, and setting the stage for micro-evolution through rise and fall of gene frequencies. There seems little doubt but that here and there throughout this vast array of populations there occur cases of fixation of some mutant type. If this mutation should happen to initiate a partially isolating mechanism an insipient subspecies would be the result.</p>
+<p>We have considered the case of Drosophila hydei in some detail because of the fact that its close association with man makes it possible to observe its activities more thoroughly the year round. These observations may serve in a way to bridge the gap between strictly laboratory and bona fide field work. We may think of a study of hydei populations as a large scale experiment carried on through the intervention of man but clarifying somewhat the problems to be encountered in studying species breeding in their natural range. SOME ECOLOGICAL OBSERVATIONS ON OTHER DROSOPHILA SPECIES</p>
+<p>If you have the time suppose we do some field collecting. It is the month of May. We go to the Providence mountains, a range in the Mojave desert of Southern California. We climb to the top of the ridge at mid-day. As the sun beats down on stunted pinon pine and bare rocks the temperature mounts well above 100° F. We pick up a club and break open a rotting specimen of Echinocactus acanthodes, the California barrel cactus. Inside is a great bowl of cactus soup, alive with Drosophila larvae. The adults sitting around on the inside of this bowl, little yellow fellows, turn out to be mulleri mojavensis, a subspecies which can cross with mulleri mulleri from Texas. Later we see as we drive along a desert road a belt of barrel cactus at elevations of around 3000 feet, a thin line of supplies but adequate to allow mulleri mojavensis to migrate all over the deserts from mountain range to mountain range. We go again up the arroyo, with not a drop of water in sight, in fact not a spring in the entire range. We set out traps in the late afternoon, and soon pseudo-obscura are flying in apparently from an environment as dry as tinder except for a little resin oozing from the pinons. Here and there is that spiny denizen of the desert, Yucca mojavensis. We kick over one of these tough plants and at the base find a mass of soft, moist fiber with mold growing in it. Where molds grow yeasts grow and there we find pupae which look suspiciously like those of pseudo-obscura.</p>
+<p>We go some hundreds of miles away to Death Valley and drive up the desert floor of the valley during the afternoon. The thermometer registers 110° F. in the shade; but there is no shade. We camp for the night at Mesquite Springs; a clear cool spring running a quart or so of water a minute, a dozen screw-bean trees with gnarled and spreading branches, and plenty of fine soft sand. We hang our traps near the spring and with the aid of a flashlight visit them at night. Temperature readings show the thermometer creeping down toward 30° C., then lower and at around 27° C. the flies begin coming to the traps, first that yellow one we took in the Providence mountains, then a black, shiny one, then a stray pseudo-obscura or two. These last should be far away in the cool of the mountains at this time of year, but here they are. Perhaps they will live out the summer, more than likely not.</p>
+<p>It is August and we are back in Ohio. We have set our traps in cool, wooded nooks along a branch of the Killbuck creek. We visit them in the early morning for even in Ohio it will be hot at midday and most of the Drosophila will have left the traps and found a cool spot at the warning of that rapid mid-morning temperature rise. At six or seven in the morning the flies are coming to the traps and we collect two or three thousand in a couple of hours. Back in the laboratory we check them over, the usual ones, perhaps 15 or 20 species. Here are a couple we ought to know, but they don’t look quite right. We go to the species stocks and get out macrospina from Texas. The ones in our morning catch have the peculiar genitalia of macrospina but they are away off in eye color, body color and size. They turn out to be a new subspecies, breeding true to their peculiar character but crossing readily with Texas macrospina. We call them macrospina ohioensis (Spencer 1940b). Another morning we visit traps set in the swamps. This morning we go early, four-thirty, and we get our feet wet. But we get something else as well. Two new Ohio species; but are they species? They are morphologically distinct with many character differences, but they will cross and their hybrid offspring are partially fertile. They cross with less ease than the macrospinas and we are not sure whether to call them species or subspecies. Somehow we can’t seem to think that it makes much difference. On our trips we have taken flies that feed on fungus and others that feed on bleeding trees. We found larvae of the new swamp species feeding on rotting stocks of the arrow-weed.</p>
+<p>We might discuss population patterns of flies breeding on leaf mold and humus all over our native woods, of flies confined to swamp habitats, of those which apparently feed mostly on fungus. There is much we do not know of the habits, the distribution, the ecology of these and others. We have a notion that field studies will help to answer some of the problems of speciation in the group. In any case it’s a good excuse to be outdoors.</p>
+<p>ENVIRONMENTAL FACTORS AND MUTATION</p>
+<p>We have considered the action of the ecological pattern on distribution of mutant factors present in populations, resulting in shifts in gene frequencies; sometimes the elimination of mutant genes; at other times their rapid spread and even fixation. But there is more than a remote possibility that ecological factors may play an active role in producing the mutations involved. For many years men attempted to find the key to mutation. Muller finally found one key in X-rays. But he and Mott-Smith (1930) soon demonstrated that short wave radiation played no major role in natural mutation. Others, notably Jollos (1984), Goldschmidt (1929), and Plough and Ives (1935) have shown that sub-lethal heat shocks increase mutation rate. Gottschewski (1934) also demonstrated mutation increase through cold temperature shock. In recent years experiments have been reported, particularly by Russian workers, which indicated a sensible rise in mutation frequency following various other treatments, chiefly chemical. In fact we seem now to be in possession of too many keys. At the present time we may say that we cannot yet be sure that they all fit the lock.</p>
+<p>Day after day, week after week, Drosophila in nature are receiving temperature shocks many of which are of the order of magnitude of those used by investigators reporting increase in mutation rate. The possible combinations of shock which might result from fluctuation in temperature, moisture and other ecological factors may conceivably be playing a direct role in determining the rate at which natural mutations are occurring. In fact experiments on wild stocks of Drosophila melanogaster, summarily reported in manuscripts received from Russian workers and read at the 7th International Genetics Congress in Edinburgh last summer set forth this point of view in some detail. This position may seem to be less satisfactory than the over-simplified view that some one definite factor could be discovered as the cause of mutation. The more we learn of the nature of the organic world the less chance there seems to be to reduce biology to a system of simple generalizations.</p>
+<p>BIBLIOGRAPHY Darwin, Charles. 1859. On the origin of species by means of natural selection,</p>
+<p>London. 6th edition, D. Appleton and Co., New York. xxi+458 pp. Dobzhansky, Th. 1937. Genetics and the origin of species. Columbia Univ.</p>
+<p>Press, New York. xvi+364 pp. Elton, Charles. 1927. Animal ecology. Sidgwick and Jackson, Ltd., London.</p>
+<p>xvii+207 pp. Goldschmidt, R. 1929. Experimentelle Mutation und das Problem der sogenannten</p>
+<p>Parallelinduktion. Biol. Zbl. 49: 487-448.. Gottschewski, G. 1934. Untersuchungen an Drosophila melanogaster tuber die</p>
+<p>Umstimmbarkeit des Phanotypus und Genotypus durch Temperatureinflisse.</p>
+<p>Z. indukt. Abstamm. und VererbLehre. 67: 477-528.; Jollos, V. 1934. Inherited changes produced by heat-treatment in Drosophila melanogaster. Genetica 16: 476-494. Muller, H. J. 1927. Artificial transmutation of the gene. Science 66: 84-87. Muller, H. J. and Mott-Smith, L. M. 1930. Evidence that natural radioactivity is inadequate to explain the frequency of “natural” mutations. Proc. Nat.</p>
+<p>Acad. Sci. 16: 277-285. Plough, H. H. and Ives, P. T. 1935. Induction of mutations by high temperature in Drosophila. Genetics 20: 42-69. Spencer, W. P. 1989. On the genetic structure of Drosophila hydet populations.</p>
+<p>Genetics 24: 86-87, 1940a. Subspecies, hybrids and speciation in Drosophila hydet and Drosophila virilis. Amer. Nat. 74: 157-179. 1940b. Levels of divergence in Drosophila speciation. Amer. Nat. 74: 299-311. Sturtevant, A. H. 1939. On the subdivision of the genus Drosophila. Proc.</p>
+<p>Nat. Acad. Sci. 25: 137-141. Wright, Sewall. 1931. Evolution in Mendelian populations. Genetics 16: 97-159.</p>
+<p>1932. The roles of mutation, inbreeding, crossbreeding, and selection in evolution. Proc. 6th Int. Congress of Genetics 1: 356-366.</p>
+<p>1937. The distribution of gene frequencies in populations. Proc. Nat. Acad.</p>
+<p>Sci. 23: 307-320.</p>
+<p>Grain Pests</p>
+<p>This authoritative book fulfills a definite need in economic entomology by bringing together all the information on a subject which heretofore has not been treated in this manner. It is written by one who has many years of experience in the experimental work conducted for the control of stored product pests.</p>
+<p>The contents of the book is as follows, by chapters: The Insect Pests of Stored Grain and Milled Cereals; Controlling Stored Grain Insects on the Farm; Control of Insects in Grain Stored in Elevators and Warehouses; The Insect Problem in Flour Mills; Practical Control Methods in the Mill; Protecting Flour after Manufacture; Fumigants and Fumigation; The Common Fumigants; Flour Mill and Warehouse Fumigation; Fumigation in Atmospheric Vaults and Vacuum Chambers; Heat Sterilization in the Flour Mill.</p>
+<p>At the end of each chapter is a selected list of references to the subject. An index completes the volume which is printed on heavy white paper by the offset process. The nature of the binding permits the book to remain flat when opened at any page.</p>
+<p>It is an excellent contribution to economic entomology and will be a handy reference to the entomologist as well as the farmer, teacher and mill operator.</p>
+<p>—R. H. Davidson.</p>
+<p>Insect Pests of Stored Grain and Grain Products, by Richard T. Cotton. 242 pages. Minneapolis, Minnesota, Burgess Publishing Company, 1941. &#36;3.00.</p>
+<p>GUY W. CONREY,</p>
+<p>Ohio Agricultural Experiment Station and</p>
+<p>Ohio State University The soils of any region owe their character primarily to the con-</p>
+<p><em>Scan pages 197–207 of the <a href="https://archive.org/details/dli.ernet.240387">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p197-1">
+<p>by the action of selective factors on a population indefinitely large and in breeding equilibrium. Actually in any species there occur populations, finite in size, fluctuating possibly in rhythm with some climatic factor,</p>
+<p>190&#160;<a class="footnote-backref" href="#fnref:p197-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>mental set-up and to hereditary variations difficult of analysis by which several strains of a given form may differ.&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-scaled-model-of-a-proposed-protein-structure.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 22. A SCALED MODEL OF A PROPOSED PROTEIN STRUCTURE!">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+22. A SCALED MODEL OF A PROPOSED PROTEIN STRUCTURE!
+</div>
+</div>
+</a>
+<a href="the-origin-of-ohio-soils.html" class="md-footer__link md-footer__link--next" aria-label="Next: 24. THE ORIGIN OF OHIO SOILS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+24. THE ORIGIN OF OHIO SOILS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
