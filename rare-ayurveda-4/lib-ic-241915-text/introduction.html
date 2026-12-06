@@ -1,0 +1,611 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-ic-241915-text/introduction.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="contents.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bde2cfe6e2"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An English Translation of the Sushruta Samhita Vol. II: Nidana-Sthana, Sarira-Sthana, Chikitsita-Sthana, and Kalapa-Sthana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-additional-parts-readings-notes-and-critical.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION, ADDITIONAL PARTS, READINGS, NOTES AND CRITICAL VIEWS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nidana-sthanam.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. NIDANA STHANAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sarira-sthanam.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. SARIRA STHANAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER III (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER IV (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>een C} Copmaonererer</p>
+<p>In the iatroduction of the first volume of our translation</p>
+<p>‘of the Susruta-Samhita we have attempt- Ayurveda is not ed to place before the public a correct an Encyclopadia . or tp of ancient medical interpretation of Vayu, Pitta and Kapha, Works, but a Pree the falsely so-called humours of the body* and it is a great pleasure to us, that our pronouncement has been very kindly accepted. In the introduction of the present volume we would draw the attention of the readers to the fact that Ayurveda is not at all an encyclopeedic work,—an Encyclopedia of the Indian<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">1</a></sup></p>
+<p>em of Medicine in all its departments, but it is the Science of Life entire.</p>
+<p>Though it is customary and convenient to group apart such phenomena. as are termed mental and such of them as are exhibited by men in society, under the heads of Psychology and Sociology, yet it must be allowed that there are no absolute demarcations in Nature, corresponding to them, and so in the entire Science of Life, psychology and sociology are inseparably linked with Anatomy.and Physiology, vay, more, with Pathology and Hygiene and above all with Treatment. In short the Biological Sciences must deal with whatever phenomena are manifested by living matter in whatever condition it is placed. Life in health ( qzrgq: ) as well as Life in disease ( gary: ), therefore, fall within the scope of Biology—even life exhibited by man in Society ( feared ) is not exempted from it.</p>
+<p>feanfed aa gaaned fenfeaq ame te wataagia: © ews TH, Hares, ca wey</p>
+<p>In calling Ayurveda, therefore, the entire Science of Life, Ayurveda,-—the @ are not guided by any prejudice entire Science of of our own, but we rely solely on Life. facts and figures,. and these, when closely studied, will lead any one to arrive at the same conclusion, not unlike our own and to interpret Ayurveda as a collection of Biological Sciences in all departments. In the first place, for the guidance of our readers, we will mention that the name Ayurveda itself is a strong evidence in favour of its being called the Science cos thereof Eviden- of Life. Secondly, we will refer to self The Name 1t- the arrangement of the subject-matter in the Sdrira-sthdna which is popularly belived to be the anatomical portion of the book, as tending to the. same conclusion. In met the he eae this section, chapters on Midwifery Ject-matters. and Management of Infants follow close to the heels of those on Anatomy and Physiology, and these latter again are immediately preceded by chapters on Psychology. This intermixture is certainly.an anomaly and can in no wise be satisfactorily explained unless we have to look upon these’ as general truths of Biology, elucidated by the Introduction of special truths exelusively collected from the science of medicine—fagatiey dap wefutenft To call it Descriptive Anatomy or Physiology, in the modern sense of the term is simply ridiculous. The absence of any reference to brain and sie Re Of Deseriy: spinal cord, to pancreas and heart, in Physiology in the a book of Anatomy and Physiology is bectlong of Sarira- unpardonable and in the Sdrira-sth4na we feel this absence. almost to despondency. Moreover, in western medical science, Grey’s Ana. tony and Kirke’s Physiology, for instance, in their bulk, exceeds, each, more than a thousand of pages and to present to the public, under the same name less than half a dozen of pages, as the result of Indian wisdom, is certainly a very miserable contrast—a contrast that is calculated to inspire no admiration, but, on the contrary, to generate in scientific minds an universal apathy, at least an apathy towards all that is connected with the system of Indian Medicine In order to save our venerable Rishis from this disastrous plight, we anhounce here foremost of all, that our beloved Science of Ayurveda is by no means an Encyclopedic work, but distinctly possesses every characteristic connnitive Eviden- that marks the Science of Biology. { The definition The very name Ayurvada indicates of Ayus. Life as that it is actually a science of Apus , Gofingd by Mr. Her- and the word Ayus is used here in the same sense as Mr. Herbert Spencer understands by his remarkable definition of Life.</p>
+<p>In his masterly classification. Mr. Herbert Spencer has, in his Biology, given, indeed, the first place to Anatomy and Physiology, but still it is divested of any elaborate chapters dealing with the subjects,.</p>
+<p>In the science of Life a short reference to the structures of the body or its functions is quite sufficient to illustrate its principles, and if we fail to find therein any discourse on the descriptive Anatomy and Physiology, we still consider that there is nothing amias.</p>
+<p>But unfortunately the fate of Ayurveda is otherwise. Though the very namé indicates that it is. Biology pure and simple, still it is denounced for its dificiencies in Anatomy and Physiology, and doomed for ever.,</p>
+<p>Sanskrit words are notorious for their confusion of meanings, but, as regards Ayurveda there exists no difference of opinion, at least, so far as the first word is concerned, Ayws is Ayus everywhere in Ayurveda and it is the only fault our venerable Rishis may be reasonably charged with, that they did not put themselves into any great trouble to explain Ayes, but, on the contrary, unlike scientific men, misspent their energy to ascertain the significance of the insignificant portion of Ayurveda, that is the meanings of the root “Vida” in the light of Grammar.</p>
+<p>The scientific ear, ever unsatisfied with these grammatical eruditions, has ultimately thrust an Encyclopedic value upon what is properly speaking, a book of Biology. Of course, there is a marked difference between the two, An ordinary treatise on Biology deals with the general truths of life, and does not represent, by way of illustrations, all its special truths, nor their practical sides, but so far as Ayurveda is concerned, the general truths of Biology are thrown into the background and the special truths, gleaned exclusively from the science of medicine, are given great prominence (fwamfeq dar wefaaft ), so much so, that it is now regarded as a system of Medicine and Surgery which has neither Biology, nor Anatomy, nor Physiology, nor Pathology—but is a systematised Empiricism or Quackery. This is certainly a great misfortune. Apart from the name, the arrangement of the subject, to which we have just referred, at least, in the section of Sdrira-sth4na (the falsely so-called Anatomy of the Hindus),—is a direct contradiction to its bieng considered as an Encyclopsedic work, The existence of the chapters on midwifery and management of infants in the same, following immediately the chapters on Anatomy, serves as a strong additional evidence thereof. It is an anomaly no doubt, that Midwifery has been offered a place in the section of</p>
+<p>Anatomy, but the confusion does nat penser 8 for incor’ get at all confounded, if we are led to into this Anatoral- believe that the science of generation of a superior race (if we are at all permitted to use the term) forms, indeed, an important department of Practical Biology.</p>
+<p>From whatever standpoint we look to the question, we - find there are grounds to lead any one to pronounce ‘in our favour and to come to the conclusion at which we now venture to arrive. Besides these two important facts, we now cite the following passage ay Internal evidence.</p>
+<p>a strong internal evidence in favour, of our view. Maharshi Punarvasu, after giving us a short table of the principal structures of the human body, remarks that even this reference is considered by many as superfluous, Reasons for omit- °7 the ground, that an acquaintance ting Descriptive with the molecular construction of an Anatomy. organism is quite sufficient to help us as a reliable guide to treatment,</p>
+<p>The passage referred to is quoted below :-~ wR agraafa a asaat waferatecdice |”</p>
+<p>Now we ask the reader if this is not a sufficient evidence, proving to the hilt, that Ayurveda is nothing but Biology and that we run. no risk of committing a grave omission if the chapter on Anatomy is wholesale dispensed with from Ayurveda, For the improvement of this awkward positionthat in the section of Anatomy there should be no Anatomy .—the entire credit is due to Susruta, as he has very wisely made the suggestion, that a knowledge of the anatomical structures of the body is of great value, at least so far as it felps the Surgeons and the Surgeons only in their operations.* ‘But so far as Biology is concerned with medicine, Susruta does not forget to lay particular stress on the knowledge of the molecular construction of the body. The following memorable passages actually preached by this renowned<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">2</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">3</a></sup><sup id="fnref:p13-3"><a class="footnote-ref" href="#fn:p13-3">4</a></sup> of dead body: (not of living body as proclaimed by Herophilus), nay, the Agagharshana which brings into view The knowledge the layers of the epidermis and the of the Molecular dermis, the number and branches of Construction of the 4 body is all that ig ‘blood-vessels and nerves that lie embed- - wanted. ded in muscles, etc, is only necessary. Professor Michael Foster’s remarks in ‘his. article on Physiology in the Encyclopedia Britannica, to'all appearnces, are just in the same line, if not identical with our extract, when he says “that the problem of Physiology, in the future, is largely concerned in arriving by experiment and inference, by the mind’s eye, and not by the body’s eye alone, assisted, as that may be, by lenses yet to be introduced ata knowledge of the molecular construction of the protean. protoplasm ; of the laws according to which it is built up and the laws accordingto which it breaks down; for these laws. when ascertained. will clear up the mysteries of the protean work which the protoplasm does.”</p>
+<p>In short the knowledge of the molecular construction of the body is just the thing with which Biology is concerned, and such is the unanimous verdict both in the East as well as in the West, in the most ancient and in the most modern Sciences of the world. Now, if the ‘knowledge of the molecular construction of the protoplasm, of the laws according to which it is built up, and the laws according to which it breaks down,’ is all that is necessary for an accurate knowledge of Anatomy and Physiology, our Ayurveda is pre-eminently the Science we want..</p>
+<p>The following. extracts, from Charaka Samhita, are cited here to prove that we are quite justified in our contention.</p>
+<p>1 waaay wHTMaearafer era wat Ant aNafaary ary: BIT) BY MUreae</p>
+<p>2. wilceart a Fe aera frat aerate a aaa w yeaa</p>
+<p>That is, the body is composed of molecules and these are said to be numberless, because no body can count them up. By their union, they build up the body, and this union. is governed by three Laws, viz. the Laws of Vayu, Karma and Swabhava (which are almost equivalent tothe three Biological Laws, i¢., the law of heredity, the law of external relations and. the law of molecular motion caused by Ethereal’ vibrations compared with which nerve-impulses—akin to electric force,— are -grosser and coarser shocks).. ‘So far we think we have proved that Ayurveda, as a Biology. is not defective, if it — contains no descriptive Anatomy and Physiology — descriptive in the same sense as Grey’s Anatomy or Kirke’s Physiology is. Its Histiology is molecular; its Pathology is molecular ;. its Physiology «is molectilar. Molecular. in. every sense is. the Biology of the Hindus. Virtually speaking, Ayurveda is our Science of Life, and we will presently shew. that Life. and Ayus ate identical. 7 vO</p>
+<p>The continuous adjustment of molecules, their successive breaking down and building up within an organised living body, without destroying its identity, is the definition of Ayus as suggested by Maharshi Punarvasu.</p>
+<p>He says i c, mothermarnsatt aie ah frar freapraqes vara cyTHes ti -</p>
+<p>In another place. the same definition is repeated with a slight modification and in this he enumerates @aatgafe, . (consciousness) as the most: distinctive of hon. Definition characteristic of Ayus. According to this.<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">5</a></sup> first bearing upon the existence. in the system of a prevenfive factor of putrefaction, the second ntore, than ifs Pointing to the agent or agents that as defined by Mr. ‘us “te elations ie Herbert Spencer. adjust the internal relations by: deli cate ‘touches, which professor Michael Foster spéaks of as “continuously. passing from ‘protoplasm to protoplasm and compared with which the nervous impulses</p>
+<p>Prof Michael (which are perhaps electrical: in nature) ‘Foster onthe The-. are grosser and coarser shocks.” Now ory of Sensation. this Jast epithet, wiz, “sfifae,” as explained. by Chakrapdni—“siaqafa yrarqy wcufa”— furnishes us with a clue {o determine.what Ayus (41tq:) actually means.</p>
+<p>\~ Qur Sacred Upanishads now come forthe Upanishads. of ward to our relief and tell us, in the first place, “emg; aru:,” fe, Ayu and Prana are one and the same principle. In the second place, “a AT, a , ie, Prana and Vayu are identical, In the third place, “q oq amd agearitaag:”, ie, Vdyu isn ike To the fourth place, “a yard arta”, ze. “the primitive fluid (according to Lord Kelvin) is divided into two parts, v#z., one Without motion, another endued with motion, Tn the fifth place, qaifeenaR”, aé, everything in this world are waves.gf this Ether endued with-motion. In the sixth place, “agata dah” “ata 225, are: wry”, fé., Vayu is the universal } store of energy; in the Physical world it is known by the} name of Vayu; in the Living world it is called under 4 § different name and that name is Prana (gran).,</p>
+<p>From the above short table we. come to know that. the agent that adjusts the internal relations to external relations, is Apus and that Ayus is Life, and that Life is a motion of the great € etherial fluid, which is known in Sanskrit as “a” and that The same as pri. “ary ca” is the sum of all the various mitive fluid as de- enetgies—biological and. abiologicalfined by Lord which under the name of heat, light, world, and that Prana (yrm) is another name of the same. force “that, in‘acting on an aggregated living body, divides itself Ay into five distinct forces, B42, Prina, Apdna, Samdna, Uddna, and Vydna, “and subserves the functions of correlation Cag: ) and sustentation (fad) and controls oxidation (aw). So Prana continuously helps to a just, like the main-spring of a _Watch, the internal relations the external relations. We are indebted to the master mind of Sankara for his able exposition of the functions of this main-spring, vas pwdentity. of that j is, of the etherial vibrations (Cargarer:)</p>
+<p>as transformed into the vital force ia an organised body.. We quote below what he says about it in his celeberated commentary on the Vedanta Darsana.</p>
+<p>qatar: Tees faatorararsafas-</p>
+<p>The five divisions « een of Vayu in ite ac. AT arch wa wed w qarat ansfa atgtion on a living gag) weit «fy dene a a fede) aggregate.</p>
+<p>R1Ble That is, the primitive fluid that is endued with motion in its evolution of Life gets knotted into five divisions, viz, Prdna, Apdna, Samana, Uddna and Vydna, and this acting on any aggregated. living matter is called Prana. So what we call Prana, is not. the Vayu.itself, but a parti ar ‘mode, of its</p>
+<p>Hence the question of identity an non-identity i is a “matter ‘of choice. Shortly speaking, this is the Biology of the Hindus. This too is the sum and substance into which (asa department of Biology), Physiology unfolds itself.</p>
+<p>This too evidently gerves as the line of Biology forms the demarcation between qarg: and g@qq:, , a a qotatlest feargz, and ~afeatg. From this too as so much col- Health and. Disease, Hygiene and lateral branches. Treatment, Psychology and Sociology h.ve all their origin and start. In fact, Biology forms the basis upon which the great edifice of the Indian Medica} Science, as’</p>
+<p>a collateral branch, has been developed.</p>
+<p>Conclusion. The general truths of Biology ae all there in the Ayurveda; but the special truths from, niedicine “fave been given so great a prominence that the real character -of the book has been overshadowed and it has been trans formed into a Science of Medicine,</p>
+<p>With a view to convey to the minds of our readers an idea of the different branches of the Medical Science which developed as a'collateral branch of this great Science of. Life, we would here touch apon a few of them in passing.</p>
+<p>‘Magnetism had formed its way into the therapeutics of the ancient Hindus and anin vagne: Magnetism.</p>
+<p>tise, was very, extensively practised — in India long before they were recognised by Mesmer in Germany and subsequently by John Eiliotson in England.</p>
+<p>The Indian writers on Medical Science of the good old days have described in length the Hydropathymedicinal properties of the waters of the principal rivers, Jakes, water-falls and mineral springs of the country that. were known at the time and their respective. curative powers as applied to various ailments that human flesh is heir to.. This goes a long way to establish the fact that Hydropathy was known in India long before it was even dreamt of in the Western world,</p>
+<p>The ancient Hindu sages from time immemorial chad been cognizant of the benefits of . Massage.</p>
+<p>“massage. and, shampooing and taken to practising. them. Whereas, it is but of late that the advantages of these methods have begun to be appreciated by the Western Medical, School and it no longer hesitates to acknowledge them as efficacious therapeutic agénts,</p>
+<p>The Science of begetting healthy and beautiful children, which is just beginning to receive atten- Genastology.</p>
+<p>tion in other countries was not unknown. to the ancient Hindus, and Manu in his Af¢duava-<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">6</a></sup> that mental impressions of the parents at the time of conception exercise a great influence over the future destiny of the child in embryo.</p>
+<p>Thus we read in the Sdstras :-—“A ‘woman, though at a distance, conceives a child of the shape of the person, she loves ardently and thinks of at the time. Just as a tree that grows is not different from the parent tree whether we plant: a branch or sow a seed, so the main features of the child partake of the features of its father, though there might be slight changes due to the soil.” - The subtle soul co-operates with the Manas (the mind) ; 3 the mind co-operates with the senses; the senses perceive objects ; all this takes place in little of no time. The above. isthe connection between the soul and objects around us. What is there which the mind cannot. comprehend ? Therefore, wherever the mind enters, the soul follows it.</p>
+<p>“The soul being subtle, whenever it enters another soul, requires some time and an effort of the mind to know the latter. The soul, which intensely meditates on an object, assumes the shape of that object.” etc, etc.</p>
+<p>Ina book entitled Bhoja-Prabandha being a collection of the anecdotes realating to the reign Ansssthetics.</p>
+<p>of Bhoja Raja, by Pandita Ballala there is narrated the detail of an interesting surgical opera: tion which had been performed on the RAja, who was suffering from an excruciating pain. in the head. All the medical aid obtaining at the same time was availed of, but in vain and his. condition became quite critical when two brother physicians accidentally arrived in Dhar, who were Guly called in. These physicians, after carefully examining the patient, held that unless surgically treated no relief could possibly be afforded to the Royal patient. Accordingly they administered an-anzstheti¢ called Sammohini with<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">7</a></sup> ‘a view to render him insensible and, when completely ‘under the influence of the drug, they trephined his- skull, ‘removed the malignant portion of the brain, the actual seat of the complaint, closed and stitched up the opening and applied a healing balm to the wound. Then they adminis- -:tered -a restoration known as Sanjivani to the. patient, who, thereupon, regained consciousness and felt quite at ease. This incident (as narrated by Thakur Saheb of ‘Gondal in his Short History of Aryan Medical Science) ‘goes tO ptove that the attendant physician of Buddha, is likewise recorded to have practised cranial surgery -writh the greatest success, Instances of successful cases of abdominal séction are also not rare. Thus it will appear that the ancient Indians knew and successfully practised surgical operations which are regarded now-a-days as the preatest triumphséof modern surgery. The purpose of chloroform in the paimy days of yore was used to be served by Sammohini, but there is hardly a drug known to modern Phar macopzias, ‘corresponding whith Sanjivani which certainly lessens the chances of deaths that. at Present sometimes occur under anesthetics,</p>
+<p>Let them, who allege that the Hiudu system of the healing Art is unscientific, now pause and reflect ere they make such an unwarranted and irresponsible assertion. How can a system which contains so accurate an account of the unions of bones and ligaments, anastomoses of nerves, veins. and arteries, etc, and which assures the world of tne existence of ‘three crores and a half of veins and arteries in the human body giving facts and figures thereof with such mathematical precision, be regarded as being unscientific ?</p>
+<p>It is certainly an undeniable fact that one of the colossal achievements of modern Western Medical Science’ is its Anatomy; but the point at issue is whether the process of laying open the structures of the body Dissection. - with the lancets, ‘is ‘at all a satisfactory method. For, is it not a fact that théfinest - and: the miinutest arteries of the skin are never disclosed, if the scalpel is used so recklessly to remove the skin all at once and not allowed to go deeper into the muscles to expose the minute branches of blood vessels and nerves that may happe? to lie embedded therein? But, on the contrary, look at .the process. promulgated by Susruta for demonstrating practical Anatomy ! Its originality and perfection beats hollow. all the known methods, although it was discovered in almost the pre-historic age. The process prescribed by the Hindu system is as follows :--Cover a dead body with Awsa grass and place it at the edge of the water of a rivulet, After three days take it out carefully, and gradually take. off the sucesesive layers of the epidermis and dermis ‘and of the muscles beneath by gently and lightly rubbing it over with a soft brush. Thus the smallest and the thinnest arteries, which have. by this. time swelled and obtained a distinct existence are made palpable everywhere even to the minutest.</p>
+<p>The process is termed, as we have pointed before, Avagharshana by Susruta. The Western method might be an easier anda more off-hand one, but by no means precise.</p>
+<p>Though the merit of discovering this mode Avagharshana.</p>
+<p>of dissection is due to Susruta, we are all blind to it and call Hippocrates the father of Medicine It is generally ‘believed that with a view to further his researches and perfect his knowledge, it is Hippocrates who inaugurated the system of dissection of dead human bodies and he did the work secretly. Credulous people may lend a willing ear to such assertions but the fact is, that it was not till a century later that Hirophilus openly resorted to dissection of human bodies and thereby earned an undying fame in Europe, obliterating Susruta’s name for ever, though, virtually speaking, he (Susruta) was the pioneer of dissection and figured in the world more than a millenium before the advent of Hippocrates and over eleven centuries prior to the age of Hercphilus,</p>
+<p>It would not, perhaps, be out of place here to mention that Dr. A. F. R. Hoemle, M.A, FLR.S, CLE, Ph.D, in his recent publication on Hindu Osteology, has proved it to the hilt, how systematic, scientific, unerring and exact were the researches of the ancient Hindus and what a mine of resplendent truths lay imbedded in them! We, in our Introduction of the first volume of this work, have tried to prove how very superb, salutary and supremely happy was the theory of Vayu, Pitta, and.Kapha promulgated by Sustuta. There we have incidentally mentioned that the Science of Embryology was not unknown to the Hindu sages. In the present volume we meat to prove to a point that the main principles promulgated in the Anatomy, the ‘Physiology, and the Patho: logy of Susruta. yield i in no way to the principles on those “subjects included. by the modern Western Scientists and investigators. On the other hand, we boldly affirm that in the thecries propounded by Susruta some two thousand years back there lies a fund of truths which might well throw a flood of light on the field of labour of the modern scientific men of the West. For. is it not a fact that the theories of Vamana (causing to eject, the contents of the stomach by mouth), Virechana (causing the evacuation of the intestines), Vasya (causing to inhale through the nose), Amwodsana and Asthdpana which, in ancient India, had earned the appellation of |. Pancha-Karma, and had gained universal prevalence, and were extensively practised by oriental physicians from time immemorial, have,of late, been hailed by the medical authorities of the day as the most approved and commended mode of treatment,</p>
+<p>Sceptics who care nor to examine and weigh solid facts, bluntly allege that the Ayurvedic system is not based upon. experiment and observation—the key-stone of all true Science, and such being the case its Anatomy, Physiology, Pathology and Therapeutics are all erroneous, The suggestion, cruel and baseless as it is, originally emanated from an eminent Indian physigian who has earned an ynfiable reputation by writing a Treatise on Hindu Materia Medica... He says "It: (the Ayurvedic system). is built not so much upon experiment. and. observation aS upon an erroneous system of Pathology ‘and Therapeutics.”. But such an expression’ wauld not stand the light of day: . Indeed none: but the ancient ‘Hindu sages did set a. high value-on experiment and observation, and wheré they did not: claim some occult knowledge or intuition, it is upon these two that they :mainly based all their knowledge.. . ‘The Materia Medica of the Hindus is really a marvel. Its description: of. the. properties of drugs. belonging to the animal, vegetable and mineral kingdoms, and of the articles of food essential to the maintenance of health and strength, its selection of the specific dietaries and elimination of what ate prohibited in particular ailments are every day being found correct. The European preparations of Indian drugs and diets are corroborative evidence thereof. The theory adopted. by the ancient Hindus as the basis of their investigation is that every substance, whether. vegitable or animal, possesses five properties namely,— Rasa, Guna, Viryya, Vipaka and.Prabhava which lenses. alone cannot reveal, nor the body’s eye after observation and experiment made upon rats and rabbits. And those’ who have opportunities of studying and practising both the Eastern. and Western. Medical Science assert that the ancient Medical Science of the Hindus once reached the highest standard of excellence and perfection in ‘Materia Medica, Therapentics and Hygiene and was simply unrivalled and unapproachable, as it blended Philosophy with Science—the mind’s eye with the body's eye.</p>
+<p>A dispassionate examination of these facts (and such as can be multiplied to any extent), will convince an impartial reader. that. Ayurveda, as we find it described in.Charaka Samhita and Susruta Samhita, if approached in a spirit of fairness and enquiry, might reveal the germs of not a few of the. marvellous achievement of the present age ia the domain of Medical Science and .afford to the assiduous student a vast scope and varied materials for comparision between the Eastern and the Western systems, and render material help in improving upon. the. one’ with the aid-of the other, and this to the benefit of the suffering humanity at large.</p>
+<p>Lastly it is our prayer, that if Western Medical Science was. ever anywise, directly or indirectly, benefited by the ancient’ Medical Science of the Hindus, it is but. meet and fair that the former-should come forward to render all possible aid to her parent Science, and that as ft is almost dying now for want of aid and succour we look hopefully to our present. benign’ Government in whose power lies the means of its complete regeneration.</p>
+<p>vol ia nel MORES</p>
+<p>“GE yok JAN VayE a Main Head!</p>
+<p>PLATE No, &amp;<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">8</a></sup></p>
+<p>PLATE No TH, Vital points (Marmas) in the lee =} Vital points (Marmas) in the back</p>
+<p>(outer side}, of the thigh and the leg,</p>
+<p>“J” indicates the points recognised in Juijutsu.</p>
+<p>See Chapter VI, S’Arira-Sthéna,</p>
+<p><em>Scan pages 8–26 of the <a href="https://www.indianculture.gov.in/rare-books/title=An_English_Translation_of_the_Sushruta_Samhita_.../nid=241915">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p8-1">
+<p>Berdoe says [Skt.] is known as the Humoral Pathology formed the most essential part of the system of the Dogmatics. Humoral Pathology explains all diseases as caused Ly the mixture of the four cardinal humours, [Skt.] the blood, bile, mucus or phiegm and water. Hippocrates first leaned towards it, but it was Plato who developed it. The stomach is the common source of all these humours, When diseases develop, they attract. humours. The source of the bile isthe liver, of the mucus the head, of the water the spleen. Bile causes catarrhs and rheumatism, dropsy depends on the spleen.”</p>
+<p>Be it observed that among the humours of Hippocrates there is:no place for Vata although in point of fact both his Physiology and Pathology are to be-traced to the ‘‘Tri-dhdtu” of Ayurveda. The secret of this anomaly is that the theory of Vila was found to be a complicated one’ and Hipprocates, not being able to comprehend its original import, left it out and cautiously introduced, in its stead, his own theory of ‘‘water”. Sowe find ‘Humoral Pathology is not of Indian origin ; neither it is the same which the Indian Rishis of Rigveda developed under the name of: Ty-dhdtu. It is simply an imitation of Susruta who introduced blood ( sifwaage ) as the fourth factor.in the genesis of diseases. Bul the borrower, in his interpretation of Susruta, had made a mess of it. He retained blood, but substituted ‘‘water” in place of Vata, the most important of the three, for reasons best known to him,&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>Surgeon, some three hundred centuries ago, still stands. as a model from which. modern’ Science, even in its present ad- -vancement,.can draw inspirations.</p>
+<p>He says. i-—&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>Ww ze Se qed fay:</p>
+<p>Sat saat yt</p>
+<p>wet aq wel FT gerd, enfamee 1</p>
+<p>eeyate weeratearata fret</p>
+<p>2. Walfaidwd AT Sal weer TTSeAT</p>
+<p>Mtafger wet wea zeaitnpfafraa: i</p>
+<p>wera fe ae fe Weases Tee</p>
+<p>qareagqend at arafaatar</p>
+<p>That is, the protean work of the protoplasm in which the great Self resides cannot be detected by the body’s eye 3 to know its work, mind’s eye.is necessary, along with the body’s eye. For acquiring efficiency in Surgery alone, the dissection&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-3">
+<p>Susruta recommends dissection on dead human bodies and suggests that it is only required of those who will practise surgery and that students of medicine can ‘do without it,’ Herophilus practised. dissection on living bodies and with the object. of practising. medicine successfully, but it sgon fell into distepute and did not at all influence the art of Medicine. He was condemmed: even by his own pupil Philinus of cos who declared that all the Anatomy his vivisecting master had taught him had not helped him in the least in the ‘cure of, his patients. Such indeed was the fate of vivisection for which Europe now takes pride.</p>
+<p>But Susrata’s, Avaghershana is now considered by many as the only perfect mode of dissection ever known, It. is with the help of this method of dissection that the layers of epidermis and dermis could be discovered and blood-vessels with their minute branches could he counted to be as many [Skt.] thirty millions. Not only this, but also in the opinion of several European savants, Susruta still stands as a model of surgery and European surgery has borrowed: many things from Susruta and has yet many things to learn.&#160;<a class="footnote-backref" href="#fnref:p13-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>definition, WARgTEArAtT and Fang: afer refer to an organised living body ; fam, and a7ae are identical with processes of breaking down and building up of the organism without destroying its identity. The idea of continuous adjustment is included also in these two words.</p>
+<p>So we find, the definition of dyws,as sugessted by Punarvasu,</p>
+<p>- includes more than what is proposed in The same as Life. a4, Herbert Spencer’s definition of Life. The words wife and atifqary, as explained by the great annotator Chakrapdui, represent.two more distinct phases of. Life, the electricity or consciousness, etc., manifest themselves both in the Physical as well as in the Metaphysical&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Gharma-Sdstva. bas laid down special injunctions which stil! form an integral part of the domestic life of the orthodox section of the community. As a matter of fact, they knew&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>PideBartha Mihi’s Brihat Sambitd Book, II, Chapter Ixxv- Verses 1-3.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Vital points (Marmas) in the arm Vital points (Marmas) in the arm</p>
+<p>(outer side). (inner side), - “J” indicates the points recognised in Juijutsu,</p>
+<p>[Skt.] Chapter VI, S‘dyira-S'thdna,&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="contents.html" class="md-footer__link md-footer__link--next" aria-label="Next: CONTENTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
