@@ -1,0 +1,918 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-ic-2544662-text/on-evidence-in-india.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="modes-of-death.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bde2cfe6e2"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. ON EVIDENCE IN INDIA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-on-evidence-in-india" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. ON EVIDENCE IN INDIA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Outlines of Medical Jurisprudence for India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="outlines-of-medical-jurisprudence.html" class="md-nav__link">
+<span class="md-ellipsis">
+OUTLINES OF MEDICAL JURISPRUDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-fourth-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE FOURTH EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE THIRD EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. ON EVIDENCE IN INDIA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-evidence-in-india.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. ON EVIDENCE IN INDIA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-on-evidence-in-india" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ON EVIDENCE IN INDIA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="modes-of-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. MODES OF DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="wounds-and-injuries.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. WOUNDS AND INJURIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ILLUSTRATIVE CASES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-responsibility-for-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ON RESPONSIBILITY FOR DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ILLUSTRATIVE CASES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="circumstantial-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CIRCUMSTANTIAL EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ILLUSTRATIVE CASES (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-of-decomposition-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. PROGRESS OF DECOMPOSITION AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ILLUSTRATIVE CASES (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="wounds-ruptures-and-other-injuries-as.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. WOUNDS, RUPTURES, AND OTHER INJURIES AS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ILLUSTRATIVE CASES (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rupture-of-internal-organs.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. RUPTURE OF INTERNAL ORGANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ILLUSTRATIVE CASES (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ii-deaths-from-violence-suicidal-and-homicidal.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SECTION II.-DEATHS FROM VIOLENCE, / SUICIDAL, AND HOMICIDAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="drowning.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. DROWNING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ILLUSTRATIVE CASES (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hanging-and-strangulation.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. HANGING AND STRANGULATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asphyxiasuffocation.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ASPHYXIA—SUFFOCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ILLUSTRATIVE CASES (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suffocation-from-gasesburying.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SUFFOCATION FROM GASES—BURYING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sun-stroke-lightning-stroke-starvation.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. SUN-STROKE, LIGHTNING-STROKE, STARVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iiioffences-against-chastity-infanticide-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. SECTION III—OFFENCES AGAINST / CHASTITY, INFANTICIDE AND FETICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rape.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. RAPE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. ILLUSTRATIVE CASES (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="infanticide-and-feticide.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. INFANTICIDE AND FETICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. ILLUSTRATIVE CASES (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abortion-legitimacy-and-pregnancy.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ABORTION, LEGITIMACY, AND PREGNANCY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abortion-and-exposure-of-infants.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. ABORTION AND EXPOSURE OF INFANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unnatural-offencessodomy-bestiality.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. UNNATURAL OFFENCES—SODOMY, BESTIALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iv-life-insurance-and-insanity.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. SECTION IV.—LIFE INSURANCE AND / INSANITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-insurance.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. LIFE INSURANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="insanity.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. INSANITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="insanity-as-affecting-responsibility.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. INSANITY AS AFFECTING RESPONSIBILITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-v-chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. SECTION V. / CHAPTER I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="poisonous-irritants-and-arsenic.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. POISONOUS IRRITANTS AND ARSENIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="antimony-and-other-metallic-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. ANTIMONY AND OTHER METALLIC POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="acids-and-alkalies.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ACIDS AND ALKALIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vegetable-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. VEGETABLE POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. ILLUSTRATIVE CASES (11)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="animal-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. ANIMAL POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="snake-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. SNAKE-POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chemico-legal-examinations.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. CHEMICO-LEGAL EXAMINATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (11)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (12)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (13)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (14)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (15)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (16)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (17)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (18)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (19)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (20)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (21)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (22)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (23)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (24)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (25)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (26)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (27)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (28)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (29)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-on-evidence-in-india" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ON EVIDENCE IN INDIA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-on-evidence-in-india">Chapter 2: ON EVIDENCE IN INDIA<a class="headerlink" href="#chapter-2-on-evidence-in-india" title="Permanent link">&para;</a></h1>
+<h2 id="21-on-evidence-in-india">2.1 ON EVIDENCE IN INDIA<a class="headerlink" href="#21-on-evidence-in-india" title="Permanent link">&para;</a></h2>
+<p>which daily comes before them. 16. It is probably no exaggeration to say that a case</p>
+<p>False and con.</p>
+<p>cocted eviscarcely ever comes before a criminal court in which there is dence, not a certain amount of false or concocted evidence. — Even in cases which are substantially true, there is generally a certain amount of concocted evidence. Thjs evidence breaks down and is proved te be false, and the result very often is that a true case gets let off. The duty of a judge or a magistrate in this country is, generally speaking, not so much to decide which story is the true one and which the false one, Lut to separate the falsehood and the truth on both sides, and, having eliminated the former, to decide upon the case. Mr. Holloway, for many vearsa distinguished judge of the Madras High Court, frequently remarked in his judgments, that the legal maxim, fulswm fn uno, falsum in omnibus,* did not apply to this country. In England, the discovery that some of the evidence for the prosecution had clearly been concocted, would probably be quite sufficient to ensure the release of the accused ; but if such a rule were to be followed in this country, there would scarcely ever be a conviction. 17. The native mind is, generally speaking. unable to</p>
+<p>Instances of peculiarities. of understand that the truth © unadorned is adorned the most,”</p>
+<p>native eviand a witness. therefore, adds on to what he knows, not so dence, much with the intention of speaking a falsehood, but in order to make the case as safe as possible. Instead of confining himself to what he knows or has seen, he speaks of what he<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">1</a></sup></p>
+<p>has heard, or what he thinks took place. An amusing inatance of this moral perversity is given by Chevers :—</p>
+<p>A man named Luxiah-bin-Budiah was tried for perjury at Khandesh (1837). At a trial for highway robbery, this person had given evidence under the name of Kalliah-bin-</p>
+<p>Dowiee, and had sworn that.e én a certain date, he had followed up the footprints of certain robbers, etc. On being cross-examined respecting various particulars which he had not come prepared to answer, he admitted that his name was not Kalliah-hin-Dowjee but Lusiah-bin-Budiah, and further that he was not present when the robbers were traced. He further said that his friend. the veal Kalliah, was sick and unable to attend the court, and that therefore he came to depose for him; that the facts to which he had deposed were perfectly true, and that although he was not himself an eye-witness, vet (hey were notorions to all the people of the village. He was sentenced to one year's imprisonment with labour and to receive twenty-five stripes. Mahomedan</p>
+<p>18. On reference to Goodeve, we read that “ Mahomedan law in regard to evidence by law, in certain preserihed cases, allowed the singular expeproxy.</p>
+<p>dient of giving evidence by prory. In the event of the death of the principal witness, the absence of the witness on a three days’ journey, or his sickness, and in a certain class of cases where the judgment was not barred By doubt, a witness, or the person who would have been such, was permitted to supply a proxy, substituting another person to detail facts or opinions for him.” False evidence</p>
+<p>19. The following case occurred within Mr. Gribble’s in a true case.</p>
+<p>experience, and shows how false evidence can be brought into atrue case. A merchant was passing through a village with a number of bandies laden with timber. A number of</p>
+<p>Madigas danced the ‘sword-dance’ in front of the handies,</p>
+<p>This is a dance which, when performed, always excites the indignation of the Malas. (These two classes of men form the representatives of the left and right hand castes amongst the Pariahs.) The Malas protested agains( the dance, a fight followed, and a Mala was so severely woundol that he subsequently died of his injuries. An attempt was made to prove that the merchant had struck the blow of which the Mala died, but when the witnesses came to he cross-examined regarding the details of the fight and what subsequently happened, they broke down entigely. There were minor discrepancies regarding the actual spot where the blow was struck, but three of the witnesses were palpably inconsistent. One said that the deceased, after he had been struck, was carried to the choultry, where he lav insensible for the whole of the night. until the police came next morning : a second said that the deceased, after he was struck, was left on the road, where he remained sroaning and insensible the whole night and the third, a police constable, said that deceased, immediately after he had been struck, walked ahont two miles to the next police station. showed his wounds. and laid a complaint against the prisoner! This witness. in deseribing the injuries, had taken no notice, or no complaint was made, of the injury which subsequently eansed death. mamely, a blow on the skull which eansed a piece of the bone to impinge on the brain. Another strange incident in this ease was that. the deceased wax sent to the hospital and discharged cured after about five days. the injury to the brain having been unnoticed. A few days afterwards he was again admitted, and died of the injury, which h&amp;d been previously unremarked. In this case there could he no donhi that there was a fight between the Madigas and the Malas. when the latter obstructed the procession: but after a man had been seriously wounded, it was attempted to put the responsibility. on the merchant, who, during the fight. was Iving ill in his handy. 20. False evidence is as often given or concocted through</p>
+<p>Valse evidence through fear. fear as through enmity or evil motives. The following case tried at the July sessions (1X84) at Cuddapah, is a good example : -- Two brothers lived together : they were well-to-do, and their house had been twice robbed. A noted robber, who had several times been convicted, and who was the terror of the neighbourhood. lived in the nest village. On a certain occasion one of the brothers went away for two days on business, while the other brother remained at home. During the night he heard some one breaking into the hut where their goods were kept. He went to the door and saw the robber they so much dreaded, leaning down, trying to open the lock of an inner compartment. He rushed in with a stick and struck the man a blow on the head. The robber stooped down to pick up a stick by his side, and the man gave him another blow. At this juncture a neighbour came in and, struck him a third blow. It was then found that the robber was dead. Becoming frightened. the men put the corpse in a handy and drove off two miles to the railway. where they placed the body on the line just before the mail train passed. The body was found next morning with the head eut off and the legs broken. The train had passed over the neck and the legs. The remains were sent to the hospital and the skull was found to be fractured in two places, evidently by blows, and the spleen and liver completely rap. tured. From the spot where the body was found, up to the prisoner's house, were discovered marks of wheels and a track of blood. Both brothers were acensed of murder. One pleaded an ali, which was true, and the other denied all knowledge of the robbery or of the death of deceased. It had been a moonlight night, and almost all the neighbours had turned out at the noise. vet some were found to swear that the brother. who at the time was several miles off. was one of the persons who put the corpse in the handy. After the prosecution had closed, and before the summing up, the second prisoner, wisely persuaded by his counsel, made a clean breast of it, told how the robbery took place, and that, dreading the known strength and violence of the robber, he had struck him several times, and then fearing the consequences, had driven the body off. helped by a neighbour, to the railway. The second prisoner was acquitted on the ground that he had acted in justitinble defence of property. — The first prisoner, who had been absent, was also acquitted. If the prisoners had only told everything at first, they would probably have never been committed. 21. Another reason for false evidence is ignorance. A</p>
+<p>False evidence the result of witness comes up on behalf of the accused or, it may be, of ignorance. the prosecutor. He is first éxamined by the vakeel tor his own side. He knows that this vakeel will ask him no embarrassing questions, and answers everything without hesitation. In fact, he probably says a great deal more than he really knows. When the other vakeel gets up, he knows that he is retained on the opposite side, and his questions may therefore be dangerous. Accordingly, he thinks the best thing to do is to answer every question in the negative, and is not deterred even when the answer is palpably jan untruth. Le soon gets into difficulties and then bas to adimit that he has been giving false answers, ‘This, of course, throws suspicion upon-the whole of his previous evidence, the principal part of which may lave been true. 22, The idea of a witness of the uneducated class of in-</p>
+<p>Remarks on the evidence of the habitants, seems to be that he must help the judge to convict uneducated or acquit the prisoner, its the case may be. This or that is class of natives. what really happened” he thinks, “but if 1 don’t tell the judge he will never tingh it out.” Of course, there are at great. many cases in which the evidence is wilfully false, but. we believe that in ja very large number of cases, where false evidence is given, it is not intentional, and it only requires a little patience and good humour to find out what is true and what is false. In civil cases this is much more difficult, and there is scarcely a civil case that comes before the courts in which there is not wilful perjury and frequently forgery on both sides. These cases penerally have to be decided on hard facts and on circumstantial evidence. Good circumstantial evidence ir generally supposed to be the best kind of evidence that can be produced, hut it is remarkable in this country how frequently circumstances are forged so as to fit in with one another. 23. False confessions are also not uncommon. In Europe False confessions are not it sometimes happens that a man will make a false confesuncommon. sion of a crime that is occupying public attention, but it is generally found that the person is of weak intellect. In this country, however, coutessions are sometimes made simply besause the accused know there ir strong suspicion against them, and think that, possibly by confessing, they may get off the extreme penalty. Dr. Chevers mentions several cases of persons who confessed to having murdered men who were still living, and who had never been attacked. This is often ascribed to undue pressure of the police, and there can be no doubt that fear of torture dias produced many a false contese sion, Jt would be a bold thing to say that police torture no longer takes place, and Mr, Gribble has frequently had cases before him where, confessions had been made which were subsequently withdrawn, and which he ould account for in noe other way than that undue pressure had been used by some one, The subject of police torture is alluded to further on, and we will not thereture dwell upon it here. It may, however, be as well to allude to the remarkable success which attends the ciforts of some of the special dacuity inspectors. One of these officials never brougut a cause inty court without a confession from one or other of the prisoners. There is every rearon ty believe litt the cases brougit up Were true cases, (hough whether all the details of the confessions were true is another matter, Phere can be no doubt that a large number of these confessions were obtained, not by torture but by persuarion. A priponer is tuld that if be will make a clean breast: of the matter, he will probably get a comparatively slight punishment, and in the meantime bis tamily shall be provided lor. The villagers themselves are only too glad to get a dangerous gang run in, and make trrangements for the provision of the tunily of the man who confesses. The confession once made, leads to other evidence correby rating: it, and the gang is broken up. Lt is, of course, a fact that there area number of enurely false accusations, but we believe it tu be equally a fact that the persons sent up tor trial are, generally speaking, the real offenders, though it probably very often occurs that the evidence submitted in support of the accusation is entirely false. 24. Zeal in detection sometimes carries the police a great</p>
+<p>Zeal of police deal too far, and Chevers quotes a case in which the police, sometimes car.</p>
+<p>ried too far, having found an unrecognizalle dead body, manufactured a murderer. A man happened to be missing, and the man’s concubine was induced to accuse three persons of having murdered him, and identified the corpse as that of the missing man. The man himself however turned up just at the right moment, and the prisoners were acquitted. Subsequently, three of the police were convicted of having extorted confessions and sentenced to five years’ rigorous imprisonment. 25. The foregoing remarks are nothing more than an</p>
+<p>Concluding re-allusion to this subject. To treat it exhausti vely would require marks. a whole volume, but to those who wish to study the subject further, and to read some remarkable cases of false evidence, fabricated charges, and police torture, we would recommend a perusal of Dr. Chevers’ work, in which this subject (as, indeed, are all other subjects connected with Indian Medical Jurisprudence) is dealt: with in the greatest detail : it isa nine of valuable information.</p>
+<p>MODES OF DEATH.</p>
+<p>HERE are three modes in which death may take place -— by Syncope. Asphyxia, :fnd Coma. 26. Syncope, or arrest of the heart's action, may occur from (a) deficieney of blood, due to hremorrhage, and (4) the effects of certain diseases : jn poisons. The post-mortem signs of this mode of death are :—The heart contains the natural</p>
+<p><em>Scan pages 42–48 of the <a href="https://www.indianculture.gov.in/rare-books/title=Outlines_of_Medical_Jurisprudence_for_India/nid=2544662">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p42-1">
+<p>[Skt.] False in one thing, false in all.”&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. INTRODUCTION
+</div>
+</div>
+</a>
+<a href="modes-of-death.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. MODES OF DEATH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. MODES OF DEATH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

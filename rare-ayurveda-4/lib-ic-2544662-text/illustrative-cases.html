@@ -1,0 +1,928 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-ic-2544662-text/illustrative-cases.html">
+<link rel="prev" href="wounds-and-injuries.html">
+<link rel="next" href="on-responsibility-for-death.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bde2cfe6e2"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. ILLUSTRATIVE CASES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-illustrative-cases" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. ILLUSTRATIVE CASES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Outlines of Medical Jurisprudence for India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="outlines-of-medical-jurisprudence.html" class="md-nav__link">
+<span class="md-ellipsis">
+OUTLINES OF MEDICAL JURISPRUDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-fourth-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE FOURTH EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE THIRD EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-evidence-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ON EVIDENCE IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="modes-of-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. MODES OF DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="wounds-and-injuries.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. WOUNDS AND INJURIES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. ILLUSTRATIVE CASES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="illustrative-cases.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. ILLUSTRATIVE CASES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-illustrative-cases" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 ILLUSTRATIVE CASES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-responsibility-for-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ON RESPONSIBILITY FOR DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ILLUSTRATIVE CASES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="circumstantial-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CIRCUMSTANTIAL EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ILLUSTRATIVE CASES (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-of-decomposition-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. PROGRESS OF DECOMPOSITION AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ILLUSTRATIVE CASES (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="wounds-ruptures-and-other-injuries-as.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. WOUNDS, RUPTURES, AND OTHER INJURIES AS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ILLUSTRATIVE CASES (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rupture-of-internal-organs.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. RUPTURE OF INTERNAL ORGANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ILLUSTRATIVE CASES (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ii-deaths-from-violence-suicidal-and-homicidal.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SECTION II.-DEATHS FROM VIOLENCE, / SUICIDAL, AND HOMICIDAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="drowning.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. DROWNING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ILLUSTRATIVE CASES (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hanging-and-strangulation.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. HANGING AND STRANGULATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asphyxiasuffocation.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ASPHYXIA—SUFFOCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ILLUSTRATIVE CASES (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suffocation-from-gasesburying.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SUFFOCATION FROM GASES—BURYING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sun-stroke-lightning-stroke-starvation.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. SUN-STROKE, LIGHTNING-STROKE, STARVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iiioffences-against-chastity-infanticide-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. SECTION III—OFFENCES AGAINST / CHASTITY, INFANTICIDE AND FETICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rape.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. RAPE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. ILLUSTRATIVE CASES (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="infanticide-and-feticide.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. INFANTICIDE AND FETICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. ILLUSTRATIVE CASES (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abortion-legitimacy-and-pregnancy.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ABORTION, LEGITIMACY, AND PREGNANCY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abortion-and-exposure-of-infants.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. ABORTION AND EXPOSURE OF INFANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unnatural-offencessodomy-bestiality.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. UNNATURAL OFFENCES—SODOMY, BESTIALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iv-life-insurance-and-insanity.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. SECTION IV.—LIFE INSURANCE AND / INSANITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-insurance.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. LIFE INSURANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="insanity.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. INSANITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="insanity-as-affecting-responsibility.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. INSANITY AS AFFECTING RESPONSIBILITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-v-chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. SECTION V. / CHAPTER I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="poisonous-irritants-and-arsenic.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. POISONOUS IRRITANTS AND ARSENIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="antimony-and-other-metallic-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. ANTIMONY AND OTHER METALLIC POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="acids-and-alkalies.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ACIDS AND ALKALIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vegetable-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. VEGETABLE POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrative-cases-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. ILLUSTRATIVE CASES (11)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="animal-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. ANIMAL POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="snake-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. SNAKE-POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chemico-legal-examinations.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. CHEMICO-LEGAL EXAMINATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (11)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (12)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (13)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (14)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (15)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (16)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (17)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (18)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (19)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (20)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (21)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (22)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (23)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (24)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (25)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (26)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (27)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (28)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (29)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-illustrative-cases" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 ILLUSTRATIVE CASES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-illustrative-cases">Chapter 5: ILLUSTRATIVE CASES<a class="headerlink" href="#chapter-5-illustrative-cases" title="Permanent link">&para;</a></h1>
+<h2 id="51-illustrative-cases">5.1 ILLUSTRATIVE CASES<a class="headerlink" href="#51-illustrative-cases" title="Permanent link">&para;</a></h2>
+<p>Cask No. T --NoON-1DENTIFICATION OP REMAINS.</p>
+<p>Reg v. Sundanem.</p>
+<p>DECEASED was induced by two cthers to leave his village under the pre-text of looking for stolen cartle. On the way he was murdered On the fourth day the remains were found —* his skull in three or four places, grey hairs, a pair of shoes, anda bag with flint and steel The jackals, vultures, etc... had nearty picked the bones clean.”</p>
+<p>There was circumstantial evidence, and the sentence was —death to first prisoner: transportation for life to second. -(Madeas Reports of Fowidaree Udalet, ISS.) Madura, May to June, TS59.</p>
+<p>Caspr Nol Ph. -Now~ porn Terie UbION OF REMAENS,</p>
+<p>Reg », Mnhabalaya. Drcoeasen was on Rrahmin. whe bad been sent tf eash a hoondee Cor cheque) This waeonia F</p>
+<p>Hee did) mot return. and on the followidmgs ida. Wediiesdiay the reniudns of sonaan. with oa</p>
+<p>Brolominies) thrend. were found, “The witnesses could moat identity. the hodvooas the fentares were entirely decomposed. Some cloths uenr the body were identified, and certain persons Who hat been dast seen with decensed were, on the strenuth of cirenines stantial evidence, couvieted, The sexsions judge recommended transportation for life, because the body had not been clonrly identitied, bat the High Court (Poujdaree Udalut) seeing ne reason to doubt that the remains were thowe of the missing man, sentenced to death, (Madras Reports of Moujdiuarvee Clalut, PS59.) Honore, June 1859.</p>
+<p>Case Nol PEP -Carsk oF PRATH DOURTPUL,</p>
+<p>Ree «. Munisami Chetty. Ix this case the prisoner was the brother of the deeanwed, and was eharved with having killed him by stabbing him in the eve with a style. An eve witness spoke to having seen the orivoner stab the deceased in the left eve with a ostwle. and. on interfering, to have received astab in the breast. Other witnesses spoke to having seen blood issuing from the eve after death. Denth followed very rapidity. The body was examined in the hospital two davs afterwards One dresser or hozpitnl asaistant anid) that. the body was so swollen that he contld not discover any wounds ; he opened the left eye and temple. butorithout any reculte. Another dresser stated that he saw “a small wound in the corner of the left eve, which he believes to have been the result of a puncture by a needle’ The alah surgeon examined the skull cizghteen dave after death, and found nothing unnatural about the osseous structure of the orbital cavity, but admitted that there Was a fiasure through which the style inivht have been forced to the brain through the eye-ball, but could not speak with certainty owing to the tulvanced stage of decomposition. Verdict.—GQuilty of causing death in the manner described. Sentence.—Three years’ imprisonment with hard labour. In this case it ia difficult to understand how a stab of auch violence, as to cause almost instantaneous death, could have left. such very faint traces. There were, two days after death, wher? decomposition could scarcely have net in, no other marks of injury on the body. Tn this ease a description of the wound by the village authorities should have been made, The examination by the dressers seeme to have been scarcely satisfactory. — (Madras Reports of Foujdarce Udalut, 1861.) Chittoor, August 1861, Case No, TV—Carsk oF DEATID PRESUMEI--(DEATH FROM SHOCK.)</p>
+<p>Reg. v. Kolorkandiyilo Ramotti. In this ease, it was alleged, on the one hand, that the decensed had died of cholera, and, on the other, from the effects of a beating he had received the evening before, No post-mortem was made; severnl witnesses proved the beating, and others, whose statements contained contradictions, spoke to vomiting and purging. The judge (Mr. Holloway) remarked :—“T am satisfied with the assessors, that, after this beating. the deceased, a man in good health, lay down greatly enfeebled , that he never recovered from ite effects, and that he died of this beating early next morning.” The judge disbelieved the evidence regarding the cholera, and, quoting Dr. Taylor, presumed that death followed from exhaustion and # shock to the nervous system. The body appears to have been quickly buried with the knowledge of the village authorities, who are supposed to have connived in representing the death as from cholera. Tn the case above quoted, the accused were found enilty of having caused the death of the deceased by heating, and were sentenced to three, five, and one years imprisonment, respectively.</p>
+<p>The sentence was confirmed by the High Court. A proper inquest and mahazarnamah drawn up by the village authorities would clearly have been more satisfactory. As bearing upon this, a ense may be quoted which occurred within Mr. Gribble’s experience. During the famine of 1876-77, rhe officer in charge of the relief camp at Madanapally, paid the camp a visit at night in order to see whether everything was in order, The cramp was composed of straw and thatch huts, and the orders were that no lights should be allowed anywhere, except in the kitchen, which was built of brick One of the warderr was found asleep with a light in his hut —a lean-to—- which he had thrust under the straw of the roof from which the flame was an inch or two distant. The officer pulled the man ont, gave him a sound beating on the posterior with his hunting thong, and turned him out of the camp. On his way to the town, which was about two miles distant. the man was seized with cholera, and died of this disease early next: morning in hospital.— Yellicherry, September 1861.</p>
+<p>Cask No, V.—CAUSE UF DEATH MISTAKEN, A wipow named Montbailly, of inebriated habits, was found dead in hor room, lying on a trunk with sharp edges. Thirty-two hours after death the body was inspected by a physician and surgeon, who reported that they found ecchy mosis and contusions on the arms, thorax, and particularly over the third, fourth, and fifth ribs. ‘The neck and upper part of the breast<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">1</a></sup> reported a daring dacoity in the village of Hasalong, in Lohardugga. The robbers were chased by the zemindar and a fight ensued, in which two of the gang were badly wounded ‘Their comrades, however, succeeded in cutting off and carrying away their heads, so as to prevent identification. REGARDING mutilation of dead bodies, in order to throw suspicion on innocent persons, there are also several recorded instances.‘ Hl-will having<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">2</a></sup> bedy. ‘The woman was sensible, but could not speak, On the prisoner, 4 servant of the same house, who slept in the backyard, being arrested and placed amongst others, she pointed him out as the person who had stabbed her. Prisoner's defence was, that the woman had asked him to elope with her, and, on his refusal, had cut her own throat. ‘The woman was taken to the hospital and lived for several days. The wounds were described by the medical officer as being fromyright to deft. There were two pushes, and in each the deepest part was to the right and the gash tailed off to the left. The woman was right-handed, Held.--That this could not be a case of suicide, as a right-handed person would most improbably have used the left hand; would still more ime probably have been aule to mitlict two gashes with) the lete hand; and at she had done so, some weapon must lave bee found near the body. Sentence Death, which was confirmed by the High Court, Cask No. VEIL CASRS WHERE THE KRAL CAUSB OF DEATH WAS DLFFERENT</p>
+<p>FROM THD APPARENT ONES LN Mareh Ps67, a won cetet Go. was charped w wh canome the death of a pauper, by striking ber on the eheei. dhe deceased became insennsible and died a ten monutes. Ob inspection, towis found that death had been caused by the rupture of at aneurism of the aoruut ‘The medical opinio® was that the blow might have aceclerated a fatal result of the disease, ( fayte..) Jd another cuse (Reg. cr, Champiomier, 1854), an old min passing on the road was struck on the torchead by a stone thrown by Che prisoner, There Was &amp; contused wound and the wose bled profuncly. ‘Tie bleeding wax arrested, and on tic following day the iin was Considered out of danger. Ata later permod of the day, however, the deceased was seized with an apoplectic fit, from: widteh he dad not recover ‘The appearance of the brain was sufficient to account for death, but the medial man could not undertake Cosay Chat the injury by the ptone had ite any was produced these appearances, “Tie prisoner was wequilledi. (ibd y Dr. CHEVERS Incuitions many cases it winch persots, who have first of all been killed, have afterwards been hung up so ite 10 calee an iapression that they had commuted swede , and a case only diately; occurred in which the body of w mun found banging war, On dissecuion, proved to contain a large quantity of arsenic, thie rendering i probable that he had been poisoned before being hung up.</p>
+<p>Cask No. LAL hav Ar TR LONG PLidons.. It is generally believed that wounds of the heart produce almost inptantancous death. Variotin enuse, however, may exist wich prevent such<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">3</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">4</a></sup><sup id="fnref:p78-3"><a class="footnote-ref" href="#fn:p78-3">5</a></sup> wounds from proving fatal for hours and days, and sometimes even for weeks. Dr. Taylor mentions that out of twenty-nine instances of penetrating wounds of the heart, only two proved fatal within forty-eight hours. In the others death took place at the varying periods of from four to twenty-</p>
+<p><em>Scan pages 74–79 of the <a href="https://www.indianculture.gov.in/rare-books/title=Outlines_of_Medical_Jurisprudence_for_India/nid=2544662">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p76-1">
+<p>were also ccchymosed. The heal was swelled, blood was extravasated under the skin of the face, and the nose was filled with clotted bloud. On the eyelid there was a wound of nine or ten lines in eatent, which penetrated to the orbit, and which might have been caused by a sharp or cutting instrument, but could not, in their opinion, have produced sudden death. lt was reported that the wounds might have been caused either by severe blows or by a fall. A) physician, who was present at the postmortem, but who took no part in it, gave evidence that the eye was ceehymosed, and that the edges of the wound were irregular and indented, This evidence, together with proof of frequent quarrels between deceased and her son and daughter-in-law, who lived in the same house, led to the conviction of the latter. The son was broken on the wheel, but the daughter-in-law, owing to pregnancy, obtained a respite, During the interval, the celebrated Dr. Louis was consulted, and the result. of his investigution wax, that there was no proof of the commission of murder, but rather of death from apoplexy, or some other cause. The following were amongst his reasons for this opinion: Intemperance predisposes to sanguincous* apoplexy, and the head of the deceased should have been opened in’ order that the condition of the internal parce could have explained the cause of the hwmorrhage. A person in aw atic of intoxication, and, therefore, pre disposed to mpoplery, would, on tallitys against any sharp-ecdged substance, naturally lose a considerable quantity of blood, and also have the arteries and veins of the bead much distended. It wan held impossible that haanorr have from the wound in the exe could have caused death, As to the ecehyinosis, or livid spots on the thorax aod ais which were attributed tu blows or a fall, M. Lou observed that dhey acre tie ordiadey appearancer Jowad on those who ie cna stale ay cntocteation, The result of this further medical evidence was that the dormer decision was revoked, and the memory of the executed son wae exonerated two years alter his execution (77zZ). — Case quoted by Bech.</p>
+<p>Cask No. [Skt.] - Merinatios OF [Skt.] AFTER DEATH. Dr. NokMAN [Skt.] quotes several cases of this kind, This mutilation is caused either to present identification, a&gt; in the case of a wounded thiet decapitated by the other members of his gang, or cle ty throw suspicion upon innocent persons. There are many instances of the former. That given by Herodotus, of a thief caught inatrap whilst plundering the king's treasury, and who begged his brother, who accompanied him, to cut off his head, is probably the oldest on record. Similar cases have occurred in Bengal, and are quoted by Dr. Ghevere, cr gies dn Suguet 1869, the papers for some months existed between a tigecadar of Patna and his ryots, the Jatter resolved to bring bim into trouble, With this view they murdered Chamma Gowalah, an unfortunate cripple, and then laid his death at the door of the ticcadar. Ten persons were tried, of whom two were hanged.” —(Uhecers.) Ix the Nizamut Udalut Reports for Bengal, Vol V1, 1856, a similar case is reported from Tirhoot. The body of a deaf and dumb beggar was found fearfully hacked and cut, leaning against the house of a person against whom the accused tala grudge. Four persons were convicted by the judge, but were acquitted by the higher court. bua copy of Dr. Chevers’ book,* the following MS. footnote with reference to this subject was found: "J remember ina case tried: by the sessions court of Cuddapah (eirea 69 or 70), where the defence was that deceased had been murdered to get the prisoners into trouble, the judge yMr. Hutchins) disbelieved chat anything go Unnatural could) have taken place, and severely repripianded prisoner's counsel for adopting this line of defence.” A [Skt.] Case occurred ii ‘Trichinopoly about twenty-five years ago, of which we are unable to tind the record. dn that case an old man induced his sons to kill him (telling them that he must: any way die soon), and place his body in such a place as to cast suspicion ona relative with whom the family was at enmity, ‘This was done and the trick very nearly proved successful, the relative being put upon his trialand narrowly escaping con. vietion. He was, however, acquitted, and the guilty parties detected.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>[Skt.] the most atrocious case of the kind on record is that. of a wom in the Pate District, who poisoned her oan little daughter, and having concealed her body on the premises of a neighbour with whom she was at enmity, accused him of having murdered her. (Cheeers) Again: Stas a well known practice in India, where a death occurs suds denly from natural causes toa member of one or two rival houses, fur his relatives to inflict various wounds upon the corpse and to place itina spot where it may be readily discovered, near their enemy's dw clling.” - -(lbdy</p>
+<p>Case No. [Skt.] Nature OF WOUNDS A TEST OF WHETHER THE CASE</p>
+<p>Is [Skt.] OF SUICIDE OR MURDER,</p>
+<p>THe following case was ied at the April sexsivus of the Cuddapah court (1d84.) Heuring u huise i bir neighbour's backyard, early one morning, before dawn, the person hearing it went and awoke the inmates, On going tu the backyard, the ion oF a person was seen leaving it, and on going Hitde further, a female servant of the house was found lying in a pool of blood with her throat cut. Now eupon of any kind could be found near the</p>
+<p>&amp; Medien Jaa toy aide nee 1H dncive,&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>An anes is a tumeur ow ling, oF Gilatatun of an artery, the contents of the swelling consisting of bloc.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>The aor in the great artery sprucing from the eit sade of the heart. [Skt.] the Other arteries of the Dou) eacept Lhe pulmonary artery, proceed avediatel or indirectly fiom the aorta. ?&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-3">
+<p>See ale Taylor, Volt, G47. beg + pullivan, (00 0), september, lag. eight days, Da. CikvERS quotes Lhe case narratedby Mr. William White of Rangoon. “AN soldier was wounded in the storming of the Great Pagoda ou 14th April, 1852.0 ‘The ball entered a little above the anterior fold of the left axilla, taking an oblique direction to the cuvity of the chest. At first he appeared to be doing well, and the wound closed, Subsequently, his health declined with feverish gymptoms and evidence of pulmonary disease. A few days before his death it was noticed that the action of the heart was weak but natural, its systole or contraction and diastole or relaxation regular and equal. He died worn out and emaciated on the 24th June. On exmmination, the bullet was found in the left ventricle of the heart, in ity most interior part. Ao katuen peculiar case occurred at Calicut in 1837. Deceased was assaulted by the prisoner armed with aw toddy knife, and terrible gashes were inflicted upon the head, neck, etc. ‘This was on 8th April, Deceased was removed to the hospital, and there he died on the 2Ist May -- not of the wounds, but of dysentery. ‘The apothecary deposed that“ dy&#36;entery was the sole cause of death, but lam of opinion that he would have died from the number of wounds re cived and the necessary cnfcebling of his constituion in consequence.” The prisoner was convicted of wounding With intent to murder, and sentenced to imprisonment for life with hard Jubour. (the porte of Madras Fongdarce Cdalut, bol, V1.) Cask NoJ [Skt.] DEATH [Skt.] A FALSE PLEA OF PRIVATE DEFENCE, Tuk prisoner appears in the middle of the night to have raised an alarm that some one was breaking into one of the houses. Heat once went to the house, and, aecing a person creeping out of ahole inthe wall, he attached him with a bill-hook and almost cut him to pieces. He alleged, in his defence, that he haw done thas because he considered the nun to be arobber, He had at one time been employed as a wateloman in the village, but at the time of the occurrence was no longer su employed. Lt was proved at Uhe trial thai the preoner and the deceased were two thicves, aA dispute had occurred between chem; the quarrel had been patched up, and the prisoner induced the deceased to join him in the very offence at which the crime occurred. When the deceased had got inside the huuse, the prigoner raised the alarm, and then, as the deceased crept out of the hole an the Wall, at ones AUHeRCU faite so savage a oumnner that death must have been metantaneous, Prisoner was found guilty of murder and sentenced to death; lat, on appoai, this sentence was reduced by the High Court to Gansportution tor dite. “‘Phis case was tried at Cuddapah in the July sessions of 1583.&#160;<a class="footnote-backref" href="#fnref:p78-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="wounds-and-injuries.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. WOUNDS AND INJURIES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. WOUNDS AND INJURIES
+</div>
+</div>
+</a>
+<a href="on-responsibility-for-death.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. ON RESPONSIBILITY FOR DEATH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. ON RESPONSIBILITY FOR DEATH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
