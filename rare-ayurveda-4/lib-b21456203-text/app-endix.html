@@ -1,0 +1,1204 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-b21456203-text/app-endix.html">
+<link rel="prev" href="section-iti.html">
+<link rel="next" href="../lib-b21639541-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=bde2cfe6e2"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APP ENDIX. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#app-endix_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APP ENDIX.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A treatise on the epidemic cholera, as it has prevailed in India : together with the reports of the medical officers, made to the medical boards of the presidencies of Bengal, Madras, and Bombay, for the purpose of ascertaining a successful mode of treating that destructive disease : and a critical  (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-treatise-on-the-epidemic-cholera-as-it-has-prevailed-in.html" class="md-nav__link">
+<span class="md-ellipsis">
+A treatise on the epidemic cholera, as it has prevailed in India : tog / with the reports of the medical officers, made to the medical boards o
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-like.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS-LIKE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="treatise.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. TREATISE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECTION II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iil.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECTION IIL.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SECTION IV,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECTION V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SECTION VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vil.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECTION VIL.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SECTION VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SECTION IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SECTION X.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xl.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SECTION XL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SECTION XII,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-il.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. PART IL.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. PART III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-section-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. PART III · SECTION II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iit.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. PART IIT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-it.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. SECTION IT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iti.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. SECTION ITI.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APP ENDIX.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="app-endix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APP ENDIX.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#app-endix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APP ENDIX.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#app-endix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APP ENDIX.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="app-endix">APP ENDIX.<a class="headerlink" href="#app-endix" title="Permanent link">&para;</a></h1>
+<h2 id="app-endix_1">APP ENDIX.<a class="headerlink" href="#app-endix_1" title="Permanent link">&para;</a></h2>
+<p>*JUBISITBAUIOY °°° +++ { yata‘sasop aydnsas Ur [aulo]e ured pue ‘untwoa “Sursang “Kv L RV ra 2 pasavyosigy {°° ‘+ yt sasop afdnsds UT aWoTED IM —“BuLyWWOA ‘Suiting “Kev 9 |‘H'V TWIST posasyosiq {°° + oBzey ur yawoyes “orm pargq pue Ayjaq Ut ured ‘Suiduy| ‘Ka g ‘Hd T “TOT "SYM DUT wn at ‘pahojdua sarpawagy ‘uorssuupy uo asvasig’ fo 23m1S °7 quas ” hh ?</p>
+<p>*T[aaa ‘ZO 0) pajq SBA “wWMnuEpHey -247Xa ‘9[qG22} astnd ‘sdwesd</p>
+<p>*1]oM aurojeo spaemsarye ‘sesop -do ‘fyarxue ‘Sumniuysedida "BEBE “YPM ISTE</p>
+<p>“IBPLIIOT yatas‘sasop apdnsos ul reurore) jo Suidind ‘Buniwoa asaseg] “Ad 11} "W's 8 HIST . yndsoy.</p>
+<p>oy zaist[q‘suonoiy ‘umuepnel -aoueos asind ‘AT[Aq 93 Sso1dB 07 YIP wort &lt;nyedsopy quausay YPl s Agsaloyy stpy uz pazvasy sas 0492]04) fo uingay</p>
+<p>-Seur ‘sip10d sNpNoIqos9s ayy ~sde[joo saanqeay “3105 aq 03 Ay payq ‘SUNIWOA J} OF eIsau pus ‘sduio pus saiseds ‘pa yugosaadaya “AIX =°Z0— 09 *Zuryuls</p>
+<p>-ind spremsaije ‘syqsueip soyduieo ‘suonoiy ‘Suytwoa |saruianxa “YuNs susua} sprsmiaye ‘suonoly ‘Suri -sip pue AuoSe yvaid ssi} pue jauroped Jo sasop Tews *fiayea 8100}S ‘SsI13</p>
+<p>-qe ay} 03 1a9st]q ‘UINUEpNey ‘sday ul sduieso ‘ping A13a18M ayy Jog Bisauseur ‘uauIOp -uN0d ‘moy Asa ‘uotssaiddo</p>
+<p>‘sqyd wmnido pue ‘eruouue asmnd ‘Zursayyey ad10A “pyoo</p>
+<p>OA dy} JO BISaUsEUL “TAXX puv SsatIssap sa ‘pjoo sauiw</p>
+<p>‘soaryesimd pue ‘Auoumnue ‘easneu ‘ssaussaisos ‘uorssoad</p>
+<p>-oges pue Apusiq wie “412 9q 0} JOU</p>
+<p>“Auowjue</p>
+<p>“SOATIE jo Banos ose ‘aiqaaz asqnd ‘suidind pus ‘ssauxar1s ‘T “ON spmp Axayem Uy Af</p>
+<p>\~~‘Zuo'y 3310a%)</p>
+<p>‘kydinjy sawer</p>
+<p>\~ “IaMOL) SOWEL</p>
+<p>‘sueaq preqony *saULDAT</p>
+<p>369</p>
+<p>BIEN Surog</p>
+<p>“UIdSaTeAUOD pasaeyosiq pasaeyasig pesieyosiqy</p>
+<p>"T]9M</p>
+<p>“VINYIIT “ABW YIOT</p>
+<p>JO Sasop aie] *XX °Z0 0} palg josasop ode ‘Xx °Z0 0) polg josasop adie] ‘xX °Z0 03 pag dy} AOJ visauseul ‘wnwysed di Joy visoUSeUL ‘JauO]eD pue Apueaq wie ‘suonouy</p>
+<p>-St[q “WNUEPHE] YITA [aUo]ed</p>
+<p>“oraz uINtaysesida ayi 0) 4133</p>
+<p>19] J8 ‘sewaua and pour ‘suoy</p>
+<p>[PWOTed Jo sasop ]]eWSs spaear odes wea ‘AuownNUe pus</p>
+<p>“IOS Ul [aWO]¥d ‘30IM} Pag</p>
+<p>-1da aya 07 4a3st[q ‘sasop ayd</p>
+<p>-ed.imd spiemsaize ‘Bun 1wo0a Yil JaWO[Zd JO sasop adie] “Qe OY) 0} Jaystjq SuinuEpney “ueiq Wem SUuOTaUy ‘UaWOp</p>
+<p>-ye ‘suonejuauoy “BurIU0A</p>
+<p>UI [BWOTBD “AIX *20 07 pag</p>
+<p>\~epne, Yt ‘sasop aydnios</p>
+<p>4sayd ay 0} 4ajzsT[q ‘uinu</p>
+<p>‘BUNTWOA 343 IOF VISaUseUI</p>
+<p>-edind spiemiaye ‘jaworEa</p>
+<p>‘saatjesind spieaiia} ‘ozes pus Ap</p>
+<p>‘Apuesq pur</p>
+<p>*SOAT]</p>
+<p>“SAT</p>
+<p>"0088 “4104 ‘sSaUIppIs WITH paziag ‘Sutdus pus “ursand ‘Bur ‘yuns saa ‘pjoo samiwiaa3xa -tpne A[a0a80s 2010 ‘asjnd ou</p>
+<p>‘Suidand pue SUNIWIOA aiaaag</p>
+<p>‘YOVWOJS JY3 JB ssautaBay</p>
+<p>-yurs ‘afqaaz pue yommb asind</p>
+<p>‘SuiZand puw Suywoa aiaaag</p>
+<p>-109 snjndiqoids ay} UT ured a1aaas_ ‘apts IYsIL ay ul asjnd ‘s8az_ sty ur sduteso</p>
+<p>189i J¥918 ‘];eUIs yng yond</p>
+<p>Ayaeau astnd‘ssaussa[}saz ‘sip</p>
+<p>‘yuns sofa ‘suseds ‘auod</p>
+<p>-piZ ‘Zursind pue Zun1wo0,</p>
+<p>“xo ajinb ‘pray ul ssourp ou ‘ajqaay asind ‘paqsney ured pure ‘Suniwoa “suisang fwntajsesida ayy ynoge uleg</p>
+<p>93nd ‘yaInb aspnd “easneu</p>
+<p>“JIUIOA J19AdS ‘Paysny sdueu</p>
+<p>‘sdures9 ou ‘SuiBind pue Zur</p>
+<p>‘BuULUIS ‘ploo santwas7xa</p>
+<p>‘yuns sada ‘sduieso</p>
+<p>*JSIIU] PUB SSIUSSI]</p>
+<p>“Buryurs ‘aq</p>
+<p>“Bul</p>
+<p>‘Mads</p>
+<p>‘Md g</p>
+<p>‘Wd TT ‘WV OMIOT Saysnpy sewoyy,</p>
+<p>‘SSI YIOT ~aysV]Q Ydasor</p>
+<p>‘Hd SYIOT ~‘ouvaq as10ax)</p>
+<p>‘WV 9 91 TJaomg sewoyL on</p>
+<p>"Wd &#36; WIOT “ay, ydasor</p>
+<p>"Wed SIIOT SIPORY Wer! A,</p>
+<p>‘adpy 370 -nunu0s Sut ‘uunuepney yt sasop aydnsos Sursand pure ‘Sunrwo0s “Sur</p>
+<p>]e41aAa8 Joy pa ‘mniysesida ay} 0} Jaqzstq fumiysesida ayy ynoge ured</p>
+<p>\~[jeas pue Ay pue Jatoyes Jo sasop [[eUls "yums sata (pamapuos) ‘geet Youryy IS1g 02 YIFL Moa ‘opdsopy 750 YL sAgsaloyy suey we pazne.ty sasvg v-4a0y;) Jo wane -Sand AxajB 44 *** «| Urjauojea “XxX “Zo 0} pajg|-dud WIM pezies Ajuappng| “Wd TL |W OTST were OTOP] UYOL yim = ‘skep ‘Sunyiui0a ay Joy visaudem |asind ‘sday sty ur sduieso</p>
+<p>-I[Iqap yeois spaemiayje ‘seuiaua audpoue ‘pjoo urys “Tjeuis iq yamb</p>
+<p>‘jaay jo Sur ‘saaTiesand ‘Auownmue</p>
+<p>*yUaOSaTBAUOD</p>
+<p>“jUddSaTBAUO;) *** UL jamoyea “Xx ‘ZO 0} pafg -lajsedida urured yim paziag| “Ma TT) “WOT MILT ~~ ‘Kasey uyor pasreyasyy ** “+! uqt ‘sosop aydnags ur pauoyed ‘sdure.o * wiSind “unto, «wv ¢ |*K ‘Ve WILT ~~ ‘AoqaTyS uyor “syLDUlayy palp ‘pahojdua sapaway ‘uossiuipp uo aspasicy {0 23m} re quas at eel "SatuD AT sic. -s1]q ‘Suonotiy joy ‘winuepney yon ue ou ‘sy8aMs poo</p>
+<p>‘VPLUILT ur jowopea “ATX zo 0}. payg asjnd ‘Suisand pue Ssuynrwo, “wa @ |'K'VOTUIOL ‘Spaeapy sauler uay Ad ; : uay Al uay Al \: "poyudso7y |.</p>
+<p>ayi 0} Jajst]q ‘sasop ajduags joy visaudemt ‘umrysesida</p>
+<p>=1a]ye ‘UONOLy “SUTTWIOA at</p>
+<p>‘{aulO[va JO sasop [TPIS SpavAr</p>
+<p>“OUITJUE ‘JAUOTEI spaeamsajzjze mem ‘untayseside ayy oj 4a} Auwep ‘pavosey yoo] “yuns</p>
+<p>-0A ay} JOy BIsauteut ‘syjeq |-seSida ye ured ‘ulys Jo [aay</p>
+<p>‘&lt;pueiq puke oses “Sunt “Area pur wimn4t3</p>
+<p>‘UINUEpN] qT sasop aydnsas -lu1aa}Xe “ssauissayysad “o[qaay</p>
+<p>‘SUTIMIOA ay} Joy visouseut ‘uorsseaddo “Curyuts ‘ppoosan ur AUOUII}Ue pue yaWolED “quns aoueuajyunod</p>
+<p>"QULM PUB OBES *SasOp [[PUIS</p>
+<p>‘saatjeoind pue ‘&lt;uourrjue</p>
+<p>‘saatjeeand pur ‘Au</p>
+<p>-Sind oujng Suymioa “wn</p>
+<p>Soy urys ‘yomb asynd “Sur</p>
+<p>» {]yeuorstoo0 sduinro</p>
+<p>371 a1IAaS B PET]</p>
+<p>10] Ut yoE)7e pasieyostcy pasaerpsiq pasieyysiqy pasieqosic</p>
+<p>“TOE TTTE AA</p>
+<p>JRA "TTaa4</p>
+<p>“TET S16</p>
+<p>TET ULET</p>
+<p>“ABIQUILT soe eae sasop o[dnias “XXX "ZO 0} pelq -imd spreaiiayye ‘jauopea zo</p>
+<p>UL [AWO[LD “KX ‘ZO 0} palg</p>
+<p>-epney ya sasop ardnaos a4} 0} Jajsi]q ‘suoNory ‘unu ayy 0} Jaysyq “wNuepney at} 10F Bisauseut ‘sasop adie]</p>
+<p>sasop ajdnaos *xx “zo 0} payq ay} 0} Jajstq “Jaulopeo jo sasop o[dnsos “xx “zo 01 pag</p>
+<p>“HHNUEPNE, ILM [auIOyeo To</p>
+<p>Apuriq waem ‘umrysedida</p>
+<p>YJIM JauMOTRO JO sasop aydnaag</p>
+<p>Apurig Wes ‘suoTIoTIy saya</p>
+<p>UI [RUIO[VI “XX “ZO 0} pars</p>
+<p>“OED SpleMielje “SUT}TUIOA</p>
+<p>-e3imd pue ‘Auommue ‘aut sasop ajdnios “xx *z0 0} pal</p>
+<p>‘ AUOUITI UL [a WLO]EO SprBALta}ze</p>
+<p>*SUOJOLIj ‘}S¥aiq aly} O} 1ayst]q</p>
+<p>‘THMUEPNE] YILM yawo,ed Jo</p>
+<p>‘{puriq pue oSes umem</p>
+<p>‘saatjezind pur ‘yoau</p>
+<p>"saaTiBaind pur</p>
+<p>‘ODES PUB</p>
+<p>-o5es pure "SOATIED</p>
+<p>"SIAT} asind ‘sursind pue suniw0, BdUBUaIUTLOD* JOY ULYS “ayqaay Jea1s pue “pasaiye apy 8 asjnd ‘sSay si ut sdueso</p>
+<p>‘Suisind pues Suvruma</p>
+<p>‘SUINUIS ‘ayqaay pue TyEUIs ur med “dunim0a ‘sumsang</p>
+<p>‘pjood satjitiaiyxe ‘Uowopqe</p>
+<p>‘aiqudaasad =Ayaoivos asind</p>
+<p>“aay plein aouBta] uno gumind ‘suidis ‘suryurs</p>
+<p>TIA TewWojs ur ured araaag</p>
+<p>‘AJaIxue “VUIO}S UL UlEy juanbo1y “SUNIWOA snorre</p>
+<p>-]1Sa1 ‘sLOTxu® “S[o0}s ArajeM</p>
+<p>-spaida ay} 7 uted “qurey ‘ssa]</p>
+<p>asind ‘4saiq} jeerd = ‘uImt} yornb aspnd‘sduresa“Sunti0 4</p>
+<p>SUNLUIOA JUaTOTA ‘YoeuTO]s spuevy ‘Suryurs “furdaind pue zaddn pue yoau jo sdureso ur ured “joy urys jny pue</p>
+<p>Ul ured aroA0s Y}LM paziag</p>
+<p>379} 9q 01 Jou asynd ‘pyoo</p>
+<p>-yomb asjnd ‘Sunrmm0a pue</p>
+<p>“pray Pues ysayo “usaulopae</p>
+<p>*4seJ Duryuis pue “yomb</p>
+<p>“SaljIMlat] xa</p>
+<p>"yuns sada “1811} alg</p>
+<p>KV SI</p>
+<p>‘KW ‘dad g</p>
+<p>"Wd 8 "HY SULT</p>
+<p>"HCY J ULT</p>
+<p>“WY SL WILT</p>
+<p>“RH'V IT ULL</p>
+<p>“Hd F UYLT</p>
+<p>FeV ILL</p>
+<p>Tv EqLL</p>
+<p>\~ ar100jy ArueyyT</p>
+<p>‘12 XUq_ a541094)</p>
+<p>*HOISAABIT, “ID</p>
+<p>\~s]J0118/) "SOUT,</p>
+<p>“e100 ]T WIETT[L AL “Bau Auda fy</p>
+<p>“lang uyor ‘ysneU</p>
+<p>“YOM 372 (panurzuos) ‘zg yt Yo4P HT ISLE 97 YAPL Moss qozedsopy -759y YIP s Ajsaloyy sipy wt paqvas} sasvg vuapoyg Jo uinjay pasaeyosiq °° “+l ur jowojes ‘sauity aa1y) parg aaa Sumrysedida ayy ye ule “Wea L RV OT WILT ‘uospocy seuioy, J, pasaeypsiqy °° s+lardnaos xxx ‘20 0} pag |-Sand ‘Aqjaq ut ured “Suidig| “Mev, Y ¢ WST ~~~‘Kerry Sawer posieyosiq: |" --+ sasopapdnsas “xxx *Z0 01 payg wed “unwioa pue Buidang| ‘Kd py [RV TST ~47ef Ay 931094)</p>
+<p>peszeyosiq |°° “++ sgsop afdnaos "xxx °Z0 0} parg |‘peay ul ured ‘easneu ‘“Burdug) “Wd WV LUST ‘gassoy Preapy "SYLDUIY po'P *pahojdua saxpawayr ‘uoissLUpPp UO 9snasi(T f0 ajzD}G 0} 7UIS paxyoriiD *SaUDAT "TJaas ay} Joy visauseut ‘sasop adaey pey) “easneu ‘yuns pue AO]</p>
+<p>"faa ® YUM ouropes jo sasop |sdwei ‘untwoa yim Zur</p>
+<p>"[]o" ay} Joy visauseur ‘Jawores yo |asjnd ‘sdures9 “YOeuIoIs Ut</p>
+<p>*[Jaa ‘suonejuautoy ‘Jaworea jo |pue Ajataue ‘s[oo}s Aayem</p>
+<p>“ABA WIST YIM sasop afin UI JOULOTeD Sujiwoa aiaavs pue Zursing| “WV TT WV ¢ TST ~~~ ‘stat uyor uayAl Uat Af uay A jo sasop yews ‘unruoa fasind (‘exinpy 38 B1ajoYo</p>
+<p>O} Jajstyjq ‘suonouy “unrur queynuis ‘uaWOpge at)</p>
+<p>eisaugeu ‘umido jo uread |‘£sajem spoo3s‘wntysedida ye spiemiayje ‘Bun woA ayy soy [usar ‘snorxue “T{Nz astnd ywems ur Auownue ‘faworyes 029 ‘ZuNIUWIOA</p>
+<p>‘Sunwo0a ayy Jog visaudew -yurs‘yomb asind‘ssaussapisar</p>
+<p>OA dy} AOZ eIsaudewW ‘umido</p>
+<p>-ind pue ‘Auournjue ‘autoea TINS</p>
+<p>‘odes puv Apuerq ‘siysnerp</p>
+<p>‘saanesind tia ‘sasop</p>
+<p>‘saaesind spreMmsaije ‘Bul</p>
+<p>‘Suniwoa |-ajunos ‘ayqaaz ynq yond</p>
+<p>"SOATIES goueuazunod ‘sdwie1d‘ssaussaft</p>
+<p>Suryurs A;uasedde st ‘yuns</p>
+<p>‘Ayjaq ut ured ‘pmy Arayea Jo</p>
+<p>“jsat 38013 “pjod satwasxa</p>
+<p>*J]9F 9q 0) JOU asind “sey</p>
+<p>*paysng aoueu gondsoyy |,</p>
+<p>373</p>
+<p>Tl23usuU0} ued</p>
+<p>*Z0 0) payq‘Xep</p>
+<p>TUL VIM “TX</p>
+<p>‘Jota oietpaut</p>
+<p>\~sodxa ‘yuniq</p>
+<p>‘uns 33 01 pa</p>
+<p>Woz Juasqe</p>
+<p>*JU9ISITBAUDD padae yosiq padieyosig pagieyosig pasieyosiq</p>
+<p>‘T]244 “TOM</p>
+<p>“TTaa eve eee</p>
+<p>“AVY ISTS eee Sasop ajdnios ‘013 palg “OUITZUB “FaUIOTBI spaBmMsaIze</p>
+<p>-and yt ‘sasop qyeuts ur Au sasop adie] ‘saul aay? parq</p>
+<p>[jews ur Auownue pue yaur ‘WINUBPNE] IITA JaWoyEd Jo ‘UONDZ “Ysayd 37 03 sazsiTq</p>
+<p>“O[d SprBMAIIJL “[IWO]VI Jo</p>
+<p>-uaulos aanedind yt “sasop</p>
+<p>SISOP JS1¥] “AXX *ZO 0} pag</p>
+<p>JO sasop aBav] “XXX °200) pag</p>
+<p>‘uINUBpNe, YIM JaWLoTed Jo</p>
+<p>‘BUIJIWIOA JY AZ VISaUSEUL</p>
+<p>‘SUOTIDIAs3s¥aIq ati 01 193STIq</p>
+<p>“OULIE PUR WNUEpNe, 19130</p>
+<p>-edind spieasaiye “awoyeo</p>
+<p>JO sasop adil ‘a0Ia3 pag pq ‘Jauores jo sasop afdnadg</p>
+<p>"731nd spreaMsaqje "XX *ZO 0}</p>
+<p>‘BUINUIOA ay} IOZ vIsaUseU</p>
+<p>‘WNuEpNe, = YITaa- JaWOTBO</p>
+<p>ULIBM ‘}SB91Q BY 0} 19ISI[qG spremiayje ‘odes pue Apueiq pue y[aulojes jo sasop jus saanedind yaa ‘Auownue</p>
+<p>‘soarjegind ‘xx ‘2003 pag</p>
+<p>‘syysneip viru</p>
+<p>"SdAIIUS</p>
+<p>*SUOIIR}</p>
+<p>"SaAT} years “Sursand pue Suynrwo0, ‘ssaussajjsax ‘AJaq) ut ured \~yurey ‘Ajsm1ya ‘aqqaay asad [{1 003 ‘ssaxystp ‘Ajatxue ‘ssau</p>
+<p>“WITY JO WUNOIDE UB AIT 0}</p>
+<p>“0A ‘YDBULO}S puB Peay UI leg ou ‘ssaussayisat yim Suni</p>
+<p>-aixue ‘yoinb asynd ‘Zursind</p>
+<p>\~a}UN09 Jo ssazjzsip pue A} qita “yoeulo}s ay3 JNOge UIeg jo Sunruioa “Surdind yuajora dJUBU9} UNOS</p>
+<p>‘yomnb asind ‘ping Asaiem</p>
+<p>“JIWOA YIM YORUO}S UT ULeg</p>
+<p>‘yotnb asmnd ‘SurSand pue‘Sur</p>
+<p>“}IWOA YITM YOBUOIS UT Uleg</p>
+<p>‘wdeM uTys ‘yond asind ‘Sur</p>
+<p>“}IWOA YIIM UdWOpge Ur UIeg</p>
+<p>Soy urys ‘yamb asind ‘Bur q¥aid ‘sSaz ut sdusesd yUa}OTA wninsedida pue Jaq ut uleg</p>
+<p>AdaaA sutoas ‘ssauzuley ITA</p>
+<p>‘Toy anZu0} “yomb asynd ‘moy</p>
+<p>*SIOW9I] BUIZIUOS “SAY?</p>
+<p>‘s}eamS pyoo</p>
+<p>*Ayarxue 4vaI3</p>
+<p>"30Y UTYS aoueU</p>
+<p>‘yuns</p>
+<p>“Jpas "Kd &gt; ‘Ned T ISI</p>
+<p>Kea g [Ka TST</p>
+<p>‘Kea, [Wd 9 WISI</p>
+<p>Way Wao MST</p>
+<p>‘Mod g [Rd SZ WISI</p>
+<p>‘WA OT] "KAS YIBT</p>
+<p>"Kd 1 ‘Kd 8 UIST \~~ €youry ad10a5)</p>
+<p>\~“UOSMBT SamIer</p>
+<p>\~~‘Kajstag uyor</p>
+<p>‘Ainqpy a810a%)</p>
+<p>‘raddary wert 44</p>
+<p>\~sptey sewou L doy, wert A,</p>
+<p>“prog</p>
+<p>‘wey</p>
+<p>‘pasavyosiqy |“ “| U}LM [aMOTBo JO sasop apdnazag -3S91 ‘suidand puke SUnTWIOA| “Ka 9 “Kd ef m6r| —anpy fuoyjuy yaa Surg |""’ -lyo sasop apdnsos ‘ooray paygy -}IWOA YIpA YoRuloys UL Ue) “Was “NW “A T GT ‘&lt;perg PeEyoryy (‘panwrjwoa) “gegl YPN ISLE OF YIFT uotf opzedsogy *752e7 YIV1 s ijsalnyy spy ur paynasy sasvgQ vsajoyy fo uanjzayy pasaeyosyy |" ++ sasop ajdnaos “Ax -zo 0} pare as[nd “easneu “yoeuloys UL Ue |) “Wea T KV ET UGT ~~eaID, IN Byor “SyaDiiay eeu ‘palojdwa saipamaay ‘mossiupp UO agDasicy fo ans Mi sue aha “SOULD AT</p>
+<p>"T]9M ‘Cuommne pur jouroyea yo |smoas ‘uuem urys ‘yomb</p>
+<p>"]]2 48 aq} 0} aaisi[q ‘uinuepney, ured ‘snoruy Aiaa pur ssay éfer “IBT YIOG SSOP eFavl “XXX “ZO O} pale] ured ‘Sursind pur SUIIMOA “Kae RV IT WI6T| “UTAreyy ponuteg . yondsoyy jo sasop [[BWIS SpPiBMJolje aly} 1Of visauseu ‘jautores yo asynd ‘uniysesida ay} 78</p>
+<p>-0195 aj} 0} JaIst[q ‘SUNIUIOA -}sa4 PUL SNOIXUE SH00T ‘yornb</p>
+<p>‘suouaty ‘stprao snpndiq -oo “poo aay ‘sduiedo ‘ssa]</p>
+<p>pue ‘semaua eyuenoeoadt ‘ysa1y} Jwaid ‘Aswaun AiaA</p>
+<p>‘UInUBpNe, YI ewoyea ‘wWaea uLys “om asjnd “Sut</p>
+<p>‘SuIMIOA ay} 1Oy Bisauseut “JS11q} }919 pany aOBy</p>
+<p>-UB PUB [PUOTED spivaiaijze ay} 0} Jajst]q pue “Auown</p>
+<p>-aUZEUL “sIpioo snpnoiqosas</p>
+<p>-MAf ‘BUNTUIOA at]} 41OF BIS</p>
+<p>‘Kpusiq pur odes wie Su0l</p>
+<p>-ind pur ‘{uouirjue ‘jauopeo</p>
+<p>‘oSevs pur Apursq wuem |uorssaaddo Surjurs ‘pasdey</p>
+<p>‘saaneoand</p>
+<p>“SOATIED</p>
+<p>‘yoou</p>
+<p>SUPA JO SUTNTIOA “suo, pus sday jo sduiwio ‘a[qaay asjnd</p>
+<p>-8 UE GALS 0} ][L 007 “pig</p>
+<p>‘qsr1y) Jeo. “UMLjsesIda UL</p>
+<p>‘J[as ull] Fo Juno</p>
+<p>‘maMIpavatiad 7</p>
+<p>375 pasaeyosigy pesaeyosiq, pasreyosiq pasaeyosiq pasieyosiqy pesaeyosiqy</p>
+<p>“1]Om</p>
+<p>“[Joaa</p>
+<p>“Toa</p>
+<p>"19a *TJoAs</p>
+<p>*‘TToM eee eee</p>
+<p>JO sasop ]jews spivaisaijze</p>
+<p>‘ay? 02 Ja3syq = Swunuepney</p>
+<p>SNINIIQOINS ay} 0} AIISTTG spieaiiaye ‘suoony “Sur 1ut</p>
+<p>Ya sasop apdnios ur jawoye)</p>
+<p>4sayd sy 07 JAaqstjq ‘umnido</p>
+<p>‘SUIVIUIOA JY} JOJ VIsauseUL</p>
+<p>-ind pue ‘Auournjue ‘awores</p>
+<p>YA sasop adios ur pauropeg dU} AOj visausew “wuinuepney</p>
+<p>Spaearsayje “suotoay ‘YyoRut ‘SUNIWIOA 9Y} JOFZ VISAUSeUL spievariaye ‘seuaua aufpoue pue jaUlojZd Jo sasop ]|vurs</p>
+<p>-Jvu ‘auloled Jo sasop oZ1v]</p>
+<p>‘SuNwi0a Juaaoid 0} eIsau</p>
+<p>‘jawojed jo sasop oidniog</p>
+<p>“OA 942 JOJZ BIsaUsLUI ‘stIp109</p>
+<p>-038 ay} 03 Ja sI]q “Bury w08A</p>
+<p>-ind pue ‘Auournjue ‘Jautoyeo</p>
+<p>YI JaWLoled Josasop aydnog ‘sasop ajdnios ul jowored ay} OJ eisausvul ‘YyoeUto)s</p>
+<p>-layye ‘suonouy ‘Buryui0a</p>
+<p>‘saayesand yim Auowngue</p>
+<p>\: ‘saalzesind</p>
+<p>‘saanesind a]}009 spaea</p>
+<p>‘saaTIVs.INd Sp1lVA19}jZB</p>
+<p>‘sATeS</p>
+<p>‘aAnUs astnd ‘ssaussayjsad years ‘Bur -pns uo aes uorssaiddo pue pue ssourpprs ya Ayuap uaais «= Sunwoa = ‘ssautppty</p>
+<p>-sedida ur ured ‘pmg 43971q an3uo} ‘ajqaez asind ‘ummt1}</p>
+<p>"ysatys 4v9I3 ‘Barsand ou ‘nox snoypiq Arena Jo Suywo, stad ur ured ursind ‘ping</p>
+<p>\~YUIS “JUIvy Pue SNoTXxue ‘ssau sumind ‘pmg Azajea ‘snoy -Band ‘squil] pue 3sayo ul ureg wed ‘Buryoyad ‘ssaaj3sip ‘yornb</p>
+<p>\~ssaqjsei ‘AyJaq pue wNIpzes</p>
+<p>“Iq ‘19971q ‘uaasZ Jo ZuTWO A pue winipiesiied 3e ured pue</p>
+<p>-saiddo ‘sdweis 1ysys ‘A][9q</p>
+<p>‘a]qaaz ‘astnd pasdeyfoo ‘uots</p>
+<p>\~Ippis ‘Susand puv Sunwo0,</p>
+<p>‘squiy ur sds ‘peay ul ssau pue Mop ‘qyoeuojs ur ured</p>
+<p>‘auod Ayieau asind ‘passazstp</p>
+<p>‘peay ur ured pue ssaurppry</p>
+<p>AqayeM pue 197IIq paUoAa</p>
+<p>-ssaidap pue soy sjaoy ‘ping</p>
+<p>-30180s astnd ‘Surgand ou ‘pa</p>
+<p>"1009 urys 4,az aq 02 AT</p>
+<p>*atqaaz astnd ‘But</p>
+<p>‘yuns youu</p>
+<p>“SSOUUTEZ</p>
+<p>‘Ke ‘ad 9</p>
+<p>“Kd ST</p>
+<p>Nd TT ‘Kd 8 6</p>
+<p>"I'd OL YIGT</p>
+<p>NV 306</p>
+<p>-w-v 18 1208</p>
+<p>"Ie ‘dB 40S</p>
+<p>"1106 \~~~9moTyT uyor</p>
+<p>\~~ S}JB AY SOULS epeayarry qq uyor</p>
+<p>‘a100JT PACAP</p>
+<p>-dwoy ] sewoy y,</p>
+<p>‘kersy) seuoy</p>
+<p>‘uos (panuaguoo) ‘gzgl yatPy ISTE 07 YIPL Meouf quprdsozy 259 YIPL SAgsaloyy sezy ur paznas sasng vsajoyy fo uinjay</p>
+<p>-[09 panuyjuog Avy YIBS YItAl [auso0jeo Jo sasop aidnsog -Zand Aq papasdons ‘Buniwo, "Wd OL [Md LISTS] ~ “sursdary pseg aaysoy pasdey Joy eisaudeu ‘wnuepney poo ‘squirt ur uted ‘Sur</p>
+<p>-aq uay) ‘shep juadsaaiaya ‘Suntuioa ayy -ssaiddo ‘ayqaay asind ‘syeams</p>
+<p>“Liyap auleo -ida ay) 07 197s1]q ‘s}ysnesp ‘Buryuis 4s11q} 3e913 ‘pa</p>
+<p>“al yeay ‘sno -nuiys ‘auids pue winrysed dy} 0} pouan3 “ueIq Wie ‘SyYysneap Bune]</p>
+<p>Ayuappns nq</p>
+<p>*JUdDSITVAUOD °° +++ -si1q ‘Jawlo]ed Jo sasop apdnsog</p>
+<p>*}UadDSITBAUOY °° “+ jim Jauoyeo Jo sasop afdnsog ‘‘sduesd yuaforA ‘Buytwo0A| “WV 8 “KV SISIS| -11Y9O a8100H)</p>
+<p>padaeyosiqy °° ** UTM JaWOTeD JO sasop a5ivy] ut ured ‘pray url ssauIpprg |] ‘NK ‘v OL -v¥ g MI0g ~ “Bury WENT AA</p>
+<p>£ sary 1wiaayXa ‘odes pus Ap “9 “paip . anndsoHy *paxo0}3D ADU pahojdiua sopaway ‘uorssiupp uo aspasiqy fo ajmjg 07 yuas *SOULDAT</p>
+<p>"11794 ~ida ayy} 0} 193S1]q ‘uNUepne, |-Sand “‘easneu ‘untyseSida</p>
+<p>“patp Uuay a ay uay ay} 105 Bisaudeut ‘umrysed -ssayisas ‘sday ut sdweso “Bur</p>
+<p>“nue ‘jauioyed pue Ssuonaty *ZurZind snoqiq</p>
+<p>[jews spaeasayye “Suytutoa asind ‘oy Asaa speag ‘ssau</p>
+<p>‘Auownue ‘aUol"d JO sasop ‘payoezie Ajuappns ‘alqaaz</p>
+<p>‘squity aaayy pafq ‘winuepne, ‘Bursind ou ‘ajqaay asynd ‘9a1}</p>
+<p>‘SUNIUIOA ay} JOZ VIsauseut usaIZ aousdsayeauod BSutanp</p>
+<p>BisguseUt “SIyd ayy 0} 413}</p>
+<p>‘suo ‘BUNTUIOA dy IOJ</p>
+<p>\~je ‘oSes pue Apueiqg wivar</p>
+<p>‘saajedind spleMsa}</p>
+<p>‘aanesind &amp; pue</p>
+<p>-£uout syoo, ‘Surszaqyey a9a10a ‘aqq aityar sjooys ‘sduiesd yuanb qvai8 ‘yvam aot0a SA19}eM pues</p>
+<p>‘untajysedida ur ured ‘pasang</p>
+<p>-daj astnd ‘Suntwioa uaaq sey</p>
+<p>-a1f ‘passesey pue passorddo</p>
+<p>*ySIIY]</p>
+<p>‘HV LYSIS</p>
+<p>BAB) S2]1BqD</p>
+<p>‘y3neu</p>
+<p>377 posaeyosiq, pedieyosig, pasieyosig pasieyosiqy</p>
+<p>"TTOAL</p>
+<p>*TTaa</p>
+<p>*]]Oat</p>
+<p>Bicz..' “IE PUSS</p>
+<p>“IV IIIS</p>
+<p>“TEIN PES eee eee DU) LOZ VISatLSVUT SUNUEpHeET swysneip audpoue ‘Sunwo0a</p>
+<p>YA [aWO]Zd Jo asop ajdnsog a[juad spavariaryze ‘Jawoyeo Jo Yitar JaWO[ed JO sasop ajdnsdg UNIEAL SUOTIOTZ S49 IB YILAr sasop ajdnios “xx ‘20 0} palg put ‘Jaurojed Jo asop a[dnios y</p>
+<p>-Seul ‘JaWo[ed Jo Sasop ajdnsog</p>
+<p>\~oue ‘SuNnUOA ay} 1OF visau</p>
+<p>\~Sifq ‘suonoray ‘semua audp</p>
+<p>‘yoau pue 4seaIq aq) 07 19}</p>
+<p>Spivaiajye ‘Apueiq puv odes visauseu ‘sinoy oai? Aas</p>
+<p>Trews ul yawores ‘amido wie ‘s}ysneip Zunemuys</p>
+<p>YIIAL JauLo[ed JO sasop jews s3ysneip Suynenuns ‘unrido</p>
+<p>‘suoloLy “BuNWOA 3y2 Oz</p>
+<p>‘untaysesida ay} 0} 193SI1q</p>
+<p>YIM JauIO]Bd Jo asop adnadg</p>
+<p>OSes pue sUIA Wes “sasop</p>
+<p>“Apueiq pue o8vs wea</p>
+<p>“AUOUIJUe pur [aWo]eo</p>
+<p>"OSes pure our</p>
+<p>‘soates.ind</p>
+<p>‘aaTyesind</p>
+<p>‘ulnido asind ‘seams plod “Suryurs aars Ayaoreas ued ‘aor Aras ‘Zurgind pue Juyniwioa aisaag -xa ‘Jjasuty JO WuNODDe Aue Apuaaedde = ‘pjod sania.</p>
+<p>swaas ‘BunyIWOA pue Sursang</p>
+<p>\~aaj asynd ‘pajsneyxa pur roy</p>
+<p>‘sayy yea43 Suonesidsar 1q sjooys‘Aep ai Suranp Burdang asind ‘pajsneyxa ‘A018 ya apezed uo jurey uayey</p>
+<p>‘passaiddo syooy ‘Suniuioa sjoojs ‘s}eams poo ‘sdweso ulys ‘aqqaaz asind ‘A1a}em</p>
+<p>Surdind ‘Suniwoa jueysuog</p>
+<p>Susind pue Suytwoa araaag</p>
+<p>‘mor Azaa ‘Aurwreya pue pyoo</p>
+<p>‘ATjaq ut ured ‘ping 419}eM Jo fpouanxe pue passaiddo</p>
+<p>‘AUR PUB PfO UTYS “yeaM</p>
+<p>‘guns 9010a ‘arqaay asynd</p>
+<p>WSs “Suniwoa pue Sursing</p>
+<p>\~ida ye ured ‘s¥ay ur sdweso</p>
+<p>S[oo}s ‘ayqaajz asqnd ‘uintaysed uorssarddo ‘HTtu ayT a3</p>
+<p>*yuns safo ‘Tny pue yonb</p>
+<p>"}]@J 9Q 0} Ajaoavas</p>
+<p>‘sZay ur sdueso</p>
+<p>‘ayqaaz asjnd</p>
+<p>*Aysaryy pue</p>
+<p>“Ayarxue pue ‘K 'a §F</p>
+<p>"Wd Z wd LZ</p>
+<p>‘Wd Q</p>
+<p>Hag</p>
+<p>"Nd g "HV ¢ ISIS] ~ “TqxXoD “sou,</p>
+<p>‘RY £ pes] -Jeq,JY wang</p>
+<p>"Kd &#36; PSs ‘ueas107 “AA</p>
+<p>"Rd 9 pos ~ ‘sadday ‘soy,</p>
+<p>"KE *V ¢ paz ‘Suippng sawes</p>
+<p>‘H'V SI PSs| ~~"‘spaan uyor</p>
+<p>"KV OL pas ‘Aapyunq ydasore</p>
+<p>‘our 378 (paniizuos) ‘Szgl Yam ISLE 97 YIP Woes ompdsoxy 4399 WPI s hysaloyy suy Ur pazwasz SasvyQ vAapoyy fo u«njay</p>
+<p>*3U9d8a]BAU0D,</p>
+<p>‘yuadsa[BAu0D</p>
+<p>\~qug9SaTBAT0+ pasieyosiq, pedieyosiqy *SYLDULIN "T]aa4</p>
+<p>“joa ooo eee oee eee Uau “paip</p>
+<p>-ous ‘AUOWIjUB Pus [IWOTBd</p>
+<p>-e3ind apiued ‘seuraua oudp</p>
+<p>Jo Sasop [[Buls pus ‘uni1ysed at Ao vIsoUSeU SWINUEpPNe]</p>
+<p>[Jews ‘outa pue oses ‘suoNe?</p>
+<p>sasop ajdnias “xx °20 03 pag</p>
+<p>“TUE PUL [BWIO[VD Sp1eM19IJB</p>
+<p>YIM jawored jo asop ajdnsog</p>
+<p>“OA ay 1oj vIsausew ‘uinido ur Auowjue ‘jauioyea ‘sun</p>
+<p>“seiaua and pour ‘sasop [ews ayy Jo sasop euls ‘diay palg_ sasop a3.B]‘s)ysneip audpouy</p>
+<p>YIIA Jauoyed Jo sasop aydnadg</p>
+<p>-UIWIOJ ‘SUOTIDIAZ ‘BUITWOA</p>
+<p>-OUIZUB PUB [IWIO]BI JO sasop</p>
+<p>‘uNUBPNeET YIM [awWoTed Jo ay? doz BIsaudBUL “JaUUO]Ed Jo</p>
+<p>-1da ay 03 J0Istyq “Buntwo0a ‘pahojdwua saxpaway</p>
+<p>-Auowijute pus jawoyed</p>
+<p>‘saaryesind pue ‘Au</p>
+<p>‘saanesand ‘Auoul</p>
+<p>*SaAT} ou “4stoul uLys ‘afqaay aspnd</p>
+<p>‘sd eid ‘SUNTUIOA pu JUIsIN</p>
+<p>‘payoafap pue aor savodde aatssaoxa ‘sduieid = YSts pus SuyIWwoA YIM pazleg ‘gyed aousuajunos ‘Burdand pepasoons ‘yoBuloys UL Uleg</p>
+<p>‘yomb astnd ‘Sunimoa Aq</p>
+<p>-ida ayy ur ured “Suniwo,</p>
+<p>‘quis asind ‘uolso1 o11ased</p>
+<p>‘ssaUIppls YITAs peay Ul ULB gnq Sursind ‘snoixue syx00]</p>
+<p>sayy vais “ZunNtuioa ou</p>
+<p>‘untysedida ayy ye ured ‘uoIsspP UO asvasicT fo az0}5</p>
+<p>"qSA1Y} 9BIIS “plod urys</p>
+<p>‘gasneu ‘yoInb asnd</p>
+<p>“qs1y} 38913 “ured</p>
+<p>‘yornb asrnd</p>
+<p>"SAY “qgulso FT</p>
+<p>WVILE ‘Kd g 0} 7Uas uay Af</p>
+<p>‘KV 6 P&amp;S</p>
+<p>“Kd 6 P&amp;S *payonjyD uayAL</p>
+<p>\~‘uosuyor ‘sou y,</p>
+<p>‘sBuloy,], 119q0Y</p>
+<p>‘adieqg seuloy. J, fa100qe “Ai “f8S</p>
+<p>Yarrex) SeWOU,], *SOULDAT qa yeqidsoy</p>
+<p>72 [Jam : oqnq pue 0] 38 dur ursfep uaa}xig</p>
+<p>“YUIS "NV 4</p>
+<p>‘Hd £38 patp</p>
+<p>*3Ud0S9TBAU0D *JUIDSITBAUOD</p>
+<p>"1UadSITBAUOD</p>
+<p>“Te PES</p>
+<p>"TEI IIS</p>
+<p>“IOI YIES sasop afdnads “Ax “20 0} pag dy} OZ visauBeu “auoyeo jo sasop yeas ‘sipiod snpnoiq sunepnuins ‘wuniysesida ay} aidnios ‘sewaua auXpouy spavaitayye ‘SIpP1od snpnoq</p>
+<p>-1do puke auioyed Josasop |e us yews ur uinido pue yawoyey ‘umnuepney YITAL [awoyed Jo</p>
+<p>‘jauoped yo sasop ajdniog</p>
+<p>SNMIIGoAIS IY} 032 IdISTIq</p>
+<p>“ejuautoy ‘autds puke stpi0d</p>
+<p>UHeM pue “saordry ‘suo sasop ajdnios “xx z0 03 parg</p>
+<p>-O19S JY} 0} 1993S] “BUNTWIOA</p>
+<p>‘Auoulnue pue [autoyes jo</p>
+<p>YIM Jowoyed JO sasop adiey</p>
+<p>0} Jayst[q ‘suojotzy ‘umido pue Apueiq quem ‘siygneip</p>
+<p>‘unido YjTA JaUIOTed JO sasop</p>
+<p>-O19S JY} 0} JazsIq ‘suOTOIIy</p>
+<p>“OA OY} 1OJ VIsaUdeUL ‘sasop</p>
+<p>0} JaIsyq ‘suonsiuy ‘Burrus</p>
+<p>\~Jajje ‘SIp10d sn[Na1qos9s ay}</p>
+<p>‘Kuownue ‘Jauoes sprem</p>
+<p>“odes pue Apuerg wise ‘un</p>
+<p>‘S}YSNVIP UIISIA Taya</p>
+<p>‘oSes pue Apuriq ‘auXpour vursua</p>
+<p>“OUIM pus oes</p>
+<p>*OdBS -sedida puke ysayd ur uleg -3ind pue Suntwoa ‘wun pue snorxue ‘qjnz asnd “Sur pue durp urys ‘ssapsas years Suntaysedida ayy 4 ured ‘Zurdind pue Zuntao,</p>
+<p>‘urys durep poo ‘ssaussayysad</p>
+<p>‘Zurquis ‘pasdeyjoo “Jos asud</p>
+<p>-078 ul ured ‘aYe-pray a19A49g</p>
+<p>‘BUNTULOA SNOLTIG YIM ‘qoear soi ‘Burgind pue Junio,</p>
+<p>“WIRD pues ppod urys ‘ssaussay</p>
+<p>‘ajqndaszod jou astnd ‘Aut</p>
+<p>‘pasdeyjoo ‘yuns souBU9}UN0d asind ‘sunrmoa pue Juiding</p>
+<p>‘AULUIL]D pu Pjod Uys ‘a[qaaz qva13 ‘pasdeifoo ‘s}eams pjoo saka “paSueyd ad10a “4si1y)</p>
+<p>snorxue *yoInb asmnd ‘ssou</p>
+<p>‘Zuisind pue Junio,</p>
+<p>-ssajisor ‘systyy ur sdureso</p>
+<p>‘par sake ‘yomnb asnd</p>
+<p>*SNOIXUB ‘padnpal</p>
+<p>‘yuns pue Aavaq</p>
+<p>‘passorddo pue</p>
+<p>*Aulureyo</p>
+<p>“RV OTIS pariodaz</p>
+<p>‘KV OT</p>
+<p>“KV 6</p>
+<p>Wd 9 ‘"K'V6 PES</p>
+<p>‘R'd SI P&amp;S</p>
+<p>‘K°V L P&amp;S</p>
+<p>‘jeitdsoq uy</p>
+<p>"HVS WIS:</p>
+<p>‘Nd TYIFS \~~ ‘ssoy [anureg me STTY UyOr aig yeas</p>
+<p>\~~“STILAA Somes</p>
+<p>‘rado07) seuoyy,</p>
+<p>\~ ‘Karey yowieg</p>
+<p>193 ies (‘panurjquos) ‘gzgl youryy ISIE 07 YPPL Ulo4f “pozrdsozy “78 ay YIP S.Azsalopy sUy ue paqvasy sasvQ V49j0Y/) fo usnjay</p>
+<p>‘yuaosapeauoy °° ° °°" YITad JaWOLBI Jo Sasop ardnsgg -;J1WOA YITM YOUIOIS UL UIT Hd OT &amp; wd 6 YIFS “pULpay, IN “TAA</p>
+<p>*JUIISITBAUOY **° “| Gauojea jo sasop afdnaag| -y1ut0a usaq sey ‘ATAq UL UIVg “HV OT “RV § GIFS “YsozUL, J “UNG</p>
+<p>*3U9ISITBAUOY *** "130 sasop adxey ‘901m) = parg “ysary)jeead “easneu‘ssouIppiyy “NV S] TITS “TABI AL TU suaosayeauoy °*" *** UL JaWO]ea Jo sasop ajdnaag onSu0} ‘BurBand pues Suntwo, “Kd 9 "Us ~Saauan y Kauayy padaeyosiq: °° “+! Ggutoea Jo sasup aydnaog| ‘mor f19a ‘apesed uo payureg sn -v g |‘ V SF qItS ~ ‘sddorg sauEr *‘sysDUaY wou ‘pahiojduca saipawmagy ‘uoIssupp Uo aspasi(y fo 33076 o% ba P UU *SOUDAT “Taw ur Auoutjue pues jauroyes ayqaoy “Sunjiwtoa uaaq sey</p>
+<p>“ABIL ICY - YILM JoUtoTVd Jo sasop ajdnuag ‘sSay_ “yaaz ur sdwieso rua for, A] &amp; YISS |"WVOLYMS ‘preuosy ucag . ‘poudsoH.</p>
+<p>103 Jaist[q ‘suonouz ‘uimido ‘yuns sata ‘uauopqe pues ‘I'v jo sasop ]BUIs spreMmiayze ayy 10x eisauseut ‘uinido ‘pjoo yaaz ‘yornb asynd “Bur</p>
+<p>\~010S a4} 03 19}STIq “Suntuioa ‘syB1y9 ‘say ‘spuey jo sdurvso</p>
+<p>“XX 'Z0 03 payq ‘sIpsodsnynoiq pue yeu ayy jo sapsnu</p>
+<p>‘XX ‘ZO 0} pafq ‘SUOTITy -Awurepo urys “yomnb asynd</p>
+<p>-oue ‘AuoWUe pues pawWO]ed</p>
+<p>‘odes puz outa ‘sasop jews ‘ssautpprd ‘wie urys ‘asjnd</p>
+<p>‘unrysedida ay 0} Jazsiq ‘aye snomiq ‘used Bur ayy soy visaudear ‘uinido “srout pus Aiea Uys “nos</p>
+<p>WBA “SIPIOD sNyNIIQOIIS BYI</p>
+<p>"AXX ‘20 02 Palq “Buntwoa |asind “paysng soueusiunod</p>
+<p>‘oSes pre Apueiq</p>
+<p>‘sButoua audp</p>
+<p>‘yautoyes |‘yomb astnd ‘peay ur ured yva13 ‘auos astnd “vams pyoo</p>
+<p>-untiysesida 4e ured “saya</p>
+<p>‘passaidap ‘syooy, snorxue</p>
+<p>‘Suryms ‘ssoussapise.</p>
+<p>*sday ur sduueto</p>
+<p>“yom</p>
+<p>381</p>
+<p>% ‘Te Sutog</p>
+<p>*yUadSaTeAUod</p>
+<p>*}U9DSITBAUOD</p>
+<p>*T]24 Zurog "T1244 Zutog pue ‘jawoyeo pue ‘Auoun</p>
+<p>\~19}J8 ‘Jawiojed Jo asop aydnasg</p>
+<p>JaWo]ed Jo sasop |jeus spreEM</p>
+<p>YA [aWOTBD JO sasep [EUS</p>
+<p>-aua auhpoue’suonory‘wnido</p>
+<p>‘sjysneip Sunepnuys ‘seul</p>
+<p>‘untsesida ayy 03 193S1{q</p>
+<p>YIM JaUlo;Vs Jo sasop asaey ay) Joy eisaudeu ‘unrtdo ay} 03 saIsTq ‘“duntu0A</p>
+<p>SaSOpP [TVUs SpAvars1azzeyseaiq</p>
+<p>-ue ‘winido WII JaWOTZd Jo</p>
+<p>SN{NIIqoI9s 3} 03 AaISITq</p>
+<p>-0g Jo sasop yews ‘stp.0o</p>
+<p>Joy Bisousew ‘1apaod sta</p>
+<p>YITAr JaUIO]TVd JO sasop jeu</p>
+<p>‘seuiua auApoue ‘umido \~ouv ‘sasop [VWs Ul [aWojeD ‘sotuo} pue ‘saanesind ‘zap -mod &#36;,19A0q ‘seuiaua audp</p>
+<p>‘saanesind ‘Auowjue pue</p>
+<p>‘oses pu Apueiq</p>
+<p>‘BUTJIWIOA 3Y}</p>
+<p>‘saanesind pus Aavay safa ‘aours pasind qe uted ‘pinguey pue yurey pues ‘Suryoyas ‘vasneu ‘oT qeard ‘Arayem sjoojs ‘“ysayo</p>
+<p>‘Surdind A1ajeAs YITAL paziag</p>
+<p>‘qoevuio3s}e ssaulAvay pueured</p>
+<p>‘giqaazy asrnd ‘a1. anZuoy</p>
+<p>-aaluod ‘A1a3eMm JO Duy Wd, yorutoys ye ured ‘ping ayy uaaq sey ‘umimysesida pue</p>
+<p>‘pjoo urys ‘ajqaaz astnd ‘par</p>
+<p>“1ysedida pue yoraioj}s 94} ssoutavay pue ured ‘Aurweyo yuns ‘qurez ‘Aep-03 paging pue umiuisesida ye ured</p>
+<p>‘png Aaaqea jo Sury1wo0a</p>
+<p>‘passaidap pus yuNs syooy ou ‘pasind uaeq sett ‘um asind ‘paqoafap pue Moy AraA sda] ur sdureis araaas ‘afqaayz</p>
+<p>ULYS ‘SIVIAS P[Od ‘SYsty? pue jnq szeynZar astnd “Bunwi0a</p>
+<p>BUNWIOA d19AVS WIM paztag papasdsons ‘13)}eW sNorIq Jo</p>
+<p>‘passaiddo ‘sjoo3s Asajea. Aq</p>
+<p>*SSaUNIIS UO BUIYUIS</p>
+<p>“OIIYAL onSu0} ‘yeas</p>
+<p>‘umrysedida oq} 38</p>
+<p>‘sSay ur sdwielo</p>
+<p>*AuiwWe]d UTYS</p>
+<p>Wed Z</p>
+<p>‘Kd OF “RVG YISS</p>
+<p>"KV 439%</p>
+<p>"IN *d 6 49S</p>
+<p>"H *d 9 9G</p>
+<p>"KV g YLT -saap{g ydasor</p>
+<p>\~ gp1epT ad10an</p>
+<p>\~~ ‘sunpy ayor</p>
+<p>\~e~&lt;pre Ay UYOL ween TaYS uyor *71a} (panuazuos) ‘gzgt yo4rqy ISTE 07 YPPL oul “ozedsozy “72804 YIP SAysaloyg sizy wr pazne.] sasvg vaqoyQ Jo winjsy *¥U9ISOTBAUOY **° “++ snommorqos0s ay? 0} Jaisig| -ons “SuNiuioa YIM paziag| ‘mv Gg |"K'V 8 Tis]l~ “WaVny agor</p>
+<p>*JUdISITBAUOD || °° * 130 sasop ajdnaos ‘aatm} payq| snoriq jo Buyiuioa “ursing| -wag |[‘W°d 9 W835) ~ ‘MOTE IN</p>
+<p>*}UBISITBAUOD *** -- URI JaUO;eD JO sasop ]BwWg} peay ur ured YIM ‘ssoUIPPID WV EG 9B "Nd L WISS] ~~ “axe UYOr , ‘paip ; . THEE -payomgn uadsayeAUuoy °° °° UTA [IWIOTVD JO Sasop ajdniog |e ssautavay jo suyeidwog ‘Nd 9 [Hd 9 18S) “[ND,JN sower SHADULI IT way A potojdua sarpanuay uossiupp uo asnasiq Jo a3m}5'| 07 quas uo A *SOULDAT</p>
+<p>‘T]a4 Surog ** “++ jr sasop afdnaos ur awoyey ‘wntaisedida pus Aqjaq ul ule ME ‘a IT [Rd 9 IS]l~ “sqqozy "par</p>
+<p>’ . ys111 98013 ‘duep pue pfoo</p>
+<p>. ‘unido qirm Jawozed ‘yoeuoys ayy 78 UTEd ‘193;;8UL jauloyes Jo sasop aZuey ‘sipsoo ‘Surdand snotiq Aq papaad</p>
+<p>-euroua auXpoue ‘urnido yim -dud ‘ssaz ur sduieso araaas</p>
+<p>0} Jajstjq ‘suonoy ‘amido Sunruioa ‘wuniysedida pue "TILS aq Jo</p>
+<p>‘seutaua anApoue ‘jseaiq 3} azaaas *19}78UL = sNoriq jo</p>
+<p>‘Sun woa oy 10f¥ eisausew asind “samp years “Sursaind spiemdayye “AX *Z0 03 pa[q ‘dwep pueysiour urys ‘ajqaaz ay aozy Bisouseu ‘suonony ‘ajqaaz astnd ‘png Asayem</p>
+<p>“qsvaiq ay 03 1a9S11q ‘umido yo Buntuoa pus “Burgind</p>
+<p>‘seutaua oukpoue “Zuyiaoa -y2afap pue Moy Ysaty3 yeas</p>
+<p>“Je “IAx ‘Z0 03 pag ‘unido</p>
+<p>“soanneSind opjued spremsa,</p>
+<p>‘saateaand ‘payafap pue ayed syooy</p>
+<p>Suniwioa ‘uniuysedida ayy</p>
+<p>-11yse3ida ayy ynoge ured But</p>
+<p>-ssayisai e013 ‘yormb asynd w3ys ‘Noy onS3uo, ‘pa ut ssaulppis “Zurdind pue</p>
+<p>"ystom uTys “yom astnd ‘peay urys ‘Aavay pue par safo fun</p>
+<p>‘ajqaay asind</p>
+<p>*sdwie49</p>
+<p>“ssou Uay Af</p>
+<p>‘y3noy]</p>
+<p>383 alaaas B pey</p>
+<p>JOAd} 1U9I7TU pue ‘aq ut ut Aiajuashp</p>
+<p>“yap Ai Y oa{qns 93¥0</p>
+<p>“a1 Jo 998138</p>
+<p>*yUBISATBAUOD</p>
+<p>*quadsaTeAuoy</p>
+<p>*yUadSaTVAUO/ *4UaDS9[VAU0D</p>
+<p>*]]24 Zurog</p>
+<p>Krenuer</p>
+<p>“IBJAI W163 sasop ajdnsos “Ax *20 0} pag</p>
+<p>-oue ‘suoT}ITJ ‘STP109 SNINIIQ</p>
+<p>Sunernuins ‘seuaua audp</p>
+<p>UIA [aULOTBd JO sasop afdnsog</p>
+<p>‘saaniesind opjuas pue ‘unido pue ‘jaurcyed Jo asop ajdniaog pus jawo[ed Jo sasop [[eug</p>
+<p>‘201A} payq ‘saanedind apjuad sasop ajdnaos “XXX °Z0 0} pa[q</p>
+<p>][Bws spaBmiaise “Jatuores Jo</p>
+<p>“Que PUB JaUIOTed JO sasop</p>
+<p>-uad spieMmiaije “fawo[ed jo</p>
+<p>YA JaWO[ed JO sasop [TeWg</p>
+<p>-019S 9Y} 0 19}SI[q ‘uInuEpNe|</p>
+<p>‘oSes pue Apueiq ‘s}qsneip saanjesind afjued ‘Auour saat esand ap}ued</p>
+<p>“saanegind 37} jo uonesuas YA “4siry) gnq yotnb asjnd ‘ssauyvaa pue ssauIppis yi pazies ya ‘apered uo jules uayey</p>
+<p>‘yoeuo}s arp ye ssautavay</p>
+<p>38 uted ‘BuUWOA WTA UdxVy,</p>
+<p>‘payoafap pues AMO] sutaas</p>
+<p>“ons ‘BuIIWOA YA payor? y ui sduieid a19Aas fq papaas</p>
+<p>‘yoeuiois ay3 38 ured ‘sday ulys ‘q[nJ pues yonb asyn pue avay sada ‘uinriysesida asind ‘ssaussay}sel }¥a1d ‘par pue ssaysip ‘Ajatxue® yea aoueuajunod ‘ajqaaz astnd</p>
+<p>[noy yo BuiZind “Buryuis</p>
+<p>Asayem jo Sunrwoa ‘savxy</p>
+<p>-seSida je uled ataaas ‘ping</p>
+<p>‘sSay sty ut sdurezo Suny ulys ‘padsueyd ao10a ‘Huns suaiedde ‘Aurwep&gt; pues pjoo</p>
+<p>Suniwoa Aq papasoons ‘un</p>
+<p>-1yseZida ayy 3e ured araaag fajqaay asjnd ‘Surdind pue</p>
+<p>‘payoofap pue Aor ‘prngury</p>
+<p>*SSaUSSaTISAI “JOOD ULyS</p>
+<p>"qSAIY) IVIIT “a]qaaz</p>
+<p>*JSIIY} 98913 “30</p>
+<p>“ysey SULYUIS AT</p>
+<p>*ajqooz asjnd ‘KA TI</p>
+<p>WV EL</p>
+<p>WH cv 9%</p>
+<p>‘KK ‘d 6</p>
+<p>‘K'V8 We'd OL UIST</p>
+<p>"KE *v T4385</p>
+<p>“Hd L 0385</p>
+<p>“HV ¢ 36S</p>
+<p>"KV § 963</p>
+<p>“RK °§ 366</p>
+<p>\~ Yoog jaryezy</p>
+<p>‘ueplor jared</p>
+<p>\~ ‘arse ugop</p>
+<p>‘haus Aquounry,</p>
+<p>\~ Syeig pled ‘ajstjae®g qooer</p>
+<p>Bs *JUIISIJBAUOD *** “+ UjEM JaUIO]Bd JO sasop aydnaog -unog ‘pinZury pue Aavaysafq -noon 31] SLY YIGS ‘syuopY wMeTTT AL i ayd 03 saIsyq ‘uNuURpNeR, ‘ssaujzuTeZ ‘passai3stp soueU|y Wd</p>
+<p>B pue oes ‘stpaod snynaiqosos Aas Appnut jo Zuntuioa</p>
+<p>&lt; sasop |[vuis spaeassoqye ‘aura, -sedida ye ured asaaas “ping (‘panuzzuos) ‘gzgl YyI4PJY ISLE 92 YIPL Moul yozrdsozy 9324 YIP] 8 A;saloqy sapy ur paqzwa.y sasvg vsaj0yg Jo usnjzayr ‘Joa Burog |°* e+ YIIM Sasop [Jews UL yawoey [jo Busand pue Suniwo, esac, HVS WIGS ‘AaTyong “yoy . a . . 4390730 sysnulay P i P pahojdua sarpauaayr uowssiupp Uo asvasiq( fo a3nj5 o ; uae ns ’ tl ‘sawn AT</p>
+<p>‘Jaa Surog} °° *** 1 Jo sasop ajdnaas ‘e013 pag ‘sduie1d yUaTOIA UM Uayxey| “Wd TT “416% ~~‘amory ydasor</p>
+<p>. “0108 9Y} 03 199STq ‘Bunyiuroa ured ‘afqaay asynd *1917ew sno</p>
+<p>“ABA YIOS Yat [aWOTeO Jo sasop ajdnaog Azajea. Jo Butsind aiaaog “WV F OF “KA SIL WIGS ~~*sapreyy samee ; yondsoyy 0} Aaysijq ‘suonoy ‘wmido |jo Suntuoa ‘sjooys Agayes aufpoue ‘syySneip Sunemnur -tda pue Ayjaq ur ured asaa ay} Loy visauseur ‘semaua yo sdweso quapora ‘uIntsed</p>
+<p>“8 ‘sip10d snnoiqosos aya -as ‘ping ayYy-aeluod Araiem</p>
+<p>‘odes pue Apueiq ‘Bunraioa pue sda] ay} Jo sajssnat ayy ayy sof evisauceu ‘wnido -y1q Ho1ys Jo SuNtwoA ‘ping</p>
+<p>-aua aukpour ‘stpx09 snynoiq ‘stp10d sumoIqoios aq3 38</p>
+<p>‘saatjesand apiuas ‘jawuores Suniuoa ‘Auose ur sutaas</p>
+<p>-Auowunue pue jauroyea yo -do yeaad ‘Ay[aq pue wnt}</p>
+<p>-ajunca jo ssasip ‘sysiyy</p>
+<p>-aay asjnd ‘favay saXa “aoueu pue yaaz ur sduivsd ‘uorssaad asind ‘uintaysesida ayy 3e</p>
+<p>‘g[qaay puke Aojs astnd ‘s¥ay ured Survang ‘prmg 41372 Jo</p>
+<p>"{sITYZ WVIAT “YSIOW! UTYS</p>
+<p>“ULIBA ULYS ‘a[Qaay</p>
+<p>"T]94 Sutog</p>
+<p>*[[24 Surogy</p>
+<p>‘Tea Suto ‘S}qsnevap SuyeynUIns ‘svor</p>
+<p>‘asop aydniss @ ur jautoye5 pue jawioyes Jo sasop T[Bus</p>
+<p>“ind ayjues pure ‘Auownue</p>
+<p>WIM JauloyeD Jo sasop jjeurg</p>
+<p>“81]q ‘seuiaua audpour ‘wnido</p>
+<p>“BEM ‘wintaysesida ay] oj 404</p>
+<p>“Had ‘SUTJIUIOA ay} IOF eisau oses wiem ‘soanesand an payq ‘auoyea Jo asop aydnaog “Apueiq pue oSes ‘suonaray</p>
+<p>"SOATIRAINd 9OIMy</p>
+<p>“SULM PUuE</p>
+<p>"saAea asfnd ‘ssourseaun ‘Sun0a op }taig ‘uorssaaddo~ yonut wed ‘apered uo qurey uayey,</p>
+<p>SITs “Yoeq pue pray sty ut</p>
+<p>‘ssaurpprs ‘[emzeuurys ‘yomb</p>
+<p>‘pidnjs pue prngury Ataa syoory</p>
+<p>-dind ‘snoroqe, uonesdsas je ba Arajea moqad yo Sur</p>
+<p>SHOTIq 19131q Jo Sunruioa asqnd sa wa.d ‘ssauq ure] “yurs “‘pmsue, sada “qq wuoneidsas ‘sivams ploo ‘Sut pue ‘apts iJay ur ured “1a})eur</p>
+<p>‘unisesida ay] 78 jay</p>
+<p>‘SUIYM ansu0} Fos puke qnyz</p>
+<p>Tim Yoeuojs ayy ye ureg</p>
+<p>‘SsoUIstaun ‘Yova-peay easneu</p>
+<p>-unoo ‘Arp urys ‘yoinb asynd</p>
+<p>‘ISITY} 18913 ‘paysny souena,</p>
+<p>"S111 18013 ‘snorsoqry</p>
+<p>“4S4I1G) yRaI3</p>
+<p>“N'Y 9</p>
+<p>‘NY ¢ YO</p>
+<p>"KH 'VITQIOE</p>
+<p>“ISIE</p>
+<p>\~4]099 WIEN AL</p>
+<p>\~re][Og aa10ar)</p>
+<p>"TTA TOP</p>
+<p>No, IL. Report of Cases of Cholera, given by Mr. S. W. Lister. The cases and dissections were written by Mr. Foster ; and J have taken the liberty to add some remarks at the end of each. Case 1.—Richard Royce, etatis 18, admitted June 11th, noon. For the last 3 or 4 days he had a watery purging and occasional griping, which was relieved by every successive evacuation. This morning at 8 o'clock he felt worse, threw up his breakfast, and had two watery stools. His whole body is under the natural heat, especially his hands and arms. Countenance ghastly, eyes sunk, voice feeble, lips livid; pulse 1:0 and small. He complains of no pain, is not thirsty, calls for nothing. V. S. ad 5xxiv; et habeat statim calomel. gr. xv. c. tinct. opii gt. xl, aque menthe pip. 73j. Sumat, pro re nata, spts. vin. Gall. 3ij, aqua calida commixt: Applicrabdomin. et suris cataplasm. sinapeos. Hot sand bags to extremities. 2 Pp. nf- Twenty ounces of blood were extracted with difficulty. Hands are cold as ice, and pouring out sweat. He has had but one scanty stool, and vomited but once a small quantity of conjee-like fluid. He still makes no complaint; pulse 130, extremely feeble. Rept. spts. vin. Gall. 4 p.m. He had but two stools since last report, and vomited only once, and in small quantity. He is rapidly sinking. Tulse scarcely perceptible, and extremely rapid; respiration grows difficult ; sensorium not in the least affected. Rept. spts. vin. Gall. He expired at 54 Pp. M. In this unhappy case, the utility of venesection was doubtful, perhaps it was injurious. He sunk from the moment he was bled. This was one of those low cases where there was no alarming symptoms: no spasm, purging and vomiting very trifling, yet life was destroyed in 8 or 9 hours from the attack. Dissection.—The head was not opened, the mental faculties not having been disturbed to the last moment. ‘The viscera presented the usual appearances, being perfectly gorged with blood. The right auricle was almost</p>
+<p>The lungs in a state of congestion, but sound in structure, bursting“. The liver gorged with blood and sound ; spleen in the same state. The stomach was distended with what he had drank for some hours previous to death. ‘The coats of the small intestines thickly injected. ‘The bladder contracted closely to the pubis.. Remarks.—1 have also generally observed, that the supericr extremities become cold and covered with sweat, much earlier and more constantly than</p>
+<p>It will be seen, however, by the following dissections, the legs and feet.</p>
+<p>times even cffasion in the brain, which that there was congestion and some<sup id="fnref:p411-1"><a class="footnote-ref" href="#fn:p411-1">1</a></sup> clearly indicate the necessity of the early application of blisters to the scalp. Was not the absence of any complaint, on the part of the patient, in this case, occasioned by oppression of the brain and nervous system ?</p>
+<p>Case 2.—Joseph Clayton, etat. 20, admitted 14th June, 74 a. a, of weakly habit. He has been too free in his bowels for two days past. Last midnight purging became frequent with nausea; butno vomiting. Whole body under the natural heat ; features shrunk ; voice weak and hollow ; lips livid ; no pain ; complains of nothing but thirst and weakness ; stools are fre« quent, and clear as urine ; pulse 120, and feeble. Pulv. ipecac. gr. xx. stat. capiend. ; et post affect. quam prim. sumat spts. vin. Gall. c. aqua calida. Applr. abdom. et suris sinapism. After the emetic, which brought from his stomach only the liquid he had drank, his whole body grew warm ; pulse improved ; countenance and voice became nearly natural : strong hopes are entertained. 93 A. mM. His stools have become frequent again, pulse lost its force, whole body cold, hands and arms covered with profuse sweat, cold as ice, sickness at stomach trifling, a wild stare of the eyes, slight spasms of the legs and feet. Sumat calomel 9i c. tinct. opii gt. xl. Rept. spts. vin. Gall. =ij. pro re nata. Appl. capiti toto emplast. lytte. Bags filled with hot sand to the extremities. He expired about 6 p. x. Spoke rationally to the last. Dissection.—The vessels of the brain were in a stateof congestion, no effusion on the surface, or in the ventricles ; lungs sound and gorged with blood ; right ventricle and auricle of heart in the same state ; stomach distended with fluid and flatus ; liver gorged, gall-bladder full of natural bile; surface of small intestines of a rose colour, so thickly were the blood-vessels injected; bladder as usual drawn up to the pubis, and about the size of a walnut. Remarks.—The effects of the emetic were certainly most cheering, and such as to induce any one who witnessed them to have recourse to the same practice in similar cases, where the patient, like this one, felt nausea, but had not once vomited. Case 3.— Serjeant William Mouat, etat. 32, admitted 19th June, 1d p. w., of weakly habit. At day-light this morning a purging came on of watery liquid, with very little pain: after 4 or 5 stools, nausea took place, and he vomited twice. He complains of drowsiness, is uneasy without knowing why, as he feels no pain ; whole body under the natural heat, feet and hands cold, the latter covered with sweat 3 face much altered, features shrunk, lips livid; voice weak and hollow. He is sensible of deafness. He has just passed a stool like conjee. For the first time, since the attack, he now feels slight spasms of the feet and toes. Pulse 100, small and feeble. Sumat stat. calomel. Di, opii gr. i. Appl. suris et abdom. catapl. sinapis. spts. vin. Gall. 3ij, aqua calida et nuc. mosch. commixt. p-r-n, capiend. R. tinct. opii 3), ipecac. rad. sss., aq. ory zie x Viij: m. ft. enena 2d horis injiciend. 3 p. m. Since last report he has vomited six times, purged thrice, no urine voided. He is worse in every respect: upper extremities, face and breast, pour out cold sweat. Pulse much increased in frequencys</p>
+<p>2pn2 and barely perceptible. He complains much of the sinapism on the abdomen sensorium not affected. Reptr. spirit. vini. Gall. 5 p. a1. He grows rapidly worse: body extremely cold and clammy ; the cold sweat has ceased to flow*; pulse 120, scarcely perceptible. He is perfectly rational, though his eyes have a wild stare ; he tosses incessantly from one side to the other. Appl. abdomin in loco. sinapism. empl. Jytte. Reptr. spirit. vin. Gall. et enema. 9 P. M. Since last report he vomited twice ; and immediately after the pulse stopt. He died at midnight. Seven hours were lost in this case. Dissection.—The vessels of the brain were unusually full of blood, the ventricles distended with clear water, and about two ounces of bloody serum under the cerebellum. As usual, the right auricle of the heart was almost bursting ; the left in the natural state ; the lungs in a state of congestion; the liver not much altered in appearance, but rather darker than usual ; the stomach was pale and empty ; small intestines covered with the usual rosecoloured blush ; bladder drawn up to the pubis.—1. I have always noticed that the patients complain most violently of the blisters on the abdomen, “but seldom notice that on the scalp.—2. What then occasioned the deafness and drowsiness ?—3. Was not this proof of the sensorium being affected, and of the great necessity of blister to the head ?—4. I have always seen the stomach of this colour ; and not inflamed as many describe it. Case 4.—William Royce, etat. 23, admitted June 20th, 9 a. ar. Last night at 11 o'clock, he was seized with a purging, and had been twice sick at stomach. He suspected nothing of the nature of the attack, and at seven this morning asked for a purgative, and had one of calomel and jalap. He said nothing then of being sick. At 9 he came to the hospital. A few stools were yellowish ; afterwards like conjee with white flakes. Pulse 110 and small, whole body under the natural temperature. V. S. ad 3 XXIV. R. tinct. opii si, ipecac. rad. 38s, decoct. oryze@ 3 yiij: ft. enema 2d horis injiciend. After the bleeding he sunk rapidlyt for two hours ; had occasional spasms of the legs, very slight however ; the upper extremities were covered with copious sweat, cold as ice. He complained much of pain in the precordia ; pulse 120, remained nearly imperceptible for three hours. He threw up, for several times, the brandy and water, or whatever drink he took. Appl. empl. lytte abdomin. etsinapism. suris. spts. vinl Gall. 3ij ex aqua calida pro re nata capiend. At2 Pp. M. his hands became dry, and pulse more distinct at 3 p. mM. pulse considerably better, and countenance improved. He com-<sup id="fnref:p413-1"><a class="footnote-ref" href="#fn:p413-1">2</a></sup><sup id="fnref:p413-2"><a class="footnote-ref" href="#fn:p413-2">3</a></sup> Remarks.—Although this was amuch milder case than the preceding ones, and of course more favourable for bleeding (or I would rather say there was less danger in bleeding), still the bad effects of it were well marked, and led Mr. Forster in the opinion I have before mentioned. This man was not of a weakly habit.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p411-1">
+<p>This appearance, us I have before mentioned, is not noticed by Orton, I have seen no dissection in which it was ubsent.&#160;<a class="footnote-backref" href="#fnref:p411-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p413-1">
+<p>p.m. Since last report he plained loudly of the blister and sinapism. 5 continued to improve: pulse became fuller ; and every symptom favourable. Sumant hora somni calomel. gr. X, Op! SF. l-</p>
+<p>rthe cold sweat generally ceases before death. Orton # [Skt.] have not noticed whethe</p>
+<p>that it (the cold sweat) will be found like the other at page 72 says, + it is probable</p>
+<p>but this I have uot distinctly secretions, to become entirely suppressed before death,</p>
+<p>erved, that this was the mildest of the above cases, the stools being observed.”&#160;<a class="footnote-backref" href="#fnref:p413-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p413-2">
+<p>It must be obs; yellowish after he was admitted into hospital. Case 5.—Robert Walker, etat. 24, admitted July 29th. This was an extremely severe low case when admitted ; he had been ill 6 hours, the pulse was scarcely perceptible, and he had deafness. ‘The other symptoms were as usual. Sinapisms were applied to the legs and abdomen; hot sand bags to all parts of the body. Calomel. 9 i.c. tinct. opii gt. 50, ether. sulphur. 3 i. aq. menthe pip. 3iss, was given immediately, and hot brandy and water often. He did not improve during the night. The next morning, at 6 o’clock, he appeared, if any thing, rather better; but the deafness had increased, and there was considerable tinnitus aurium. Blisters were applied to the head and chest; other remedies continued. He lingered till 10 p. x. During the day he had had no stool, nor vomiting. A purgative of calomel and rhubarb was given in the evening, and an enema with of. terebinth. 3 ss. but without effect. Both blisters rose well and were filled, though the pulse could scarcely be felt.—In this case, were not the deafness and tinnitus aurium sufficient proofs of an oppressed state of the brain? Thus might not the torpid state of the bowels have been occasioned Jatterly by an increase of this oppression ? Dissection.—Vessels of surface of brain turgid ; about three drachms of fluid in the ventricles, and at least five at the base of the brain and [Skt.] mencement of spinal cord. Lungs greatly gorged with black blood, of a pitch-like consistence ; vessels of parietes of chest also very turgid. Right auricle of heart also distended with blood of the same appearance. Left side of heart empty. Stomach and intestines greatly distended with flatus 3 not much vascularity of small intestines. Bladder as usual. Liver much gorged with blood like that in the chest: gall ducts pervious. Stomach filled with fluids taken before death, mixed with thick mucus. There were a few spots on its internal surface, more vascular than natural. THE END. Printed at the Baptist Mission Press, Circular Road, Calcutta,&#160;<a class="footnote-backref" href="#fnref:p413-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="section-iti.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 18. SECTION ITI.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+18. SECTION ITI.
+</div>
+</div>
+</a>
+<a href="../lib-b21639541-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
