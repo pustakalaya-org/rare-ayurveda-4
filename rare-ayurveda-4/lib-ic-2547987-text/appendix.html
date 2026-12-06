@@ -1,0 +1,821 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-ic-2547987-text/appendix.html">
+<link rel="prev" href="classified-catalogue.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0421053afd"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Pharmacopoeia of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pharmacopeia-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+PHARMACOPEIA OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="articles-officinal-in-the-pharmacopeia-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+ARTICLES OFFICINAL IN THE PHARMACOPEIA OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vegetable-materia-medica.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. VEGETABLE MATERIA MEDICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="products-of-fermentation-and-distillation.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PRODUCTS OF FERMENTATION AND DISTILLATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="animal-materia-medica.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ANIMAL MATERIA MEDICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inorganic-materia-medica.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. INORGANIC MATERIA MEDICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="articles-and-solutions-employed-in-chemical-testing.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ARTICLES AND SOLUTIONS EMPLOYED IN CHEMICAL TESTING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="classified-catalogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+CLASSIFIED CATALOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix">APPENDIX<a class="headerlink" href="#appendix" title="Permanent link">&para;</a></h1>
+<h2 id="appendix_1">APPENDIX<a class="headerlink" href="#appendix_1" title="Permanent link">&para;</a></h2>
+<p>(}), p. 1. Aconitum Mapellus (Season of Collection), The importance of the direction as to the season of collecting Aconite root is evident from the following statement, based on analyses conducted by Mr. T. Herapath:—The average product of the fresh root collected after flowering was 8°58 grains of Aconitia in the pound; in the same, dried, 35°72. In the root collected before flowering the yield of Aconitia was only 3°5 grains per pound in the fresh, and 12°13 in the dried root (Royle’s Mat. Med., Hd. Headland, p. 268). With reference to this subject, Dr. Wight offers the following observations :—‘‘ Aconite root,” he remarks, ‘‘is biennial; ‘* that is, the root of the current season produces at the same time “ the plant above ground and one or more laterals below, to per- ‘* form the same office next year, after the decay of the parent, which “ dies with the plant. When dug up towards the end of the ** summer it consists of two parts: first, the parent root, dark- “ coloured, firm, and somewhat wrinkled; and, secondly, the ‘* offshoots or laterals, pale or nearly white, plump, and succulent, “ each attached by a short neck to the parent, and terminating ‘* above in a scaly crown or bud, the origin of the next year’s vege- ‘ tation. With these facts before us, it may be inferred, in ac- “ cordance with the views of Prof. Christison (who first directed ‘* our attention to them), that the old root is the one charged with the ‘ active principle, whilst the laterals are merely stored with the ** nourishment required for the next year’s vegetation. This view “* of the case serves to explain Mr. Iecrapath’s statement given “above. Separate analyses of the old root, and of the young “* succulent laterals, are still required to determine the relative proportion of aconitia in each of these parts. In spring, about the time the new leaves arc appearing above ground, the last year’s root has quite disappeared. Roots dug at that season, never having borne vegetation, would, we apprehend, be found on analysis destitute of aconitia,”’</p>
+<p>(), p.3. Bikh or Bish (Etymology of). The etymology of the word Bikh or Bish (a Hindustani word, which, used generally, signifies simply poison, but, as applied to the root of this plant, the poison par excellence), as well as the synonymy of the article, has been elucidated by Dr. Royle (Illust., vol. i. p. 46), Major Madden (Journ. of Asiat. Soc. of Bengal, May, 1848, p. 364), and Dr. Birdwood (Bombay Products, p.1). In the neighbourhood of Calcutta, Aconite root is best known by the<sup id="fnref:p442-1"><a class="footnote-ref" href="#fn:p442-1">1</a></sup> (*),p.3. Aconitum feroz (Relative Strength of the two varieties). Dr. Headland (Royle, Mat. Med., p.266) found the proportion of aconitia in the white spongy variety, compared with the denser variety, to be about 5 to 3.</p>
+<p>), p. 3. Aconitum ferox (Medical Properties and Uses of). _ .. details of the physiological effects observed by Dr. Pereira in his experiments on animals with this drug, are given in Wallich’s Plant. Asiat. Rar., vol. i. p.35, and in Ldinburgh Journ. of Nat. and Geogr. Science, July 1850, p. 235. Its uses in medicine are entered into by Sir W. O’Shaughnessy (Bengal Disp., p. 165). The Taleef Shereef (pp. 107, 636) contains a full account of its uses in native practice. For some interesting remarks on its toxicology, see Dr. Norman Ohevers (Med. Jurisprudence of Bengal, pol, (), p.4. Aconitum heterophyllum (Medical Properties of). Strong evidence in favour of Atis as an antiperiodic is adduced by Mr. Heming, of the Bengal Medical Service (Journ. Agri.-Hort. Soc. of India, 1857, vol. ix. App. p.193). His report is based on upwards of 400 cases of periodical fevers of all types. Dr. J. orbes Watson regards it as the most promising indigenous antiperiodic of India. Its use in ordinary intermittents, given in twenty-grain doses every mourning, or during apyrexia, is favourably reported of by Dr. W. Dymock. Dr. J. Balfour (Ind. Ann. of Med. Sci., 1858, vol. v. p. 548) states that for two years he had Atis in constant use, and found it a most useful febrifuge, given in doses of half a drachm mixed with a little water, every four or six hours during the intermissions, commencing its use during or towards the termination of the sweating stage. Of 66 cases of intermittent fever treated by it, of which notes were kept, it proved fully successful in 37, and comparatively so in 18; in 11 it failed. He points out the necessity of selecting good specimens for use, much that is sold in the bazaar being of very inferior quality. He directs that every root should be broken across, and all which are not pure white, with a short starchy fracture, should be discarded. He adds, “ when I mention that for the first three months (from December ‘© Ist, 1857) I have not expended one grain of quinine as a febri- “ fuge, and that m cases have been treated chiefly with Narcotine © and Atis, it will, I trast, be allowed that these are valuable ** remedies; but they require fair play, and judicious use and com- ** bination.” Dr. W. J. Moore (Indian Ann. of Med. Sci., 1866, vol. ix. p. 519) also describes Atis and Berberis as the two best bazaar medicines for malarious fevers. Dr. W. Wright and Sub-Assistant Surgeon Oody Chund Dutt regard it as equal in power to Cinchona as an iodie. Dr. Bholanauth Boze reports having found ib uncertain in its effects, and not to be relied upon in complicated cases. This, however, applies equally to all antiperiodics.</p>
+<p>(°), p. 4. Coptis Teeta (Medical Properties of). For an account of this drug, and its virtues as a tonic, consult Wallich (Oalceutta Med.-Phys. Trans., 1835, vol. viii. p. S). Twining (Ibid., p. 94), O'Shaughnessy (Bengal Disp., p. 163), Macpherson (Ind. Ann. of Med. Scv., 1886, vol. iii. p. 397), and Capt. Lowther (Journ. Agri.-Hort. Soc. of India, 1858, vol. x. App. p. 6). The late Dr. Pereira has identified it with the Mahmirah of the ancients (see Pharm. Journ., 1851, vol. xi. p. 294). The reasons which induced the Editor to refer this drug to Thalictrum foliolosum, D.C., are given in Indian Ann. of Med. Sci., 1858, vol. v. p. 621. Subseuent research, however, seems to confirm the correctness of r. Pereira’s views. The root is described and figured by Guibourt (Hist. des Drogues Simpl., vol. ii. p. 526), under the name of Racine de Chynlen or de Mangouste. It is the Chynlen of Murray (App. Med., vol. vi. p. 153), and the Son-line or Ohyn-len of Ainslie (Mas. Lnd., vol. ii. p. 400).</p>
+<p>(7), p. 10. Tinospora cordifolia (Medical Properties of). Consult Piddington (Calcutta Med. Phys. Trans., 1829, vol. iv. p. 431), Dr. H. Goodeve (Idid., vol. vii. P.i. p. 15), and O’Shaughnessy (Bengal Disp., p. 198). The Editor employed Gulancha as an antipcriodic in twenty cases of ordinary quotidian fevers occurring in Burmah. In each case it prevented the accession of the cold stage, but it did not appear to diminish the severity, or prevent the regular return, of the hot stage; a peculiarity not observed by the Editor in the use of any other remedy of the same class. It is more valuable as a bitter tonic than as an antiperiodic. &lt;A full detail of its uses in native practice has been published by Dewan Ramcomul Sen (Calcutta Med.-Phys. Trans., vol. iii. p. 294).</p>
+<p>(*), p.12. Berberis Asiatica, &amp;c. (Medical Properties of). A full account of the medicinal properties and uses of the Indian Barberry, as well as its botanical history and pharmacology, will be found in a paper by Dr. W. 8. Stiven (Indian Ann. of Med. Sci., April 1856, p. 416). Further information is contained in papers by Dr. C. R. Francis (Ibid., p. 452), Dr. J. Macpherson (Lbid., p. 389), Dr. L. W. Stewart (Madras Quart. Med. Journ., April 1861, p. 843), and Mr. P. A. Minas (Indian Ann. of Med. Sci., Jan. 1859, p. 180). For a chemical history of Berberine see a paper by Prof. J. E. Meyer (Madras Quart. Med. Jowrn., 1863, vol. vi. p. 1).</p>
+<p>(*), p.12. erberis Asiatica (as an Antiperiodic). The mode of treatment of intermittent and other forms of paroxsymal fevers by this remedy pursued by Dr. Stiven, which appeary</p>
+<p>EE os to have been eminently successful, is as follows. After the operation of a purgative, and on the accession of the ould stage, from four to six drachms of the tincture (of the strength named in the text) are administered, and the patient is well covered with blankets. The immediate effect of this in general was found to be great discomfort, with an urgent thirst, and longing for fresh air. The wishes of the patient, however, if gratified, were found prejudicial to the treatment. In the course of an hour or so, the body becomes hot, and gradually covered with a gentle exudation from the skin, which increases till it terminates in profuse sweating. This in due course wears off, and the body is left cool and free from all uneasiness except weakness, which is felt to a great degree. A little thin sago or arrowroot is now given, and the patient generally falls into o comfortable sleep and awakes quite well, and no second attack comes on. A little infusion of Chiretta, with a mild aperient, is all the subsequent treatment required in most cases. The effects produced by this remedy, given as above, so closely resemble those which are observed in the use of Warburg’s Drops, that Dr. Stiven is inclined to believe that the latter is mainly a preparation of Berberis.</p>
+<p>(°), p. 13. Rusot (in Diseases of the Eye). Rusot, as an application to the eye in diseases of that organ, is of very ancient origin. Prof. Royle (Linnean Trans., vol. xvii. p. 83) was the first to identify it with the Lyciwm Indicum of the ancients; and the subsequent researches of Prof. Sir J. Y. Simpson (Pharm. Jowrn., 1854, vol. xiii. p. 413) leave no room to justify a doubt as to their identity. By the ancients, as by the native practitioners in India at the present time, it was held in repute in the treatment cf eye affections. Trials with it were instituted by Dr. Wise at the Eye Infirmary at Calcutta, and by Mr. Walker at the Edinburgh Eye Dispensary : the results in both instances were communicated to Prof. Simpson, who has embodied them in his paper above alluded to. The cases in which it proved most effectual in Mr. Walker’s hands were those of the conjunctiva, such as the simple, catarrhal, and pustular forms of ulceration. The other affections benefited in a minor degree were simple rheumatic or eatarrho-rheumatic inflammation, and ophthalmia tarsi. Prof. Simpson in his own practice witnessed, in one or two cases of recent conjunctival ophthalmia, speedy relief and eventual cure by its means. The mode of application in each instance was the same,— that followed out in Bengal, and brought to notice by Dr.Wisc. It consists in mixing equal weights of Rusot and burnt alum, and half the weight of opium, with lemon or lime juice, till the mixture has the consistence of cream, and applying it round the eyelids and over the eyebrows of the affected organ, repeating the application twice in the twenty-four hours. Its application is attended with a considerable or even painful sensation of burning. How far the efficacy of the nostrum depends upon the Rusot may admit of a question, since numerous cases of conjunctival ophthalmia have fallen under the observation of the Editor during his residence in India, which yielded to powdered alum and lime juice alone (fused together on a piece of heated iron) applied to the eyebrows in the manner directed above. The latter is a common mode of treatment amongst the people of the Madras Peninsula, and by no means an inefficacious one.</p>
+<p>("), p.15, 41 Opium. Dr. W. L. Macgregor (Diseases of North-western Provinces, §c., Caleutta, 1843) asserts the superiority of ‘‘ Hill Opium” over the drug prepared on the plains (pp. 232-3). He considers that whilst it produces the full effect as a sedative and narcotic, it causes none of the headache and other disagreeable effects so often observed in the use of the ordinary drug. The dose ranges from three to six grains (p. 240); and under certain circumstances, as in cholera, it may bo given safely in larger doses. Examined by Dr. F. Mouat (loc. \~eit., p. 295), it is described as being of a fine consistence, brownish black colour internally, homogenoous, and possessing little of the smell and bitter taste of ordinary opium. The proportion of morphia, on a hurried and rough analysis, was found to be about 3 per cent. An analysis of Dr. Mactier’s is cited by Lieut. Pogson (Journ. Agri.-Hort. Soc. of India, 1868, vol. xiii. P. ii. p. 9, App.) to the effect that ordinary Hill opium, when free from adulteration, contains more morphia than the best Turkey opium, and twice as much as the Government opium of Benares and Patna; the actual proportions, however, are not given. It would be desirable to know more of this article.</p>
+<p>(4), p. 16. Opium (Adulteration of). The adulterations of opium constitute a subject of much importance, but of great obscurity. No method at once trustworthy and easy has yet been suggested for determining its purity. The only sure test, the determination of the amount of morphia, is a complex and delicate operation. Practical druggists rely almost entirely on external characters, such as odour, taste, texture, moisture, and freedom from mechanical admixture. These, in experienced hands, are in general sufficient, but without great practice they constitute fallacious criterions (Ohristison). With special reference to the adulterations practised in India, the following judicious remarks by Dr. Eatwell merit especial notice in this place: ‘‘The nature of the adulterations practised by the cultivator is very various. The grosser impurities usually mixed with the drug to increase its weight arc mud, sand, powdered charcoal, soot, cow dung, ounded poppy petals, and pounded seeds of various descriptions. All these substances are readily discoverable on breaking up the drug in cold water, removing the soluble and lighter portions of the diffused mass by decantation, and carefully examining the sediment. By this means, impurities of the above nature usually become physically apparent. Flour is avery favourite article of adulteration, but is readily detected. Opium so adulterated, speedily becomes sour; it breaks with a peculiar short rugged fracture, and on squeezing a mass of the drug after immersion in water, the starch may be seen oozing from its surface. The application of the iodine test, however, furnishes conclusive evidence of its presence, or at least of that of some amylaceous compound. The farina of the boiled potato is not unfrequently made use of; ghee (clarified butter) and goor (an impure treacle) are also occasionally used, as being articles at the command of most of the cultivators. Their presence is revealed by the peculiar odour and consistence which they impart to the drug. addition to the above, a variety of vegetable juices, extracts, pulps, and colouring matters are occa sionally fraudulently mixed with the opium; such are the inspissated juice of the common prickly pear (Cactus Dillenit), extracta prepared from tobacco, datura, Indian hemp. The gummy exudations from various plants are frequently used; and of pulps, the most frequently employed are those of the tamarind and of the Bael fruit (2gle Marmelos). To impart colour to the drug various substances are employed, as catechu, turmeric, and the pounded flowers of the Mowhe tree (Bassia latifolia).” After remarking on the uncertainty of all the tests of the purity of opium, with the exception of morphiometry, Dr. Eatwell continues: ‘‘ In cold water it breaks down readily into curdy flakes of the colour of pea-soup, which gradually subside, leaving the supernatant liquor of a deep brownish-yellow colour. When broken under water by the hand, the drug adheres moderately to the fingers at first, but is soon entirely diffused. Should it contain gum fraudulently mixed, this latter adheres pertinaceously to the hands, and is with difficulty removed; and in this manner he states that he frequently detected the presence of a substance similar to bird lime, probably the tenacious juice of the Banyan tree (Ficus Indica). If, to a portion of the cold watery infusion in atest tube, a few drops of a solution of diacetate of lead be added, a dirty grey precipitate (Meconate of lead) falls, so copious as nearly to equal in bulk the amount of fluid in the tube. Ammonia throws down a very similar and almost equally abundant precipitate, consisting of resin and the alkaloid, which on exposure to the air speedily assumes a black colour. Tincture of iodine throws down a brick-red precipitate, and tincture of the sesquichloride of iron occasions a similar precipitate of somewhat darker colour. These tests may be applied in a few seconds, and the comparative result of the precipitate thrown down may enable us toform a rude estimate of the amount of opium in a given specimen. In very largely adulterated specimens the evidence afforded by the above means is sufficiently marked. A solution of gelatine for the detection of tannic acid, and strong alcohol for the precipitation of gum, form the only other chemical reagents likely to be required. (See an excellent account of the cultivation and preparation of opium, by Dr. Hatwellin Pharm. Journ., 1852, vols, Xi, and xii.</p>
+<p>(3), p.22. Marcotine (as an Antiperiodic), Vhe antiperiodic virtues of Narcotino were first pointed out by Sir W. O’Shaughnessy, who, in addition to his own personal testimony, adduces the experience of Drs. Stewart, Chapman, Goodeve, and numerous other medical men of standing in India, in its favour (Bengal Ph., p. 261). Trials with itin England by Dr. Roots proving unsatisfactory, it fell into comparative disuse, the reason being, according to Sir W. O’Shaughnessy, that it was not properly. prepared according to his process given in Bengal Ph. 1858 it was very favourably reported upon by Dr. J. Balfour (Ind. Ann. of Med. Sci., vol. v. p. 547), who employed it extensively in the fevers of Rohilcund, Rangoon, and Delhi. He prescribed large doses, a scruple in the sweating stage followed by another similar dose 6 or 12 hours afterwards, according to the expected paroxysms. In tertians he gave three doses during the interval, arranging so that the last be teken two or three hours before the period of the next = Narcotine, according to the experience of Dr. Balfour, evinces none of the discomfort of quinine in large doses, but occasionally a peculiar nervous state, and a sensation of numbness and drowsiness, productive of no permanent mischief. He also found it occasionally cause nausea and vomiting. The most recent and complete evidence in favour of its antiperiodic powers is by Dr. A. Garden (Indian Ann. of Med. Sci., 1861, vol. vii. p. 400). Darin @ Beverc epidemic at Ghazepore in 1859-60, he prescribed it in 684 cases, in 194 of which he kept accurate notes of the effects of the remedy. The general conclusion which ho arrived at was that, though not of equal value with quinine, it has a just claim to the next place in the ranks of antiperiodics, and that there is no other drug quinine excepted) which cures so rapidly, so surely, and with so little expenditure of the drug itself, at the same time that it is free from disagreeable effects in the majority of cases. The reader is referred to Dr. Garden’s excellent paper for statistical data; but it may be mentioned that in 684 cases there were 9 deaths; that in the 194 cases of which notes were kept the remedy failed in 3°6 per cent. of the cases treated; and that the average quantity required to arrest the fever was 22'7 grains, and 16°3 grains during convalescence, being a total expenditure of 39 grains, or about twoscruples. The usual dose varied from a grain and a half to three grains, and in rare cases this was increased to six grains, but the larger doses were found in some instances to cause nausea, vomiting, and giddiness. As ageneral rule a purgative preceded the use of the Narcotine. The Narcotine employed in the earlier trials with it in India, and with which such good results were obtained, was prepared according to the process given in the Bengal Pharmacoposia (p. 259), which is as follows: “Take of best Bengal Opium, two pounds; Alcohol ‘* at °835, two gallons. Break down the opium by the hand in one ‘* third of the spirit; when reduced to pulp, add the second; strain through cloth and press strongly ; iknead the mass with the last third of the spirit, and strain and press as before; unite the liquors. To these add enough of the strongest ammonia to cause ar ar a ae the mixture to restore reddened litmus paper toa blue colour; distil till two thirds of the alcohol arc drawn off. Remove the nan anen still from the fire, and decant the fluid into a glazed basin. Let this stand for twelve hours. Collect the crystals which have formed, press them in cloth, and wash them well with distilled or rain water. The washings may be thrown away. Diffuse the mass through two quarts of water, and add by degrees one ounce of muriatic acid. Pour off the liquor, and repeat this process; mix the liquors, and then add pure ammonia water in slight excess. Throw the precipitate on calico, wash it with two or more effusions’of soft water, then presy into cakes, and dry in the air stove at 180° till it ceases to lose weight.” As Narcotine is almost insoluble in water it is best obtained from the portion of opium which remains undissolved when acted upon by water in the preparation of morphia. The residue should be digested with acetic acid, filtered, and ammonia added in excess. Narcotine mixed with and coloured by organic matter is precipitated. It may be purified by solution in alcohol, and treated with animal charcoal</p>
+<p>(“), p, 22, Argemone Mexicana (Properties of). See Dr. B. Huggins, of Nevis (Lond. Med. Bot. Trans., Nov. 9, 1827, p- 1), Dr. M. Short (Ibid. p. 3), and Dr. W. Hamilton (Pharm. Journ., vol. iv. p. 167, Ibid. vol. v. p. 23, Ibid. vol. ix. p. 129, Ibid. vol. sii. p. 192, and Ibid. vol. xiii. p. 642). Attached to the report of Dr, Bonavia received from India, are the opinions of seven Bengal medical officers, viz., Drs. Selons, Whitshaw, Jamieson, Cantor, Condon, Ellis, and Cannon, ali of whom, with the exception of the last-named, report favourably of Argemone oil ag an aperient, especially in colic. See also a paper by Dr. Bonavia (Indian Med. Gaz., 1866, Aug. 1, p. 206). For a full account of its supposed properties and uses in the West Indies, consult Barham (Hort. Americanus, p. 152) and Lunan (Hort. Jamaicencis, vol. ii. p. 311). The narcotic properties ascribed to them in their works are probably due to a confusion which apparently existed between the capsules of this plant and those of the Datura, between which there is a general similarity. Sir W. O’Shaughnessy mentions a yellow principle, Argemonene, which he discovered in the juice. It would be very desirable to know more of it.</p>
+<p>(*), p. 26. G@ynocardia odorata. For an account of the medical properties and uses of Chaulmigra see Dr. F. Mouat (Indian Ann. of Med. Sci., 1854, vol. i. p. 648), Dr. Hobson (Edin. Med. Journ., July 1855, p. 50, and Bengal Disp., p. 207). Dr. B. N. Bose reports very favourably of it in leprosy, employed both internally and externally. Dr. R. C. Bose states that he has often carried the dose of the oil to half a drachm anda drachm without observing any ill effects.</p>
+<p>(8), p. 28. Garcinia morella, Desrous, Var. pedicellata. The long disputed question of the botanical source of the Gamboge of Siam has been determined by Mr. Danicl Hanbury, F.R.8. (Linneow Trans., 1864, vol. axiv. P. 1. p. 487) in favour of this tree. Garcinia Morella, the Hebradendron Cumbogioides of Graham (Hooker, Comp. to Bot. Mag., vol. it. t. 27), yields a good gamboge, which might easily be collected.</p>
+<p>(), p. 30. Gareinia pictoria (Medical Propertiés of). The medicinal properties of Indian or Mysore Gamboge have been examined by Drs. Kellie, Arthur, and Cleghorn (Madras Med. Reports, 1855, p. 432 et seg.) and by Dr. J. Kirkpatrick (Oat. of Mysore Drugs, No. d78) The general result arrived at was that it is a safe and efficient hydragogue purgative, though not so powerful in its action as the Gamboge of Siam. For a full account, together with an analysis of this drug, see a paper by Prof. Christison (Pharm. Journ. 184? vol. vi. p. 60). From a few trials he instituted with it, he observes that it seems to exert the same action, attended with the same inconveniences, as ordinary gamboge. Its action in dropsical affections is favourably reported of by Dr. W. Van Someren, of</p>
+<p>(), p. 31. Garcinia purpurea. For details of preparation, properties, and uses of the concrete oil (Kokum Butter) consult Journ. of Asiat. Soc. of Bengal, 1833, vol. ii, p. 592, and Dr. Pereira, Pharm. Journ., 1852, vol. vi. p. 65.</p>
+<p>('°), p. 32, Dipterocarpus levis (Medical Properties and</p>
+<p>Uses of). The value of Gurjun Balsam or Wood Oil, as a substitute for copaiba in the treatment of gonorrhoea, was first pointed out in 1838 by Sir W. 0’ Shaughnessy (Bengal Disp., P. 222), and its efficacy was tested in 1852 in a few cases by the Editor, with satisfactory results. These have since been confirmed by Dr. T. B. Henderson, of Glasgow, who states that he employed it only in cases where copaiba had been fully tried and had failed, and that it proved uniformly successful, its action being unattended with any unpleasant symptoms. He prescribed it in doses of a teaspoonful uncombined, twice or thrice daily (Glasgow Med. Journ., 1865). Dr. Rean, after extensive experience in its use, pronounces it equal to copaiba in the treatment of gonorrhea, after the subsidence of the acute stage. According to Sub-Assistant Surgeon Kanny Loll Dey, it is more efficacious than copaiba in gleet. He mentions likewise that it has been used externally as a stimulant application to indolent ulcers. Dr. H.B. Montgomery (Madras Quart. Journ. of Med., 1862, vol. v. p. 114), remarks that it is apt to produce an eruption of a character similar to that occasionally following the use of copaiba; and he mentions a case of this which fell under his own obg rvation. An essential of of Gurjun was officinal in the Bengal Ph. but every good effect which may be expected from it, is more readily obtainable from the balsam in its crude state. Some interesting remarks on the physical characters of this balsam, especially in its relation to copaiba, have been published by Mr. 0. Lowe (Pharm. Journ., vol. xiv. p. 65), Mr. D. Hanbury (Itid., vol. xv. p. 321), M. Guibourt (Ibid., vol. xvi. p. 332), and Dr. De Vry (roid, vol. xvi. p. 378).</p>
+<p>(®), p. 46, 2agle Marmelos (Analysis of). See Prof. Macnamara, of Calcutta (Indian Ann. of Med. Sei, vol. ii. p. 283), and Mr. Pollock (Lancet, July 1853). ("), p. 46. Migle wea eS eevatgs Properties and Uses of), The value of Bael in intestinal affections, though noticed b Rheede (Hort. Malab., vol. iii. p. 37), Barman {Flor. Ind., Ed. 1768, . 109), and other old writers, attracted little notice till 1853, when ir Ranald Martin (Lancet, 1853, vol. ii. p. 53) called the attention of the Profession to it. Dr. J. Shortt and Dr. J. Newton, as the result of their respective personal experience, report very favourably of its action m dysentery. According to Dr. J. A. Green, a sherbet of the ripe fruit, taken every morning, proves serviceable in the dyspepsia of Europeans, when accompanied by obstinate constiation and flatulence. He adds that the unripe fruit baked for six hours is a powerful astringent, and as such is used by the natives in dysentery. Dr. B. Bose advocates the daily use of a sherbet of this fruit during cholera epidemics as a prophylatic. At such seasons it is doubtless of service to regulate the bowels carefully, avoiding either constipation or purgation. Dr. G. Bidie (Madras Quart. Journ. of Med., 1862, vol.v. p.44) states that the fruit of Feronia elephantum, or Wood-apple, which bears a general resemblance to Bael, is often substituted for it in hospital supplies, and being comparatively useless has induced many to treat the Bael with neglect. The fullest account of its properties and uses is by Dr. A. Grant (Indian Ann. of Med. Sci., 1854, vol. ii. p. 224). Other apers containing much interesting information on this drug have een published by Dr. Hugh Cleghorn (Ibid., p. 222), Baboo Ramcomo! Shan (Oalcutta Med. Phys. Trans., vol. iv. p. 110), Dr. Pereira (Pharm. Journ., vol. x. p. 165).—(Zechnologist, April 1st, 1866, vol. vi. p. 896), and Lieut. Pogson (Journ. Agri.-Hort. Soc. of India, 1858, vol. x. P. ii. p, 157).</p>
+<p>(*), p. 48. Yoddalia aculeata, Strong testimony to the value of Toddalia root is borne by Dr. G. Bidie, who states that though he has not employed it as a febrifuge, he can speak with confidence of its great value as a stimulant and tonic. Every part of the plant, he remarks, has a pungent bitter taste and a pleasant aroma, but these qualities are most marked in the root. The dried root-bark is of a yellowish-brown colour, and retains its pungency and bitterness for a long time. The whole plant possesses active stimulant, carminative, and tonic properties ; and he adds that he knows of no single nomedy in which all these three qualities are so happily combined. This article ossesses additional interest from having been identified by M. Guiourt (Hist. des Drogues Simpl., vol. ii. p. 580) with Lopez Root (Racine de Jean Lopez, Radia Lopeziana), which formerly enjoyed considerable repute in Europe as a remedy in diarrhea. Mr. Daniel Hanbury, from examination of gennine specimens of the root, confirms M. Guibourt’s views. full account of Lopez Root, its properties and uses, is furnished by Murray (Apparatus Medicamimun, Ud, 1792, vol. vi. p. 164).</p>
+<p>(*), p. 52. Oltbanum (afedical Uses of), Attention has recently been called to the medicinal uses of Olibanum, by Dr. Delioux (Brit. and For. Med. Chir. Rev., Jan. 1862, p- 242), who considers that it has fallen into unmerited disuse, and that it possesses virtues equal to the Balsams of Tolu and Peru, for which it may be advantageously substituted in hospital practice, on account of its comparative cheapness, and from the fact that as on internal remedy it is generally more agreeable to the stomach. He places the medium dose at about fifteen grains, in the form of pill or emulsion. He reports very favourably of olibanum fumes, generated by placing the gum resin on burning coals, in the treatment of the chronic forms of bronchitis and laryngitis; he found that they moderated the morbid secretions, and alleviated the cough and dyspnea. Attention has also been called by Dr. Romei to the value of Slibanum as @ local application to carbuncle (anthrax), on which he considers it exercises a specific influence. The good effects ascribed to it by Dr. Romei have been further confirmed by Dr. Caifassi (Rev. Thérap. du Midi, 28th Feb. 1853), and M. Desmartins (Ibid., and Chemist, 1854, p.506). Itis hoped that it will meet with trials in India. where it can be obtained of good quality atasmall cost. Dr. J. Newton reports having frequently used it as a local stimulant to ‘blind boils,” so common at certain seasons in many parts of India. He regards it as the best application, bringing them to a head sooner than any other remedy. He likewise states that it is given in ten-grain doses in gonorrhea.</p>
+<p>(*4), p. 54. Azadirachta Indica (Analysis of), According to the analysis of Dr. Cornish (Indian Ann. of Med. Sci., 1857, vol. iv. p.109), this bark contains a volatile oil, a bitter resin, gum, starch, saccharine matter, an astringent substance (catechin), and a bitter crystallizable principle named by him Margosine, which is probably identical with that previously obtained by Mr. Piddington (Calcutta Med. Phys. Trans., vol. iu. p. 430), and named by Fim Sulphate of Azederine. It was found most abundantly in the inner bark, the external layers being more rich in astringent principle. Dr. Cornish likewise examined the oil of the seeds, and found it to contain an alkaloid, and a bitter substance having all the characters of an acid, which he designates Margosic cid. (*), p. 54, Axzadirachta Indica (Medical Properties and Uses of). The value of Nim or Ma: gosa Bark in the ti eaiment of periodical fevers is noticed by Fra Bartolomeo (Voyage to the East Indies, PP. 410, 413), Sonnerat (Voyage, Ed. 1787, vol. ii. p. 151), and other old writers; but it was first brought prominently forward, in 1818, by Dr. D. White (Ainslie, Mat. Med. of Hindoostan, p. 123), who stated that he had witnessed success from its employment fully equal to what might have been expected from Cinchona. Its claims to the character of an antiperiodic have been carvfully examined by Dr. W. RB. Cornish (Indian Ann. of Med. Sct., 1857, vol. iv. p. 104), and Dr. Wyndowe (Ibid., p.112); and the result, based on statistical data, as expressed by the former, is to the effect that Margosa bark is nearly as effective in the treatment of intermittents as the old-established remedies, cinchona and arsenic, &lt;A similar conclusion was arrived at by Dr. Foulis (Madras Med. Reporte, 1855, p. 89). He employed the powdered bark in drachm doses, repeated every three or four hours. An extract of the bark is favourably reported of by Mr. Jadubchunder Seti, of Bareilly (Indian Ann. of Med. Sci., April 1856, -p. 394). The general tenor of the reports received from India tends to show that it is effectual as an antiperiodic chiefly in the milder forms of periodical fever; but that as a tonic in convalesence after febrile and inflammatory affections, it is very valuable. Dr.C. Macnamara advocates the use of the watery extract of the dry leaves in cases of leprosy (Mr. Kanny Doll Dey). Further information on the properties and uses of various parts of this tree will be found in Dr. Cornish’s paper, and in one by the Editor (Indian Ann. of Med. Sci., 1857, vol. iv. p. 448) A full account of its uses in native practice is given in the Taleef Shereef, p.170, No. 1,015.</p>
+<p>(*), p.34. Azadirachta Indica (Mim Poultice), Dr. J. P. Grant (Madras Med. Journ., 1839, vol. i. p. 420), and Dr. D. Dunbar (Lbid., 1842, vol.iv. p.80), speak highly of Nim oultices in ill-conditioned and sloughing ulcerations. The Editor has elsewhere recorded his opinion of the value of these applications (Indian Ann. of Med. Sci., 1857, vol.iv. p. 454).</p>
+<p>(7), p.55. Soymida febrifuga (Analysis of). Sce analysis of the bark by Dr. A. Overbeck (Archiv. der Pharm., 1851, and Pharm. Journ., vol. xi. p. 420). Ho failed to detect in it any crystallizable principle or alkaloid, and he even doubts if the bitter amorphous principle which he discovered is a peculiar principle of the bark. Mr. Piddington (Caleutta Med. Phys. Trans., vol. iv.) described a bitter crystallizable principle obtained from this bark; but it was found that he had been experimenting on Nux Vomica bark, which is often sold in the bazaars under the same Hindustani name (Rohun), and that his supposed Sulphate of Rohuna was in fact a salt of Strychnia! (See Corbyn’s Indian Rev., 1837, vol.i. p. 287.) (®), p.55. soymida febrifuga (Medical Properties and Uses of). The medicinal properties and uses of Rohun bark, especially its claims to the character of an antiperiodic, have been examined by Roxburgh (Flor. Ind., vol. ii. p. 398), Dr. Duncan (Tentamen Inaug. de Swietenid Soymidd, Edin., 1794), Dr. Breton (Med.-Ohir. Trans., 1820, vol. xi. p. 310), and Dr. Spilsbury (Calcutta Med.-Phys. Trans. 1831, vol. v. p. 480). The last-named gentleman found that, in large doses, it produced vertigo, similar to that produced by quinine. This is in accordance with the statement in the Madras Report, quoted by Dr. J, Macpherson (Indian Ann. of Med. Sci., vol. iii. p. 891), in which it is stated that, when taken internally beyond the quantity of five or six drachms daily, it produces vertigo and other head symptoms. Sir W. O’Shaughnessy (Bengal Disp., p. 249) speaks slightingly of its powers as an antiperiodic, but his opinion is apparently based rather on theoretical grounds than on actual trials with it. Dr. Breton speaks well of an extract prepared from the bark, which he employed with advantage in several obstinate cases of diarrhwa.</p>
+<p>(), p. 64. Tamarindus Indica, The Tamarind seed, deprived of its testa, is held in considerable repute by the natives as an astringent in bowel affections (Ains/ie, Mat. Ind., vol.ii. p. 827). Dr. J. Shortt regards it asa valuable remedy in bad cases of diarrhoea and dysentery, having seen some good cures effected by it. A decoction of tamarind leaves is a popular application in ophthalmia,</p>
+<p>(), p. 63. Catechu (Medical Uses of). In intermittent fevers Catechu was employed in 175 cases by Dr. C. Timins (Madras Med. Reports, 1855, p.239). He administered it in doses of grs. x. to grs. Xii., in conjunction with infusion of Chiretta. Further trials were made with it by Dr. W. R. Cornish (Indian Ann. of Med. Sci., 1857, vol. iv. p.119), which tend to confirm Dr. Timins’ views. He points out the necessity of ascertaining the quality of the catechu employed, as much of that sold in the bazaars is worthless. Asan antiperiodic it may be ranked with galls. Dr. A‘. Ross reports, after repeated trials, that Catechu exercises a beneficial influence on scurvy, not only in its local effect on the gums, but on the constitution generally. Mr. Moodecn Sheriff speaks highly of the value of an ointment containing a drachm of finely powdered catechu and one ounce of simple ointment, in the treatment of various forms of ulceration. In obstinate cases he adds sixteen grains of powdered sulphate of copper to each ounce. With these he reports having treated with success syphilitic, leprous, indurated, and other ulcerations, after the failure of al] ordinary remedies.</p>
+<p>(), p.68, Ceesalpinia Bonducella (Analysis of), See Mr. Piddington’s analysis of these seeds in Calcutta Med. hys. Trans., vol. iv. p.429. A more complete examination isa desideratum, (*), p. 68. Cegealpinia Bonducella (Medical Properties and Uses of), Amongst the numerous testimonies in favour of the antiperiodic and tonic properties of Bonduc nut, we may cite Dr. Royle (Illust., vol, i. 85), Dr. Ludlow (Oalcutta Med.-Phys. Trans., vol. iii. p. 59), . Hutchinson (Ibid., vol. v. p. 42), Dr. Stewart (Ibid., voliv. p. 487), Mr. Twining (Diseases of Bengal, vol. ii. p. 217), Dr. Elderton (Outlines of the Practice of Physic, p. 204), and Assistant-Surgeon Bholananth Doss (Indian Ann. of Med. Sci., vol. iii. . 893). In some cases in which this remedy was tried by the ditor the results were unsatisfactory, and Dr. Kirkpatrick (Cat. of Mysore Drugs, No.468) found its operation uncertain. In some cases it seemed to cure intermittents as rapidly as quinine, whereas in others it had no effect. The general tenor of the reports received from India, especially from Dr. AX. Ross, Dr. Oswald, Dr. J. Shortt, Dr. J. Newton, Dr. Bholanauth Bose, and Sub-Assistant Surgeon Odoy Chund Dutt, is in favour of the antiperiodic and tonic wers of this remedy. According to Dr. Kirkpatrick, the root in ten-grain doses is superior to the seed as a tonic and antiperiodic. Most of the reports notice the use of the bruised seeds as an application in orchitis, but no one appears to have witnessed benefit from it. Further remarks on this drug will be found in a paper by the Editor (Indian Ann. of Med. Sci., 1858, vol. v. p. 616).</p>
+<p>(*), p. 74. Butea frondosa (Inspissated Juice of). For a fuller account of this drug (Bengal or Butea Kino), consult O’Shaughnessy (Bengal Disp p. 296), Pereira (Mat. Med., vol. ii. P. ii. p 329), Royle (Mat. Med., p. 398), Christison (Disp., p. 577), Guibourt (Hist. des Drogues Svmpl., vol. iti. p 3894), Journ. of Agri.-Hort. Soc. of India, 1852, vol. vini. p.24, and Proceedings of Royal Asiat. Soc., May 1838.</p>
+<p>(*), p.74. Abrus precatorius (Medical Properties of). Brief notices of the properties of this root, especially with reference to its employment as a substitute for Liquorice, are given by Dr. J. Fleming (Asiat. Researches, vol.xi.), Sir W. O’Shaughness (Bengal Disp., p. 297), Drury (Useful Plants of India, p. 3), Dalzell and Gibson (Bombay Flora, p. 76), and Bouton (Med. Plants of Mauritius, p.48). The demulcent properties of this and other parts of the plant have been noticed by the Editor elsewhere (Madras Quart. Med. Journ., 1860, vol. i. p. 61).</p>
+<p>(®), p.74. Arachis hypogeea (O11 of). The following note on Ground-nut Vil prepared at the Government garden at Hewrah, in the Deccan, is supplied by Dr. J. Winchester, late Medical Storekeeper at Bombay: ‘‘ This oil is uni- “ y used in Western India instead of Olive Oil. ‘Itis of a pale- “ straw colour, without amell, and so pure in taste that fish can “ be cooked with it, and rendered quite as agreeable to the palate “ as with ghee or clarified butter. Tested with alcohol and ether, * it was found perfectly free from adulteration. The annual supply “ received from Hewrah varied from 1,000 to 3,000 Ibs. It was “* prepared by hydraulic pressure, and accepted by the whole ** medical department as a complete substitute for Olive Oil.”</p>
+<p>(*), p.93. Punica granatum (Cortex Granati). Dr. Kirkpatrick (Cat. of Mysore Drugs, No. 474) informs us that he has found the rind of the fruit a valuable tonic and astringent, and that in decoction with cloves it is the best remedy he knows for the chronic forms of dysentery under which the native poor of India so often suffer. Its value as an astringent has long been acknowledged. The Editor has repeatedly used it with the best effect.</p>
+<p>(7), p. 94. Compound Extract of Colocynth. This Extract has been prepared with great success in India. It was supplied to the medical stores at Bombay from the Government manufactory at Hewra, to the extent of 150 or 200 lbs. annually. Dr. Winchester, late Medical Storekeeper at Bombay, on whose authority this is stated, remarks : ‘‘ By those who know the profusion in ‘* which the Cucurbitacez grow all over the plains of Western India, “* it would naturally be expected that this medicine should be amply ‘* supplied, not only for the medical use of the army, but for export.” That sent to the stores was of the finest quality; and as the Medical Storekeeper supplied the scammony and the soap, the one purchased in the bazaar and the other received from England, the Compound Extract of Colocynth was quite equal to any imported,</p>
+<p>(®), p.99 Carum (Ptychotis) Ajowan (Seeds of). These seeds, under the name of Ajava seeds, were brought to the notice of the Profession in England, about the middle of the last century, by Dr. Percival (Essays; vol. ii. p. 226, and Med. Comment., 1773, vol. i. p. 276); but they never appear to have come much into use. That they possess valuable properties as a carminative is beyond a doubt. br. G. Bidie, who has called the special attention of the Committee to this drug, remarks, ‘‘In moderate quantities<sup id="fnref:p456-1"><a class="footnote-ref" href="#fn:p456-1">2</a></sup><sup id="fnref:p456-2"><a class="footnote-ref" href="#fn:p456-2">3</a></sup><sup id="fnref:p456-3"><a class="footnote-ref" href="#fn:p456-3">4</a></sup><sup id="fnref:p456-4"><a class="footnote-ref" href="#fn:p456-4">5</a></sup><sup id="fnref:p456-5"><a class="footnote-ref" href="#fn:p456-5">6</a></sup><sup id="fnref:p456-6"><a class="footnote-ref" href="#fn:p456-6">7</a></sup> character is borne by Mr. J. J. Wood (Madras Quart. Med. Sowrn., 1862, vol.v. p. 298), who considers that it combines the stimulant quality of capsicum or mustard with the bitter property of chiretta, and the antispasmodic virtues of assafwtida. The oil, diluted with soap liniment or any bland oil, is reported to prove valuable as a stimulant embrocation in chronic rheumatism. Mr. Wood considers the proportion of seed ordinarily employed in preparing the distilled water to be far too smaljl. On the authority of Mr. Hl. Lynsdale, he advises 3 lbs. of the bruised seeds to six quart bottles of water, and distil over four. (), p. 107. Bydrocotyle Asiatica (Medical Properties of, é&amp;0.) An interesting account of the introduction, in 1852, of this plant, in the ireatment of leprosy by Dr. Boileau, is furnished by M. Bouton (Med. Plante of Mauritius, p. 74). Sce also the memoir of Dr. Alexander Hunter (Madras Med. Reports, 1855, p. 356), which, in addition to a detail of his trials with the remedy at the Leper Hospital at Madras, contains the analysis of the plant by M. Lépine, and other particulars relating to its botany, pharmacology, &amp;c. Dr. J. Shortt reports favourably of it, regarding it as a capital alterative and tonic in all leprous affections. The Hditor’s trials with this remedy are given in Indian Ann. of Med. Sci., 1858, vol. v. p. 597.</p>
+<p>(*), p. 109. Cinchona. Introduction of, into India. The introduction of the quinine yielding Cinchonas into British India was suggested by Dr. Royle as early as 1835, and was perristently urged by him on the Court of Directors at every favourable opportunity. The Dutch naturalists had also for a long time made similar altempts to induce their government to introduce these trees into Java, but without effect, til] 1852, when M. Hasskarl was sent to South America for the purpose. Le brought back with him to Java living plants of several species of Cinchona, but, it is said, for the most part, of inferior sorts. In 1852, and several times after, the Government of India called the attention of the authorities at home to the great cost of quinine, and the consequent desirability of their cultivating the plant for themselves. In the year 1854, Dr. Royle seit to India six young Cinchona plants obtained from the Gardens at Kew and the Horticultural Society. These plants were the produce of seeds collected in 1847 by the distinguished French botanist and traveller, M. Weddell, to whom mainly we owe our present exact knowledge of the species of Cinchena. ey were taken to Calcutta by Mr. Fortune, and thence forwarded to Darjiling by Dr. Falconer, where they did not survive the first winter. Notwithstanding the failure of this first small attempt, Dr. Royle continued confident of success, and pressed the importance of sending a skilled person direct to the Cinchona districts. At that time the Indian Government was spending about 7,0001. a year on bark and quinine. Soon after the cost rose to 12,0001. a year, and after 1857, in which year there was a considerable increase of European troops, the annual ontlay became proportionally increased. The matter thus at length acquired sufficient importance in the eyes of the authorities both in India and at home, and in 1859 Lord Stanley, then Secretary of State for India, resolved to despatch an expedition to the Cinchona countries. He selected for its organization, Mr. Clements Markham, whose previous knowledge of the country well fitted him for the purpose. Mr. Markham determined to proceed himself to the Calisaya region of Bolivia, and after consultation with Sir W. Hooker, the Director of Kew Gardens, who took a lively interest in the success of the experiment, he directed Mr. Spruce, a naturalist at that time exploring the Upper Amazons, to proceed to the red-bark forests of Equador. Mr. Pritchett was at the same time sent to the grey bark districts of Peru, and forcinghouses were prepared at Kew for the reception of plants and seeds. Mr. Markham left England in December 1859, and returned vid Panama with a collection of live plants. He proceeded at once overland to Bombay, and thence to the Neilgherries, where he arrived safely in the autumn of 1860. Large quantities of plants and seeds collected by Mr. Spruce and Mr. Pritchett arrived early iu 1861. Sites for the cultivation were selected by Mr. Markham, with the assistance of Mr. MacIvor, to whose charge their culture was entrusted. As a matter of precaution, a part of the plants and many seeds were left at Kew, where they germinated well and grew vigorously. As soon as the stock was sufficient, the experiment was extended to other parts of India. Plants and seeds were forwarded to Mr. Thwaites, the Director of the Ceylon Botanic Garden, and to Dr. Anderson, the Superintendent of the Calcutta Botanic Garden. Dr. Anderson was also sent to Java to get information as to the Dutch culture. Mr. Thwaites established his plantations on the slopes of the mountains of the central province of Ceylon, and Dr. Anderson chose for the purpose various sites in Sikkim. The culture was everywhere successful, Vast numbers of plants have been raised from seeds and cuttings; the trees have attained a considerable size, have flowered and ripened seeds, and the yield of alkalis is as great or greater than in the native country of the plant. The success of this most important experiment is thus placed beyond a doubt.. For the following facts relative to the present state of Cinchona cultivation in India, the Committee are indebted to Mr. Markham. According to the latest reports, there were in January 1867 1,785,308 Cinchona plants in the Government plantations on the Neilgherry hills, of which 401,211 were permanently planted out. The total area under actual cultivation was 673 acres, and 125,747 plants have been issued to the public.. Private plantations have been formed on the Neilgherries and Koondahs, in Wynaad and Coorg; and the Rajah of Travancore has caused a small Cinchona garden to be established at Peerméde. In March 1862, Cinchona plants were first sent up to Darjeeling, and the experiment was commenced there in the fonowing June, with 211 plants. The plantations are at Libong Rungbi, on well protected spurs below Darjiling. In January 1867 there were 625,408 plants, and 67,280 were permanently lanted out. At Kangra,in the Punjab, Major Nassau Lees has ‘ormed » Cinchona Plantation at a place which he has called ‘New Quito ;’? and the Government of Bombay have established a small experimental garden at Lingmulla, on the Mahabaleshwur hills. It was considered to be very important that all the species of known value should be introduced from South America into India; and the results of their cultivation, up to 1867, have been as follows :— I. ©. Calisaya (Yellow bark). Up to last year the shrubby variety alone had been obtained; but in the autumn of 1866 a large supply of seeds of the tree variety (O. vera of Weddell) was received, which germinated freely. In January 1867 there were 40,000 plants of OC. Calisaya in the Neilgherry plantations. Most important results may be expected from their cultivation, which will be ascertained in the course of a few years. II, ©. succirubra (Red bark). The trees of this species are now so large as to interlace, although 12 feetapart. They are growing at 4,000 to 6,000 feet above the sea. Mr. MclIvor’s method of mossing the stems has increased the thickness of the bark, and, according to Mr. Howard’s analysis, doubled the yield of febrifuge alkaloids. &lt;A third crop of bark off the same tree, renewed under moss, has given the following unprecedented yield of quinine and kindred alkaloids</p>
+<p>Crystallized sulphates - - - 8°45 per cent.</p>
+<p>Alkaloids soluble in ether* (cinchonidine and quinine) . - - 1:14</p>
+<p>Cinchonicine - - - - 0°20,</p>
+<p>9°79 Original bark, 6 months under moss, yielded 9°26 per cent. of alkaloids; while unmossed bark gave 6°95 per cent. These specimens were all from the Neilgherries. Red bark, about two years old, from Darjeeling, has given 34 per cent. Il, C. officinalis (Crown bark). The plants of this species rank next in luxuriance to the red barks, and are much more hardy, growing as well upon grass as upon forest land, and flourishin even on the highest ridges of the Neilgherries, when sheltere from the full force of the monsoon. A specimen of crown bark from the Neilgherries, being a second crop from the same tree renewed under moss, gave the following results:</p>
+<p>Crystallized sulphates - - - 6°52 per cent.</p>
+<p>Alkaloids soluble in ether (quinine and cinchonidine) - - - 1°35 ”</p>
+<p>Cinchonicine - - - - O18 ,,</p>
+<p>8°02 “i.e., quinine and cinchonidine. The progressive increase in the yield, in red barks grown on the Neilgherries, is as follows :—</p>
+<p>1868 (18 months growth) - 4°10p.c.</p>
+<p>1864 (2 years and 5 mont! 8} 5°20 ,,</p>
+<p>1865 (3 years and 5 months) 5°44 ,,</p>
+<p>1866 tt time renewed) 7°64 ,,</p>
+<p>1867 (4 years) . - 9°78 Original bark of this species, nine months under moss, yielded ed per cent. of alkaloids, and small quill bark 4°73 per cent. Iv. CG. micrantha, C. nitida, C. Peruviana, &amp;0., (Grey barks). These species grow luxuriantly with the red bark plants. A very remarkable result of their cultivation has been that, whereas in their native Peruvian forests near Huanuco they yield nothing but the comparatively useless alkaloid called cinchonine, an analysis of specimens of their bark from the Neilgherries shows that the cinchonine has almost disappeared, and that a very jarge per-centage of the valuable alkaloid, Quinidine, has taken its place. v. ©, lancifolia (New Granada barks). There are 304 plants of this species growing on the Neilgherries, derived from a plant received from Java, and originally from seeds gathered by Dr. Karsten, near Pasto. But this is not the most valuable New Granada species, and the Secretary of State for India has sanctioned the despatch of a collector to attempt once more to obtain plants or seeds of the exceedingly valuable kind that is known to grow near Popeyan and Pitayo. vi. C. Pahudiana, This is the worthless Java species, of which there are 425 plants on the Neilgherries; but they are not propagated; and an analysis of bark, nine months under moss, only gave 0°761 per cent. of alkaloids. In 1866 the Secretary of State for India in Council appointed an experienced chemist, Mr. Broughton, to conduct investigations and analyses at the Neilgherry plantations. From his first report a few of the more interesting passages are appended</p>
+<p>Abridged Eatract from Mr. Broughton’s First Report</p>
+<p>4 ee April 12th, 1867., Attention has been chiefly directed to an examination of Otmchona succirubra. Of all the species yet naturalized in India this exhibits the most vigorous growth. It is numerically the most uub: important; and it is, moreover, the one which</p>
+<p>O.succitubra. will first find its way into actual consumption. An inspection of the more advanced portions of the plantations reveals considerable differences in the habit and appearances of the individual Red Bark trees. This has already been remarked by Mr. Markham, who suggested that these variations might proeay be connected with differences in their yield of alkaloids. The accuracy of this conjecture is rendered evident by the results of the analysis of the trunk bark of four trees, which are calcutated in per-centages of dry bark, as given below :—</p>
+<p>L IL. It. Iv. Total alkaloids (hydrated) - . 4°85 7°00 6°40 64 Alkaiord soluble in ether (Quinine) - - 8°25 4°25 4°75 7 Cinchonidine and Cinchonine - °* - 1°60 2°75 1°65 4a°7 Sulphate of Quinine obtained crystallized - 8°00 4°00 4°55 19</p>
+<p>FF2 In the above analyses, as well as in those given eubsequently, the Sulphate of Quinine has been obtained in as pure a state as possible. Of NoI., it may be remarked that, though the poorest specimen that has come under my notice, it gives at least an equal yield to the best Ecuador Red Barks. Nos, II., III.,and IV. are considerabl richer. Seven per cent. of alkaloids in the natural (unmossed) bar appeared to me so large an amount that I was led to repeat the analysis by a different method, which, however, closely corroborated the former results. The richness of their barks in alkaloids, though entitling them to the first. place amongst our Indian barks, is not in many respects a true measure of their intrinsic value for manufacturing purposes. Their value depends also on the readiness with which the alkaloid can be obtained in a pure and crystalline form. in this respect the natural “unmossed” Succirubra bark is at some disadvantage, since its alkaloids are more difficult to obtain In a pure form than those yielded by some other kinds. The above analyses were made with the bark of the trunk, Bark of branches, Wich is much richer than that of the branches</p>
+<p>"yielding “quill bark.” Some of the latter yielded but three per cent. of alkaloids, from which 1°4 per cent. of crystalline sulphates was obtained. An examination of the root bark of C. succirubra corroborated the statement of Dr. De Vrij, that it contains a large per-centage of</p>
+<p>Root bark alkaloids, viz, 2°15 of Quinine, and 3°85 of Cin-</p>
+<p>. chonidine and Cinchonine, giving a total per-centage of 6°0 of alkaloids. In no case, however, could the roots be a remunerative source of alkaloids, since the bark ig thin, contains 74 per cent. of water, and is laborious to procure. From four pounds weight of the leaves were obtained 3°1 grains of alkaloids, of which about one grain was soluble in ether, and gave a faint indication of Quinine when tested</p>
+<p>Leaves.</p>
+<p>with chlorine water and ammonia. No crystalline salt could be obtained. The leaves appear rich in Quinovin. Next to C. succirubra, the most important species we at present possess in India is OC. officinalis, whose varieties yield the Crown barks. Of those varieties, C. Bonplandiana holds the C.officinalis first place. The trunk-bark of a tree of this variety yielded in one instance 3°6 per cent. of alkaloids (Quinine 2°8, and Cinchonine and Cinchomidine 0°8), and in another 3°8 per cent. (Quinine 3°0 and Cinchonine 0°8); the yield of Sulphate of Quinine being in the first instance 2°8, and in the other 2°9 per cent. This bark possesses, for manufacturing purposes, certain advantages over the Red Bark, that in some measure compensate for the smaller yield and slower growth of the tree producing it. The Crown Bark yields its alkaloids with greater ease, owing to the small amount of resin and coloring matter with which they are associated. The bark yielded by this variety is of admirable quality, and nearly equal to the fine Calisaya Bar of Bolivia. An analysis of the trunk-bark of 0. micrantha, four years and a</p>
+<p>©. micrantha. D#lf growth, yielded 7°1 per cent of alkaloids, of</p>
+<p>. which only 0°83 was Quinine, whilst the remaining 6°8 was Cinchonine, which crystallized from solution in alcohol with great readiness and purity, formin splendid crystals 0°18 inch long. Huanuco Bark contains usually about 2°0 per cent. of alkaloid. Should Cinchonine come into use as a febrifuge, the Micrantha bark will furnish the most easy and abundant soures. The results of the observations on the plan of “ mossing,” intro-</p>
+<p>. duced by Mr. Mclvor on the Neilgherries, were Hiffecta of moss on the whole corroborative of Mr. Howard’s . previous statements, demonstrating that under this treatment there was a marked increase in the yield of alkaloids. Facts and experiments render it highly probable that the exposure of the living bark to direct sun-light has the effect of diminishing the yield of alkaloids, and hence the advantage of direct protection.</p>
+<p>(“), p. 110. Cinchona Leaves (Medical Properties of). The leaves of Oinchona Succirubra, grown in India, have been examined by Mr. J. EH. Howard (Gov. Record, Madras Quart. Med. Journ., 1863, vol. vii. p. 425), who obtained from them, in the first instance, alkaloid to the extent of 0°11 per cent., of which part was soluble in ether, the remainder in spirits of wine, and afterwards 0°19 per cent. of precipitate still more combined with astringent matter. ‘‘From these data,’ Mr. Howard observes, “it seems to “* follow that the leaves will not supply a material for the extraction “ of Quinine, but that they will nevertheless be very useful, when “ used fresh, or in recently prepared decoction or infusion, for the * cure of the fevers of the country. To this end the abundance of “ Kinovic acid they contain, equal (weighed in the rough state) to ‘4°20 per cent., may also conduce.” Trials with them have been made by Dr. W. N. Chipperfield (Madras Quart. Med. Journ., 1866, vol.x. p. 85), and Dr. Collins, Civil Surgeon, Darjeeling (Journ. Agri.-Hort. Soc. of India, 1863, vol. xiii. P.1. p. 6), and the result has been, on the whole, favourable. In mild uncomplicated cases it proved useful, like many other astringent tonics, but it is evidently in no way comparable to Quinine as an antiperiodic. Dr. Chipperfield employed three formula : (1.) Cinchona Leaves, 14 oz.; Dilute Sulphuric Acid, 2 fl. drs.; Cold Water, 20 oz. (2.) Cinchona Leaves, 11 0z.; Dilute Sulphuric Acid, 2 fi.drs.; Water, 20 oz., boil for ten minutes, and strain. (3.) Cinchona Leaves, 1 0z.; Water, 6 oz.; boil for ten minutes, and strain. Dose of each, 3 oz. to 4 oz. thrice daily. He observed no difference between leaves of C. succirubra and those of 0. condaminea.</p>
+<p>(#9), p. 115. Cinchona Alkaloids (Antiperiodic powers of)- A Commission having, in 1866, been appointed in the Madras Presidency to examine the antiperiodic powers of Cinchonine, Cinchonidine, and Quinidine, supplies of these alkaloids were Placed at the disposal of medical officers at “‘ notedly malarious stations,” and were tested in 1145 cases of paroxysmal fevers of all types; 410 by Sulphate of Cinchonine, 359 by Sulphate of Cinchonidine, and 376 by Sulphate of Quinidine. Of the 1145 cases treated, there were 4 deaths (all at Goodaloor in the Wynaad District, the fever being complicated with pneumonia or diarrhoea), and 27 failures, the latter presenting a per-centage of just over 2 per cent, This result must be considered as very satisfactory. The following abridged quotations from the report will serve to place the subject ina clearer light. The doses and mode of administration varied a good deal. Some medical officers used large doses (gre. xv. to xx), others medium doses {grs. viii. to x ), and some small doses (grs.ii. to v.) As a general rule it appears that those experiments were most successful in which medium doses were administered in a single dose daily, the cases recovering more expeditiously than when larger or smaller quantities were employed. Large doses of either of these alkaloids produce effects very similar to those of Quinine. Disagrceable noises in the head, singing in the ears, deafness, and giddiness, were the most noticeable symptoms. Vomiting, nausea, and purging were also occasionally noticed to follow their use. Small or moderate doses produced none of these effects, while they improved the appetite, strengthened the digestion, and in many cases appeared to have a marked effect in reducing the size of congested spleens, The evidence adduced does not show any particular superiority of one alkaloid over the other. The average dose of each is apparently about ten grains. The Sulphate of Quinidine is, perhaps, the one regarding which there is the least difference of opinion as to its merits; all three are undoubtedly antiperiodic, and capable of controllimg paroxysmal fevers. The Sulphate of Cinchonine in large doses, perhaps, causes more unpleasant symptoms than the others, but on this point further evidence is wanting. In some cases, larger quantities were exhibited than were necessary to check the fever. ‘The main conclusion “* which the members of the Commission have derived from the “ data before them is, that these alkaloids, hitherto little valued in ‘‘ medicine, are scarcely, if at all, inferior as therapeutical agents rid to Quinine.”</p>
+<p>(*), p. 115. Zpecacuanha in Dysentery. The re-introduction of Ipecacuanha in large doses in the treatment of acute dysentery, 1s due to Mr. HE. J. Docker (Lancet, July and August, 1858). Much valuable information on this mode of treatment, drawn mainly from facts supplied by the medical officers of the Madras army, is furnished by Dr. W. R. Cornish (Madras Quart. Med. Journ., Jan. 1861, p.41). A full resumé of the subject has been published by Dr. J. Ewart (Indian Ann. of Med. Sci., 1863, vol. viii. p. 396). The results, on the whole, have been of the most satisfactory description.</p>
+<p>(*), p.124. Mxtract of Taraxacum. Extract of Taraxacum, prepared from the fresh plant cultivated at the Government garden at Hewra, in the Deccan, is favourably reported of by Dr. Winchester, late Medical Storekeeper at Bombay. Itis supplied, he remarks, im the form of a powdered Extract, sun<sup id="fnref:p463-1"><a class="footnote-ref" href="#fn:p463-1">8</a></sup></p>
+<p>(“), p. 132, Mixtract of Diospyros. The value of this Extract as an astringent rests mainly on the testimony of Sir W. O’Shaughnessy (Bengal Diep., p. 488, and Bengal Ph., p. 290). It is favourably spoken of by Sub-Assistant Surgeon Odoy Chund Dutt. Dr. J. Short mentions that the astringent juice of the fruit is used by the natives as a local application to bruises and sprains, the swelling attendant on which it relieves. There is little doubt that it possesses powerfully astringent properties, and is deserving of a high place amongst indigenous remedies of this class.</p>
+<p>(*), p. 137. Alstonia scholaris (edical Properties of). See a paper by Dr. A. Gibson in Pharm. Journ., 1853, vol. xii. Rae which contains a short but interesting account of this dyug.</p>
+<p>. Nimmo, in 1839, called attention to it as a powerful tonic, and suggested its use as an antiperiodic (Graham's Bombay Plants, p. 115). It is a remedy of considerable promise. See remarks on its botanical characters in Art. Holarrhena antidysenterica (infra). (*°), p. 188. Holarrhena antidysenterica (Botanical History of), With reference to the confusion which has so long existed between the different species of Holarrhena and Wrightia, Dr. Wight supplies the following interesting remarks :—‘‘ Linneus, while preparing<sup id="fnref:p464-1"><a class="footnote-ref" href="#fn:p464-1">9</a></sup><sup id="fnref:p464-2"><a class="footnote-ref" href="#fn:p464-2">10</a></sup><sup id="fnref:p464-3"><a class="footnote-ref" href="#fn:p464-3">11</a></sup><sup id="fnref:p464-4"><a class="footnote-ref" href="#fn:p464-4">12</a></sup><sup id="fnref:p464-5"><a class="footnote-ref" href="#fn:p464-5">13</a></sup><sup id="fnref:p464-6"><a class="footnote-ref" href="#fn:p464-6">14</a></sup><sup id="fnref:p464-7"><a class="footnote-ref" href="#fn:p464-7">15</a></sup><sup id="fnref:p464-8"><a class="footnote-ref" href="#fn:p464-8">16</a></sup><sup id="fnref:p464-9"><a class="footnote-ref" href="#fn:p464-9">17</a></sup><sup id="fnref:p464-10"><a class="footnote-ref" href="#fn:p464-10">18</a></sup><sup id="fnref:p464-11"><a class="footnote-ref" href="#fn:p464-11">19</a></sup><sup id="fnref:p464-12"><a class="footnote-ref" href="#fn:p464-12">20</a></sup><sup id="fnref:p464-13"><a class="footnote-ref" href="#fn:p464-13">21</a></sup><sup id="fnref:p464-14"><a class="footnote-ref" href="#fn:p464-14">22</a></sup><sup id="fnref:p464-15"><a class="footnote-ref" href="#fn:p464-15">23</a></sup><sup id="fnref:p464-16"><a class="footnote-ref" href="#fn:p464-16">24</a></sup><sup id="fnref:p464-17"><a class="footnote-ref" href="#fn:p464-17">25</a></sup><sup id="fnref:p464-18"><a class="footnote-ref" href="#fn:p464-18">26</a></sup><sup id="fnref:p464-19"><a class="footnote-ref" href="#fn:p464-19">27</a></sup><sup id="fnref:p464-20"><a class="footnote-ref" href="#fn:p464-20">28</a></sup><sup id="fnref:p464-21"><a class="footnote-ref" href="#fn:p464-21">29</a></sup><sup id="fnref:p464-22"><a class="footnote-ref" href="#fn:p464-22">30</a></sup><sup id="fnref:p464-23"><a class="footnote-ref" href="#fn:p464-23">31</a></sup><sup id="fnref:p464-24"><a class="footnote-ref" href="#fn:p464-24">32</a></sup><sup id="fnref:p464-25"><a class="footnote-ref" href="#fn:p464-25">33</a></sup> « ‘the Rajamundry Ciroars on the north side, and ore so much alike ‘ «in most respects (the nectarium excepted), that without a tolerable “© “knowledge of both, the one may be mistaken for the other; and “* &lt;T have no doubt but the bark of the Nerium may have been ‘ * gathered and sold for the Conegsi, to which I attribute the dis- ** “repute that has fallen on Oonessi bark in Hurope; for with the ** ‘natives of most parts of India it is deemed a specificin most ** * complaints of the bowels; and I am inclined to think 1t deserves<sup id="fnref:p465-1"><a class="footnote-ref" href="#fn:p465-1">34</a></sup><sup id="fnref:p465-2"><a class="footnote-ref" href="#fn:p465-2">35</a></sup><sup id="fnref:p465-3"><a class="footnote-ref" href="#fn:p465-3">36</a></sup><sup id="fnref:p465-4"><a class="footnote-ref" href="#fn:p465-4">37</a></sup><sup id="fnref:p465-5"><a class="footnote-ref" href="#fn:p465-5">38</a></sup><sup id="fnref:p465-6"><a class="footnote-ref" href="#fn:p465-6">39</a></sup><sup id="fnref:p465-7"><a class="footnote-ref" href="#fn:p465-7">40</a></sup><sup id="fnref:p465-8"><a class="footnote-ref" href="#fn:p465-8">41</a></sup><sup id="fnref:p465-9"><a class="footnote-ref" href="#fn:p465-9">42</a></sup><sup id="fnref:p465-10"><a class="footnote-ref" href="#fn:p465-10">43</a></sup><sup id="fnref:p465-11"><a class="footnote-ref" href="#fn:p465-11">44</a></sup><sup id="fnref:p465-12"><a class="footnote-ref" href="#fn:p465-12">45</a></sup><sup id="fnref:p465-13"><a class="footnote-ref" href="#fn:p465-13">46</a></sup><sup id="fnref:p465-14"><a class="footnote-ref" href="#fn:p465-14">47</a></sup><sup id="fnref:p465-15"><a class="footnote-ref" href="#fn:p465-15">48</a></sup><sup id="fnref:p465-16"><a class="footnote-ref" href="#fn:p465-16">49</a></sup><sup id="fnref:p465-17"><a class="footnote-ref" href="#fn:p465-17">50</a></sup><sup id="fnref:p465-18"><a class="footnote-ref" href="#fn:p465-18">51</a></sup><sup id="fnref:p465-19"><a class="footnote-ref" href="#fn:p465-19">52</a></sup><sup id="fnref:p465-20"><a class="footnote-ref" href="#fn:p465-20">53</a></sup><sup id="fnref:p465-21"><a class="footnote-ref" href="#fn:p465-21">54</a></sup><sup id="fnref:p465-22"><a class="footnote-ref" href="#fn:p465-22">55</a></sup><sup id="fnref:p465-23"><a class="footnote-ref" href="#fn:p465-23">56</a></sup><sup id="fnref:p465-24"><a class="footnote-ref" href="#fn:p465-24">57</a></sup><sup id="fnref:p465-25"><a class="footnote-ref" href="#fn:p465-25">58</a></sup><sup id="fnref:p465-26"><a class="footnote-ref" href="#fn:p465-26">59</a></sup><sup id="fnref:p465-27"><a class="footnote-ref" href="#fn:p465-27">60</a></sup><sup id="fnref:p465-28"><a class="footnote-ref" href="#fn:p465-28">61</a></sup><sup id="fnref:p465-29"><a class="footnote-ref" href="#fn:p465-29">62</a></sup><sup id="fnref:p465-30"><a class="footnote-ref" href="#fn:p465-30">63</a></sup><sup id="fnref:p465-31"><a class="footnote-ref" href="#fn:p465-31">64</a></sup><sup id="fnref:p465-32"><a class="footnote-ref" href="#fn:p465-32">65</a></sup><sup id="fnref:p465-33"><a class="footnote-ref" href="#fn:p465-33">66</a></sup><sup id="fnref:p465-34"><a class="footnote-ref" href="#fn:p465-34">67</a></sup><sup id="fnref:p465-35"><a class="footnote-ref" href="#fn:p465-35">68</a></sup><sup id="fnref:p465-36"><a class="footnote-ref" href="#fn:p465-36">69</a></sup><sup id="fnref:p465-37"><a class="footnote-ref" href="#fn:p465-37">70</a></sup><sup id="fnref:p465-38"><a class="footnote-ref" href="#fn:p465-38">71</a></sup><sup id="fnref:p465-39"><a class="footnote-ref" href="#fn:p465-39">72</a></sup><sup id="fnref:p465-40"><a class="footnote-ref" href="#fn:p465-40">73</a></sup><sup id="fnref:p465-41"><a class="footnote-ref" href="#fn:p465-41">74</a></sup><sup id="fnref:p465-42"><a class="footnote-ref" href="#fn:p465-42">75</a></sup><sup id="fnref:p465-43"><a class="footnote-ref" href="#fn:p465-43">76</a></sup><sup id="fnref:p465-44"><a class="footnote-ref" href="#fn:p465-44">77</a></sup><sup id="fnref:p465-45"><a class="footnote-ref" href="#fn:p465-45">78</a></sup><sup id="fnref:p465-46"><a class="footnote-ref" href="#fn:p465-46">79</a></sup> “ In Wrightia tinctoria the tube of the corolla is about twice the * length of the calyx; the limb five-lobed; lobes before expansion * twisted towards the right; stamens inserted within the mouth of the corolla; anthers arrow-shaped, adhering round the stigma, and A RRA protruding in the form of a cone from the orifice ; surrounded by a lamentous crown(Nectarium, Roxb.), the velvetty fimbris of which are about half the length of the lobes. Here the conically projecting anthers and fimbriately crowned orifice of the tube o the corolla form the prominently distinctive marks derivable from the flowers of this species. ‘* In Holarrhena antidysenterica the tube is slender, three or four times the length of the calyx, dilated at the base, contracted above; limb five-lobed ; lobes twisted to the left before expansion ; orifice of the tube, naked or without appendages ; stamens inserted at the bottom of the tube within the dilated portion. In this case, the absence of appendages about the orifice of the tube, and the hidden position of the stamens at the bottom of it, most readily distinguish this from the preceding. « Alstonia Scholaris is best distinguished from the other two by the leaves, which form whorls or rings round the branches, and are broad, obovate, rounded above, tapering below ; tube of the corolla “ short, hairy within, limb five-lobed; lobes twisted towards the “ right; stamens inserted about the middle, not projecting. The * follicles in this are long and pendulous, resembling a scourge of smal] cords, whencc, perhaps, the specific name.” A cursory examination of the specimens of Holarrhena in the Banksian, Indian, and Kew Herbaria, leads us to suspect that H. antidysenterica, H. Codaga, H. pubescens, and H. Malaccensis are all only varieties of the same species, and are endowed with similar, if not identical medicinal properties.</p>
+<p>(“), p. 140. Memidesmine. Professor Christison is of opinion that this so-called crystallizable principle, described first by Mr. Garden (Lond. Med. Gazette, vol. xx. p- 800), (and named by him, from an erroneous view of the botanical source of the root, Smilasperic acid), and subsequently by Dr. A. J. Scott, of Madras (Indian Ann. of Med. Sci., 1856, vol. iii. p. 336), is in reality only a stearopten, and he mentions having long since obtained it by simple distillation of the root with water. A further examination of this substance is desirable.</p>
+<p>(*), p. 141. Mtudar. Much difference of opinion has existed as to which species of Calotropis is the true Mudar. The subject has been carefully examined by Dr. Wight (Madras Lit. and Sct. Journ., 1835, vol. i1. .70) ; and although he decides in favour of C. procera, there appears Fttle doubt that the closely allied species, O. gigantea, is possessed of considerable activity as an emetic and diaphoretic.</p>
+<p>(*), p. 141. Mudarine, This principle was first discovered by Dr. Duncan (Edinburgh Med. and Surg. Journ., July 1st, 1829) in the dried root bark. He found that it acted as an emetic, and regarded it as the active principle of the root. Its watery solution has the remarkable property of coagulating or gelatinising by the application of heat, and of ecoming fluid again as the solution cools. Dr. Duncan, in addition to analysis, supplies in his paper much valuable information, with regard to the medicinal properties of Mudar. It is probably to this principle that Dr. Van Someren alludes in his report; he states that he has used “an alkaloid’ educed from this plant, as an emetic, and found it very successful.</p>
+<p>(©), p. 141. mtudar (Therapeutic Uses of), For testimony in favour of the employment of Mudar in leprosy, see Dr. Robinson (Med. Chir. Trans., vol. x. p. 27), Dr. Playfair (Calcutta Med. Phys. Trans., vol. i. p. 77), Dr. J. R. Voss (Idid., vol. ii. p. 409), Dr. Ainslie (Royal Aszat. Soc. Trans., 1826, vol. i.), Dr. S. Rogers (Madras Med. Journ., 1843, vol. v. p. 391), and Dr. Irvine (Med. Topog. of Ajmeer, p. 126.) It failed, either wholly or partially, in the hands of Dr. D. Young (Calcutta Med. Phys. Trans., vol ii. p. 334), Dr. J. Kirkpatrick (Cat. of Mysore Drugs, No. 463), and Dr. Waring (Indian Ann. of Med. Sci., 1858, vol. v. p. 588). For a summary of its uses in syphilitic affections, obstinate ulcerations, &amp;c., see the last-named paper. Consult also a monograph by Dr. Casanova, ‘‘ Hssat sur le Mudar (Calotropis Mudarii), contenant Vhistoire naturelle de cette plante, ses propriétés physiques, chimiques, et médicinales,” an English translation of which was published by Dr. Richy, at Calcutta, in 1833. Its uses in native practice are given at considerable length in the Taleef Shereef, p. 5, and in Corbyn’s Ind. Med. Journ. 1838, p. 32. As a remedy in the dysentery of the natives, it is very favourably reported on by Assistant-Surgeon J. J. Durant (India Med. Gaz., May 1st, 1866, p. 112). He regards it in those cases as a perfect substitute for ipecacuanha. For adults, he commences with a large dose, never less than a scruple, and seldom going beyond a drachm. In ordinary cases. the smaller dose is preferable. For children he prescribes it ina dose of one or two grains for every year of age, three or four times aday. He found its physiological effects precisely similar to those of ipecacuanha, like which also it may be given variously combined as individual circumstances may require. He has had no experience with this remedy amongst Europeans,</p>
+<p>("), p. 142. Bylophora asthmatica (Zmetic properties of). Dr. J. Kirkpatrick’s observations on this subject (Cat. of Mysore Drugs, No. 470) are conclusive. After remarking that the powdered root and juice are used by the people of Mysore as an emetic, he adds, “‘I have administered this medicine in at least a thousand “ cases, and found it most valuable. Indysentery, and as a simple “ emetic, itis in every way comparable with Ipecacuanha. The dose<sup id="fnref:p467-1"><a class="footnote-ref" href="#fn:p467-1">80</a></sup><sup id="fnref:p467-2"><a class="footnote-ref" href="#fn:p467-2">81</a></sup><sup id="fnref:p467-3"><a class="footnote-ref" href="#fn:p467-3">82</a></sup><sup id="fnref:p467-4"><a class="footnote-ref" href="#fn:p467-4">83</a></sup> ** certain than the leaf. The preparation of the juice would at all “ times be troublesome and tedious. In catarrhal and chronic coughs “ it seems to act well. Its efficacy as a substitute for Tpeoacuarha, not only as a simple emetic but asa remedy in dysentery, asthma, ata and catarrhal affections, is confirmed by the report of Dr. Oswald, “* Mr. Moodeen Sheriff, and others. According to the latter, the “ best treatment of snake bites consists in producing free emesis * by the express juice of this plant, and following up its use with * diffusible stimulants.” These views are further confirmed by Dr. G. Bidie in a note with which he favoured the Committee; he considers that, like Ipecacuanha and Tartar Emetic, it acts as @ specific emetic, exciting vomiting after absorption, by its action on the vagus.</p>
+<p>(), p. 148, Chiretta (‘Varieties of), See an excellent paper ‘‘ On the Varieties of Chiretta used in the Hospitals of Southern India,” by Dr. Hugh Cleghorn (Indian Ann. of Med. Sci., 1856, vol. iii. p. 270). It contains three good illustrations.</p>
+<p>(8), p. 155. Maladana (Purgative Properties of). See Sir W. O’Shaughnessy, Drs. Chapman, Leckie,Green, Martin, Stewart, and Goodeve (Bengal Disp., pp. 525-6), Dr. Kirkpatrick (Cat. of Mysore Drugs, No. 467), Report of the Madras Drug Committee (Madras Med. Reports, 1855, p. 423), and Dr. Waring (Pharm. Journ., 1866, vol. vii. p. 496.) Dr. G. Bidie, in a note addressed to the Editor, bears testimony to its value as a purgative, and he has furnished specimens of the resin Pharbitisin prepared by himself. From the above testimonies, and from reports of other medical officers, it appears certain that Kaladana is a safe and manageable purgative. Dr. W. Dymock, of Bombay, however, reports having on one occasion seen excessive purgation in an adult produced by one sced. This should apparently be regarded as an exceptional case. This seedis the Hub-ul-nil of Arabian authors. (4), p. 161. Andrographis paniculata (Medical Properties of). For notices of the medical properties and uses of this plant see Fleming (Asiat. Researches, vol. xi.), Ainslie (Mat. Ind., vol. i. p. 96), Drury (Useful Plants of India, p. 36), and Waring (Indian Ann. of Med. Sci., vol. v. P. 618). Roxburgh (Flor. Ind., vol. i. p. 117), who furnishes its botanical characters at length, remarks that one of its Hindistani names, Maha-tita, signifies King of bitters, adding, “and a very powerful and much esteemed one it is.”’</p>
+<p>(®), p. 166. O11 of Peppermint, in Puerperal Fever.</p>
+<p>See an interesting paper by Mr. Dove, of Norwich (Brit. Med. Journ., April 9th, 1859). He proposes it as @ substitute for the nauseous oil of Turpentine in this class of cases. He prescribes it to the extent of from thirty to forty drops, in divided doses in the twenty-four hours, preceding its use by a stimulating aperient. The effects of this simple treatment were on the whole satisfactory. He considers that probably all volatile oils would act as well as that of Turpentine.</p>
+<p>(*), p.175. Datura (Poisoning by, in India), For an interesting account of professional poisoners, or Dhatureeas as they are commonly called from the use they make of this drug, see Dr. Norman Chevers (Med. Jurisp. of Bengal, §c., pp. 104, 108, 121.) The whole subject of poisoning by Dhatura, as far as India is concerned, will be found carefully stated in the above work. See also some interesting remarks on the same subject by Mr. W. J. Palmer (Indian Med. Gaz., 1866, vol. i. pp. 176, 292 and 319), nd Dr. J. Irving (Indian Ann. of Med. Sct., 1864, vol. ix. p. 1 et seq.</p>
+<p>(5), Pp: 177. Mxtract of Henbane. Henbane has been introduced into India, and thrives well at moderate altitudes. Dr. Winchester speaks highly of the Extract prepared at the Government garden at Hewra, in the Deccan, whence from 150 to 200 lbs. were supplied annually for the use of the Bombay army. Large supplies also have been prepared at Hiunsir, in Mysore, by Dr. Hilbers, and this, tested at the Civil Dispensaries in the Madras Presidency, was pronounced equally efficacious with the Huropean article (Indian &lt;Ann. of Med. Sci., vol, 1ii. p. 837). The importance of encouraging the manufacture of this and other allied drugs in India cannot be overrated.</p>
+<p>(*), p.179. Micotiana Tabacum, in Tetanus. Dr. W. Dymock calls attention to the use of poultices of tobacco leaves to the spine in tetanus. This practice was first introduced by Dr. Leith into the European General Hospital, Bombay, and Dr. Dymock states that he has seen decidedly good effects from it. It is worthy of a trial. (*), p. 196, Cinnamomum iners. (As a Source of Cassia bark.) Dr. A. Ross states that this tree is very abundant in the Balaghat jungles of North Canara, and that it was from this locality that the cassia bark, once so largely exported from that district, was obtained. The smaller branches, when carefully prepared, he pronounces to be nearly equal to that of 0. Zeylanicum. At his recommendation, Dr. Ross states, the Bombay Government now farms out these trees, and by this means » very considerable addition has been made to the revenue. It may be used as a substitute for Cinnamon, to which, adds Dr. Ross, it can hardly be reckoned inferior. Its Canarese name is Owddoo-Lavanga,</p>
+<p>(™), p.197, santalum album. The following memorandum by Dr. G. Bidie on Sandal Wood, and the mode of extraction of its volatile oil, is of especial interest and value as being the result of personal observation, We give the statement without abridgment.—“ This (Santalum album, Linn.) is “a small tree, rarely exceeding 25 feet in height, and very limited “ in its range, being moet abundant in the Mysore country, where “ it grows on the eastern slopes of the Western Ghats, just beyond the limits of the Mulnaad or rain country. Itis carefully protected by Government, and only the trees that have reached maturity, which they do in from 18 to 25 years, are cut down. The felling takes place in the end of the year, and the trees are then SSR RRR ARR RAAR RAR RR AAR AMR AR REAM RAR HR AR ARAAARAAAM stripped of their bark and conveyed to various depots, where they are cut into billets, which are carefully dressed and sorted acmannan nnnnnnnnnnnnannnRannannannnnnannnanan cording tothe quality of the wood. These billets form the sandal-wood of commerce, and are sold by weight at an annual auction, native merchants congregating from all parts of India to make purchases. The pieces that are straight, and have most heart wood, fetch the highest price, as the fragrance for which they are so much prized depends on the presence of an essential oil, which is chiefly situated in the dark central wood of the tree. The Mysore Government has long had establishments for extractin the oil, which is sold at the annual auctions along with the wood, and chiefly bought up for exportation to China and Arabia. It is rocured from the wood by distillation, the roots yielding the argest quantity and finest quality of oil. The body of the still isa large globular clay pot with a circular mouth, and is about 23 feet deep by about 63 feet circumference at the bilge. No capital is used, but the mouth of the still when charged is closed with a clay lid, having a small hole in its centre, through which a bent copper tube, about 53 feet long, is passed for the escape of the vapour. The lower end of the tube is conveyed inside a copper receiver, placed in a large porous vessel containing cold water. When preparing the sandal for distillation the white or sap wood is rejected, and the heart wood is cut into small chips, of which about 2 maunds or 50 lbs. are put into the still. As much water is then added as will just cover the chips, and distillation is slowly carried on for 10 days and nights, by which time the whole of the oil is extracted. As the water from time to time gets low in the still, fresh supplies are added from the heated contents of the refrigeratory. The quantity of oil yielded by wood of good quality is at the rate of 10 oz. per maund, or 2°5 per cent. It is transparent and of a pale yellow colour, and has a resinous taste and sweet peculiar smell, which is best appreciated by rubbing a few drops of the oil on the warm hand. Its sp.</p>
+<p>av. is about 0°980. ‘The wood is used in various ways as @ perfame by the natives, and also as a medicine, being supposed to possess cooling properties, although, from the presence and nature of the essential oil just referred to, it must be more or less of &amp; stimulant character.”</p>
+<p>(), p.199, Aristolochia Indica, in Snake Bites. The importance of the subject of remedies for snake bites can only be duly appreciated by those who have resided in localities where accidents from this cause are rife. In some distriota in India deaths from snake bites are far from uncommon; thus, Dr. Imlach, Civil Surgeon at Shikapore (Bombay Med. P; 8 Trans., 1856, vol: iii. p. 80), states that in one season, in one collectorate, Shikapore, no less than 306 cases of snake bites were officially reported, the mortality being 68, or about 20°58 per cent. Reports from other districts, which may be set down as comprising about one-fifth of Scinde, are furnished by Dr. Imlach, from which it may be concluded that the deaths from this cause alone, in the whole province, in one season were not less than 300. Another example, taken from an interesting paper by Colonel Munro (Journ. of Agri.-Hort. Soc. of India, vol. vi. P.i. p. 1), may be cited; viz., the Zillah of Midna. pore, where official returns show that during a period of twenty-one months (from January 1845 to October 1846) no less than 402 deaths had occurred in that Zillah alone from snake bites. The Editor has elsewhere (Madras Quart. Med. Journ., 1861, vol. iii. p. 340) shown his reasons for believing that if an antidote exist in the vegetable kingdom, it will most probably be found in the Natural Order Aristolochiacess. As far as is at present known, no remedy has superior claims to Liquor Ammonis, the efficacy of which is often striking.</p>
+<p>(), p. 200. Croton Seeds, as a stimulant. Dr. Erasmus Wilson (Diseases of the Skin, p.177, et seg.) speaks highly of a Tincture (bruised Croton Seeds 31, Rectified Spirit ziv) as a stimulant application in cutaneous affections, especially in eczema, lichen, ichthyosis, and erythema. He employed it in a diluted form as follows: Tincture of Croton Seeds f. 3i., Spirit of Rosemary 3i., Rose Water 3iii. A remedy so easily procurable in India is worthy of a trial in obstinate skin diseasez, s0 common amongst the natives.</p>
+<p>(®), p.201. Ricinus communis. Two varieties of Castor Oil seeds are met with in India; the one large, and the other small. Popular opinion is in favour of the superiority of the latter, but Dr. G@. Bidie states that he has been enabled to prove that they possess equal powers as a purgative. Most of the Gastor Oil met with in the bazaars of India, prepared by the combined action of boiling, exposing to the sun, and pressure, is of a brownish colour, and thick. It is much more active in its operation than the ordinary oil obtained from the Government stores. This Dr. Winchester ascribes to the admixture of the seeds of the Croton Oil plant, which he states is grown indiscriminately with the Castor Oil plant. Castor Oil, of excellent quality, is prepared, by simple pressure, at the different depéts in India.</p>
+<p>(®), p. 202. Mamala (Anthelmintic Properties of). See Dr. C. Mackinnon (Indian Ann. of Med. Sci., 1853, vol. i. p. 286), to whom is due the credit of first bringing this remedy to the notice of the Profession; also Dr. T. Anderson (Ibid., 1856, vol.iii. p. 82), Dr. C.A. Gordon (Med. Times and Gaz., Nov. 1856, p. 538, and May 1857, p.429), Dr. Ramskill (Lancet, 1858. vol. i, v. 476), Dr. Leared (Ibid., 8. 541), and Dr. Peacock (Med. Times and Gaz., Nov. 6th, 1858). . Anderson enters fully into the history of the drug generally. A new variety of Kamala has recently been brought to notice by Dr. Fliickiger, of Bern (Pharm. Journ. Dec. 1867, p. 279). Apart from its dissimilar structure, when examined under the microscope, the new Kamala differs most obviously from the old, in its darker colour, larger grains, and freedom from earthy impurities. There is little doubt that itis the produce of another species of Mallotus.</p>
+<p>(“), p. 210. Mut-Galls, as an Antiperiodte. The employment of Galls in the treatment of intermittent fevers is of old date (see Murray, Apparatus Med., 1792, vol. vi. p. 9, and Oullen’s Mat. Med., 1789, vol. ii. p 46); but the attention of the Profession in India has recently been directed to them for this purpose, by Dr. C. Timins, of Madras (Madras Med. Reports, 1855, p. 286), who reported very favourably of their efficacy when given in doses of grs. x. to xii., in conjunction with the infusion of Chiretta. Further trials with it have been made by Dr. W. R. Cornish (Indian Ann. of Med. Sci., 1857, vol. iv. p, 115), which tend to confirm Dr. Timins’ views. In about half his cases (101) he prescribed it in powder, in doses of from twenty to thirty grains, three or four times a day; in the remainder he employed a strong infusion, half an ounce to a pint of water, in doses of one and a half to three fluid ounces. Dr. J. Macpherson (Indian Ann. of Med. Sci., 1856, vol. iii. p. 381), however, states that Dr. Timins’ formula was tried extensively in the dispensaries of Bengal, and that the general result was unfavourable, conveying the impression that the mixture was not equal to the common country febrifuges. It appears to be only adapted for the mildest form of the disease, which generally yields toa urgative, followed by any mild astringent bitter, aided by a few days’ residence in hospital.</p>
+<p>(5), p.216. Gannabis Sativa (Medical Properties of, dc). With reference to the therapeutic applications of Indian Hemp, Professor Christison offers the following valuable remarks, derived from his personal experience with this drug: ‘‘I have for some ‘* years,” he observes, “used a very good alcoholic Extract, sent ** tome from Calcutta twenty years ago, and still as powerful as ** ever to subdue pain, obtain sleep, and put anend to spasm in circumstances under which Morphia either did not suit or was objected to by the patient; and after wide experience with it, I “* am quite satisfied that it is an excellent substitute for it, if given “in sufficient doses. The difficulty is, to be always sure of the “* quality of the Extract, or rather of the Gunjah, from which the nom ‘ Bxtract is obtained. I have known two grains of my alcoholic ‘* Extract, given in the form of Tincture, put an end, promptly and “ permanently, to the agonizing pain caused by biliary calculus impacted in the ducts; and there can be no more unequivocal test than this of the potency of an anodyne. I have long been<sup id="fnref:p472-1"><a class="footnote-ref" href="#fn:p472-1">84</a></sup><sup id="fnref:p472-2"><a class="footnote-ref" href="#fn:p472-2">85</a></sup> ** anodyne, hypnotic, and antispasmodic, to opium and its deriva- ** tives, and often equal to it.” He considers that a well prepared alcoholic Extract is the best of all forms for use, but it requires to be Prepared from Gunjah, not too old, collected in the right district, and at the right season. The ordinary resin (Churrus) is generally very impure and untrustworthy. The fullest account of the histor and physiological effects of Indian Hemp is furnished by Sir W. O’Shaughnessy (Bengal Disp., pp. 579-604), who first brought it to the notice of the Profession. For its claims as a hypnotic, see Dr. Fromuller (Brit. and For. Med. Ohir. Rev., Jan. 1861, p. 248); as ® parturifacient, consult Professor Sir J. Y. Simpson (Monthly Journal of Med. Science, July 1852, p. 91), Professor Christison (Ibid, 1851, pp. 39,117), and Dr. J. Grigor (Ibid., August 1852, - 125). Dr. J. Laurence (Madras Med. Journ., 1844, vol. vi. p. 274) as published an interesting paper on the prevalence and ill effects of the use of Bhang in the native army, (*) p. 228. Ginger, as a local application in affections of the Eye. See some remarks on this subject by Dr. Turnbull (Med. Gaz. Nov. 15th, 1851), It is doubtful if Ginger possesses any special stimulant influence in these cases.</p>
+<p>(), p, 255. Grass Oils (Botanical Source of), In determining the various species of Andropogon which yield the different kinds of Lemon Grass Oil, the Committee have received much valuable assistance from (,olonel W. Munro, C.B., who has made the Graminew his peculiar study. (8), p. 255, Andropogon citratum (Medical Properties of). From several trials with Lemon Grass O11, the Editor feels justified in speaking highly of it, not only as an external application in rheumatism and other painful affections, but asa stimulant and diaphoretic when administered internally. Amongst the natives and Indo-Britons of Southern India, it is one of their most highly esteemed remedies in Cholera; and the Editor has witnessed cases in which it certainly seemed to moderate and check the vomiting, whilst it served to raise the depressed state of the constitution. iG is well worthy of future trials, especially in the earlier stages of the disease. Dr. Alneas Ross reports very favourably of a warm infusion prepared by macerating about four ounces of the leaves in a pint of hot water. He states that he has used it very successfully as a diaphoretic in febrile affections, especially in weakly subjects, or when the fever is of a typhoid type. tis much used, and proves a valuable remedy, according to the same authority, in dropsical affections consequent on prolonged attacks of fevers so prevalent in walarious countries,</p>
+<p>(®), p. 256. BWhsa ka tel, as a rubefacient. This Oil, cocesionally called also Oil of Namur, was first brought to notice in 1825 by Dr. N. Maxwell (Oalcutia Med. Phys. Trane., vol. i. p, 867), and it was further described in 1827 by Dr. Forsyth (Ibid., vol. iii. p. 218). From a series of trials instituted with it at Madras, by Drs. Cole, Kellie, and Hunter, it appears that as an application in rheumatism its efficacy is chiefly limited to recent cases nthe severer forms and in the chronic stage, the oil, even whex undiluted, afforded only slight relief (see Madras Medical Reporte, 1855, p. 431, seg.) Favourable reports of it have been received from Dr. W. Dymock, Dr. L. W. Stewart, Dr. A. Ross, &amp;c. Examined by Dr. J. Stenhouse, it was found to consist of a mixture of a pure volatile oil (C* H®) and a fluid rosin, the latter being probably a prone of the oxidation of the oil (see Pharm. Journ, 1845, vol. iv.</p>
+<p>(7°), p. 261. Ceylon Mfoss, See analyses by O'Shaughnessy, Bley, and Riegel, quoted by Pereira (Mat. Med., vol. ii. P. i. p. 15), who furnishes likewise the most complete account we possess of the properties and uses of this article,</p>
+<p>(7), p. 274, eeches (Amount of blood drawn by them). The blood-drawing power of the Indian leech has been carefully examined by Dr. A. H. Leith (Bombay Med. Phys. Trans., 1841, vol. iv. p.59, and Ibid., 1860, vol. v. N.S. p. 94). As stated in the text, he ascertained that, as a general rule, leeches draw from four to five times their weight of blood, the fluctuation being apparently attributable partly to the state of the leeches, and partly to the state of the cutaneous circulation of the patient. In order to obtain four or five ounces of blood, he orders one ounce of leeches to be weighed and applied; if ten or twelve ounces, he orders two and a half ounces of leeches, and so on. Local depletion, he remarks, is thus practised with a precision equal to that of cupping by an expert operator, and far exceeding that of ordinary cuppers. Although the size of the leeches was not found materially to affect the quantity of blood drawn, yet it is a matter of some importance that large ones should be used, as by thus lessening the number of bites the patient is saved from unnecessary pain, and the indefinite small oozing of blood after their application is lessened. The leeches commonly used in Bombay, a ds Dr. Leith, are so small that he has known fifteen dozen of them weigh but three ounces, and it is difficult to obtain leeches of such size that twelve or even eighteen will weigh an ounce, unless by previous arrangement with the leechman. In hospitals, however, where the leechman is paid by the month, it is most easy to obtain large leeches, as it is merely by their repeated application that they attain their large capacity. Asa check on the leechman, and in order to prevent the use of leeches before they have recovered from their last repletion and disgorgement, which requires about three weeks, Dr. Leith practized jhe precaution of having the weight of those ordered ascertained, they have filled theniselves, as well as before they were applied. As a commentary on these practical observations of Dr. Leith with regard to leeches in India, it may be interesting to add the conclusions arrived at by M. Moquin-Tandon with reference to the European leech. Small leeches will abstract two and a half times, the small middle-sized four times, the large middle-sized five and a half times, and the large five times and one eleventh part of their own weight of blood (Med. Zoology, p. 146). The average of these results tends to confirm Dr. Leith’s observations,</p>
+<p>(3), p.274, Sirudinicuiture in India. Interesting accounts of the modes of leech breeding pursued b the natives cf India are furnished by Dr. Gibson (Bomb Med. Phys. Trams., vol.i. p. 312) and Lieut. R. M. Johnstone (Ibid, 1846, vol. viii, p. 98); but a far simpler, and it is believed more effectual, plan, is the use of the apparatus proposed by M. Vayson, of Bordeaux, and called after him a Vaysonier. It is so simple in its construction as to be as easily applicable in India as elsewhere. The apparatus simply consists of a common earthen vessel, having the form of a truncated cone reversed; the lower partis perforated by a number of holes, but not so large as to allow of the leeches passing through them. The vessel is then filled with peat or bog earth, and a number of leeches are placed upon it, which embed themselves in the earth. The upper opening of the vessel is then covered up with a piece of coarse canvas. When it is desired to send the leeches to a distance, the earth 1s made as damp as possible, and the vessel is packed in a box or wicker basket. When it is wanted only to preserve the animals, the lower part of the vessel is placed in water to the depth of about four inches, and the creatures are left to themselves. In consequence of the infiltration, the lower layers of the earth are soon saturated with water, while the upper portion remains almost dry. The lccches know perfectly well how to choose between these two extremes the layer which 1s best adapted for them, and form in it galleries in which they live, grow, and produce their cocoons. This Vaysonier answers equally well for the preservation, conveyance, and ieproduction of the leeches (Moguin- Tandon, Med. Zoology, p. 147). (8), p.274, Medicinal Leech of Western India, (Description of.) Dr. H. J. Carter furnishes the following description of the medicinal leech of Western India :—‘‘ It is lacustrine, from two to three inches<sup id="fnref:p475-1"><a class="footnote-ref" href="#fn:p475-1">86</a></sup><sup id="fnref:p475-2"><a class="footnote-ref" href="#fn:p475-2">87</a></sup><sup id="fnref:p475-3"><a class="footnote-ref" href="#fn:p475-3">88</a></sup><sup id="fnref:p475-4"><a class="footnote-ref" href="#fn:p475-4">89</a></sup><sup id="fnref:p475-5"><a class="footnote-ref" href="#fn:p475-5">90</a></sup><sup id="fnref:p475-6"><a class="footnote-ref" href="#fn:p475-6">91</a></sup><sup id="fnref:p475-7"><a class="footnote-ref" href="#fn:p475-7">92</a></sup><sup id="fnref:p475-8"><a class="footnote-ref" href="#fn:p475-8">93</a></sup> “ the first segment, median, approximated, and tran, je; f ‘ on the first segment, two of which are immediately behind and in a line with the foregoing, and two others situated laterally; two on the fourth segment laterally, and the other two on the “ seventh segment laterally. The margin of the lip is uneven, and slightly notched on the median line in front.” This cor. responds, in a degree, as pointed out by Dr. Carter, with Hirudo granulosa, Savigny, described by MM. Gervais and Van Beneden (Zonlogie Médicale, 1859, p. 175), who states that it is employed. medically at Pondicherry. (4), p. 277, Mylabris Cichorii as a substitute for Cantharides. See Reports by Drs. D. 8S. Young, A. Walker, T. Key, and W. Mortimer (Madras Med. Journ., 1841, vol. iii. p.96); Ainslie, (Mat. Ind., vol. ii. p. 417); and O’Shaughnessy (Bengal Diap., p. 683). It was first brought to notice, in 1809, by General Hardwicke (Asiat. Researches, vol. v.), and excellent accounts of it were soon after published by Dr. A. Burt and Dr. W. Hunter (Ibid., vol.v. p.423). See also Dr. J. Fleming (Oat. of Indian Drugs, §c., p. 58), who advises that the insect should be collected in the morning or evening, killed by the steam of boiling vinegar, subsequently dried thoroughly in the sun, and preserved in well-stoppered bottles. Dr. G. Bidie (Madras Quart. Med. Journ., 1862, vol. v. p. 261) speaks of September (before the setting in of the monsoon, Ed.) as the best time for collecting them.</p>
+<p>(75), p. 279. Indian Xsinglass. Isinglass, regarded however, commercially, as of inferior quality, is prepared in many parts of India. That from Bengal, analysed by Mr. E. Solly (Pharm. Journ., vol.i. p.145), and found to contain from 86 to 92 per cent. of gelatine, has been supposed to be obtained from Polynemus teria, Buchanan; but Dr. F. Day states that this species has no air bladder; hence it cannot be a source of Isinglass. That from the western coast of the Peninsula is obtained from various fish. Dr. F. Day (Fishes of Malabar, 4to, 1865) enumerates the following: 1. an undetermined species of Silurotd, of the sub-group Ari, known to the natives by the name of Veta; 2. Polynemus Indicus, Shaw; 3. Lobotes Surinamensis, Cuv. et Val.; ‘4. Otolithus argenteus, Cuv. et Val.; and 5. Osteogeniosus militaris, Bleeker. Much interesting information on the subject will be found in Dr. Royle’s pamphlet ‘‘ On the Production of Isinglass along the Coasts of India.” London, 1842.</p>
+<p>(7), p.846. Hartal as an antiperiodic.</p>
+<p>he name of Hartal, Mr. 8. Clark, of the Bengal Medical Serine (Med. Times and Gazette, 11th June 1859) found a white impalpable powder held in high esteem in some parts of Northern India as an antiperiodic. On chemical examination it proved to nite and fresh aloe juice in two small earthen pote luted together, end subjected to the heat of a fire for about twelve hours. Mr. Olark prescribed this substance in doses of from five to ten grains for adults, and from one to three grains for children, in intermittent fevers and other cases requiring tonics; and he states that he found itan excellent substitute for quinine, both alone and in combination with other remedies. Considering the similarity between the names of this substance and some forms of arsenic, the greatest caution should be exercised in seeing that the latter, actively poisonous, is not substituted for the former, which there is reason to suppose is almost inert.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0440.jpg" alt="Page 440 of the scan: a picture, a plate or a page with little text." loading="lazy" width="524" height="888">
+<figcaption><strong>Scan page 440.</strong> Page 440 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0441.jpg" alt="Page 441 of the scan: a picture, a plate or a page with little text." loading="lazy" width="524" height="888">
+<figcaption><strong>Scan page 441.</strong> Page 441 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 440–477 of the <a href="https://www.indianculture.gov.in/rare-books/title=Pharmacopoeia_of_India/nid=2547987">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p442-1">
+<p>name of Kath-Bish ; at Dacca, as Meetha Bish ; in the North-western Provinces, as Meetha Teelia; and in Behar, as Dakra.&#160;<a class="footnote-backref" href="#fnref:p442-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p456-1">
+<p>it increases the flow of saliva, augments the secretion of gastric&#160;<a class="footnote-backref" href="#fnref:p456-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p456-2">
+<p>juice, and acts as a stimulant, carminative, and tonic. Asa topical&#160;<a class="footnote-backref" href="#fnref:p456-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p456-3">
+<p>‘remedy it may be used with advantage, along with astringents, in&#160;<a class="footnote-backref" href="#fnref:p456-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p456-4">
+<p>cases of relaxed sore throats. For disguising the taste of disagree-&#160;<a class="footnote-backref" href="#fnref:p456-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p456-5">
+<p>able drugs, and obviating their tendency to cause nausea. and grip-&#160;<a class="footnote-backref" href="#fnref:p456-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p456-6">
+<p>ing, I know of no remedy of equal power.” Testimony of asimilar&#160;<a class="footnote-backref" href="#fnref:p456-6" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p463-1">
+<p>dried, and forwarded in air-tight boxes to the extent annually of at least 50 or 60 lbs., in supplies of 10 or 15 lbs. at a time, thus ensuring its perfect freshness.&#160;<a class="footnote-backref" href="#fnref:p463-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-1">
+<p>his Flora Zeylanica, found in Herman’s Herbarium a plant corre-&#160;<a class="footnote-backref" href="#fnref:p464-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-2">
+<p>sponding with Burman’s Nerium Indicum siliquis angustis, Sc.&#160;<a class="footnote-backref" href="#fnref:p464-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-3">
+<p>(Thesaur. Zeylan., tab. 77); to that plant he subjoined as a synonym&#160;<a class="footnote-backref" href="#fnref:p464-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-4">
+<p>Rheede’s Codaga pala (Hort. Mal. 1, 47), a continental and widely&#160;<a class="footnote-backref" href="#fnref:p464-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-5">
+<p>different plant, reported by Rheede to be possessed of great medi-&#160;<a class="footnote-backref" href="#fnref:p464-5" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-6">
+<p>cinal virtues, especially in the cure of bowel affections; and appa-&#160;<a class="footnote-backref" href="#fnref:p464-6" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-7">
+<p>rently on the strength of that report, he subsequently gave this&#160;<a class="footnote-backref" href="#fnref:p464-7" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-8">
+<p>double or spurious species the name of Nerium antidysentericum,&#160;<a class="footnote-backref" href="#fnref:p464-8" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-9">
+<p>though no such virtues were ever attributed to the Ceylon plant,&#160;<a class="footnote-backref" href="#fnref:p464-9" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-10">
+<p>which still retains the name. So far all is clear, the real confusion&#160;<a class="footnote-backref" href="#fnref:p464-10" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-11">
+<p>only commencing when it was long after ascertained that two&#160;<a class="footnote-backref" href="#fnref:p464-11" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-12">
+<p>distinct genera were combined under one specific name.&#160;<a class="footnote-backref" href="#fnref:p464-12" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-13">
+<p>In 1809 Mr. Brown published (Wern. Trans.) an admirable revi-&#160;<a class="footnote-backref" href="#fnref:p464-13" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-14">
+<p>sion of the Natural Order Apocyneee. In that memoir Linneus’s&#160;<a class="footnote-backref" href="#fnref:p464-14" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-15">
+<p>Ceylon half of N. antidysentertcum formed the type of Brown’s&#160;<a class="footnote-backref" href="#fnref:p464-15" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-16">
+<p>new genus Wrightia, while the Malabar half fell into another new genus, Holarrhena..&#160;<a class="footnote-backref" href="#fnref:p464-16" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-17">
+<p>About the same time, Roxburgh was engaged in preparing his&#160;<a class="footnote-backref" href="#fnref:p464-17" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-18">
+<p>[Skt.] Flora Indica, and a noble series of drawings representing&#160;<a class="footnote-backref" href="#fnref:p464-18" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-19">
+<p>almost every species described. In that collection are figures of&#160;<a class="footnote-backref" href="#fnref:p464-19" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-20">
+<p>three Apocynous trees, all having a general resemblanceto eachother, but each referrible to a distinct genus. One was a new species of&#160;<a class="footnote-backref" href="#fnref:p464-20" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-21">
+<p>Wrightia( W.tinctoria, Br., Nerium, Roxb.) ; another of Holarrhena,&#160;<a class="footnote-backref" href="#fnref:p464-21" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-22">
+<p>in fact, the true Codaga pala, which he referred to Echites (EH. anti-&#160;<a class="footnote-backref" href="#fnref:p464-22" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-23">
+<p>dysenterica, Roxb.); and the third, Astonia, which als. he referred&#160;<a class="footnote-backref" href="#fnref:p464-23" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-24">
+<p>+0 Echites, H. scholaris, Roxb. ‘ Of the two first,’ he remarks in&#160;<a class="footnote-backref" href="#fnref:p464-24" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p464-25">
+<p>his Flora, ‘they are both natives of the mountains which bound&#160;<a class="footnote-backref" href="#fnref:p464-25" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-1">
+<p>[Skt.] better name than it has hitherto acquired amongst Europeans.’&#160;<a class="footnote-backref" href="#fnref:p465-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-2">
+<p>Of the third all we know from him is the name, written on the draw-&#160;<a class="footnote-backref" href="#fnref:p465-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-3">
+<p>ing, the description being apparently lost. It, however, has the&#160;<a class="footnote-backref" href="#fnref:p465-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-4">
+<p>character of possessing virtues similar to those of Oonessi, and is&#160;<a class="footnote-backref" href="#fnref:p465-4" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-5">
+<p>about as likely to be mistaken for the Oonessi as the Wrightia, but&#160;<a class="footnote-backref" href="#fnref:p465-5" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-6">
+<p>less injuriously, if it possess the properties attributed to it by the&#160;<a class="footnote-backref" href="#fnref:p465-6" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-7">
+<p>natives.&#160;<a class="footnote-backref" href="#fnref:p465-7" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-8">
+<p>From this history it would appear that, to some extent at least,&#160;<a class="footnote-backref" href="#fnref:p465-8" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-9">
+<p>the mistakes are fairly attributable to two allied and somewhat&#160;<a class="footnote-backref" href="#fnref:p465-9" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-10">
+<p>similar genera haying each a species bearing a therapeutical name,&#160;<a class="footnote-backref" href="#fnref:p465-10" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-11">
+<p>while the one best known, and probably oftenest heard of, possesses ‘“‘ notherapeutic virtue. The first and most obvious remedy is for us,&#160;<a class="footnote-backref" href="#fnref:p465-11" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-12">
+<p>as far as we can, to make known that the Ceylon Wrightia anti-&#160;<a class="footnote-backref" href="#fnref:p465-12" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-13">
+<p>dysenterica and W. Zeylanica are but one species (a fact we have&#160;<a class="footnote-backref" href="#fnref:p465-13" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-14">
+<p>ascertained by examination of the original specimens), and ought&#160;<a class="footnote-backref" href="#fnref:p465-14" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-15">
+<p>both to be included under the latter name, thus removing the prin-&#160;<a class="footnote-backref" href="#fnref:p465-15" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-16">
+<p>cipal source of the confusion, by suppressing the misleading&#160;<a class="footnote-backref" href="#fnref:p465-16" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-17">
+<p>name antidysenterica in connexion with Wrightia.&#160;<a class="footnote-backref" href="#fnref:p465-17" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-18">
+<p>Then as to the distinction of the three plants named, we think&#160;<a class="footnote-backref" href="#fnref:p465-18" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-19">
+<p>that, without going into the minutise of exact botanical description,&#160;<a class="footnote-backref" href="#fnref:p465-19" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-20">
+<p>characters sufficiently precise for their ready discrimination by&#160;<a class="footnote-backref" href="#fnref:p465-20" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-21">
+<p>collectors might easily be found, the more so as they belong to&#160;<a class="footnote-backref" href="#fnref:p465-21" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-22">
+<p>three separate genera, nay, sections of the order.&#160;<a class="footnote-backref" href="#fnref:p465-22" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-23">
+<p>As regards habit, they are all arboreous. The bark in all is&#160;<a class="footnote-backref" href="#fnref:p465-23" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-24">
+<p>milky ; hence the nativename Pala. The flowers in all are white,&#160;<a class="footnote-backref" href="#fnref:p465-24" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-25">
+<p>clustered, either terminal or on short axillary branchlets. The&#160;<a class="footnote-backref" href="#fnref:p465-25" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-26">
+<p>fruit in all are long, slender, pendulous follicles in pairs, usually&#160;<a class="footnote-backref" href="#fnref:p465-26" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-27">
+<p>adhering at the points. The seeds in all are furnished with tufts&#160;<a class="footnote-backref" href="#fnref:p465-27" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-28">
+<p>ot white silky hairs. The two first have opposite ovate leaves,&#160;<a class="footnote-backref" href="#fnref:p465-28" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-29">
+<p>rounded at the base, pointed or acuminated at the point, while the&#160;<a class="footnote-backref" href="#fnref:p465-29" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-30">
+<p>last has them obovate ; that is, broad, rounded at the apex, and&#160;<a class="footnote-backref" href="#fnref:p465-30" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-31">
+<p>tapering towards the base, and whorled on the branches. From&#160;<a class="footnote-backref" href="#fnref:p465-31" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-32">
+<p>these particulars it will be seen they all agree in general aspect;&#160;<a class="footnote-backref" href="#fnref:p465-32" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-33">
+<p>the points on which they differ are more minute, but at the same&#160;<a class="footnote-backref" href="#fnref:p465-33" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-34">
+<p>time more precise, demanding greater care for their accurate dis-&#160;<a class="footnote-backref" href="#fnref:p465-34" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-35">
+<p>crimination.&#160;<a class="footnote-backref" href="#fnref:p465-35" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-36">
+<p>The first and most certain distinctions are found in the seeds,&#160;<a class="footnote-backref" href="#fnref:p465-36" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-37">
+<p>when these are procurable. “In Wrightia, Br. (Nerium, Linn. and Roxb.), they are furnished&#160;<a class="footnote-backref" href="#fnref:p465-37" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-38">
+<p>at the lower end, that next the footstalk of the follicle, with a tuft&#160;<a class="footnote-backref" href="#fnref:p465-38" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-39">
+<p>of delicate white silky hairs.&#160;<a class="footnote-backref" href="#fnref:p465-39" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-40">
+<p>In Holarrhena, Br. (Echites, Roxb.), they are furnishtd with a&#160;<a class="footnote-backref" href="#fnref:p465-40" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-41">
+<p>tuft of hairs on the upper end, that most remote from the foot-&#160;<a class="footnote-backref" href="#fnref:p465-41" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-42">
+<p>stalk:&#160;<a class="footnote-backref" href="#fnref:p465-42" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-43">
+<p>Whilst in Alstonia, Br. (Hchites, Linn. and Roxb.), they are flattened and have a tuft at both ends, being attached to the follicle by the middle.&#160;<a class="footnote-backref" href="#fnref:p465-43" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-44">
+<p>As regards the corolla, the distinctions are equally precise, and&#160;<a class="footnote-backref" href="#fnref:p465-44" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-45">
+<p>more conspicuous, at least between Wrightia and Holarrhena,&#160;<a class="footnote-backref" href="#fnref:p465-45" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-46">
+<p>the two most likely to be mistaken for each other.&#160;<a class="footnote-backref" href="#fnref:p465-46" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p467-1">
+<p>is from 20 t030 grains, with half a grainor a grain of Tartar Emetic,&#160;<a class="footnote-backref" href="#fnref:p467-1" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p467-2">
+<p>if strong emesis is required. Ifthe dysentery distinctly arise from intermittent disease, Quinine is conjoined. The form ofthe medi-&#160;<a class="footnote-backref" href="#fnref:p467-2" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p467-3">
+<p>cine I use is the powder of the dry leaf. If the root were used,&#160;<a class="footnote-backref" href="#fnref:p467-3" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p467-4">
+<p>the supply would soon be exhausted ; besides I have found it less&#160;<a class="footnote-backref" href="#fnref:p467-4" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-1">
+<p>convinced, and new experience confirms the conviction, that for&#160;<a class="footnote-backref" href="#fnref:p472-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-2">
+<p>energy, certainty, and convenience, Indian Hemp is the next&#160;<a class="footnote-backref" href="#fnref:p472-2" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p475-1">
+<p>long in a state of rest after having been used, but less previously.&#160;<a class="footnote-backref" href="#fnref:p475-1" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p475-2">
+<p>It is uniformly granulated or studded with minute papille all over&#160;<a class="footnote-backref" href="#fnref:p475-2" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p475-3">
+<p>the surface; of a dark olive-green on the back, and a lighter one&#160;<a class="footnote-backref" href="#fnref:p475-3" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p475-4">
+<p>on the belly; with seven regularly interrupted lines running&#160;<a class="footnote-backref" href="#fnref:p475-4" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p475-5">
+<p>down the back, of which the central one is more continuous&#160;<a class="footnote-backref" href="#fnref:p475-5" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p475-6">
+<p>than the rest; no spots on the belly; a yellow line divides the&#160;<a class="footnote-backref" href="#fnref:p475-6" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p475-7">
+<p>dorsal from the ventral surface; and the head is provided with&#160;<a class="footnote-backref" href="#fnref:p475-7" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p475-8">
+<p>twelve eyes, which are arranged as follows:—Two in front of be, not arsenic, as its name would imply, but Selenite in a calcined form. It is prepared by the natives by placing equal parts of scleaa2&#160;<a class="footnote-backref" href="#fnref:p475-8" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="classified-catalogue.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CLASSIFIED CATALOGUE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CLASSIFIED CATALOGUE
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

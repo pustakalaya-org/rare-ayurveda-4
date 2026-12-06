@@ -1,0 +1,622 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-ic-2544765-text/part-i.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="chapter-ii-on-responsibility-for-death.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0421053afd"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. PART I. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-part-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. PART I.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Outlines of Medical Jurisprudence (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="outlines-of-medical-jurisprudence.html" class="md-nav__link">
+<span class="md-ellipsis">
+OUTLINES OF MEDICAL JURISPRUDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="outlines-of-medical-jurisprudence-for-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+OUTLINES OF MEDICAL JURISPRUDENCE FOR INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. PART I.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. PART I.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-part-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PART I.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-on-responsibility-for-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. ON RESPONSIBILITY FOR DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-circumstantial-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III. CIRCUMSTANTIAL EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-progress-of-decomposition-and-inference.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV. PROGRESS OF DECOMPOSITION AND INFERENCE REGARDING THE TIME OF DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-wounds-and-injuries-as-affecting-different-parts.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V. WOUNDS AND INJURIES AS AFFECTING DIFFERENT PARTS OF THE BODY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PART II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-hanging-and-strangulation.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER II. HANGING AND STRANGULATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-asphyxiasuffocation.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER III. ASPHYXIA—SUFFOCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-suffocation-from-gasesburying-alivesuicides.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IV. SUFFOCATION FROM GASES—BURYING ALIVE—SUICIDES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. PART III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-medical-jurisprudenceinfanticide-and-abortion.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER II. MEDICAL JURISPRUDENCE—INFANTICIDE AND ABORTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-medical-jurisprudenceabortionexposure-of-infants.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER III. MEDICAL JURISPRUDENCE—ABORTION—EXPOSURE OF INFANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. PART IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-poisonsirritantsarsenic.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER II. POISONS—IRRITANTS—ARSENIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-antimony-and-other-metallic-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER III. ANTIMONY AND OTHER METALLIC POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-acids-and-alkalies.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER IV. ACIDS AND ALKALIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-vegetable-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER V. VEGETABLE POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-vegetable-poisonsstrychnia.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER VI. VEGETABLE POISONS—STRYCHNIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-vegetable-poisonsdatura.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER VII. VEGETABLE POISONS—DATURA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-opium-and-other-vegetable-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER VIII. OPIUM AND OTHER VEGETABLE POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-animal-poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER IX. ANIMAL POISONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-chemico-legal-examinations.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER X. CHEMICO-LEGAL EXAMINATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-life-assurance.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XI. LIFE ASSURANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-insanity.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER XII. INSANITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-insanity-as-affecting-responsibility.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER XIII. INSANITY AS AFFECTING RESPONSIBILITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-part-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PART I.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-part-i">Chapter 1: PART I.<a class="headerlink" href="#chapter-1-part-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-part-i">1.1 PART I.<a class="headerlink" href="#11-part-i" title="Permanent link">&para;</a></h2>
+<p>WOUNDS AND INJURIES. MeEpicaL evidence is required principally in cases where the injuries have caused death. In cases where the injured person recovers, his own evidence is available, though it may often occur that medical evidence is required in corroboration, or to prove that the wounds have, or have not been self-inflicted. We will, therefore, first consider cases in which death has occurred. These may be divided into two classes: (1) death caused by wounds, or external injuries; and (2) death caused by hanging, drowning, suffocation, strangulation, smothering, and starvation. Under the head ‘ Wounds” fall all those injuries which</p>
+<p>What are wounds. come under the definition in the Penal Code of hurt and grievous hurt. It depends upon the nature of the hurt caused, the intention of the party causing it, and the result of the hurt, whether the accused is *guilty of simple hurt, grievous hurt, attempt to commit murder or murder itself.* This is the first and most important question which arises,</p>
+<p>Cause of death. and is one about which a doubt arises oftener in this country than in Europe. As already stated, it frequently happens that the apparent cause of death is not the actual cause of death. Itis, therefore, of the utmost importance, thatas soon as the dead body is discovered, the surrounding circumstances should be most carefully noted. When possible, a *The old surgical definition of a wound makes it consist in a sclution of continuity. This definition would not include contusions, concussions, bruises, simple fractures, dislocations and sprains, since the solution of continuity must, take place in the skin. These latter 4re generally termed mechanical injuries, but all these injuries of either kind fall naturally under the head of hurt, as defined in the Penal Code, corpse should be left untouched in the position it has been found until the arrival of the police, or, if they are too far distant, until it has been inspected by the village authorities.</p>
+<p>The result of this inspection must be at once reduced to writing, and in this document—called in this presidency a The inquest.</p>
+<p>mahazarnamah—every circumstance should be carefully noted. In the mofussil, the village magistrate occupies the position of the coroner, and it very often depends upon the accuracy with which his report is drawn up, and the confidence which can be placed upon it, whether a crime results in detection or not. The first point is the identification of the body. In this country, where there are so many wild animals, it is often very difficult to identify Identification of remains.</p>
+<p>human remains as being those of a supposed deceased person. A case occurred in the June sessions at Cuddapah,</p>
+<p>1883, in which the body of a woman, who had been killed twenty-six hours previously and left in a vanka or dry river-bed, was found entirely stripped of flesh. The body was, however, identified by a missing tooth in the jawbone and by some of the articles of clothing found lying near it.</p>
+<p>This is, probably, one of the most rapid cases on record in which all traces of flesh have been removed. Generally speaking, from three to four days elapse before all traces disappear, and, even after this lapse of time, bodies are</p>
+<p>- sometimes found almost intact. Owing to the scanty clothing which natives wear, it is often exceedingly difficult to identify remains, and it is, therefore, of importance that nothing should be omitted which can bear upon the question of identification. As a matter of fact, many cases have been convicted, and the convictions confirmed by the High</p>
+<p>Court, in which there has been no identification of the remains; but, as a general rule, in such a case, the sentence is generally not of death, but of transportation for life. This, however, is not invariably the rule, as will be seen by a reference to the Illustrative Cases, Nos. I and II.</p>
+<p>After the identification, the different heads enumerated What the mahazvarnamah at page 9 should be invariably discussed in detail, and, it should contain.</p>
+<p>must be remembered, that any evidence which may be afterwards brought forward regarding the condition of the body or the nature of the wounds, is looked upon with great suspicion. In order to be able to decide whether the death has been caused by wounds, it is necessary that there should be some evidence as to whether the wounds were caused before or after death. This is a question which the medical officer who inspects the body will be best able to decide; but still there are some circumstances which it is absolutely necessary the village authorities should note. In open wounds caused after death—</p>
+<p>Wounds caused</p>
+<p>(1) bleeding may occur, but itis never very copious;</p>
+<p>after death.</p>
+<p>(2) what does occur is venous, and is of a thin fluid character;</p>
+<p>(3) the edges of the wound are loose and close;</p>
+<p>(4) there is no coagulation of the blood. Cases have occurred, (see Illustrative Case V1), in which persons have died a natural death ; but after death, wounds have been inflicted, and the body has then been placed so as to throw suspicion on an enemy of the deceased’s family. In such a case as this, it would probably be easy to detect whether the wounds had been caused after death, but when death has been caused by one act of violence and other wounds are inflicted immediately afterwards, the symptoms given above will often be less marked. The retracted nature of the vessels and of the edges of the wound is one of</p>
+<p>Vessels. the safest signs of the wound having been caused during lifetime. This is a point which a medical man can better decide than a village magistrate, and, therefore, it should be an invariable rule that, however apparent the cause of death may seem to be, wherever it is clear, or wherever there is even a suspicion that violence of any kind has been used, the body should be «invariably sent to the nearest dispensary or hospital. This, owing to the establishment of q dispensary in almost every taluq of every district, has been of late years made possible. A few years ago, when there was generally only one hospital in a district of several thousand square miles, it was often impossible. Still, however, cases frequently occur in which bodies, where death has clearly been caused by violence, are not sent for medical, examination.,</p>
+<p>When the body is examined at the hospital, great care The post mor. tem, and attention must be bestowed upon all these points.</p>
+<p>There are regular rules regarding how a post mortem should be conducted, which will be found printed in Chapter X,</p>
+<p>Part IV, p. 261. The medical officer’s duty les exclusively with the body itself, the stomach and intestines he has nothing to do with; they must be sent to the chemical examiner. The necessity of care and cleanliness in the disposal of the stomach, &amp;c., is pointed out further on, but a case may -be here alluded to quoted by Beck, in which a stomach was negligently laid on some fine white sand. At the subsequent examination particles of this were found, and gave rise to an idea of poison by means of powdered glass. As, however, these particles must necessarily have been found outside the stomach, it is presumed that this idea was soon dispelled.</p>
+<p>If there are wounds on the body, note carefully their Size and description of wounds size and description, and the direction in which they run, to be noted.</p>
+<p>having, especial regard to any facts which may lead to Has the wound forming an opinion as to whether they were caused before. been inflicted or after death. Hzmorrhage is generally supposed to be before or after death P prima facie evidence that life was present when the wound was inflicted. This, however, is not always the case, because hemorrhage may in some cases be observed in a dead body, as, for instance, in cases of apoplexy, and in various forms of protracted or malignant fevers. In these instances, however, it is of a dark colour, and evidently more fluid and venous than in a natural state. There will also. be an absence of coagula. Again, blood sometimes flows from an incision in a dead body and sometimes even from a touch, which no doubt gave rise to the idea of a corpse bleeding if the murderer touched it. Bleeding, therefore, is no proof that the wound from which the blood comes</p>
+<p>‘was caused on the living body. “ But” (says Beck) “ hwmorrhage may be wanting (from the wound), and on dissection the blood is found fluid in the heart and its large vessels, the spinal canal, the lungs, or the brain. Is this to be deemed a proof of violent death? I apprehend not. All that can be said is that fluidity is most common in such cases as from narcotic poisons, lightning and the like; but it is also observed in sudden death from ordinary causes, and particularly in apoplexy, and even is occasionally not wanting in the usual forms of disease that come under the examination of the anatomist.” The same remarks refer to bruises, and a careful exami-</p>
+<p>Contused wounds, nation is required in order to decide whether they have been caused before or after death. It is a settled point that unless caused immediately after death, a blow is not capable of causing ecchymosis. Casper has shown by a number of careful experiments, that, in the same way, the application of fire is not capable of causing on a dead body the appearance of vesicles caused on a living one. It is, however, of importance to remember that, although blows inflicted shortly after death will imitate contusions caused during life, still they will only imitate slight contusions. A</p>
+<p>Difference between a blow severe blow caused after death will only produce the same caused before or after death. appearances as a slight contusion caused during life. H, therefore, it is palpable that the blow has been a severe one, and the appearances one would naturally expect from a severe blow, are wanting, (such as swelling from the extent of the extravasation, a yellow margin round the black mark, effusion of blood into the cellular tissue, and an incorporation of blood with the whole true skin, rendering it black, and increasing in firmness and resistance), there can be no doubt that the blow has been caused after death, even though there may be ecchymosis.—(See Investigations of Dr. Christison at Edinburgh in reference to the murders by Burke and Hare.) It cannot, however, be taken as a hard and fast rule, that blood after death will not coagu-</p>
+<p>Rule not to be taken asa hi Jate, for Dr. Christison says in his paper on the effects of and fast one, blows after death, that he has known blood to coagulate firmly eight hours after death, and to have seen blood coagulate as it flowed in a post mortem examination, in one mon in this country, which is calculated to cause death by shock, is the squeezing of the testicles. This, however, is generally accompanied by other injuries, and 1s</p>
+<p>‘alluded to under the head Suffocation. Where there are many wounds or marks of injuries, it is not necessary to prove that any one in particular was sufficient to cause death, for the shock to the system caused by a number of blows, not one of which would in itself be fatal, has often been proved to be sufficient to cause death.*</p>
+<p>Dr. Taylor’s remarks on this head are of such importance, Death of wounded persons from and especially in India, where, in the majority of cases, natural causes mistaken for prisoners are undefended by counsel, that they are given in violence.</p>
+<p>extenso: “It is by no means unusual for individuals who have received a wound, or sustained some personal injury, to die from latent natural causes; and as in the minds of non-professional persons, death may appear to be a direct result of the injury, the case can only be cleared up by the assistance of a medical practitioner. Such a coincidence has been witnessed in many cases of attempted suicide.</p>
+<p>A man has inflicted a severe wound on himself while labouring under disease ; or some morbid change tending to destroy life has occurred subsequently to the infliction of a wound, and death has followed. Without a careful examination of the body, it is impossible to refer death to the real cause. The importance of an accurate discrimination in @ case, in which wounds or personal injuries have been caused by another, must be obvious on the least reflection.</p>
+<p>A hasty opinion may involve the accused in a charge of manslaughter ; and although a barrister might be able to show on the trial that death was properly attributable, not to the wound, but to co-existing disease, yet it must be remembered, that the evidence of a surgeon before a coroner or magistrate, in remote parts of this country (England)</p>
+<p>may be the means of causing the person charged to be imprisoned for some months previously to the trial. In a<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">1</a></sup> case reported by Dr. Berncastle, the deceased, a boy, died from an internal strangulation of the intestine from morbid ‘causes after wrestling with another boy, who might, but for a careful inspection of the body, have been erroneously charged with having caused his death.”—(See Illustrative. Case VIII, p. 82.) On the other hand, death may often occur from wounds</p>
+<p>Death after long periods. after long periods, and the wounds may be the actual cause of death, though, perhaps, some other act of violence may be the apparent cause. Thus a case is related by Sir A. Cooper, of a gentleman who died ofan injury to the head recéived about two years previously. Taylor says that the longest interval at which a conviction has taken place from indirectly fatal causes is nine months. (Under this head, see Nlustrative Case IX, p. 38.) This is a question that is always asked in court, but is</p>
+<p>By what kind of weapon was thi one which it is not always possible to answer. It is of wound caused, course easy to say that an incised wound has been caused by a sharp-cutting instrument, a punctured wound by a pointed one, and a contused wound or a fracture by a blunt weapon ; but when the question goes further, and it is asked whether a particular weapon caused a particular wound, the answer can seldom be given with certainty. In this respect it ig necessary to remember that, owing to the contracting power of the skin and of the flesh, an incised or punctured wound, such as a stab, will always appear to be smaller than the instrument by which it has been inflicted. In the case of a cut (as, for instance, throat-cut) or a slash with a sword or bill-hook, the size of the wound depends to a great extent upon the amount of force used, and a small knife may inflict as large a wound as a big sword; but it often happens that the wound itself will afford evidence as td what weapon could not have been used. If the Weapon produced is a sharp knife, and the edges of the wound are jagged, torn and lacerated, it can be safely inferred that the wound was not caused by the knife; and the reverse is equally true. If the weapon is blunt with notches, and the edges of the wound are clean and show none of the signs which are to be found in wounds caused by'a blunt instrument, it is clear that some sharp weapon has been used. When, however, the appearance of the wound corresponds with the weapon produced, all that can be said, is that the wound might have been caused by such a weapon. It is in the power of a professional witness to declare positively that the wound could not possibly have been caused by the weapon shown to him, but it is not in his power to state positively that the weapon shown him did cause the wound. As regards fractures, the difficulty is even still greater. Bones vary in strength in different persons. The bones of some persons are so exceedingly brittle that they are capable of being fractured by a very small blow from a very light stick. The same refers to the skull, which, with some persons, is much thicker than with others. A very com- The rice-pound- mon weapon, which is in this Presidency used in sudden as- “ saults and quarrels, especially between men and women, is the rice-pounder. It is very strange, but Dr. Norman Chevers makes no mention of wounds caused by this deadly weapon, and we can, therefore, only suppose that in the North they are of rare occurrence. The rice-pounder is generally made,of hard wood ; is about three and a half feet long and about one and a half to two inches in diameter ; at one end it is shod with a thin but strong iron plate about an inch or an inch and a halfin length. A strong blow from a weapon of this kind is almost certain death, and if, as is generally the case, it falls upon the head, a terrific fracture of the skull is the result. It often occurs, however, that the assailant is not content with inflicting one blow, but strikestwo or three, sometimes dashing out the brains of his victim and fracturing the skull to pieces. In some cases a single blow from a weapon of this kind will produce a clean cut in the skull difficult to be distinguished from a sword-cut. Murders with a rice-pounder are generally the result of a quarrel, in which one or both the parties concerned have made use of the foul terms of abuse, which are so common amongst the lower classes of natives; and, as far as I can judge from my own experience, and from a perusal of the printed reports of the Foujdaree Udalut and High Courts, are most com-. mon in the so-called Ceded districts: Bellary, Kurnool and Cuddapah, though they also occur occasionally in the other districts. Where death has been caused by one or a number of blows, a description of the wounds is of importance as likely to throw light upon the amount of violence used, and, therefore, upon the intention of the offender. As</p>
+<p>Presumption of intention from has been said before, death from a rice-pounder is often the the weapon and violence used. result of a sudden quarrel, but the weapon itself is of so imminently deadly a nature, that it must be in the knowledge of any person of ordinary understanding that a blow from such a weapon is likely to cause death; so that unless grave provocation can be shown, the offender is generally found guilty of murder: itis, however, usual in such cases for the judge to recommend a mitigation of punishment. Thus in the February sessions, 1884, at Cuddapah, a man was convicted of causing the death of a woman in this manner. The prisoner was quarrelling with and beating his wife, when the deceased, his aunt, interfered and expostulated with him. The prisoner seized a rice-pounder, struck the deceased three times on the head and thrice on the body. The head was smashed to pieces, and some of the brain protruded. Death after the first blow appears to have been instantaneous. The judge found the prisoner guilty of murder and passed sentence of transportatjon for life ; but, at the same time, recommended to the High Court a mitigation. This sentence was confirmed on appeal, and a reduction to five years’ rigorous imprisonment was applied for.</p>
+<p>In Bengal, the weapon with which fractures are most commonly caused, appears (according to Dr. Chevers) to be the lattee, a long thin bamboo, used by most natives in walking, and frequently furnished at one end with a small iron ferrule. A weapon of this kind is also calculated to inflict a severe wound, especially upon the head ; but the use of it is not so imminently dangerous to life as is that of a rice-pounder, and the intention of the offender will, therefore, be best shown by the amount of violence used. It Should, however, be remembered that, when once the passion of a native is aroused, so far as to strike a blow, he seems to be often seized with a kind of frenzy for blood, and goes on striking long after his victim is dead. When in this state of passion he is probably incapable of judging of the consequence of his acts, and it will be a matter for evidence whether this passion has been excited by grave and sufficient provocation. The privilege of causing death in the exercise of the right of private defence, continues only as long as the danger to person or to property exists. Any violence used, after such danger, and with it the right of defence has ceased, is a criminal act. Thus if a man is attacked: by a thief or a robber, and he disables him with one blow without killing him, the danger to him has ceased, and he would not be justified in inflicting a series of other blows; and if by so doing he caused death, he would be legally responsible. In a case of this kind, however, this blood frenzy which is so often excited, would, probably, be taken into account in awarding the punishment. For a somewhat interesting and novel case of this kind, see Ilustrative Case No, X, p. 39, see also case reported at p. 14,</p>
+<p>(Part I, Chapter I.) Non-identification of remains. I. . Reg. v. Sundanem. Madura, May to June 1859.— Deceased was induced by two others to leave his village under the pretext of looking for stolen cattle. On the way he was murdered. On the fourth day the remains were found—* his skull in three or four places, grey hairs, a pair of shoes, and a bag with flint and steel. The jackals, vultures, &amp;c., had nearly picked the bones clean.” There was circumstantial evidence, and the sentence was: death to first prisoner ; transportation for life to second.— (Madras Reports of Foujdaree Udalut, 1859.) II. Reg. v. Mahabalaya. Honore, June 1859.—Deceased was a Brahmin, who had been sent to cash a hoondee (or cheque). This was on a Friday. He did not return, and on the following Wednesday the remains of a man, with a Brahminical thread, were found. ‘she witnesses could not identify the body, as the features were entirely decomposed.” Some cloths near the body were identified, and certain persons who had been last seen with deceased, were, on the strength of circumstantial evidence, convicted. The sessions judge recommended transportation for life, because the body had not been clearly identified, but the High Court (Foujdaree Udalut) seeing no reason to doubt that the remains were those of the missing man, sentenced to death.—(Lbid.) III.—Cause of death doubtful.</p>
+<p>Reg. v. Munisami Chetty. Chittoor, August 1861.—In this case the prisoner- was the brother of the deceased, and was charged with having killed him by stabbing him m the eye with a style. An eye-witness spoke to having seen the prisoner stab the deceased in the left eye with a style, and, on interfering, to have received a stab in the breast. Other witnesses spoke to having seen blood issuing from the eye after death. Death followed very rapidly. The body was examined in the hospital two days afterwards. One dresser said that the body was so swollen that he could not discover any wounds. He opened the left eye and temple, but without any results ; another dresser stated that he saw ‘a small wound in the corner of the left eye, which he believes to have been the result of a puncture by a needle.” The zillah surgeon examined the skull eighteen days after death, and found nothing unnatural about the osseous structure of the orbital cavity, but admitted that there was a fissure through which the style might have been forced to the brain through the eye-ball, but could not speak with certainty owing to the advanced stage of decomposition. Verdici— Guilty of causing death in the manner described. Sentence— Three years’ imprisonment with hard labour. In this case it is difficult to understand how a stab of such violence, as to cause almost instantaneous death, could have left such very faint traces. There were, two days after death, when decomposition could scarcely have set in, no other marks of injury on the body. In this case a description of the wound by the village authorities should have been made. The examination by the dressers seems to have been scarcely satisfactory.—(Zbid., 1861.) IV.—Cause of death presumed. (Death from shock.) Reg. v. Kolorkandiyilo Ramotti. Tellicherry, September 1861.—In this case it was alleged, on the one hand, that the deceased had died of cholera, and, on the other, from the effects of a beating he had received the evening before. No post mortem was made ; several witnesses proved the beating, and others, whose statements contained contradictions, spoke to vomiting and purging. The judge (Mr. Holloway) remarked, ‘I am satisfied with the assessors that, after this beating, the deceased, a man in good health, lay down greatly enfeebled ; that he never recovered from its effects, and that he died of this beating early next morning.” The judge disbelieved the evidence regarding the cholera, and, quoting Dr. Taylor, presumed that death followed from exhaustion and a shock to the nervous system. The body appears to have been quickly buried with the knowledge of the village authorities, who are supposed to have connived in representing the death as from cholera. In the case above quoted, the accused were found guilty of having caused the death of the deceased by beating, and sentenced to three, five, and one year’s imprisonment respectively. The sentence was confirmed by the High Court. A proper inquest and mahazarnamah drawn up by the village authorities, would clearly have been more satisfactory. As bearing upon this, a case may be quoted which occurred within the experience of the author. During the famine of 1876-77, the officer in charge of the relief camp at Madanapally, paid the camp a visit at night in order to see whether everything was in order. The camp was composed of straw and thatch huts, and the orders were that no lights should be allowed anywhere except in the kitchen, which was built of brick. One of the warders was found asleep with a light in his hut—a lean-to—which he had thrust under the straw of the roof from which the flame was an inch or two distant. The officer pulled the man out, gave him a sound beating on the posterior with his hunting thong, and turned him out of the camp. On his way to the town, which was about two miles distant, the man was seized with cholera, and died of this disease early next morning in hospital. V.—Cause of death mistaken. A widow named Montbailly, of inebriated habits, was found dead in her room, lying on a trunk with sharp edges. Thirty-two hours after death the body was inspected by a physician and surgeon, who reported that they found ecchymosis and contusions on the arms, thorax, and particularly over the third, fourth and fifth ribs. The neck and upper part of the breast were also ecchymosed. The head was swelled, blood was extravasated under the skin of the face, and the nose was filled with clotted blood. On the eyelid there was a wound of nine or ten lines in extent, which penetrated to the orbit, and which might have been ‘caused by a sharp or cutting instrument, but could not, in their opinion, have produced sudden death. It was reported that the wounds might have been caused either by severe blows or by a fall. A physician, who was present at the post mortem, but who took no part in it, gave evidence that the eye was ecchymosed, and that the edges of the wound were irregular and indented.</p>
+<p>This evidence, together with proof of frequent quarrels between deceased and her son and daughter-in-law, who lived in the same house, led to the conviction of the latter. The son was broken on the wheel, but the daughter-in-law, owing to pregnancy, obtained a respite. During the interval, the celebrated Dr. Louis was consulted, and the result of his investigation was, that there was no proof of the commission of murder, but rather of death from apoplexy, or some other cause. The following were amongst his reasofis for this opinion: Intemperance predisposes to sanguineous apoplexy, and the head of the deceased should have been opened in order that the condition of the internal parts could have explafmed the cause of the hemorrhage. A person in a state of intoxication, and, therefore, predisposed to apoplexy, would, on falling against any sharp-edged substance, naturally lose a considerable quantity of blood, and also have the arteries and veins of the head much distended. It was held impossible that hemorrhage from the wound in the eye could have caused death. As to the ecchymosis, or livid spots on the thorax and arms which were attributed to blows or a fall, M. Louis observed that they were the ordinary appearances found on those who die im @ state of intoxication. The result of this further medical evidence was that the former decision was revoked, and the memory of the executed son was exonerated two years after his execution (1772).—(Case quoted by Beck.) V1i—Mutrlation of bodtes after death. Dr. Norman Chevers quotes several cases of this kind. This mutilation is caused either to prevent identification, as in the case of a wounded thief decapitated by the other members of his gang; or else to throw suspicion upon innocent persons. There are many instances of the former. That given by Herodotus, of a thief caught in a trap whilst plundering the king’s treasury, and who begged his brother, who accompanied him, to cut off his head, is probably the oldest on record. Similar cases have occurred in Bengal, and are quoted by Dr. Chevers, ex. gra: In August 1869, the papers reported a daring dacoity in the village of Hasalong in Lohardugga. The robbers were chased by the zemindar and a fight ensued, in which two of the gang were badly wounded. Their comrades, however, succeeded in cutting off and carrying away their heads, so as to prevent identification. Regarding mutilation of dead bodies, in order to throw suspicion on innocent persons, there are also’several recorded instances. ‘Ill-will having for some months existed between a ticcadar of Patna and his ryots, the latter resolved to bring him into trouble. With this view they murdered Chumma Gowalah, an unfortunate cripple, and then laid his death at the door of the tjccadar. Ten persons were tried, of whom two were hanged.” —(Chevers.) In the Nizamut Udalut Reports for Bengal, Vol. VI, 1856, a similar case is reported from Tirhoot. The body of a deaf and dumb beggar was found fearfully hacked and cut, leaning against the house of a person against whom the accused had a grudge. Four persons were convicted by the judge, but were acquitted by the higher court. In my copy of Dr. Chevers’ book, I find the following MS. footnote with reference to this subject: “‘I remember in a case tried by the sessions court of Cuddapah (circa 69 or 70), where the defence was that deceased had been murdered to get the prisoners into trouble, the judge (Mr. Hutchins) disbelieved that any thing so unnatural could have taken place, and severely reprimanded prisoner’s counsel for adopting this line of defence.”’</p>
+<p>It is in my recollection that a similar case occurred in Trichinopoly about twenty-five years ago, but I am unable to find the record. In that case an old man induced his sons to kill him (telling them that he must anyway die soon), and place his body in such a place as to cast suspicion on a relative with whom the family was at enmity. This was done and the trick very nearly proved successful, the relative being put upon his trial and narrowly escaping conviction. He was, however, acquitted, and the guilty parties detected.</p>
+<p>“Probably the most atrocious case of the kind on record is that of a woman in the Patna District, who poisoned her own little daughter, and having concealed her body on the premises of a neighbour with whom she was at enmity, accused him of having murdered her.”—(Chevers.)</p>
+<p>Again: ‘It is a well known practice in India where a death occurs suddenly from natural causes to a member of one or two rival houses, for his relatives to inflict various wounds upon the corpse and to place it in a spot, where it may be readily discovered, near their enemy’s dwelling.” — (Lbid )</p>
+<p>Vil.—Nature of wounds a test of whether the case zs one of suicide or murder. * The following case was tried at the April sessions of the Cuddapah court (1884). Hearing a noise in his neighbour’s backyard, early one morning before dawn, the person hearing it went and awoke the inmates. On going to the backyard, the form of a person was seen leaving it, and on going a little further, a female servant of the house was found lying in a pool of blood with her throat cut. No weapon of any kind could be found near the body. The woman was sensible, but could not speak. On the prisoner, a servant of the same house, who slept in the backyard, being arrested and placed amongst others, she pointed him out as the person who had stabbed her. Prisoner’s defence was, that the woman had asked him to elope with her, _on his refusal, had cut her own throat. The woman was taken to the hospital and lived for several days. The wounds were described by the medical officer as being from right to left. There were two gashes, and in each the deepest part was to the right and the gash tailed off to the left. The woman was right-handed. Held, that this could not be a case of suicide, as a right-handed person would most improbably have used the left hand ; would still more improbably have been able to inflict two gashes with the left hand, and if she had done so, some weapon must have been found near the body. Sentence: Death, which was confirmed by the High Court.</p>
+<p>VITI.—Cases where the real cause of death was different from the apparent one.</p>
+<p>In March 1867, a woman, xtat 73, was charged with causing the death of a pauper, by striking her on the cheek. The deceased became insensible and died in ten minutes. On inspection, it was found that death had been caused by the rupture of an aneurism of the aorta. The medical opinion was that the blow might have accelerated a fatal result of the disease.—(Taylor.) In another case (Reg. v. Champlonier, 1854,) an old man passing on the road was struck on the forehead by a stone thrown by the prisoner. There was a contused wound and the nose bled profusely. The bleeding was arrested, and on the following’ day the man was considered out of danger. Ata later period of the day, however, the deceased was seized with an apoplectic fit, from which he did not recover. The appearance of the brain was sufficient to account for death, but the medical man could not undertake to say that the injury by the stone had in any way produced these appearances. The prisoner was acquitted.—(Llbzd.) Dr. Chevers mentions many cases in which persons, who have first of all been killed, have afterwards been hung up so as to cause an impression that they had committed suicide ; and a case only lately occurred in which the body of a man found hanging was, on dissection, proved to contain a large quantity of arsenic, thus rendering it probable that he had been poisoned before being hung up.</p>
+<p>IX.— Death after long periods.*</p>
+<p>It is generally believed that wounds of the heart produce almost instantaneous death. Various causes, however, may exist which prevent such wounds from proving fatal for hours and days, and sometimes even for weeks.</p>
+<p>Dr. Taylor mentions that out of twenty-nine instances of penetrating wounds of the heart, only two proved fatal within forty-eight hours. In the others death took place at the varying periods of from four to twenty-eight days.</p>
+<p>Dr. Chevers quotes the case narrated by Mr. William White of Rangoon. “ A soldier was wounded in the storming of the Great Pagoda on 14th April 1852. The ball entered a little above the anterior fold of the left axilla, taking an oblique direction to the cavity of the chest. At first he appeared to be doing well, and the wound closed. Subsequently his health declined with feverish symptoms and evidence of pulmonary disease. A few days before his death it was noticed that the action of the heart was weak but natural, its systole and diastole regular and equal. He died worn out and emaciated on the 24th June. On examination, the bullet was found in the left ventricle of the heart, in its most interior part, crossed and recrossed by the corde, tendinne and carnez columne in every part. A rather peculiar case occurred at Calicut in 1857, (Reports of Madras Foujdaree Udalut, Vol. VII). Deceased was assaulted by the prisoner armed with a toddy knife, and terrible gashes were inflicted upon the head, neck, &amp;c. This was on 8th April. Deceased was removed to the hospital, and there he died on the 21st May; not of the wounds, but of dysentery. The apothecary deposed that ‘dysentery was the sole cause of death, but I am of opinion that he would have died from the number of wounds received and the necessary enfeebling of his constitution in</p>
+<p>#* See also Taylor, Vol. I, 647.</p>
+<p>Reg. v, Sullivan, C. C. C., September, 1853. consequence.” The priscner was convicted of wounding with intent to murder, and sentenced to imprisonment for life with hard labour. X.—Death caused under a false plea of private defence. This case was tried at Cuddapah in the July sessions of 1883. The prisoner appears in the middle of the night to have raised an alarm that some one was breaking into one of the houses. He at once went to the house, and, seeing a person creeping out of a hole in the wall, he attacked him with a bill-hook and almost cut him to pieces. He alleged, in his defence, that he had done this because he considered the man to he arobber. He had at one time been employed as ‘a watchman in the village, but at the time of the occurrence was no longer so employed. It was proved at the trial, that the prisoner and the deceased were two thieves. A dispute had occurred between them; the quarrel had been patched up, and the prisoner induced the deceased to join him in the very offence at which the crime occurred, -When the deceased had got inside the house, the prisoner raised the alarm, and then, as the deceased crept out of the hole in the wall, at once attacked him in so savage a manner that death must have been instantaneous. Prisoner was found guilty of murder and sentenced to death; but, on appeal, this sentence was reduced by the High Court to transportation for life.</p>
+<p><em>Scan pages 30–48 of the <a href="https://www.indianculture.gov.in/rare-books/title=Outlines_of_Medical_Jurisprudence_for_Indian_Cr.../nid=2544765">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p35-1">
+<p>See Taylor Vol. I, page Refer also Reg. v. Jones, Warnick, 1881.</p>
+<p>Reg, v. Sayers 0. O. 0. Aug., 184).</p>
+<p>Reg [Skt.] Laws, Norwich Lent, 1854.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="chapter-ii-on-responsibility-for-death.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. CHAPTER II. ON RESPONSIBILITY FOR DEATH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. CHAPTER II. ON RESPONSIBILITY FOR DEATH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
