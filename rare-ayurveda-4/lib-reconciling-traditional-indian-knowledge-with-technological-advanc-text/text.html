@@ -1,0 +1,502 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-reconciling-traditional-indian-knowledge-with-technological-advanc-text/text.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="../lib-sgng-10647-critical-analysis-of-lakshana-and-parihara-of-manorogas-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b0c6c2d688"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#title-pages-and-contents" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Reconciling Traditional Indian Knowledge with Technological Advancements (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#title-pages-and-contents" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#title-pages-and-contents" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="title-pages-and-contents">Title Pages and Contents<a class="headerlink" href="#title-pages-and-contents" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 1–1 of the <a href="https://archive.org/details/reconciling-traditional-indian-knowledge-with-technological-advancements">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>https://goldncloudpublications.com</p>
+<p>Page No: 2816-2821 https://doi.org/10.47392/IRJAEM.2024.0411 Reconciling Traditional Indian Knowledge with Technological Advancements Ms. Portia1, Dr.Rainu Gupta2 1Research Scholar Department of Education, Sanskriti University, Mathura, India. 2Dean Department of Education, Sanskriti University, Mathura, Indi. Email: shiyaa.sharma705@gmail.com1, dean.soe@sanskriti.edu.in2 Abstract Indian knowledge is both a dynamic process and a practice. This article explores the basic elements of IKS and how they contribute to overall development. This forms the basis for understanding IKS. Education: IKS includes a variety of activities such as Ayurveda, herbal medicine, nutrition, lifestyle changes, spiritual and physical healing. Yoga is a physical method of thinking, breathing and calming the mind. Indian philosophy examines reality, consciousness and the self, and philosophies such as Vedanta provide a foundation for morality and spiritual development. Sanskrit: An ancient language used to promote spiritual understanding and wisdom. Arts: Classical dance, music, and other performing arts training promote self-awareness and discipline. This integration has many benefits. Holistic development: ICS supports the development of people’s physical, mental, and spiritual health in addition to education. This should include activities such as yoga, meditation, and the incorporation of art into the classroom; Mental and emotional health-enhancing research has shown that various ICS techniques, such as yoga and meditation, can reduce stress, increase energy, and improve mood. Cultural Perspective: Learning IKS can improve students' cultural and social awareness. This encourages people to feel a sense of community and belonging and enables them to embrace their heritage. This helps keep people safe and improve people's lives. Combining traditional Indian knowledge with modern technological advancements is a fascinating and worthwhile endeavour. This combination can provide new solutions and promote the development of various industries through the combination of time and technology. Key Words: Ayurveda, Yoga, Spiritualism, Mental Health, Self-Awareness, Holistic Development, Sustainability, Values, etc. 1. Introduction Over millennia, a wide range of techniques and ideas transcends many disciplines and provides a known as Traditional Indian Knowledge Systems worldview encompassing a wide spectrum of (IKS) have developed and made major contributions knowledge.</p>
+<p>Swami</p>
+<p>Vivekananda was the to a number of sectors, including environmental personification of individualistic philosophy, who management, architecture, medicine, and spread Indian knowledge to the western world. When agriculture.</p>
+<p>These systems are frequently there is an epidemic, when people are suffering from distinguished by their all-encompassing strategy, all kinds of hardships, his philosophy of life becomes which prioritizes community well-being and important. In this study, a method has been sustainability.</p>
+<p>Innovative answers today's developed to develop the self-concept and anxiety of problems could be achieved by fusing IKS with primary school students by utilizing the ideas and contemporary scientific approaches, especially in the methods of Swami Vivekananda. [1] As we continue fields of sustainable development and healthcare.</p>
+<p>to learn and develop, this system will provide The Indian Knowledge System (IKS) is a testament valuable information to support progress in the to the richness of Indian knowledge and culture. It twenty-first century. This article explores the core IRJAEM</p>
+<p>2816 https://goldncloudpublications.com</p>
+<p>Page No: 2816-2821 https://doi.org/10.47392/IRJAEM.2024.0411 concepts of Indian Education System and how they</p>
+<p>2.4 Ancient Texts can be used to achieve holistic development. It looks</p>
+<p>Explore foundational texts such as the Vedas, at specific practices such as yoga and Ayurveda, how</p>
+<p>Upanishads, Bhagavad Gita and the Yoga Sutras. they impact many aspects of people’s lives, and how</p>
+<p>This text delves into the philosophical foundations of they work well with today’s medical equipment. This the Indian knowledge system and its approach to its rapidly changing world makes it crucial to embrace overall development. development in every aspect of human life. [2]</p>
+<p>2.5 Inter Connection 2. Enduring Attraction: A Holistic Approach to</p>
+<p>IKS recognizes the connection between body, mind, Indian Knowledge System soul and spirit. It believes that a healthy life is one in In the past, India was a leader in many scientific which all live in harmony. Practices like Ayurveda fields, making substantial contributions promote sustainability and respect for natural metallurgy, mathematics, and environmental resources. It helps a lot in understanding its meaning management. For example, the base-ten decimal and desired results. It shows a good understanding. system and the concept of zero were created by</p>
+<p>It is similar to the moral path that leads to life. ancient Indian mathematicians, and they are still</p>
+<p>Reduce stress and encourage positive thinking. fundamental to modern mathematics. Furthermore,</p>
+<p>Follow-through – Encourages progress and a sense India's age-old agricultural and medical traditions, of continuous learning and growth. [4] including Ayurveda, offer insightful knowledge that</p>
+<p>3. The Concept of Panchakoshas being increasingly acknowledged for its</p>
+<p>During the Vedic period, the study of the Vedas and applicability in the modern world.Indian Knowledge</p>
+<p>Vedic literature as well as moral and spiritual System has a long history of providing detailed teachings dominated the curriculum. Other subjects advice to achieve this goal. This unity promotes the taught included logic, astrology, literature, well-being of individuals and society as a whole, linguistics and philosophy. The curriculum also making IKS unique in today’s world of division and included physical education classes. Students had to conflict. It is a treasure trove of ancient wisdom learn skills such as horse riding, archery, wrestling, about good growth in all areas of life. Its goals go hunting, jumping and dancing. Ayurveda or beyond education to create good skills. IKS supports</p>
+<p>Ciktsavidya (Medicine and Surgery), Astronomy, growth in the following ways</p>
+<p>Mathematics, Arthashastra and other subjects and 2.1 Integration of Mind, Body and Spirit studies were given importance in the curriculum. In IKS offers practices such as yoga and meditation to</p>
+<p>Indian</p>
+<p>Vedic philosophy, koshas are five enhance body, health and spiritual knowledge.</p>
+<p>interconnected layers or sheaths that surround the Integration of sports and extracurricular activities true Self or Atman. These stages represent different into education. Students gain knowledge which parts of our lives, from the physical to the spiritual. includes many disciplines and practices developed</p>
+<p>Understanding the koshas can help us gain a deeper and refined over thousands of years:</p>
+<p>understanding of ourselves and our place in the 2.2 Ayurveda universe. This ancient medicine focuses on health, lifestyle</p>
+<p>3.1 AnnamayaKosha (Food Sheath) and healing through herbs. A physical body,</p>
+<p>Annamaya Kosha is the outer layer and represents breathing and meditation method designed to our body. It is composed of five elements: earth, enhance the body and mind. It believed to enhance water, fire, air and space. This system is responsible intellectual and spiritual knowledge for our body structure, perception, and bodily 2.3 Indian Classical Arts functions. [5] Dance, music and other arts are seen as a way to</p>
+<p>3.2 PranamayaKosha (Sheath of Life Energy) develop personal creativity, discipline and</p>
+<p>Pranamaya Kosha is wrapped around Annamaya knowledge. [3]</p>
+<p>Kosha and is the Sheath of Life Energy. It controls our energy, or prana, which powers the body and IRJAEM</p>
+<p>2817 https://goldncloudpublications.com</p>
+<p>Page No: 2816-2821 https://doi.org/10.47392/IRJAEM.2024.0411 supports all of its functions. Prana is often associated also mental and emotional health. It fosters a sense with breathing, but it also includes the energy that of responsibility and social accountability. circulates slowly throughout the body.</p>
+<p>4.2 Spiritual Development 3.3 ManomayaKosha(SpiritualSheath)</p>
+<p>The philosophical and moral teachings of IKS can ManomayaKosha is the spiritual sheath beneath bring purpose and meaning to life. It's about living in Annamaya and Pranamaya Kosha. It involves our harmony. It is a pursuit of wisdom that includes thoughts, emotions and intellect. This process is moral development, technical education, and responsible for our thoughts, emotions, feelings and physical education. This partnership is designed to decisions.</p>
+<p>support quality editors who can contribute to the community. A world where IKS integration makes 3.4 VignanamayaKosha (Sheath of Wisdom) Vignanamaya Kosha is located in Manomeya Kosha sense. By combining traditional knowledge with and is the sheath of wisdom. It represents our higher current advances, we can solve complex problems. intelligence, imagination and insight. This process</p>
+<p>4.3 Teaching Ethics and Responsibility allows us to gain deeper knowledge, understand</p>
+<p>In IKS can help develop ethics and responsibility. abstract concepts and make conscious choices. [6]</p>
+<p>This system focuses on the whole and provides a 3.5 AnandamayaKosha (Sleeve of Happiness)</p>
+<p>unique perspective on every aspect of life. By The inner layer, Anandamaya Kosha, is the Sleeve of combining wisdom with today’s knowledge, we can Happiness. It is the source of our true happiness, work to make the future more balanced and peace and inner satisfaction. This level transcends prosperous, and to improve the health of people and the boundaries of the mind and connects us to our society. Combining these principles with modern spiritual essence. By understanding and working advances in medicine, psychology, and education with Kosha we can create a balanced, harmonious can create health. [7] and fulfilling life. Yoga, meditation, and other</p>
+<p>4.4 Complementary Medicine practices can help us access and activate the deeper</p>
+<p>Ayurveda principles can be explored alongside processes of our lives, leading to greater self-traditional medicine for the maintenance of mental awareness and spiritual awareness.</p>
+<p>health. 4. Incorporate IKS Principles into Holistic</p>
+<p>5. Multiculturalism Portrays the Multifaceted Development</p>
+<p>Nature of India’s Knowledge System for All- In order to find areas of overlap, ancient knowledge</p>
+<p>Round Development and modern technology must be critically analysed.</p>
+<p>The rich cultural fabric of India is woven into the In order to improve sustainability and food security, fabric of its knowledge system and contributes to the this involves combining contemporary farming concept of all-round development. This difference is practices with traditional agricultural approaches reflected in the following that support biodiversity. For instance, satellite</p>
+<p>5.1 Multilingualism technology has allowed India's antiquated water</p>
+<p>In the Indian experience, one language is not collecting methods to be restored, illustrating how preferred over another. Sanskrit, Tamil, Hindi and old knowledge can be modified and combined with many other regional languages preserve intellectual contemporary advancements for efficient resource texts, encourage cooperation and preserve culture. management.Some of the key benefits of holistic</p>
+<p>This contact encourages respect for different views growth from incorporating IKS principles into in education. It fosters creativity, discipline and holistic development are appreciation of leadership. There are many ways to 4.1 Increases Physical Strength become self-reliant.</p>
+<p>This exposure broadens Practices like Ayurveda and yoga Improve health, students’ understanding of the human experience and immunity and control the disease. It promotes fosters tolerance. Integrating this knowledge can practices that promote not only physical health but foster environmental awareness and respect for traditional ways of life. They have a strong sense of IRJAEM</p>
+<p>2818 https://goldncloudpublications.com</p>
+<p>Page No: 2816-2821 https://doi.org/10.47392/IRJAEM.2024.0411 identity with their own culture. They are able to meet</p>
+<p>Indication (GI) tags can play a significant role in the challenges of today’s world while staying supporting the overall development of Indian connected to their roots. GIs come in many forms.</p>
+<p>Information System (IKS) in several ways [8] 5.2 SaviorWisdom</p>
+<p>6.1 Preservation and Information The IKS has many words that have been passed</p>
+<p>GI tags can support the storage and preservation of down through the ages and are often associated with the following information: written information. specific places and groups. The geographic map</p>
+<p>Specialized products, agricultural, handicrafts and identifies the relationship between the quality of the art books. This evidence can be passed on to future product and its place of origin and serves as a generations and incorporated into educational and verification of this knowledge. This guarantee research materials. Such recognition could increase requires that the traditional methods and techniques awareness of the value of IKS and encourage further used to produce the product be recorded and research and development in these areas. When preserved to ensure the preservation of this products are recognized and sold at higher prices, the knowledge. Geographical markers can support these livelihoods of workers, farmers and skilled workers communities by giving them legal rights and giving improve. [9] them higher prices for goods. Through these</p>
+<p>6.2 Economic Growth financial benefits, they are encouraged to use their</p>
+<p>This economic development can support the traditional skills, which helps preserve them and pass preservation and dissemination of this knowledge. them on to future generations.</p>
+<p>This improves quality control and ensures that customers receive the right products as per 5.3 Promote Fair Trade Geographical information helps prevent the requirements. Geo-information can support the counterfeiting of these products. This prevents sustainability of these processes and create markets companies from engaging in unfair competition and for products that are compatible with nature. ensures that customers receive good, quality</p>
+<p>Puram Silk Sari: Kanchipuram silk saris are famous products. This promotes fair trade and helps local for their designs, rich colours and use of zari work. farmers and workers be more productive. This has</p>
+<p>Geographical indications on Kanchipuram saris help the potential to improve the image of IKS products prevent field collisions and ensure product quality. and increase their attractiveness to customers both at</p>
+<p>The ridges in the mountains have a special growth. home and abroad. This increased demand can</p>
+<p>The geographical indication given to Darjeeling tea improve the financial prospects of this information protects the reputation of this tea and ensures that system. This will not only help create awareness consumers get real Darjeeling tea. A special type of about the complexity and richness of IKS but also cotton grown in the region. Known for its softness, provide a useful resource for researchers. [7]</p>
+<p>durability and natural insulating properties. The 6. Geographical Indication (Gi)</p>
+<p>geographical indication of Munsari cotton helps One strategy to help the younger generation develop preserve the evolving culture and support this unique a respect and understanding of these historic experience. They create a framework that supports institutions is to incorporate IKS into school and protects the ICS while ensuring the success of curricula. Incorporating experiential learning and communities with these experiences. [10] value-based education rooted on conventional</p>
+<p>7. Integrating Traditional Indian Knowledge beliefs into educational frameworks might help with Technological Advancements students make links between contemporary scientific</p>
+<p>Combining traditional Indian knowledge with techniques and their cultural heritage.</p>
+<p>The modern technological advancements is a fascinating significance of this integration is emphasized by and valuable endeavour. This combination can initiatives like the National Education Policy 2020 as provide new solutions and enhance the development a way to develop individuals who are knowledgeable of various industries by combining time and and have strong cultural ties. Geographical IRJAEM</p>
+<p>2819 https://goldncloudpublications.com</p>
+<p>Page No: 2816-2821 https://doi.org/10.47392/IRJAEM.2024.0411 technology. Here are some areas where this methods such as solar and wind energy can be integration is particularly relevant enhanced with modern technology. For example, 7.1 Ayurveda and Modern Medicine combining solar water heating systems with Ayurveda Dharma, traditional Indian Medical advanced materials, designs and technology can be treatment, guides health. By combining Ayurveda very effective. principles with modern diagnostic and therapeutic</p>
+<p>7.6 Community engagement tools, we can develop a personalized approach to</p>
+<p>Involve communities to ensure that traditional medicine and new treatments. For example, AI can knowledge is used in ways that are meaningful and analyse Ayurveda texts to identify new therapies or useful to them and leadership. treatment strategies, especially in remote areas</p>
+<p>Conclusion where skills are scarce. Agricultural practices such</p>
+<p>Interdisciplinary research that capitalizes on the as crop rotation, pest control, and organic fertilizers advantages of both fields should be the main can be improved with modern technology. For emphasis of the reconciliation of Traditional Indian example, drones and sensors can be used to monitor</p>
+<p>Knowledge with modern achievements. This soil health and crops, and traditional methods can be involves investigating the ways which optimized for greater profitability. Integrating contemporary technologies, including data analytics climate forecast models can help develop better and artificial intelligence, might improve the farming practices and a wider variety of crops.</p>
+<p>transmission and preservation of old knowledge 7.2 Traditional</p>
+<p>Indian</p>
+<p>Architectural systems. Furthermore, encouraging communication between modern scientists and practitioners of</p>
+<p>Principles It is known as Vastu Shastra focus on harmony with traditional knowledge will support the development natural elements. Today’s technology can be used to of a cooperative atmosphere that supports holistic model and simulate these structures to create energyand sustainable practices.This knowledge system efficient, harmonious environments.</p>
+<p>provides an important foundation for physical, mental, emotional and spiritual growth and 7.3 Sustainable and Living Village For example, combining modern water conservation development. Its unique applications and core technologies with modern systems can solve urban concepts provide information that can be combined water management problems. Indian intellectual with modern methods to create health systems for the systems, including ancient texts and ideas, can be</p>
+<p>21st century. There are many obstacles in the way of integrated into modern educational materials using harmonizing Traditional Indian Knowledge with digital platforms. This can include e-learning contemporary technology, even with the possible modules or interactive applications that make it advantages. These difficulties include the possibility easier to understand and interact with concepts.</p>
+<p>of cultural dilution as a result of Western paradigms' 7.4 International Education and Research overwhelming impact, the necessity of effectively Indigenous knowledge of biodiversity can be preserving traditional traditions, and the requirement combined with modern environmental science. For to guarantee that modern adaptations stay faithful to example, traditional water harvesting techniques can their historical roots. Frameworks that enable the be combined with modern technologies to solve respectful integration of various paradigms while water scarcity. Create a shift to synthetic materials.</p>
+<p>preserving their distinct identities are therefore 7.5 Digital Preservation desperately needed.More research is needed to Technology can be used to preserve and promote investigate the scientific basis of Indian Knowledge Indian art, music and dance. Virtual Reality (VR)</p>
+<p>applications and their effectiveness in supporting and</p>
+<p>Augmented</p>
+<p>Reality can provide growth, health and overall development. experiences beyond traditional theatre and cultural</p>
+<p>Holistic</p>
+<p>Framework:</p>
+<p>The text spaces. Digital tools are being used to create unique emphasizes</p>
+<p>IKS comprehensive products and traditions in design. Traditional approach human development, IRJAEM</p>
+<p>2820 https://goldncloudpublications.com</p>
+<p>Page No: 2816-2821 https://doi.org/10.47392/IRJAEM.2024.0411 encompassing physical, mental, emotional, organizational learning, knowledge and spiritual well-being.</p>
+<p>management capability, and organizational  Modern Healthcare: It suggests that IKS performance.</p>
+<p>Project</p>
+<p>Management:</p>
+<p>Concepts,</p>
+<p>Methodologies,</p>
+<p>Tools, and principles can integrated with</p>
+<p>Applications</p>
+<p>371-402).</p>
+<p>IGI contemporary medical practices to create</p>
+<p>Global.DOI:10.4018/978-1-5225-0196more effective and holistic healthcare</p>
+<p>1.ch018 systems.</p>
+<p>[6]. Gupta, B. (2021). An Introduction to Indian  Research Gap: The text identifies a lack of</p>
+<p>Philosophy:</p>
+<p>Perspectives</p>
+<p>Reality, scientific research on IKS and calls for more</p>
+<p>Knowledge, and</p>
+<p>Freedom</p>
+<p>(2nd ed.). studies to validate its claims and explore its</p>
+<p>Routledge.</p>
+<p>DOI: potential applications.</p>
+<p>https://doi.org/10.4324/9780429345210  IKS in Education: It proposes incorporating</p>
+<p>[7]. Raina, M. K. (2016). The Levels of Human IKS into educational curricula to foster</p>
+<p>Consciousness and Creative Functioning: holistic development among students and</p>
+<p>Insights from the Theory OfPanchaKosha communities.</p>
+<p>(Five Sheaths Of Consciousness). Journal of  Vision for the Future: The ultimate goal is</p>
+<p>Transpersonal Psychology, 48(2). to create a society where happiness is not just</p>
+<p>[8]. Mishra, Y., et.al., (2019). Critical analysis of a pursuit but a fundamental aspect of life, panchakosha theory of Yoga philosophy. achievable through a deep understanding and</p>
+<p>World Journal of Pharmaceutical Research, application of IKS.</p>
+<p>8(413), 10-20959.  It highlights the need for further research to</p>
+<p>[9]. Panda, C. K. et.al., (2024). Aims of uncover the scientific underpinnings of IKS</p>
+<p>Education during</p>
+<p>Vedic</p>
+<p>Period practices and their efficacy in promoting</p>
+<p>India.Vol01DOI:https://thebrahmi.com/wpc overall well-being.</p>
+<p>ontent/uploads/2024/05/12-Chandra- References</p>
+<p>KantPanda.pdf [1]. Witzel, M. (2003). Vedas and upanisads.</p>
+<p>[10]. Satpathy, B. (2018). PanchaKosha theory of The blackwell companion to hinduism, 66personality. The International Journal of 101.DOI:10.1002/9780470998694</p>
+<p>Indian Psychology, 6(2), 33-38. Vol- [2]. Ferrer, A. (2018). Integral education in</p>
+<p>06.DOI:http://www.ijip.in/10.25215/0602.1 ancient India from Vedas and Upanishads to Vedanta. International Journal of Research- Granthaalayah,</p>
+<p>281-295.DOI: 10.5281/zenodo.1308951 [3]. Jeste, D. V., et. al., (2008). Comparison of the conceptualization of wisdom in ancient Indian literature with modern views: Focus the</p>
+<p>Bhagavad</p>
+<p>Gita.</p>
+<p>Psychiatry: Interpersonal and Biological Processes, 71(3),</p>
+<p>197-209.</p>
+<p>DOI: https://doi.org/10.1521/psyc.2008.71.3.197 [4]. Chowdhary, S., et. al., (2013). Clinical hypnosis and Patanjali yoga sutras. Indian Journal of Psychiatry, 55(Suppl 2), S157- S164.DOI: 10.4103/0019-5545.105516 [5]. Kasemsap,</p>
+<p>(2016).</p>
+<p>Developing framework of human resource management, IRJAEM</p>
+<p>2821</p>
+<p><em>Scan pages 1–6 of the <a href="https://archive.org/details/reconciling-traditional-indian-knowledge-with-technological-advancements">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="../lib-sgng-10647-critical-analysis-of-lakshana-and-parihara-of-manorogas-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
