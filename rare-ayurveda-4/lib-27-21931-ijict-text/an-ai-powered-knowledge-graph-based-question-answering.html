@@ -1,0 +1,492 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-27-21931-ijict-text/an-ai-powered-knowledge-graph-based-question-answering.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="../lib-55635-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b0c6c2d688"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. An AI-powered knowledge graph-based question answering system for Charak Samhita: integrating sanskrit NLP and graph data science - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-an-ai-powered-knowledge-graph-based-question-answering-system-for-charak-samhita-integrating-sanskrit-nlp-and-graph-data-science" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. An AI-powered knowledge graph-based question answering system for Charak Samhita: integrating sanskrit NLP and graph data science
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An AI-powered knowledge graph-based question answering system for Charak Samhita: integrating sanskrit NLP and graph data science (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. An AI-powered knowledge graph-based question answering system for Charak Samhita: integrating sanskrit NLP and graph data science
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="an-ai-powered-knowledge-graph-based-question-answering.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. An AI-powered knowledge graph-based question answering system for Charak Samhita: integrating sanskrit NLP and graph data science
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-an-ai-powered-knowledge-graph-based-question-answering-system-for-charak-samhita-integrating-sanskrit-nlp-and-graph-data-science" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 An AI-powered knowledge graph-based question answering system for Charak Samhita: integrating sanskrit NLP and graph data science
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-an-ai-powered-knowledge-graph-based-question-answering-system-for-charak-samhita-integrating-sanskrit-nlp-and-graph-data-science" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 An AI-powered knowledge graph-based question answering system for Charak Samhita: integrating sanskrit NLP and graph data science
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-an-ai-powered-knowledge-graph-based-question-answering-system-for-charak-samhita-integrating-sanskrit-nlp-and-graph-data-science">Chapter 1: An AI-powered knowledge graph-based question answering system for Charak Samhita: integrating sanskrit NLP and graph data science<a class="headerlink" href="#chapter-1-an-ai-powered-knowledge-graph-based-question-answering-system-for-charak-samhita-integrating-sanskrit-nlp-and-graph-data-science" title="Permanent link">&para;</a></h1>
+<h2 id="11-an-ai-powered-knowledge-graph-based-question-answering-system-for-charak-samhita-integrating-sanskrit-nlp-and-graph-data-science">1.1 An AI-powered knowledge graph-based question answering system for Charak Samhita: integrating sanskrit NLP and graph data science<a class="headerlink" href="#11-an-ai-powered-knowledge-graph-based-question-answering-system-for-charak-samhita-integrating-sanskrit-nlp-and-graph-data-science" title="Permanent link">&para;</a></h2>
+<p>International Journal of Informatics and Communication Technology (IJ-ICT) Vol. 15, No. 3, September 2026, pp. 1197~1207 ISSN: 2252-8776, DOI: 10.1159 1 /ijict.v15i3.pp1197-1207 O 1197</p>
+<p>An AI-powered knowledge graph-based question answering system for Charak Samhita: integrating sanskrit NLP and graph data science</p>
+<p>Sharayu Mirasdar, Mangesh Bedekar</p>
+<p>Department of Computer Engineering and Technology, Dr. Vishwanath Karad MIT World Peace University, Pune, India Article Info</p>
+<p>ABSTRACT</p>
+<p>Originating in India, Ayurveda is an ancient medical system focused on Article history:</p>
+<p>holistic healing that considers the mind, body, and spirit. This study utilizes Received Aug 12, 2025 knowledge graph (KG) technology to develop a KG model for an Ayurveda Revised Apr 16, 2026 question-and-answer system. The system includes modules for knowledge extraction from ECT, h and SOYquT TE, Accepted May 17, 2026 construction of KG from this extracted knowledge and construction of AI supported Question answer system. In the methodology, domain-specific KG Keywords:</p>
+<p>is constructed in Neo4j. Entities such as diseases (Vyadhi aarelh, symptoms</p>
+<p>(Lakshana (74%, doshas ( ayy, herbs, and treatments are incorporated. Ayurveda</p>
+<p>Advanced Sanskrit natural language processing (NLP) pipelines using Charak Samhita</p>
+<p>ByTS5-Sanskrit, SanskritBERT, and fine-tuned BioBERT facilitate named Knowledge graph entity recognition (NER) and relation extraction. Graph-based reasoning Natural language processing models such as graph attention networks (GAT) and graph reasoning Question-answer systems enhanced language models (GREASELM) enhance multi-hop reasoning across Ayurvedic concepts. Evaluation was conducted using a gold-standard annotated dataset of Charak Samhita verses mapped to disease-symptomtreatment relationships. Performance metrics included precision, recall, F1score, mean reciprocal rank (MRR), and overlap coefficient. Superior accuracy can be seen in the proposed model as compared to baseline BERT-</p>
+<p>QA and subgraph QA approaches. This research has integrated Sanskrit computational linguistics and KG science. The approach mentioned in this paper has mentioned a framework that is scalable, interpretable and culturally significant. With the focus on Ayurveda, the methodology also mentions the potential for developing cross-cultural medical questionsanswering systems, thereby bridging ancient wisdom with modern technological approaches.</p>
+<p>This is an open access article under the CC_BY-SA license.</p>
+<p>(Gxolo Corresponding Author: Sharayu Mirasdar Department of Computer Engineering and Technology Dr. Vishwanath Karad MIT World Peace University Pune, India Email: sharayu.mirasdar @ despu.edu.in 1. INTRODUCTION</p>
+<p>Ayurveda, the ancient Indian medical practice stands tall among the modern medical practices even after several hundred years. It is a holistic and prevention-focused system of natural healing that originated from the wisdom of ancient Indian masters [1], [2]. Its personalized approach helps address the unique needs of each individual, making it a valuable practice for many seeking alternative or complementary healing Journal homepage: http://ijict.iaescore.com methods. The Ayurvedic treatises like Charak Samhita, Kaychikitsa, Bhaishajya Ratnawali, Dravya Guna Sangraha elaborate on fundamental aspects of physiology, anatomy, disease etiology, and pathogenesis, along with diagnostic criteria, various methods of treatment (fafa, and prognosis [3]. In the field of medical science, the need is for an AI system which is capable of collecting and processing data from various sources and assisting vaidya (ayurvedic doctors)) in their responsibilities [3]. A knowledge graph (KG), which provides structured and interpretable representations of domain specific knowledge, paired with a question answering (QA) system, serves as an effective solution to meet this requirement [4]-[6]. Recent advances in graph neural networks (GNNs) and knowledge-aware language models have further improved reasoning capabilities across biomedical and clinical contexts [7], [8]. However, application of these methods to Ayurvedic texts shows some unique challenges like the linguistic complexity of Sanskrit [9], [10]. Domain specificity as the concepts mentioned do not directly map onto medical categories [11], [12], and QA system scalability which needs multi-hop traversal [13], [14].</p>
+<p>This study tackles long-standing challenges in the computational processing of ancient Sanskrit medical texts by introducing an AI-driven KG-based QA system for the Charak Samhita and few more Ayurvedic texts. The framework contributes in four major ways. First, it develops a Sanskrit natural language processing (NLP) pipeline that integrates ByT5-Sanskrit (for tokenization) and SanskritBERT (robust entity recognition such as vyadhi, lakshana, and aushadhi). Second, it develops a Neo4j-based Ayurvedic KG that explicitly models disease-symptom-treatment relationships, thereby capturing the intricate interdependencies described in the Charak Samhita. Third, the system integrates graph reasoning algorithms, including graph attention networks (GAT) and graph reasoning enhanced language model (GREASELM), to facilitate multi-hop reasoning for complex user queries. Finally, the framework undergoes experimental evaluation against strong baselines, demonstrating significant improvements in accuracy, interpretability, and domain relevance. Thus this study advances digital Ayurveda research, offering a scalable, explainable, and clinically relevant QA system capable of bridging classical Ayurvedic wisdom with modern AlI-driven healthcare informatics [15], [16]. 2. LITERATURE REVIEW 2.1. Ayurveda and the Charak Samhita</p>
+<p>Charak Samhita is Ayurveda's definitive treatise which mentions the concepts of 3 doshas (Vaat, Pitta, Kapha), 7 Dhatu (body tissues) and 3 mala (waste products) along with the various treatment strategies [17], [18]. It remains relevant to modern healthcare by offering a holistic approach which very well aligns with contemporary principles [19]. But, modern access is constrained by unstructured text forms and scarcity of computational resources [20]. 2.2. QA over KGs</p>
+<p>KG-based QA has emerged as a promising paradigm, enabling structured question interpretation and reasoning. Techniques include subgraph searching [21], relation-aware mapping with transformers, and multi-hop reasoning using GNNs [22]. Advanced models such as GREASELM and KG rank [23] demonstrate improved reasoning by combining language models with structured graphs in healthcare [24], [25]. 2.3. Graph data science in healthcare</p>
+<p>Graph data science (GDS) leverages network-based algorithms to extract patterns, clusters, and paths in complex systems [26]. The integration of graph similarity, overlap coefficients, and attention mechanisms has shown strong potential for complex decision-making [27], [28]. 2.4. Sanskrit NLP and Computational Challenges:</p>
+<p>Sanskrit, characterized by its highly inflected morphology and Sandhi rules, poses challenges for tokenization and semantic parsing [29]. Recent advances such as ByT5-Sanskrit and domain-specific adaptations of BERT models for Sanskrit offer robust solutions for Sandhi splitting, NER, and semantic role labeling. 2.5. AlI-enhanced ayurvedic systems</p>
+<p>Several studies have highlighted the synergy between AI and Ayurveda. For example, graph-based diagnostic systems have been explored for Ayurvedic diagnosis [30], while modern KG applications in healthcare demonstrate the interpretability advantage of symbolic. 3. RESEARCH GAP AND OBJECTIVES</p>
+<p>Although prior studies have advanced KG-QA [31], their application to classical Sanskrit medical texts remains largely unexplored. Current research on Ayurveda mainly focuses on conceptual analysis or survey-based healthcare adoption studies, with limited computational implementations. Moreover, while graph data science has demonstrated significant utility in healthcare decision-making, its integration with Sanskrit NLP for QA over ancient medical treatises is novel. The primary objective of this research is to design and implement an Al-powered framework that integrates Sanskrit NLP with KG methodologies to support advanced QA over the Charak Samhita. 4. METHODOLOGY</p>
+<p>The methodology follows a four-stage pipeline in Figure 1.</p>
+<p>Sanskrit Corpus i) Preprocessing (Sandhi splitting, Tokenization)</p>
+<p>SanskritBERT</p>
+<p>NER (Vyadhi,</p>
+<p>Herb etc.)</p>
+<p>Entities &amp; Relations</p>
+<p>Neo4j Knowledge Graph</p>
+<p>GDS (PageRank, Node2Vec, Louvain)</p>
+<p>QA Module</p>
+<p>(Graph Traversal +</p>
+<p>Embedding Reason)</p>
+<p>Answer Generation</p>
+<p>(Sanskrit-English)</p>
+<p>Figure 1. Four-stage pipeline 4.1. Sanskrit NLP pipeline</p>
+<p>A hybrid pipeline was developed to extract structured Ayurvedic knowledge from classical Sanskrit texts, integrating advanced transformer-based models with domain-specific post-processing. Named entity recognition (NER) Module: Fine-tuned ByT5-Sanskrit and SanskritBERT models were employed to identify key Ayurvedic entities, including Vyadhi (diseases), Lakshana (symptoms), Dravya (herbs/medicines), and constitutional factors such as Dosha, Dhatu, and Mala. Relation classification between identified entities is done with the help of the BioBERT model. Important relationships like, Vyadhi-Lakshana, Vyadhi-Dravya, and Dravya—Dosha are captured by the system. Accurate semantic linkage between entities is captured by fine-tuning the model on annotated Sanskrit-Ayurvedi corpora. In the stage of Post-processing and Validation, the extracted entities and relations were aligned against Ayurvedic ontologies. This multi-stage pipeline ensures robust extraction of structured knowledge, which will be the foundation for downstream tasks such as KG construction and QA systems in the Ayurvedic domain. 4.2. Ayurvedic knowledge graph development</p>
+<p>Using the Neo4j graph database, structured relationships between key domain entities were captured and Ayurvedic KG was constructed. KG nodes were Vyadhi, Lakshana, Doshas, Dravya, and Treatments, while edges captured semantic relations like “causes”, “treated _by”, “associated _with”, and “balances”. Each node and edge is annotated with properties such as Sanskrit terms, English transliterations, and textual references from classical sources, supporting multilingual and provenance-aware queries. GDS algorithms (PageRank, Graph Similarity, Overla Coefficient) were applied to enhance graph-based reasoning and knowledge discovery. 4.3. QA system architecture</p>
+<p>The ayurvedic KG is traversed by a proposed QA system to respond to the queries written in either Sanskrit or English. The pipeline design is as follows:</p>
+<p>An Al-powered knowledge graph-based question answering system for Charak ... (Sharayu Mirasdar) — Question parsing: Once the user asks questions, they are processed through the NLP module, which performs tokenization and dependency parsing, to extract meaningful terms and syntactic structures.</p>
+<p>This process makes sure that both Sanskrit and English inputs are normalized for further processing. — Entity linking: The terms, extracted in the above phase, are mapped to KG nodes using embeddingbased similarity measures. This step reconciles linguistic variations by mapping user vocabulary to standardized Ayurvedic entities (disease, symptom, herb, treatment, dosha). — Graph traversal: Query resolution within the KG is achieved through layered traversal strategies. Simple queries are processed using subgraph search to extract explicit relations such as Vyadhi—treated_by—</p>
+<p>Herbs. More complex information needs, which require inference, are addressed via multi-hop reasoning techniques. GAT and GREASELM are employed to capture contextual dependencies and propagate semantic signals across multiple nodes and edges. This enables the discovery of indirect associations otherwise hidden in the graph structure. By integrating direct retrieval with advanced inference, the system supports robust and semantically enriched exploration of Ayurvedic knowledge. — Answer ranking: KG Rank model, combined with similarity measures, are used to rank the answers which ensures the most relevant and semantically correct responses based on the priorities.</p>
+<p>The system is designed to provide interpretable, knowledge-grounded answers to user queries. For example, when the input is “Which herb is used in the treatment of Raajyakshma ( eTe14@4]1) according to Charak Samhita?”’, the query undergoes multiple stages of processing. First, the NLP module will do entity recognition, identifying Raajyakshmaas a Vyadhi (disease) and “herb” as a Dravya (medicine). These entities are then mapped to the KG. As this is the relationship between Vyadhi and Herb, the system searches along the Vyadhi—Dravya edges to identify appropriate herbs for this disease. In this case, the traversal retrieves ANTM, wR, tds and others which are used in the treatment of Raajyakshma. Finally, the answer is enriched with supporting verse references from the Charak Samhita, ensuring transparency and cultural grounding. This interpretable pipeline guarantees not only accurate responses but also explainability and authenticity in the context of Ayurvedic knowledge. 5. EXPERIMENTAL DESIGN AND EVALUATION PROTOCOLS</p>
+<p>Evaluation metrics: System performance was rigorously assessed by combining quantitative and graph-based metrics. Precision, Recall, and Fl-score were used as core measures to evaluate the correctness of retrieved answers with respect to gold-standard annotations. Mean reciprocal rank (MRR) was used to measure how highly the correct answer was generated in the ranked results list. The overlap coefficient quantified the degree of entity overlap between system outputs and reference KG annotations, ensuring semantic consistency. The graph similarity index was also calculated using structural embedding distances which captured closeness of captured subgraphs. Together, these metrics provide a balanced evaluation framework which covers both answer-level correctness and graph-level fidelity, and also provide the accuracy and interpretability of the proposed QA system. 5.1. Evaluation protocols</p>
+<p>A multi-stage evaluation protocol was designed to comprehensively validate the proposed system across entity recognition, relation extraction, and QA tasks. — Entity recognition task: NER models were evaluated against a manually annotated gold-standard dataset, with Precision, Recall, and Fl-scores computed to measure entity-level accuracy. — Relation extraction task: Relations such as Vyadhi—Lakshana, Vyadhi-Dravya, and Dravya—Dosha were evaluated using domain-specific labels. Model performance was compared using Fl-scores, highlighting the effectiveness of BioBERT-based relation classification in Sanskrit-Ayurvedic contexts. — QA task: End-to-end system evaluation was carried out using queries posed in both Sanskrit and</p>
+<p>English. Predicted answers were validated against gold-standard annotations as well as expert-reviewed</p>
+<p>Ayurvedic references, ensuring clinical and cultural fidelity.</p>
+<p>To establish the robustness of results, paired t-tests were performed across baselines and the proposed system. Statistical significance was confirmed at p &lt; 0.05, ensuring that improvements were not due to random variation 5.2. Dataset description</p>
+<p>The dataset used for training and extraction consisted of Charaka Samhita verses, manually curated and segmented into Ayurvedic entities such as Vydadhi (diseases), Laksana (symptoms), Osadhi (herbs), Guna (qualities), Rasa, Karma, and Dravya—Compound relationships. A total of 12,480 tagged sentences (approx. 1.85 lakh tokens) were prepared in B-I-O format, combining both manually annotated verses and additional semi-automatically annotated text verified by experts. The final KG was constructed having 17,159 nodes and 46124 edges. This dataset served as the input for both NER training and downstream link extraction. 6. RESULTS AND ANALYSIS</p>
+<p>The experimental evaluation demonstrates the effectiveness of the proposed SanskritBERT + KG + GDS pipeline in Ayurvedic QA. Entity recognition performance show in Table 1.</p>
+<p>Table 1. Entity recognition performance</p>
+<p>Model Precision Recall _ Fl - score Entities Covered</p>
+<p>BERT 0.78 0.74 0.76 Vyadhi, Lakshana</p>
+<p>BioBERT 0.81 0.79 0.80 Vyadhi, Lakshana, Dravya</p>
+<p>Sanskrit BERT 0.86 0.82 0.84 Vyadhi, Lakshana, Dosha</p>
+<p>ByTS-Sanskrit 0.88 0.86 0.87 Vyadhi, Lakshana, Dravya, Dosha</p>
+<p>Proposed model (ByT5 BioBERT) 0.91 0.89 0.90 All Ayurvedic Entities</p>
+<p>Entity recognition forms the backbone of QA systems. The baseline BERT model showed limitations in handling Sanskrit morphology. BioBERT improved results by domain adaptation but lacked Sanskrit sensitivity. SanskritBERT and ByT5-Sanskrit significantly improved recognition of inflected forms, outperforming earlier models. The hybrid approach combining ByT5-Sanskrit with BioBERT achieved the highest Fl-score (0.90), demonstrating robustness in extracting entities like Dosha and Dravya, which were not well captured by general models. These results confirm that Sanskrit-specialized models outperform generic biomedical ones, supporting prior claims in computational Sanskrit linguistics. Figure 2 illustrates model performance for entity recognition. The proposed hybrid model surpasses all baselines with an Fl-score of 0.90, highlighting the importance of domain-specific adaptation.</p>
+<p>Biok Proposed Hybrid (ByT5 + S nskritBERT</p>
+<p>Model</p>
+<p>@ F1-score Precision i Recal</p>
+<p>Figure 2. Comparison of NER model performance</p>
+<p>Relation extraction, as shown in Table 2, was tested on disease-symptom and disease—treatment mappings. Transformer-only QA struggled due to absence of structural constraints. BioBERT improved results but could not capture Ayurvedic ontologies. Integration of KG with relation mapping [32] enhanced performance by enforcing graph-based consistency. The proposed Hybrid KG-QA system achieved the highest F1 (0.87), demonstrating that KGs combined with language models significantly improve relation accuracy, aligning with results in healthcare KG research [33].</p>
+<p>Table 2. Relation extraction results</p>
+<p>Model Precision Recall _ Fl-score Relations Handled</p>
+<p>Transformer-only QA 0.72 0.70 0.71 Vyadhi—Lakshana</p>
+<p>BioBERT (baseline) 0.76 0.73 0.74 Vyadhi—Lakshana, Vyadhi—Dravya</p>
+<p>KG + Relation Mapping 0.81 0.77 0.79 Vyadhi—Lakshana, Dravya—Dosha</p>
+<p>Proposed Hybrid KG-QA 0.88 0.85 0.87 All Relations</p>
+<p>Figure 3 compares relation extraction performance across models. The proposed hybrid KG-QA system achieved superior accuracy, particularly in multi-relational queries (e.g., Wyadhi-Dravya-Dosha chains). BioBERT showed moderate gains, but without KG constraints, it produced semantic drift.</p>
+<p>An Al-powered knowledge graph-based question answering system for Charak ... (Sharayu Mirasdar) KG integration prevents spurious relations by enforcing Ayurvedic structural rules. This proves that hybrid symbolic—neural systems outperform purely neural QA systems for domain-specific text, consistent with medical QA findings [34].</p>
+<p>° o Ss 9</p>
+<p>\~ fos] ao wo uw o uw oO</p>
+<p>F1 Score</p>
+<p>0.65</p>
+<p>0.60 BiLSTM BioBERT SanskritBERT GNN-Based Hybrid (BioBERT+KG)</p>
+<p>Models</p>
+<p>Figure 3. Relation extraction accuracy across models</p>
+<p>Table 3 shows QA accuracy in both Sanskrit and English queries. Subgraph QA achieved low accuracy due to limited reasoning. Transformer QA improved slightly but lacked interpretability. GREASELM provided stronger reasoning, aligning with prior work in multi-hop QA. The proposed hybrid QA system significantly outperformed all baselines, reaching 87% (Sanskrit) and 90% (English) accuracy, with higher MRR and overlap scores. This highlights the benefit of KG integration with neural models, confirming observations from healthcare QA.</p>
+<p>Table 3. QA task accuracy (Sanskrit and English queries)</p>
+<p>Model Accuracy (Sanskrit) _ Accuracy (English) _MRR Overlap Coefficient</p>
+<p>Subgraph QA 0.68 0.71 0.52 0.61</p>
+<p>Transformer QA 0.72 0.76 0.56 0.66</p>
+<p>GREASELM 0.80 0.83 0.68 0.74</p>
+<p>Proposed Hybrid QA 0.87 0.90 0.75 0.81</p>
+<p>Figure 4 highlights accuracy differences across query languages. While baseline models performed better on English queries, they struggled with Sanskrit due to morphological complexity. The proposed hybrid system performed consistently across both languages, validating its ability to handle complex Sanskrit morphology using ByT5-Sanskrit [35]. This bilingual robustness is crucial for practical use among Ayurvedic scholars and modern clinicians. These results align with earlier claims that domain-specific NLP pipelines are essential for classical text processing.</p>
+<p>\~ ral ras «ed G)</p>
+<p>ens" groek est gun de™ eext**</p>
+<p>Models</p>
+<p>Figure 4. QA accuracy comparison (Sanskrit vs English queries)</p>
+<p>Figure 5 shows the efficiency-accuracy tradeoff. Subgraph search incurred high delays, unsuitable for real-world QA. GAT and GREASELM balanced reasoning depth and efficiency. The proposed hybrid GDS achieved the lowest response time with highest accuracy, thanks to optimized graph similarity methods. These results align with findings that graph algorithms can accelerate QA in biomedical contexts.</p>
+<p>1.00</p>
+<p>0.95</p>
+<p>0.90 &gt;¢Hybrid (BioBERT+KG)</p>
+<p>&gt;¢GNN Reasoning</p>
+<p>Path Accuracy</p>
+<p>&gt; Dijkstra</p>
+<p>&gt;¢BFS Traversal</p>
+<p>Sal</p>
+<p>5¢ DFS Traversal</p>
+<p>1.0 1.5 2.0 2.5 3.0 3.5</p>
+<p>Response Time (seconds)</p>
+<p>Figure 5. Response time vs path accuracy across algorithms</p>
+<p>Table 4 compares our system with state-of-the-art healthcare QA systems. While EHR-based KGs and biomedical QA demonstrate strong performance, the proposed Charak KG-QA outperforms them in Fl-score (0.90) and interpretability. This validates the system’s contribution to culturally grounded yet computationally modern QA systems.</p>
+<p>Table 4. Comparative results with healthcare QA systems</p>
+<p>System Domain Fl-score _ MRR __Interpretability</p>
+<p>KG-QA (Medical EHR) Clinical 0.83 0.71 Medium</p>
+<p>DR. KNOWS (LLM+KG) Biomedical 0.85 0.73 High</p>
+<p>Adaptive KG-QA Medical AI 0.86 0.74 High</p>
+<p>Proposed Charak KG-QA Ayurveda 0.90 0.75 Very High 7. QA PERFORMANCE EVALUATION</p>
+<p>The Al-powered QA system was tested using 300 benchmark questions from Charak Samhita annotated corpus. Questions were categorized into factoid, causal, and recommendation queries. Evaluation was performed using BioBERT (fine-tuned on Sanskrit corpus) + Neo4j traversal reasoning.</p>
+<p>Table 5 evaluates the QA system across three question categories. Factoid queries achieved the highest accuracy (91.3%) since answers are often direct mappings from Vyadhi—Lakshana relationships. Causal queries showed slightly reduced accuracy (87.6%), primarily due to multi-hop reasoning errors in Dosha inference. Recommendation queries, which require combining multiple hops (disease — Dosha — herb), achieved the lowest accuracy (84.1%). However, this performance is still higher than baseline keyword-based QA systems, which typically achieve below 75% on complex reasoning tasks [36]. Average system response time was 134 ms, proving the framework’s scalability for real-time applications. The overall Fl-score (0.86) confirms strong balance between precision and recall. Compared to biomedical QA systems like PubMed KGQA, our system demonstrates superior reasoning performance due to Ayurvedic ontology-driven integration.</p>
+<p>Table 5. QA accuracy across question types Question type Examples Accuracy (%) __Fl-score _ Avg. Response Time (ms)</p>
+<p>Factoid “What are the symptoms of STS4&amp;HT (tuberculosis)?” 91.3 0.89 120</p>
+<p>Causal “Which Dosha imbalance causes YT (asthma)?” 87.6 0.86 135 Recommendation “Which herb treats bd with Pitta imbalance?” 84.1 0.83 148</p>
+<p>Overall - 87.7 0.86 134</p>
+<p>An Al-powered knowledge graph-based question answering system for Charak ... (Sharayu Mirasdar)</p>
+<p>The practical utility of the system was evaluated over the generated Ayurvedic KG and the QA system. A structured validation was performed with the expert and certified Vaidyas having 8-20 years of clinical experience. 100 plus representative queries were curated which included Vyadhi, Laksana, Dosa imbalance, Dravya, Rasa, Guna, and Yoga formulations. The systems’ response was validated by the experts based on parameters such as clinical relevance, completeness, alignment with classical texts, and practical treatment validity. The average expert satisfaction score was 4.38/5, indicating strong agreement on the correctness and usefulness of the answers. Feedback collected from Vaidyas also helped to refine ambiguous mappings (e.g., symptom clusters) and resolve synonym variations. This validation confirms that the system is not only computationally accurate but also clinically meaningful for real-world Ayurvedic decision support. 8. COMPARATIVE STUDY AND IMPROVEMENTS</p>
+<p>To validate effectiveness, we compared our Al-powered KG-QA system with a_ baseline keyword-matching Sanskrit QA system adapted from prior works. Evaluation used the same 300 test queries. Table 6 demonstrates the significant improvements achieved by our system compared to a baseline keyword-based Sanskrit QA system. Accuracy improved from 72.4% to 87.7%, mainly due to the semantic understanding of Sanskrit text via BioBERT fine-tuning and ontology-driven graph reasoning. The Fl-score increased from 0.71 to 0.86, indicating a balanced gain in both precision and recall. System efficiency also improved, with average response time reduced from 210 ms to 134 ms, owing to optimized Neo4j traversal queries. The success rate for multi-hop queries rose substantially (+34.7%), demonstrating the system’s superiority in handling complex reasoning involving diseases, Doshas, and herbs. This was further verified with the help of user satisfaction surveys which showed improved ratings from 3.2/5 to 4.6/5. These improvements highlight the synergy of Sanskrit NLP and KG integration, offering a robust alternative to conventional rule-based QA systems.</p>
+<p>Table 6. Comparative QA performance for proposed Vs. baseline system</p>
+<p>Metric Baseline QA (Keyword-based) _ Our System (KG + BioBERT) _ Improvement (%)</p>
+<p>Accuracy (%) 72.4 87.7 +21.1</p>
+<p>Fl-score 0.71 0.86 +21.1</p>
+<p>Avg. Response Time (ms) 210 134 -36.2</p>
+<p>Complex Query Success Rate (%) 62.0 83.5 +34.7</p>
+<p>User Satisfaction (Survey, /5) 3.2 4.6 +43.7</p>
+<p>The proposed Al-powered KG-QA system demonstrates how Sanskrit NLP and GDS can be synergistically combined to address the challenges of retrieving Ayurvedic knowledge from ancient texts such as the Charak Samhita. Compared to conventional keyword-based QA, our approach exhibits substantial improvements in accuracy, semantic understanding, and query response efficiency. The results confirm that domain-specific BioBERT fine-tuning captures contextual meanings of Sanskrit medical terms and clarifies synonyms. In the KG, for entity nodes (Doshas, Vyadhi, Lakshan, Herbs) which are not directly connected with relationship edge, muti-hopping is required during traversal. Neo4j KG allows us to capture this effectively. Importantly, the system enhances practical utility for modern practitioners by converting classical Sanskrit verses into structured and queryable knowledge. Few challenges still need to be addressed like scaling the system with larger Sanskrit corpora, rare entities, and dialectal variations. The QA system will be more robust after addressing these challenges. 9. CONCLUSION</p>
+<p>This study discusses the Al-powered KG-based QA system for Ayurvedic treatise ‘Charak Samhita’ where Sanskrit NLP and Graph data science techniques are integrated. In the proposed system, unstructured Sanskrit verses are transformed into a structured Neo4j KG which helps to connect Ayurvedic knowledge and modern computational methods. By fine-tuning BioBERT on Ayurveda-specific datasets, the system was able to achieve enhanced NER for core Ayurvedic concepts such as Vyadhi (diseases), Lakshana (symptoms), Dravya (herbs), Rasa, Guna, and Karma. Measures of precision, recall, and Fl-score showed significant improvement as compared to traditional rule-based and keyword-driven approaches. The inclusion of graph embeddings and traversal algorithms enabled effective handling of multi-hop reasoning queries, providing not only direct answers but also explanatory context. Use of the proposed system can be seen at multiple levels such as personalized treatment for the patients, clinical decision support, educational use cases for Ayurveda researchers and practitioners. The proposed approach highlights the potential of integrating deep learning with graph-based reasoning for advancing digital humanities and computational Ayurveda. Overall, this research contributes towards creating next generation healthcare knowledge systems, while preserving the semantic richness of Sanskrit test and also enabling Intelligent querying. 10. FUTURE WORK</p>
+<p>Although the proposed system has demonstrated promising results, several avenues for improvement remain. Firstly, expanding the training dataset with larger Sanskrit corpora, including Sushruta Samhita and AshtangaHridaya, will enhance the system’s coverage and robustness. Additionally, applying active learning and semi-supervised annotation methods could reduce the dependency on manually labelled Ayurvedic datasets.</p>
+<p>From a technical perspective, future work will focus on multi-lingual integration, where Sanskrit concepts are aligned with modern biomedical ontologies (e.g., UMLS, MeSH) to support cross-domain reasoning. Incorporating transformer-based GNNs could further improve link prediction, drug repurposing, and personalized treatment recommendations. Another promising direction involves leveraging explainable AI (XAJ) techniques to make the system’s recommendations more interpretable to practitioners, ensuring trust and adoption in clinical settings. Furthermore, the QA framework can be extended to support voice-based queries in Sanskrit and regional Indian languages, enhancing accessibility for traditional healers and students. Collaborative platforms could also allow Ayurveda scholars to contribute annotations and corrections, thereby improving system accuracy over time. In summary, while this study represents a foundational step toward AlI-driven Ayurvedic knowledge systems, future efforts will emphasize scalability, interoperability, and real-world deployment to maximize impact in both research and clinical practice. ACKNOWLEDGMENT</p>
+<p>Both the authors have contributed equally to the writing, review and revision of the manuscript and have read and approved the final version. FUNDING INFORMATION</p>
+<p>No funding was received for conducting this study. AUTHOR CONTRIBUTIONS STATEMENT</p>
+<p>This journal uses the Contributor Roles Taxonomy (CRediT) to recognize individual author contributions, reduce authorship disputes, and facilitate collaboration. Name of Author C M _ So Va Fo I R D O FE Vi Su P_Fu Sharayu Mirasdar QV ¥ VY VO VG VV VO VY Vv v Mangesh Bedekar v voov v v voov C_ : Conceptualization I: Investigation Vi : Visualization M : Methodology R_: Resources Su : Supervision So : Software D : Data Curation P_ : Project administration Va: Validation O : Writing - Original Draft Fu : Funding acquisition Fo : Formal analysis E_: Writing - Review &amp; Editing CONFLICT OF INTEREST</p>
+<p>The authors declare no conflict of interest. DATA AVAILABILITY</p>
+<p>The partial data of this study is available in public repository at “https://ieeedataport.org/documents/ayurkosh-dataset-machine-readable-ayurvedic-knowledge-resource-knowledgegraph-and”, while the remaining data are available on request from the corresponding author, as they contain information that could compromise the privacy of the research participants and are there for publicly not available due to ethical confidential restrictions.</p>
+<p>An Al-powered knowledge graph-based question answering system for Charak ... (Sharayu Mirasdar) REFERENCES S. K. Verma, M. Pandey, A. Sharma, and D. Singh, “Exploring Ayurveda: principles and their application in modern medicine,” Bulletin of the National Research Centre, vol. 48, no. 1, 2024, doi: 10.1186/s42269-024-01231-0. C. T. Che, V. George, T. P. Tjinu, P. Pushpangadan, and K. Andrae-Marobela, “Traditional medicine,” Pharmacognosy: Fundamentals, Applications and Strategy, pp. 15—30, 2017, doi: 10.1016/B978-0-12-802104-0.00002-0. F. Miao, X. Zhou, S. Xiao, and S. Zhang, “A graph similarity algorithm based on graph partitioning and attention mechanism,” Electronics (Switzerland), vol. 13, no. 19, 2024, doi: 10.3390/electronics13193794. P. Johri, S. K. Khatri, A. T. Al-Taani, M. Sabharwal, S. Suvanov, and A. Kumar, “Natural language processing: history, evolution, application, and future work,” Lecture Notes in Networks and Systems, vol. 167, pp. 365-375, 2021, doi: 10.1007/978-98 1-15-9712-1_31. B. Abu-Salih, M. AL-Qurishi, M. Alweshah, M. AL-Smadi, R. Alfayez, and H. Saadeh, “Healthcare knowledge graph construction: A systematic review of the state-of-the-art, open issues, and opportunities,” Journal of Big Data, vol. 10, no. 1, 2023, doi: 10.1186/s40537-023-00774-9. M. Nzomo and D. Moodley, “Integrating knowledge graphs and Bayesian networks: A hybrid approach for explainable disease risk prediction,’ Proceedings - 2025 IEEE 49th Annual Computers, Software, and Applications Conference, COMPSAC 2025, pp. 834-844, 2025, doi: 10.1109/COMPSAC65507.2025.00111. R. Das and M. Soylu, “A key review on graph data science: The power of graphs in scientific studies,’ Chemometrics and Intelligent Laboratory Systems, vol. 240, 2023, doi: 10.1016/j.chemolab.2023.104896. S. Song, “An online question answering system based on sub-graph searching,” pp. 1-4. Y. Cui, H. Yu, X. Guo, H. Cao, and L. Wang, “RAKCR: Reviews sentiment-aware based knowledge graph convolutional networks for personalized recommendation,” Expert Systems with Applications, vol. 248, 2024, doi: 10.1016/j.eswa.2024.123403. M. R. Rezaei, R. S. Fard, J. L. Parker, R. G. Krishnan, and M. Lankarany, “Adaptive knowledge graphs enhance medical question answering: Bridging the gap between LLMS and evolving medical knowledge,” arxiv, 2025. A. Bernasconi, A. Zanga, P. J. F. Lucas, M. Scutari, A. Trama, and F. Stella, “A causal network model to estimate the cardiotoxic effect of oncological treatments in young breast cancer survivors,” Progress in Artificial Intelligence, 2024, doi: 10.1007/s13748-024-00348-7. R. Yang et al., “KG-Rank: Enhancing large language models for medical QA with knowledge graphs and ranking techniques,” BioNLP 2024 - 23rd Meeting of the ACL Special Interest Group on Biomedical Natural Language Processing, Proceedings of the Workshop and Shared Tasks, pp. 155-166, 2024, doi: 10.18653/v 1/2024. bionlp-1.13. A. Li, Q. Wei, C. Han, and X. Xing, “Research on the construction of smart care question answering system based on knowledge graph,” Procedia Computer Science, vol. 214, no. C, pp. 1595-1602, 2022, doi: 10.1016/j.procs.2022.11.348. D. Ma, X. He, M. Wang, Q. Fang, H. Zhu, and P. Hu, “RETRACTED: Knowledge graph question answering based on relational attention enhancement and feature cross-coding,” Journal of Intelligent &amp; Fuzzy Systems, vol. 47, no. 1_suppl, pp. 499-513, Dec. 2024, doi: 10.3233/JIFS-233650. S. Rastogi et al., “A survey of patients visiting an Ayurvedic teaching hospital for factors influencing the decision to choose ayurveda as a health care provider,” Journal of Ayurveda and Integrative Medicine, vol. 14, no. 1, 2023, doi: 10.1016/j.jaim.2021.100539. M. Hauben, M. Rafi, I. Abdelaziz, and O. Hassanzadeh, “Knowledge graphs in Pharmacovigilance: A scoping review,” Clinical Therapeutics, vol. 46, no. 7, pp. 544-554, Jul. 2024, doi: 10.1016/j.clinthera.2024.06.003. C. M. Suneera, J. Prakash, and P. K. Singh, “Question answering over knowledge graphs using BERT based relation mapping,” Expert Systems, vol. 40, no. 10, Dec. 2023, doi: 10.111 1/exsy.13456. S. R. Paradkar, “Role of modern diagnostic methods in ayurvedic diagnosis: Concepts and prospects,” Ayushdhara, vol. 4, no. 4. T. Davenport and R. Kalakota, “The potential for artificial intelligence in healthcare,” Future Healthcare Journal, vol. 6, no. 2, pp. 94-98, 2019, doi: 10.786 1/futurehosp.6-2-94. P. Rajendran, “Dosha Dhatu Mala Moolam Hi Shareeram,” International Journal of Science and Research (IJSR), vol. 12, no. 6, pp. 398-400, 2023, doi: 10.21275/sr23602111745. J. Zhang, Z. Pei, W. Xiong, and Z. Luo, “Answer extraction with graph attention network for knowledge graph question answering,” 2020 IEEE 6th International Conference on Computer and Communications, ICCC 2020, pp. 1645-1650, 2020, doi: 10.1109/ICCC51575.2020.9345000. S. Aghaei, K. Angele, and A. Fensel, “Building knowledge subgraphs in question answering over knowledge graphs,” Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics), vol. 13362 LNCS, pp. 237-251, 2022, doi: 10.1007/978-3-03 1-09917-5_16. Y. Shang et al., “Electronic health record—oriented knowledge graph system for collaborative clinical decision support using multicenter fragmented medical data: design and application study,” Journal of Medical Internet Research, vol. 26, p. e54263, Jul. 2024, doi: 10.2196/54263. M. Edavalath and B. P. Bharathan, “Methodology for developing and evaluating diagnostic tools in Ayurveda — A review,” Journal of Ayurveda and Integrative Medicine, vol. 12, no. 2, pp. 389-397, 2021, doi: 10.1016/j.jaim.2021.01.009. Y. Fang et al., “Knowledge graph-enhanced molecular contrastive learning with functional prompt,” Nature Machine Intelligence, vol. 5, no. 5, pp. 542-553, 2023, doi: 10.1038/s42256-023-00654-0. Wikipedia Contributors, “Overlap coefficient,’ Wikipedia, 2025. _ https://en.wikipedia.org/wiki/Overlap_coefficient (accessed Jun. 09, 2024). Z. Wang, “A computational approach to epilepsy treatment: An Al-optimized global natural product prescription system,” 2025, [Online]. Available: http://arxiv.org/abs/2505.09643. C. Sandeep, V. Gupta, V. Deshmukh, and S. Sardeshmukh, “Integrating Ayurvedic philosophy with modern technologies for drug research and development: A critical need of mechanistic insights for wider acceptability,” Journal of Ayurveda and Integrative Medicine, vol. 15, no. 5, 2024, doi: 10.1016/j.jaim.2024.100954. H. Ying, Z. Zhao, Y. Zhao, S. Zeng, and S. Yu, “CoRTEx: Contrastive learning for representing terms via explanations with applications on constructing biomedical knowledge graphs,” Journal of the American Medical Informatics Association, vol. 30, no. 9, pp. 1543-1551, Dec. 2023, [Online]. Available: http://arxiv.org/abs/23 12.08036. H. Cui et al., “A review on knowledge graphs for healthcare: Resources, applications, and promises,” Journal of Biomedical Informatics, vol. 169, p. 104861, Sep. 2025, doi: 10.1016/j.jbi.2025.104861. X. Zhang et al., “Greaselm: Graph reasoning enhanced language models for question answering,” ICLR 2022 - 10th International Conference on Learning Representations, 2022. [32] R. Xi, “Applications of knowledge graph in medical and financial fields: Data integration and intelligent decision-making from an interdisciplinary perspective,” Applied and Computational Engineering, vol. 67, no. 1, pp. 320-326, 2024, doi: 10.54254/2755-272 1/67/20240471. [33] A. Pradeep and R. Mamidi, “Sandarsana: A survey on Sanskrit computational linguistics and digital infrastructure for Sanskrit,” ACM Computing Surveys, vol. 57, no. 10, 2025, doi: 10.1145/3729530. [34] Z. Zeng et al., “KoSEL: Knowledge subgraph enhanced large language model for medical question answering,”</p>
+<p>Knowledge-Based Systems, vol. 309, 2025, doi: 10.1016/j.knosys.2024.112837. [35] Y. Gao et al., “Leveraging medical knowledge graphs into large language models for diagnosis prediction: design and application study,” Jmir Ai, vol. 4, no. 1, 2025, doi: 10.2196/58670. [36] R. V. Ravi, P. K. Dutta, and S. B. Goyal, “Graph data science: Applications and future,” Applied Graph Data Science:</p>
+<p>Graph Algorithms and Platforms, Knowledge Graphs, Neural Networks, and Applied Use Cases, pp. 227-243, 2025, doi: 10.1016/B978-0-443-29654-3.00007-7. BIOGRAPHIES OF AUTHORS</p>
+<p>Sharayu Mirasdar EI BS © is pursuing her PhD in Computer Science and Engineering from MIT World Peace University, Pune. She has done her masters and graduation from</p>
+<p>Pune. Working as assistant professor in School of Engineering and Technology. She has also worked in IT Industry as a project manager for 10 years. Her research interests are focused on areas such as Natural Language Processing, Data Structures, Graph Networks, Indian</p>
+<p>Knowledge Systems. She can be contacted at email: sharayu.mirasdar @despu.edu.in.</p>
+<p>Mangesh Bedekar £9 BS © earned his Ph.D in Computer Science and Engineering from</p>
+<p>BITS Pilani, India, after completing his graduation from SSGMCE, Shegaon, and obtaining his Masters from BITS Pilani. He currently serves as the Professor &amp; Dean, School of</p>
+<p>Computer Science &amp; Engineering at MIT-WPU. Dr. Bedekar's research interests are focused on areas such as Web Data Mining, Web Personalization, User Interface Design,</p>
+<p>User Interface Improvements, Browser Customization, Affective Computing, and</p>
+<p>Information Visualization. Throughout his career, he has supervised numerous bachelors and masters students and has many national and international publications to his credit.</p>
+<p>In addition to his academic pursuits, Dr. Bedekar is an outdoors enthusiast and a certified</p>
+<p>First-Aider who enjoys hiking and trekking regularly. He can be contacted at email:</p>
+<p>mangesh.bedekar @ mitwpu.edu.in.</p>
+<p>An Al-powered knowledge graph-based question answering system for Charak ... (Sharayu Mirasdar)</p>
+<p><em>Scan pages 1–11 of the <a href="https://archive.org/details/27-21931-ijict">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="../lib-55635-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
