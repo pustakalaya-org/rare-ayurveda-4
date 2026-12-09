@@ -1,0 +1,773 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-astangasangraha1913-1924-text/chapter-15.html">
+<link rel="prev" href="chapter-14.html">
+<link rel="next" href="chapter-16.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. भगन्दरप्रतिषेधः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. भगन्दरप्रतिषेधः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Aṣṭāṅgasaṅgraha (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. उत्तरस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. बालग्रहविज्ञानीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. प्रत्येकग्रहप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भूतविज्ञानीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. वर्त्मरोगविज्ञानीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. सन्धिसितासितरोगप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सर्वगाक्षिरोगप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. कर्णरोगः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नासारोगप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ओष्ठरोगविज्ञानीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. मुखरोगप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. शिरोरोगप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. व्रणविभक्तिपरिज्ञानीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भङ्गप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. भगन्दरप्रतिषेधः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-15.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. भगन्दरप्रतिषेधः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 भगन्दरप्रतिषेधः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. ग्रन्थ्यादिविज्ञानीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. क्षुद्ररोगप्रतिषेधः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 भगन्दरप्रतिषेधः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15">Chapter 15: भगन्दरप्रतिषेधः<a class="headerlink" href="#chapter-15" title="Permanent link">&para;</a></h1>
+<h2 id="151">15.1 भगन्दरप्रतिषेधः<a class="headerlink" href="#151" title="Permanent link">&para;</a></h2>
+<p>भगन्दर-</p>
+<p>अष्टाङ्गसङ्ग्रहः सटीकः ૨૪૬ वणाद्मको भवति । स भगन्दरोऽक्रियावतोऽप-</p>
+<p>त्सामकुर्वतो नगस्य सर्वान् भगवास्ति गुदान् दा- थ्यशोलिनः सर्वान् सकलान् भगादीन् दारय</p>
+<p>रयति । अत्र सर्वशब्देन साकल्यप्रहणं भगा- ति च । तेषु भगादिषु दीर्थमाणेषु खैः स्रोतो-</p>
+<p>दीन् सा कल्येन दारयतीलर्थः । भगादिदेशद- भिवैहुमि: सूक्ष्मैर्वातादिचतुष्टयं क्रमाद्वहति ।</p>
+<p>रणात् अगन्दराख्यास्य । गुदप्रदेशद्रणात् गु- िनिषेवितैर्नितरां सेवितैईस्यश्वपृष्ठगमनादिभिः</p>
+<p>दन्तराख्या वस्तिप्रदेशद्रणाद्वस्तिन्दराख्या कथं</p>
+<p>न युज्यत इति चेदत्र बूम: । विशेषेण भगस्य इस्तिपृष्ठगमनमश्वपृष्ठगमनं कठिनासनमुत्कटका- सनं च । अर्शोनिदानेभिहितान्युक्तानि यान्यप-</p>
+<p>दरणादन्यत्रापि भगवदरणाचभगन्दरइसेवााख्या राण्यतित्र्यवायादीनितैः अर्शेनिदानाभिहितत्वे-</p>
+<p>न गुदन्दरों न वस्तिन्दर इति । उक्तं च भोजे । नैव हस्यश्वपृष्ठगमनादिके सिद्धे पुनरप्यत्र कथ-</p>
+<p>भगं परिसमन्ताच गुदं वस्ति तथैव च । भगव- नादे तेषां भगन्दरस्य विशेषकारणत्वं सूचितम्।</p>
+<p>हारयेद्यसात्तसात् ज्ञेयो भगन्दर इति । च- अथवा एवं विधेरपानसहत्कोपकारणैरन्ये: च</p>
+<p>शब्दः समुचये । तेष्विति तेषु भगादिषु दीर्य- शब्दः समुचये । अनिष्ठदिष्टपाकेन पुराकृता-</p>
+<p>माणेषु दारितेषु भूरिभिर्बहुभिः सुक्ष्मैः स्रोतो- शुभकर्मफलपरिपाकेन । अथवाऽनिष्टदिष्टस्य</p>
+<p>सुखैर्वातादीन् कमेण वहति । वातमथो वातम् । दिनचर्यानिाईष्टस्य पापकर्मणः पाकेन फलपरि-</p>
+<p>मारतस्य सूक्ष्मस्रोतोगासित्वात् पूर्वं वातं वह्ति । णामेन सद्य: साधुगईणैरचिरकुतामि: सज्जन-</p>
+<p>द्रवरूपत्वात् पुनर्मूलं वहति । गुदावयवस्य निन्दाभिः पायोगुद्स्यैकांगु अप्रमाणे वा निकटे</p>
+<p>निकटवर्तित्वात्ततः पुरीभं वहति शुक्वाशयस्य कि- वाशब्दादद्वांगुल्ड्यंगुलयोरपि प्रहणम् । उक्तं</p>
+<p>श्चिद्ररतया अन्ते शुक्ठं चेतिक्रमार्थः । ] च शास्त्रान्तरे । पिटकां जनयेजन्तोग्रदनाड्यां</p>
+<p>(एवं विधस्य भगन्द्रस्य वाताद्यागन्तु- सुदारुणाम् । गुदस्यार्द्धागुलेवापिझंगुलेव्यंगुले-</p>
+<p>कारणभेदादृष्टविधत्वमाह । ) पि वा इति । अन्तरन्तभागे बाह्य: वहिभागे वा। दुष्टास्ड्यांसगो दुष्टरक्तमांसाश्रितः । व-</p>
+<p>दोषैः पृथग्युतैः सर्वैरागन्तुः सोष्टमःस्मृतः ॥ स्तिमूत्राशयाभ्याशगतत्वाद्वलेमूँ झाशयस्य च स-</p>
+<p>स च भगन्दरः पृथग्दोषे स्त्रिविधो भवति । ेीपगतत्वात् । वस्तिमूताशययोरवयवाशय-</p>
+<p>युतैरिति मिश्रै: तेन संसर्गेण त्रय: सन्निपातेनेक विशेषत्वमङ्गविभागाच्छारीराद्वगन्तव्यम् । स्य-</p>
+<p>इति दोषजाः । संप्तमगन्दराः अष्टमआगन्तुः ॥ न्द्नात्मकः सदास्रावयुक्तः । प्रायेण बाहुल्येन पिटकापूर्व: पिटकापूर्वमारम्भो यस्य स तथोक्त: ।</p>
+<p>अपकं पिटकामाहुः पाकपाप्तं भगन्दरम् ॥ पुर्वे पिटका जायते ततः पाकाद्वणःस्यादि्सर्थः ।</p>
+<p>तं च रेगाविशेषमपकमूमिकास्थमाचा- प्राय: शब्देन क्षतजस्य भगन्दरस्य पिटकया वि-</p>
+<p>र्थाः पिटकामाहुः । स एव च पाकभूमिका- ना सम्भवः सूचितः । य एवं विधो त्रणः स मगन्दराख्यो रोग अक्रियावत: प्रमादाचिकिः</p>
+<p>मारूढो भगन्दर उच्यते ॥ मतिषेधम् अ. ३३]</p>
+<p>उत्तरस्थानम्</p>
+<p>२४७ गूढमूलांससंरम्भांरुगाढ्यां रूढकोपिनीम् ।</p>
+<p>स्थिरास्तिग्धामहामूलापाण्डुःकण्डूमतीकफात्। भगन्दरकरींबिद्यात् पिटकांनत्वयोन्यथा ॥</p>
+<p>स्थिरादिगुणा कफात् । [ कफात् पिटका</p>
+<p>या च पिटकागूढमूलत्वादियुका सा भ-</p>
+<p>स्थिरा अचला झिग्वा पहामूला पृथुमूला पा- गन्द्रत्वमारुरुक्षुविंज्ञेया । अत उक्ताद्न्यथा</p>
+<p>ण्डुः पाण्डरवर्णा कण्डूमती कण्डूयुक्तास्यादिति वैपरीसेन या पिटका सा भगन्दरकरीति न वि-</p>
+<p>शेषः ॥ ] ज्ञेया । [दृढमूलामिति च पाठ: । दृढमूलां</p>
+<p>श्यावाऽताम्रासदाहोपा घोररुग्वातपित्तजा ॥ दृढमच अलं मूलं यस्या: तां पुनः पुनरेकत्र पृ-</p>
+<p>वातपित्तजा पिटका इयावादिगुणा र्ववदेवोत्पत्तिर्दृढत्वम् । ससंरम्भां संरम्भ-</p>
+<p>विातपित्ताभ्यां जाता पिटका च्यावाइयाववर्णा युक्तां संरम्भो वेदनाविशेषः । रुगाढ्यामतिश-</p>
+<p>आताम्राईवत्ताम्रवर्णाः । द्विदोषजत्वादस्या द्वि- यितपीडायुकाम् । रूहकोपिनीं तत्तत् प्रतिक्रि-</p>
+<p>दोषवर्णयोः समबल्योरेकत्रासम्भवादा</p>
+<p>ताम्रे- यया त्रणे रूढेपि पुनः कोपडद्भवो यस्यास्तां पि-</p>
+<p>त्युक्तम् । सदाहोषा दाहोषासहिता दाहः स- टकां भगन्दरकरों भगन्दरण्ख्यव्रणजननीं वि-</p>
+<p>वाङ्गीणस्तीत्रसन्तापः । ऊषा प्रादेशिकदाहः । चात् । अत उक्तप्रकारादन्यथा वैपरी से तुन</p>
+<p>घोररुक् घोरा उमारुक्पीडाविशेषो यस्मिन् ॥ ] भगन्दरकरों पिटकामात्रामेवविद्यादित्यर्थः ॥ ]</p>
+<p>पण्डराकिञ्चिदाक्यावाकुच्छ्रपाकाकफानिलात् तत्रक्यावारुणातोदभेदस्फुरणरुकरी । पिटकामारुतान्</p>
+<p>कफानिलाजाता पिटका पाण्डरादिगु-</p>
+<p>तत्रेसादिना वातादिविशेषेण भगन्दर-</p>
+<p>णा। पित्तकफुजा पिटका अर्शो भगन्दर एव व- पिटकानां लक्षणम् । सुवोधम् । इयावादिगु-</p>
+<p>क्ष्यते । किफानिलाजाता पिटका किच्चित् पा- णा वातात् पिटका । तित्र तासु मध्ये सारुतो-</p>
+<p>ण्डराधूसरवर्णा आइयावा ईषच्छ्यावा च अत्य- द्ववा पिटकाइयावाद्यन्यतरवणौतोदाादकरी च॥]</p>
+<p>न्तविपरीतयोः इयावपाण्डर्याः सङ्करादुभयोर-</p>
+<p>पिवर्णयो रस्पष्टता भवतीत्यर्थः । कृच्छ्रपाञा</p>
+<p>पित्तादुष्ट्रग्रीवावदुच्छ्ति ॥</p>
+<p>चिरपाका कुछूब्राव्देन पाचनौषधप्रलेपादिभिरपि. रागिणी तनुरूष्माढ्या ज्वरधूमायनान्विता ॥</p>
+<p>पाकस्य दुष्करत्वं सूचितम् li ]</p>
+<p>उष्ट्रप्रविवदुच्छ्रितेसादिगुणा पित्तात् ।</p>
+<p>पादांगुष्ठसमासर्वेंदींषैन्नीनाविधव्यधां। [पित्तात पिटका उष्ट्रमीवावत् उष्ट्रस्य मीवेवोच्छ्रि-</p>
+<p>श्लारोचकतृड्दाहज्वरच्छद्दिंषपद्धता ॥ ता उन्नता । उष्ट्रप्रवा साम्येनौन्नत्याधिक्यम- धोगुरुत्वं च ध्वानितम् । रागिणी रागयुक्ता ।</p>
+<p>सर्वेदोंषेजीता पिटका पादांगुष्ठसमत्वा- ततुरल्पा । ऊष्माढ्योष्मबहुला । ज्वरधूमाय-</p>
+<p>दिगुणा । [सन्निपातोत्था पिटका मानसं स्था- नाभ्यां युक्ता धूमायनं धूमोद्रमनप्रतीति ॥ ]</p>
+<p>नादिभिः पादांगुष्टसदृशी । नानाविधा नाना-</p>
+<p>िभगन्दर-</p>
+<p>अष्टाङ्गसङ्घहः सटीकः 286</p>
+<p>बहुपिच्छापरिसावी परिसावीकफोझवः ॥ प्रकारा व्यथा पीडाविशेषो यस्यां सा तथा ।</p>
+<p>कफपिटकया पकया भगन्दरो बहुपिच्छा- ज्ञूलादिभिराद्विता च । ज्ञूलाद्युपद्रुतिः पाकोन्मु-</p>
+<p>परिस्रावी नाम्ना परिस्रावी । [कफजो भगन्द- खानां सर्वासां लिङ्गामिति केचित् । क्षतजस्य</p>
+<p>रः अनल्पपिच्छास्रावयुक्तस्तस्मात् परिस्नावी- भगन्दरस्य पिटकाभावात्ततपिटका नाभि-</p>
+<p>संज्ञः ॥ हिता ॥]</p>
+<p>वातपित्तात्परिक्षेपीपारिक्षिप्यगुदंगतिः ।</p>
+<p>(पिटकावस्थालक्षणमुक्त्वानन्तरं भगन्द-</p>
+<p>जायतेपरितस्तत्रपाकारं परिखेव च ॥ रावस्थालक्षणानुसारेण नामविशेषश्चोच्यते ॥)</p>
+<p>वातपित्तात् भगन्दरोनाम्ना परिक्षेपी । त्रणतांयान्तिताः पकाः प्रमादात्</p>
+<p>तत्र च गुइं परिश्चिष्य मण्डलाकृत्यागतिर्झाडी-</p>
+<p>ताः सवाः पिटकाः प्रमादात् पकाः त्रण-</p>
+<p>जायते प्रान्गरपरिखासदृशा । प्राकारस्यपरि- तां यान्ति । ता भगन्दरकारिण्यः पिटकाः प्र-</p>
+<p>तः परिखाबहिर्निकटे खाता । [वातपित्तजो भ- मादादचिकित्सयेत्यर्थ: । अत्र प्रमादशब्दकथ-</p>
+<p>गन्दरः परिक्षेपसिंजः । तत्र परिक्षेपिणिप्राका- नेन सावधानश्चेत् पाकादने कोपद्रवकारिणीमे-</p>
+<p>रस्यपरितः परिखेव गुदं परिक्षिप्य गुदस्य परि- वंविधां पिटकां कदाचिदापिनोपेक्षेत इति च</p>
+<p>तो मण्डलाकृत्या नाडी जायते ॥] सुचितम् । प्रकाः त्रणतां यान्ति त्रणत्वं प्राप्तु-</p>
+<p>ऋजुर्वातकफाइज्व्यागुदोगत्यावदीर्यते ।। वन्ति ।</p>
+<p>तत्रवातजा ॥</p>
+<p>वातकफाद्यो भगन्दरः स ऋजुत्रीम्ना । चीयतेऽणुमुखैदिछद्रैःशतपोनकवत्क्रमात् ।</p>
+<p>तत ऋड्व्यागत्या गुद् अवदीर्थते । वातकफ- अच्छंस्रवदिरासावमजसंफेनसंयुतम् ॥</p>
+<p>जो भगन्दर ऋज्याख्य: । तत्रेति पूर्वस्माद्वानु- शतपोनकसंज्ञोयं-</p>
+<p>वर्तते । तत्र ऋज्वाख्ये भगन्द्रे ऋज्व्या अ-</p>
+<p>तत्र वातजा पिटका पकासत्यणुमुखे देछ-</p>
+<p>वक्रयागत्या गुदोवदीर्थते ॥ ] द्रैः शतपोनकवत् चालनीवकमाचीयते । किम्भू-</p>
+<p>कफापित्ते तु पूर्वोत्थं दुर्जामाश्रित्य कुप्यतः । तैदिछद्रैरिसाह । अजसूमविच्छेदेनाच्छं फेन-</p>
+<p>अर्शोमूळेततःशोफःकण्हूदाहादिमान् भवेत् ।) संयुतं चाह्नावं स्रवद्भिः । अयं भगन्दरो नाम्ना</p>
+<p>सशीघंपकभिन्नोस्य छेदयन् मूलमर्शसः । शतपोनकः । आस्रावं पूर्यस्रवणम् ॥</p>
+<p>स्रवत्यनसंगतिभिरयमर्शो भगन्दरः ॥ उष्ट्रग्रीवस्तुप्रित्तजः ॥</p>
+<p>पूर्वोत्थं खकारणे: प्रथममुत्पन्नं दुर्नामार्श</p>
+<p>पित्तापिटकया पकयोष्ट्रयीवाख्यो भगन्दर</p>
+<p>आश्रिस कफापत्ते हे कुप्यतः कोपं गच्छतः । उच्यते [पित्तजो भगन्दरस्तु उष्ट्रस्य प्रविावदु-</p>
+<p>ततो हेतोरशोंमूले कण्ड्वादिमान शोफ: स्यात् चिछ्तमुखत्वा दुष्टग्रीवाख्यः । प्रतिषेधम् अ. ३२]</p>
+<p>288</p>
+<p>उत्तरस्थानम् संशीघं पकामित्रोस्याईसोम् छं हेद्यन् गातीभि-</p>
+<p>[रुग्दाहकण्ड्वादीन् रुगादीन् दाहादीन् कण्ड्वा-</p>
+<p>द्धि वाताद्यधिष्ठितदुष्टत्रणोक्तविशेषछिङ्गान् ] र्नाडीभिरजसमविच्छेदनपूर्य सवस्ययंनाम्नार्शोभ- गन्दर: 11</p>
+<p>षटकुच्छसाधनास्तेषां निचयक्षतजोत्यजेत् । सर्वजःश्वम्बुकावतेःशम्बुकावर्तसन्निभः ।</p>
+<p>भवाहिणीं वञीं माप्तं सेवनीं वासमाश्रितम् ॥ गतयोदारयन्त्यसिन्हुग्वेगैर्दारुणगुर्दस् ॥</p>
+<p>षडिति पृथक्संसर्गजाः कुच्छ्रझावनाः ।</p>
+<p>यः सन्निपातजो भगन्दरः सश्चम्बुकाव-</p>
+<p>निचयः सन्निपातः । क्षतमाधिकृतम् । सर्वे च तांख्य: शम्बुकावर्तसनिभः शम्बुकस्यावर्तेन स-</p>
+<p>भगन्दरं प्रवाहिण्याख्यामन्तर्वछीं प्राप्तं छजेन् हशः शम्बुकोनामावत्युक्तो मत्स्यविशेषः तस्या-</p>
+<p>तथा सेवन्याश्रितं च इत्युक्तं भगन्दराणां हेतु- वर्ता देहे भवन्ति । अस्मिन् शम्बुकावतीर्ख्ये</p>
+<p>लिङ्गम् तिषां भगन्दराणां मध्ये पृथग्दोष- भगन्दरें गतयो नाड्यः दारुणैः रुग्वेगे गुंदं दा-</p>
+<p>संसर्गजाः शतपोनकोष्ट्रपीवपरिस्नावी परिक्षेप्यु- रयन्ति ॥</p>
+<p>ज्वशों भगन्द्राः षट्कुच्छसाध्याः । तिचयक्ष-</p>
+<p>तजो शम्बुकावतीन्मामिगोसजेन चिकित्सेत् ॥] अस्थिलेशोभ्यवहतो मांसगृध्यायदा गुदम् । क्षिणोतितियीड्निगेच्छज्जुन्मार्गं च ततो गतिः॥</p>
+<p>अथ भगन्दरिणमपकापिटकं पाकपरि- स्यात्तदा पूयदीर्णायां मांसकोथेन तत्र च ।</p>
+<p>हारार्थ मपतर्पणेन व्रणप्रतिषेधविहितेन शघि- जायन्ते क्रिमयस्तेऽस्य खादन्तःपरितो गुदम् ।</p>
+<p>मुपाचरेत् ॥ विदारयन्तिनचिरा दुन्मार्गी क्षतजश्वसः ॥</p>
+<p>अथेखादिना तेषामेव सामान्यं साधन-</p>
+<p>यदातु मांसगृध्या मांसलोभेनास्थिलेशो-</p>
+<p>मुच्यते । भगन्द्रिणः पुरुषस्य पिटकावस्थायां</p>
+<p>पाकरक्षार्थ व्रणप्रतिरेधोत्तेनापतर्पणेन शोधना- भ्यवहतो भक्षितः सन गुदं क्षिणोतिहिनस्ति तिर्याङ्निर्गच्छन्नुन्मार्गं च ततः अतान् गतिना-</p>
+<p>दिना शीव्रमुपाचरेत् ॥ डीत्यात् तदा तत्र तस्यां नाड्यां पूर्येन दीर्णायां</p>
+<p>पकापीटकं पुनरुपास्त्रिग्धमर्कादिकाथग्र- मांसकोथेन हेतुना किमयो जायन्ते । परित:</p>
+<p>दं खभ्यक्तमवगाह खिन्नं शुक्तवन्तं शयन- समन्तात् गुदं खादन्तत्ते च किमयोख पुरुषख</p>
+<p>स्थमर्शसमिव यन्त्रयित्वा पराचीनमर्वाचीनं गुदमचिराद्वि दारयन्ति । स भगन्दरो नाम्ना</p>
+<p>वहिम्रेखमन्तर्म्रखं वा भगन्दरं सम्यगीक्षेत ॥ उन्मार्गी क्षतजश्च भवति ॥</p>
+<p>पक्वपिटकं तु भगन्द्रिणं प्रथममेव स्निग्धं तेषुरुग्दाहकण्ड्वादीन्विद्याद्वणविभक्तितः ॥</p>
+<p>ततोऽकीदिगणकाथेन शुद्धं ततोपि खभ्यक्तं तत:</p>
+<p>तेषु च भगन्दरेषु झणावभक्तितो झग-</p>
+<p>खेदयोग्यावगाहेन खिन्नं भुक्तवन्तं इतमोजनं विमक्तिप्रकारेण रुगादीन् विद्याज्ञानीयात् ।</p>
+<p>रायनस्यमर्शः कर्भविधानप्रकारेण यन्त्रायत्वा प-</p>
+<p>भगन्दर-</p>
+<p>अष्टाङ्गसङ्घहः सटीकः 240</p>
+<p>हिंगुकुष्ठव्योपलवणपश्चकाजमोदान् सर्पिमेच- राचीनादिविशेषेण भगन्दरं सम्यगीक्षेतः । प- राचीनमन्तर्भवम् । बहिर्मुखं बहिद्वीरमन्तर्मुखं</p>
+<p>काञ्चिककुलत्थयूषान्यतमेन पाययेत । त्रणं गुदनाड्यन्तर्गतमुखम् ॥</p>
+<p>चास्यमधुकतैलेनोष्णेन सिश्चेत् । गुदं च व ततोऽन्तम्रेखे यन्त्रं प्रणिधाय प्रवाहण-</p>
+<p>लातैलादिभिर्वातद्वैः । अनेन विधिनावा- मविष्टं भगन्दरमभिसमीक्ष्यसम्यगे षित्वा श-</p>
+<p>य्वादयः स्वमार्गमापतन्ति । तत्कृताश्व विका- स्तेण पाटयेन् । बहिर्भुखत्वेषणीं प्रणिधाय</p>
+<p>रा निवर्तन्ते ॥ सांग्रयमुद्धरेच्छस्नेणानन्तरं चोऽभयमप्यग्निना</p>
+<p>अथेत्यादिना शतपोनकादीनां विशेषाचि- क्षारेण चोपक्रमेत उष्ट्रग्रीवं तु क्षारेणैव ॥</p>
+<p>कित्सा सुवोधा । [नाडीत्रेणमार्गान् । एकान्त-</p>
+<p>तत इति । ततोनन्तरं य दन्तर्भुखं तत्</p>
+<p>रिताः एकैकां नाडीमन्तरीकृताः । पाटायित्वा ग्रवाहणेन यन्त्रच्छिद्रं प्रविष्ठमवेक्ष्य सम्यगेषित्वा</p>
+<p>भित्वा रोपयेत् । तासु रूढान्वितरा अवाज्ञेष्टा शहोण पाटरोत् । बहिर्मुखमेषणीं प्रणिधाय वि-</p>
+<p>नाडीश्च चशब्दात्तद्वत पाटयित्वा चिकित्सेत । न्यस्य साशयमुद्धरेच्छस्रेण । अनन्तरमुभय-</p>
+<p>अन्यथा उक्तादन्यप्रकारेण गुदस्रोतो विदारणा- अप्यन्तर्मुखं बहिर्मुखमपि । शस्त्रकर्म सर्वत्र स-</p>
+<p>द्वादादीनि विदृतं त्रणमनुप्रयन्ते । मधुकेन सिद्धं मानस् । तस्मिन् इते अग्निक्षारयोर्विषयनिय-</p>
+<p>तैछं मधुकतैछम् ॥ ] मः । अष्ट्रग्रीवाख्यं भगन्दरं तुक्षारेणैव न कदा-</p>
+<p>एबमेव च परिक्षेपिण्यामपि कमात् ग- चिद्मिना ॥</p>
+<p>तिं नाडीविहितेन क्षारसत्रेण दिशस्त्रिशोवाऽव-<sup id="fnref:p252-1"><a class="footnote-ref" href="#fn:p252-1">1</a></sup><sup id="fnref:p252-2"><a class="footnote-ref" href="#fn:p252-2">2</a></sup> मतिषेत्रम् अ. ३३]</p>
+<p>उत्तरस्थानम्</p>
+<p>2:4:9</p>
+<p>स गोतीश्वकोनाम छेदः । यत्र तु सर्वदिशमा- ः उन्मार्गिणं तु पत्याख्यायोपाचरेत् । अनिस्छतं च शल्यमाहरेत् । तथा किमिन्नं</p>
+<p>गच्छति शस्त्रं सः सर्वतोभटः । एकस्य पार्श्वस्य क्रममालेपाभ्यवहारयोः क्रुवीत । वेदनायां</p>
+<p>य: छेदः सोईछाङ्गछ: । पार्श्वद्वये तु छेदो छा- तु पूर्वोक्ताः स्वेदाः । वचादिपाचनं च ।</p>
+<p>ङ्गको भवति । [ पश्चिंगतेन नाडीपार्श्वप्राप्तेन</p>
+<p>शस्त्रेण छेदो गोतीर्थाख्यः । गोतीर्थोनाम गवां साल्वलमदिग्धं वा त्रणं कद्लीमृगलोपाका- जिनकौरोयाविकैरुपनाहयेदिति । भवनि-</p>
+<p>जलपानात तत्खुराङ्किता भूमिः तहच्छस्रनिप-</p>
+<p>तो गोतीर्थ इतीर्यते कैश्चित् । यत्र राखं सर्व- चात ॥</p>
+<p>उन्मार्गिणं श्वतजं भगन्दरं तु प्रसाख्या-</p>
+<p>दिशमागच्छति स सर्वतो भद्राख्यः । एकस्य</p>
+<p>पार्श्वस्य छेरोई.लाङ्गलाख्यः । पाश्वद्वर्थे उमयोः यनसिद्धतीत्युक्त्वा उपचरेत् । अनिस्सृतं च</p>
+<p>पार्श्वयोर्थरछेद: स लाङ्गलकाख्य: ॥ ] हृश्यमानं शल्यनाहरेत् । पूर्वोक्ताः शतपोन- कोकाः खेदाः पिण्डनाड्यादयः । साल्वला-</p>
+<p>समस्तांश्वाग्निनादहेत्। ख्याः । खेद्विधावुक्ताः पद्मकाद्यः । लो-</p>
+<p>आसावमार्गान् निश्शेषं नैवं विकुरुते पुनः ॥ पाकोनाम शरभः । गतानुगतिका ॥</p>
+<p>भगन्दरे सर्वातास्नावमगान् निरुशेषम- भगन्दरेबहुच्छिद्रे छेदानालोच्ययोजयेत् ।</p>
+<p>मिना दहेत् एवं हि छते भगन्दरः पुनन्नविकु- गोतीर्धसर्वतोभद्र मर्द्दलाङ्गललाङ्गलौ ॥</p>
+<p>रुते । अग्निनां अग्निनप्रया श्रेलाकया समस्तान्</p>
+<p>सर्वानास्रावमर्गान् निइशेषान् इत्वा दुहेन् सा-</p>
+<p>बहुच्छिद्रे सर्वस्मिन् भगन्दरे च गोती-</p>
+<p>करथेनेस्यर्थः । निदशेषसमस्तशब्द्योरेकत्रकथ- र्थादिभेदेन छेदानालोच्य निरूप्य गोतीर्थादीन्</p>
+<p>नेन भगन्दरव्रणसुषिरस्य दूरगातिस्तस्यामूळदा- योजयेत् । विहुन्छिट्रे अनेकसुषिरे सर्वस्मिन्</p>
+<p>हश्च सुचितः । एवं कृते सति स अगन्दरः पु- भगन्द्रे गोतीर्थादीन् छेद्नाविशेषान् आलोच्य</p>
+<p>नत्रविकुरुते विकारकरणसमर्थों न अवति पुन- अवल्लोकनैषणीप्रणयनादिामिरवायं योच्य इति</p>
+<p>र्नोत्पद्यत इत्यर्थ: ॥ ] यधात्रद्वगम्य गोतीर्थाद्यन्यतमं योजयेत् ॥ ] (गोतीश्वीदीनां चतुर्णं क्रमेण लक्ष्णं दर्श</p>
+<p>यतेतकोष्ठशुःयेच भिषक् तस्यान्तरान्तरा ॥ यति॥)</p>
+<p>तस्य च मगन्दरिणः काष्ठतुच्यर्थं भिष- पार्श्वागतेनज्ञर्स्तेण छेदोगोतीर्थकोमतः। 🚽</p>
+<p>गन्तरान्तरायतेत । [वैद्यसारयातुर्ग्य कोष्ठज्ञ- सर्वतः सर्वतोभद्रः पार्श्वच्छेरोर्द्धलाङ्गलः ॥</p>
+<p>ध्यर्थ कोष्ठशुद्धेवेमनविरेचनाद्मकत्वेष्यंत्र भगन्द- पार्श्वदुयेलाङ्गलकः</p>
+<p>रंत्रणस्य पकाश्यनिकटवर्तित्वाद्यशासत्र विशो- ः पार्श्वागतेनेत्यादिना गोतीर्थादीनां चतुर्णो</p>
+<p>धनमिति त्रणप्रतिषेधोक्ता त्रणस्यविरेक्साध्य- क्रमेण लक्षणम् । पार्श्वेन यत्रागच्छति शस्त्रं ।</p>
+<p>त्वाचं विरेचनमेव गृहाते अन्तरान्तरा झण-</p>
+<p>िभगन्दर</p>
+<p>अष्टाङ्गसङ्ग्रहः सटीकः 242</p>
+<p>सुधाशेलुत्रिहत्पाठामलयूहयमारकैः। शोपणक्रियाकरणस्य मध्येमध्य इत्यर्थः । यतेत</p>
+<p>ज्योतिष्मतीलाङ्गलिका खार्जिकार्कवचाग्निकैः । प्रयतवान् भवेत् न प्रमादादुपेक्षेतेलय्र्थः । ]</p>
+<p>विष्यन्दनाख्यं विपचेत्तैलं शोधनरोपणम् ॥ आईकस्यरसेसिद्धं कल्के वा पाययेत् घृतम् ।</p>
+<p>सधादिभिर्विष्यन्दननामकं तैलं पचेत् त- अगन्दरे मारुतजे पकापके विरेचयेन् ॥</p>
+<p>द्वणानां शोधनं रोपणं च । शेखुः श्लेष्मातकः ।</p>
+<p>मलयू सोमराजी । हयमारोऽधमारः । ज्यो-</p>
+<p>आहकस्यरसे वा कल्के वा सिद्धं घतं पा- ययेत् कस्मिन्नित्याह् माहतजे भगन्द्रे । पके</p>
+<p>गिष्मती कङ्काणिका । ठाङ्गछिका विशल्या । चाप्यपके च विरेचयेन् ।।</p>
+<p>अग्निक श्चिल कः ॥</p>
+<p>त्रिग्रदन्तीहारिद्रार्कमूललोहाश्वमारकैः । ज्योतिष्मतीलाङ्गलिकाइयामादन्तीत्रिवृत्तिलाः</p>
+<p>विळङ्गसारत्रिफला स्तुगर्कक्षीरमाक्षिकैः । इडंग्रताहागोलोमी तिल्वकोगिरिकर्णिका । हेमक्षीरी च वर्गोयं छेपाद्यैत्रेणशोधनः ॥</p>
+<p>तैलंसमदनैःसिद्धं भगन्दरनिवर्हणम् ॥</p>
+<p>ज्योतिष्मत्यादियोगो लेपाद्यैलेपाभ्यङ्ग-</p>
+<p>समद्नैश्चिष्टदादिभिः सिद्धं तैलं भगन्द- प्रक्षाळनादिाभिभगन्दरव्रणशोधनः । ज्योतिष्त-</p>
+<p>रानिबईणम् । टोहोगरु । अश्वमारः करवीरः । त्ती कङ्कणिका छाङ्कछिका विशल्या । गो-</p>
+<p>स्तुगर्कथोः क्षरिम् । माक्षिकं घातुमाक्षिकम् । लोमी दूवा । हेमक्षीरी का चनी ॥</p>
+<p>मदनो राठः ॥ तिलकुम्भवरादन्ती तुत्थासिन्धृत्थमााक्षेकम् ।</p>
+<p>सन्धवार्कत्रिवृत्पाठा समङ्गा पूर्तिकामिकैः । सकृष्णरोचनाकुष्ठं शोधनं</p>
+<p>समातुळुङ्गच्छदनै लैलंशोधनरोषणम् ॥</p>
+<p>कृष्णादिसहितं तिलादिकं लेपाचैत्रण-</p>
+<p>समातुळुङ्गच्छदनैः सैन्धवादिभिः सिद्धं स्य शोधनम् । कुम्भो द्रवन्ती ॥</p>
+<p>तैलं शोधनं रोपणं च । समझा माजिष्टा ।</p>
+<p>मांसकृत् पुनः ॥</p>
+<p>अग्निक श्चित्रक: । भातुळुङ्गस्यच्छद्नं पत्रम् ।) मञ्जिष्ठासैन्धवक्षौद्र नागदन्ती त्रिष्टत्तिलाः। एसाझनद्विरजनी तेजोह्वा निम्वपछवाः ॥</p>
+<p>मधुतैलयुताविल्ङ्गसार-</p>
+<p>तिफलामागधिकोषणाश्वलीढाः ।</p>
+<p>मञ्जिष्टादिकं लेपासैत्रेणेमांसकृत् । ते-</p>
+<p>कृमिकुष्ठभन्दरममेह- जोह्वा जोतिष्मती ॥</p>
+<p>क्षतनाडीत्रणरापणाभवन्ति ॥ निकुम्भकुम्भरक्ताह कल्कोनाडीवणापहः ॥</p>
+<p>निकुम्भादीनां कल्को नाडीव्रणापहुः र-</p>
+<p>विळज्जसारादयो मधुतैल्युता लीढाः क्र- काहो सलिष्ठा ॥</p>
+<p>म्यादिक्षतानां नाडीव्रणानां च रोपणा भवन्ति। मतिषेधम् अ. ३३]</p>
+<p>243</p>
+<p>उत्तरस्थानम्</p>
+<p>कासनं श्वक्रिवेरमिति स्मृतम् । इति म खरी । (क्रम्यादिहरा: स्यु: क्रमि उदरक्राप्ति अ्क्षत- मराधतम् । )</p>
+<p>दशमूलकाथेन सुभावितं पुनः पुनः पेषणशोब-</p>
+<p>णादिना सभारोपित तद्वीर्थम् । तत् पूर्वोत्तं</p>
+<p>अमृताबुटिवेछवरसकं</p>
+<p>गुल्गुलुपञ्चपञाख्यचूर्णमेव विशेषाद्वातरोगान्</p>
+<p>कलिपथ्यामलकानिगुलगुलु ।</p>
+<p>जयति । अत्र विशेषशब्दकथनेन शुण्ठीचूर्णा-</p>
+<p>क्रमहद्धामिदंमधुप्छतं</p>
+<p>दिराहितस्याऽपि वातहरत्वं सूचितम् । वातत्र-</p>
+<p>पिटकास्थौल्यभगन्दरान्जयेत् ॥</p>
+<p>धानकुष्ठ।दिहरांसेखर्थ: ॥ ]</p>
+<p>अमृतादिकं कमवृद्धं मधुद्रवामिदं पिटका-</p>
+<p>उत्तमाखदिरसारंजरजः- दीम् जयेत् अमृताया एको भागः । त्रुख्या द्वौ</p>
+<p>शीलयनसनवारिभावितम् । भागौ । वेछानां बयः । वतमकस्य चत्वारः ।</p>
+<p>हन्तितुल्यमाहिषाक्षमाक्षिकं एवं भागवृद्धियावत् गुल्गुलोरष्टावितिकमवृ-</p>
+<p>कुष्ठमेहपिटकाभगन्दरान् ॥ द्धार्थः ॥</p>
+<p>त्रिफला खदिरसारयो इचूर्णमसनकाथेन</p>
+<p>गुल्गुलुपश्चपलंपलिकांशा</p>
+<p>भावायित्वा समेन गुल्गुछुना माक्षिकेग च यु-</p>
+<p>मागधिकात्रिफला च पृथवस्यात् ।</p>
+<p>क्तं शीलयन् कुष्ठादीन् हन्ति । [अत्र माह-</p>
+<p>त्वक्तुटिकर्षयुतंमधुलीढं</p>
+<p>षाभ्नस्यग्रमाणेन तुल्यत्वम् । मधुनस्तुचूर्णपिण्डी-</p>
+<p>कुष्ठभगन्दरं गुल्मगतिझम् ॥</p>
+<p>भावमात्रयैव तुल्यत्वम् । ]</p>
+<p>गुल्गुल्यादि सुबोधम । त्वचोईकर्षः ।</p>
+<p>।। उपसंहारकाह ।। सूक्ष्मेलानां चाऽईकर्षः ॥</p>
+<p>भगन्दरेष्वेषविशेषउक्तः श्वङ्गिवेररजोयुक्तं तदेवच सुभावितम् ।</p>
+<p>शेषाणितुव्य जनसाधनानि । काथेनदशमूलस्थ विशेषाद्वातरोगजित् ।</p>
+<p>वणाधिकाराहपरिशीलनाच</p>
+<p>सम्यग्विदित्वौपायिकंविदध्यात ॥</p>
+<p>तदेवानन्तरोक्तं गुलगुळुपे चपळादिकं श्र- ाङ्गिवेरचूर्णेन संयोज्य दशमूलस्य काथेन भावितं</p>
+<p>एष यो ऽत्राऽध्याय उक्त: सभगन्दरेषु वि- कुष्ठादीनन्यांश्च वातप्रधानान् रोगान् विशेषा-</p>
+<p>शेष: । शेषाणि व्य अनसाधनानि तु व्य अना- ज्जयति । [श्टक्किवेरस्य रजसा चूर्णेनयुक्तम् ।</p>
+<p>नि लिङ्गानि दोषाणां विशेषत: साधनानि च शुङ्गिवरं नागरम् । नि । नागरमूषणमार्थं क</p>
+<p>वणाधिकारात् व्रणप्रतिषेधात् परिशीलनात् कि दुकं कटुकायनं महीच्छनम । शुण्ठीकोलं विश्वं</p>
+<p>याभ्यासाच सम्यक्सूक्ष्मेरप्रिकारैविदित्वायदौ- विश्वाषधमौषधं महास्कन्धम् । महौषधं महा-</p>
+<p>पयिकं तद्विदध्यात् । [भगन्दरेष्वयं विशेषोप- वीर्य सिंहळं विश्वभेषजम् । तीक्ष्णं कट्ठं च</p>
+<p>कमोभिहित: शेषाण्यत्रानुक्तानि व्यर्जनानि दो-</p>
+<p>ग्रिन्थ्यादि-</p>
+<p>अष्टाङ्गसङ्ग्रहः सटीकः 248</p>
+<p>कफप्रधानाः कुर्वन्ति मेदो मांसासगामलाः । बलिङ्गानि साधनान्युपक्रमविशेषाणि तुशब्दो</p>
+<p>वृत्तोन्नतं यं श्वयशुं सग्रन्थिप्रेथनात् स्मृतः ॥ विशेषचोतकः अत्र पिटका अगन्दरभेदेनाऽव- स्याद्वित्तयदोषोद्रेकत्रणगऱ्यादिकमवगम्योपकम्य -</p>
+<p>मन्धिरिति किमुच्यत इत्याह कफगथा- त्वादुपक्रमस्यदुईेंयत्वं विशेषः । व्रणाधिकारात्</p>
+<p>ना इत्यादि । ऋष्मप्राधना मलाखयो दोषा अणप्रतिषेधात परिश लिनात् चिरपरिचयात् च-</p>
+<p>मेदः । प्रभूतीगत्वा परिवर्तुळमुन्नतं च यं श्व- शब्दाद्रव्यदेशादिसमक्षिणमपि सूचितम् । स-</p>
+<p>यशुं कुर्वनित स अयशुप्रेथनात्मकत्वात् प्रनिधरि- म्यग्विदिवा यथावद्वगम्य औपायेकं यथायो.</p>
+<p>ति स्मृतः ॥ ग्यं विद्ध्यात कुर्यादिसर्थः ॥ ]</p>
+<p>दोषासुद्धांसमेदोस्थि सिराव्रणभवानव ।</p>
+<p>रूढस्या पुनर्भावाय परिहायीण्याह ॥</p>
+<p>अभ्वपृष्ठगमनं चलरोधं</p>
+<p>त्रिभिदोंषैरसादिभिश्च षाई्मिस्ते प्रन्थयो-</p>
+<p>मद्यमेथुनमजीर्णमसात्म्यम् ।</p>
+<p>नव भवन्ति ॥</p>
+<p>सहसानिविविधानि च रूढे</p>
+<p>तत्रवातादायामतोद्भेदान्वितोसितः ॥</p>
+<p>बत्सरं परिहरेदाधकं वा ॥</p>
+<p>इत्युत्तरे त्रयात्रिंशोऽध्यायः ॥</p>
+<p>स्थानात्स्थानान्तरगतिरकस्सााद्धानिद्याद्धे-</p>
+<p>कढेSपि भगन्द्रज्ञे अश्वपृष्ठगमनादिकं</p>
+<p>मान्।</p>
+<p>मृदुर्वस्तिरिवानदो विभिन्नोच्छं सवत्यस्क् ॥ संवत्सरं ततोप्याधिकं वा पण्हिरेत् । चलरोधं चलानां वेगानां रोधम् । विविधानि साहसा-</p>
+<p>स्थितेऽपि सम्पाप्तौ कफपाधान्ये आया- न्यनालाचिताद्मबलान्युत्रतनादीनि ॥</p>
+<p>मादिकं विभेदे चाऽच्छासुरु सावान्तं वातप्र'न्ध- इतीन्दुविरचितायामष्टाङ्गसंप्रहव्याख्याया -</p>
+<p>। अकस्मादकरणाद्धानिमान् वृद्धि-</p>
+<p>लिङ्गम</p>
+<p>मुत्तरे त्रयार्लेशोऽध्यायः ॥</p>
+<p>मांद्य ॥</p>
+<p>पित्तात्सदाह पीताभोरक्तो वा पच्यते द्रुतम् ।</p>
+<p>चतुःश्चिंशोऽध्यायः ।</p>
+<p>भिन्नासमुष्णं स्रवति-</p>
+<p>सदाहादिभेद उण्णास सावान्तं पित्तम-</p>
+<p>ग्रन्थ्यादिविज्ञानीयम्॥</p>
+<p>न्धो । वा शब्दः पातरक्तयोर्विकल्पार्थः ॥</p>
+<p>त्रणाविचारप्रसङ्गेन मन्ध्यादीनां हेत्वा-</p>
+<p>-- श्लेष्मणाानीरुजोघनः ॥ दिकं प्रदुर्शयितुमध्याय आरभ्यते ॥</p>
+<p>शतिःसवणैःकण्डूमान् पकःपूर्यं स्रवेत् घनम् ॥</p>
+<p>अथातो ग्रन्थ्यर्घुद श्ठीपदापची नाही-</p>
+<p>नीरुजत्वादि- पनपूर्यसावान्तं कफमन्धौ विज्ञानीयं नामाध्यायं व्याख्यास्यामः ।</p>
+<p>सवर्णो देहसमानवगैः 📖 इति यः ॥</p>
+<p><em>Scan pages 248–256 of the <a href="https://archive.org/details/Astangasangraha1913-1924">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p252-1">
+<p>दारयेत् । सक्वदेवह्यवदरणाद्साध्यतायाध्य- साधयोदिति सामान्यो विधिः ॥</p>
+<p>ता वा स्थात् ॥</p>
+<p>And Andrew Angeler Company तत इति क्षारेऽमों वा प्रयुक्त यथाकालं</p>
+<p>एवमेव चोति शतपोनकवदेव नाडीवि- ानवापणादिभिः साधयेत् इति सामान्यः स-</p>
+<p>हितेनेतित्रन्थ्याद्यध्यायोक्तेन ॥ चेभगन्द्रराहितो विधिः ।)</p>
+<p>अर्शो भगन्दरे पूर्वमर्शासि चिछद्यात्</p>
+<p>अथ शतपोनके नाडीरेकान्तारेताः पा-</p>
+<p>ततो गत्यनुसारेण भगन्दरम् ॥&#160;<a class="footnote-backref" href="#fnref:p252-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-2">
+<p>- 1 (A डयित्वा रोपयेत् । रूढासुचेतराश्चिकित्सेत् । अन्यथा तु विदृतं वर्णं गुदस्रोतो विदारणा-</p>
+<p>अर्शो भगन्दर इत्यादि सुबोधम् । ग- द्वातविण्मूत्राण्यनुमपद्यन्ते । तत्रश्चोन्मार्गगो-</p>
+<p>त्यनुसारेणेति नाड्यनुसारेण अशी नाडीकार्च- बायुराध्मानाटोपपायुश्रूलादीनुपजनयति । तत्र</p>
+<p>कमेणेत्यर्थः । [तत्तद्दोषविद्तिन शस्त्रक्षाराद्यन्य- कोहाभ्यक्तगुदस्य स्निग्धान पिण्डनाडी कुम्भी-</p>
+<p>तमेनाईदिछत्वानन्तरं भगन्दरमधि क्षतपोनका- खेदान मयुझीतावगाहं ता । स्विन्नं च वचा</p>
+<p>दिवच्छित्वाः चिकित्सेदिसर्थः ॥ न] १८० व्यायन&#160;<a class="footnote-backref" href="#fnref:p252-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-14.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. भङ्गप्रतिषेधः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. भङ्गप्रतिषेधः
+</div>
+</div>
+</a>
+<a href="chapter-16.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. ग्रन्थ्यादिविज्ञानीयम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. ग्रन्थ्यादिविज्ञानीयम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

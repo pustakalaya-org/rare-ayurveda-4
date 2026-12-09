@@ -1,0 +1,731 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-astangasangraha1913-1924-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. ओष्ठरोगविज्ञानीयम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. ओष्ठरोगविज्ञानीयम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Aṣṭāṅgasaṅgraha (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. उत्तरस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. बालग्रहविज्ञानीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. प्रत्येकग्रहप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. भूतविज्ञानीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. वर्त्मरोगविज्ञानीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. सन्धिसितासितरोगप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सर्वगाक्षिरोगप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. कर्णरोगः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नासारोगप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. ओष्ठरोगविज्ञानीयम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. ओष्ठरोगविज्ञानीयम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 ओष्ठरोगविज्ञानीयम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. मुखरोगप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. शिरोरोगप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. व्रणविभक्तिपरिज्ञानीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. भङ्गप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. भगन्दरप्रतिषेधः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. ग्रन्थ्यादिविज्ञानीयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. क्षुद्ररोगप्रतिषेधः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 ओष्ठरोगविज्ञानीयम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10">Chapter 10: ओष्ठरोगविज्ञानीयम्<a class="headerlink" href="#chapter-10" title="Permanent link">&para;</a></h1>
+<h2 id="101">10.1 ओष्ठरोगविज्ञानीयम्<a class="headerlink" href="#101" title="Permanent link">&para;</a></h2>
+<p>iii.Sirin germani</p>
+<p>पावेछौ भवत: । - पञ्चविंज्ञोऽध्यायः ॥</p>
+<p>पित्रात्तीक्ष्णासहौ पीतौ सर्षपाकुतिभिश्चितौ ।</p>
+<p>पिटकाभिर्बहुक्तेदावाशुपाकौ</p>
+<p>मुखरोगविज्ञानीयम् ।</p>
+<p>पित्तादाष्ठकोपे तझ्णिसहत्वादिगुणावो-</p>
+<p>ऊर्ध्वाङ्गकमेण मुखरोगाणां हेत्वादिकं</p>
+<p>ष्टौ । चितौ व्याप्तौ ॥ त्रदर्शयितुमध्याय आरभ्यते ॥</p>
+<p>कफात्पुनः</p>
+<p>शीतासहौ गुरूश्र्नौ सवर्णपिटकाचितौ ॥</p>
+<p>अथातो मुखरोगविज्ञानीयं नामाध्या- यं व्याख्यास्यामः । इति यः</p>
+<p>कफादोष्ठकोपे शीतासहत्वादिगुणौ ।</p>
+<p>शूनौ शोफयुक्तौ ॥ मात्स्यमाहिषवाराह पिशितामकमूलकम् ।</p>
+<p>सन्निपातादनेकाभौदुर्गन्धास्नावपिच्छिलौ । - माषस्पद्धिक्षीर् शुक्तेक्षर्सफाणितम् ॥</p>
+<p>अकस्मान्म्ळानसंग्रूनरुजौ विषमपाकिनौ ॥ अवाक्शय्यां च भजतो द्विषतो दन्तधावनम् । भूमच्छईनगण्डूषानुचितं च सिराव्यधम् ॥</p>
+<p>सन्निपातादोष्ठकोपे अनेकामी नानावणे कुदाः श्रेष्मोद्धणा दोषाः कुर्वन्त्यन्तमुखं गदान्</p>
+<p>दुर्गन्धादिगुणों च अकस्मादकारणं म्लानत्वादि-</p>
+<p>गुणो ययोः ।तेन कदाचिन्म्ळानौ कदाचित् संगू-</p>
+<p>मारस्येखादिना मुखरोगाणां सामान्यं</p>
+<p>नौ कदाचित सरुजौ कदाचिचारुजौ । विवनपा- ानेदानम् । मात्स्याद्यामिषादिकं भजतो दुन्त-</p>
+<p>किनौ कचित् सपाकौ कचित् कठिनाविखत्थः धावनादिकं चोचितसिराव्यधान्तं द्विषतः श्ले. ष्मोद्वणास्त्रयो दोषा अन्तर्भुखं कुपितास्तत्रैव ग-</p>
+<p>रक्तोपसष्टौ रुधिरं सवतः शोणितमभौ । दान् कुर्वन्ति । फाणितं क्षुद्रगुडः । अवाक्श-</p>
+<p>खर्जुरसट्दां चात्र क्षणि रक्तेर्डुदं भवत् । च्याSवोमुखस्य शयनम् ॥</p>
+<p>रक्तोपसृष्टी रक्ताद्वितावोष्ठी रक्तवणौ तत्र खण्डौष्ट इत्युक्तो वातेनीष्ठो दिवाकृतः ।</p>
+<p>भूत्वा शोणित सवतः । अत्र च रक्तोष्ठको छ</p>
+<p>[ग्रुखरोग-</p>
+<p>अष्टाङ्गसङ्खहः सटीकः 208</p>
+<p>दन्तहर्षेमवाताम्ळ ज्ञीतमक्षाक्षमाद्विजाः । रक्ते सावात क्षणि खर्जूरसहशमर्बुदं भवेत् ॥</p>
+<p>भवन्त्यम्ळाशनेनेव सरुनश्वलिता इव ॥ मांसपिण्डोपमो मांसात् स्यातां मूर्च्छत् जिमी-</p>
+<p>[क्रमात ॥</p>
+<p>वातादेव दन्तहर्षाख्ये रोगे प्रवृाताद्यक्ष-</p>
+<p>मा अम्ळाशनेनेव सहुजश्चालेता इव दन्ता भव- मांसादुष्टान्मांसपिण्डोपमावोष्ठौ क्रमाच-</p>
+<p>न्ति । [प्रवाते अस्ळशीतयोभक्षे भक्षणे चाक्षमा मूच्छेत्किमी स्याताम् ॥</p>
+<p>अशक्ताः । अत्राम्ळशब्दोरसवाची । अम्ळा- तैलाभश्वयथुक्रेदो संकण्ड्वौ मेदसा मृद् ॥</p>
+<p>शनेनैवेयत्राम्ळशब्दो वृक्षाम्ळवाची] ॥</p>
+<p>मेदसा दुष्ट्रेनोष्ट्री तैलाभथयथु हेदौ तैला.</p>
+<p>दन्तभेदेद्विजास्तोदभेदरुरुरफुटनान्विताः भो अयथुक्केरों ययोस्तों तथोक्तों संकण्ड्वो मण्डूयुक्तो भृदू च भवतः ॥</p>
+<p>दन्तभेदाख्ये रोगे द्विजादन्तास्तोदभेदा-</p>
+<p>द्यन्विता भवान्ति । अत्र रुक्तोदौँ दुन्तमूले । क्षतजाववदीयेते पाट्यते चासकृत् पुनः । ग्रथितौ च पुनः स्यातां कण्डूलो दशनच्छदौ ।</p>
+<p>रफ़ुटनभेदौ दुन्त एवेति मन्तव्यम्]॥ क्षतजाबोछी यो अतेन कुपितो तयोरव-</p>
+<p>चालश्रलाइदिशनैभेक्षणादधिकव्यथेः ॥ दरणादिकं छिङ्गम् । [पुनस्तथाप्यचिकिस्सिते</p>
+<p>चालो नाम रोगश्चलाई भेक्षणादाधिक - सति प्रथितौ कण्डूलो कण्डूयुक्तौ स्याताम् ] ॥</p>
+<p>ठयथैश्च दशनैभवति । चिलदिः कम्पमाने जलवुद्वुदवद्वातकफादोष्टे जलार्चुदम् ॥</p>
+<p>भक्षणाद्यस्य कस्यापि चर्वणादाधिका पूर्वस्माद-</p>
+<p>तिरिक्ता व्यथा भीडा येषां ते:] ॥ । बातकृष्ठाद्वेतोर्जलबुद्वुरवज्जलावुद्मो - ष्टे भवति । इत्योष्टे एकाद्श् ॥</p>
+<p>कराळस्तु कराळानांदशनानां सम्रद्भवः ॥ गण्डालजी स्थिरः शोभो गण्डे दाहरुजान्वितः॥</p>
+<p>सकराळो नाम रोगो यः कराळानां</p>
+<p>दाहाद्यन्वितः स्थिरश्चाचलो गण्डे यः</p>
+<p>विकटानां दन्दानां समुल्गमः ॥ शोफः स गण्डालजी । इति गण्ड एक: ॥</p>
+<p>दन्तोधिकोधिदन्ताख्यः सचोक्तः खलवर्द्धनः। वातादुष्णासहादन्ताः शीतस्पर्शाविकव्यथाः ।</p>
+<p>जायमानेऽतिरुग्दन्ते जाते तत्र तु शाम्यति ॥ दाल्यन्त इव क्रूलिन शीताख्योदालनश्वसः ॥</p>
+<p>यस्तु सन्निवेशादधिको दन्तः सोधिद- वाता छेतो रुष्णा सहत्वादिगुणा दन्ता मव-</p>
+<p>न्ताख्यो रोगः तस्यैव खउनद्रैन इति नाम । दितः सर्होगो नाम्ना श्रीतोदालनश्चोच्यते । [शू-</p>
+<p>तत्र चाधिदन्ते जायमाने रुग्जायते जाते तु छत दाल्यन्त इवेसनेन शूलस्यातिपीडाकरस्वं</p>
+<p>तास्मन रुक् शाम्यति । स्चितम्]े।</p>
+<p>81019</p>
+<p>- उत्तरस्थानम् विद्वासीयम् अ. २५]</p>
+<p>सर्थः सरोगा -किमिदन्ताख्य उक्तः। इति अधावनान्मलो दन्ते कफो वा वातशोषितः</p>
+<p>दन्ते दृश रोगाः ॥ पूतिगन्धिः स्थिरीभूतः शर्करा</p>
+<p>श्लेष्मरक्तेन पूतीनि वहन्त्यस्रमहेतुकम् । -----दुन्तानामधावनादप्रक्षाळानाद्योझादिम-</p>
+<p>शीर्यन्ते दन्तमांसानि मृदुक्तिलासितानिच ॥ छः ऋेष्मा वा वातेन शोषित: सनपूतिगन्धिः</p>
+<p>शीतादोसौ के दिन के समय के मुख्य के श्विरीभूतश्च स नामा शर्करेत्युचते ॥</p>
+<p>ऋंष्मरक्तेन हेतुना पूतीनि दुर्गन्धीनि</p>
+<p>साप्युपोक्षिता ।</p>
+<p>दन्तमांसान्यहेतुक्रमेवासं वहन्ति मुद्रादिगुणयु शातयत्वणुशोदन्तकपालानि कपलिका ॥</p>
+<p>कानि च भवन्ति शीर्यन्ते चासौ रोगः शी-</p>
+<p>सापि शर्करोपेक्षिता सत्यणुशोल्पशो द-</p>
+<p>तादः ॥ न्त्कपालानि ज्ञातयति स कपालिका</p>
+<p>नाम</p>
+<p>उपकुशः पाकः पित्तासगुद्धवः। रोगः ॥</p>
+<p>दन्तमांसानि दह्यन्ते रक्तान्युत्सेधवन्त्यतः ॥ इयावः इयावत्वमायातो रक्तपित्तानिलैर्द्विजः ॥</p>
+<p>कण्डूमन्तिस्रवन्त्यसमाध्मायन्तेस्राजस्थिते ।</p>
+<p>चला मन्दरुजो दन्ताः पूर्तीवक्त्रं च जायते ॥</p>
+<p>दिजो दन्तो रक्तादिभिः इयाववर्णत्वमा यातः इयावी नाम रोगो भवति ॥</p>
+<p>पित्तासृगुद्भवो यो दन्तमांसानां पाकः</p>
+<p>स नाम्नोपकुगः । तत्न च दन्तमांसानां दाहो समूलं दन्तमाश्रित्य दोषेरुद्वणमारुतैः ।</p>
+<p>रक्तदवस्रत्सेधश्च भवति । अतश्चोत्सेधात द- शोषितेमाज्ञिसुषिरे दन्तेत्रमलपूरिते ॥</p>
+<p>न्तमांसाानि कण्डूमन्छन्नं च स्रवन्ति । अस्- पूर्तित्वात् क्रिमयः सूक्ष्मा जायन्ते जायते ततः ।</p>
+<p>जिरके शिते रुद्धे आध्मायन्ते परिपूर्णन्ते न अहेतुतीव्रार्त्तिशमः ससंरम्भोसितश्वलः ।</p>
+<p>दशनाश्च चला मन्दरुजश्च भवन्ति वकत्रं च प्रऌ्नः पूयरक्तस्रुत् सचोक्तः क्रिमिदन्तकः</p>
+<p>पूति जायते. ।</p>
+<p>उद्वणमाहतैर्माहताधिकै सिमिद्देषिः स-</p>
+<p>दन्तयोस्तिषु वा शोफो वद्ररास्थिनिभो घनः। मूलं मूलसहितं दन्तमाश्रित तन्मजानि शोषिते</p>
+<p>कफासात्तीत्ररुक् शीवं पच्यते दुन्तपुष्पुटः ॥ अत एव चान्तईन्ते सुषिरेत्रमलपूरिते सति</p>
+<p>दन्तयोरिति द्वयो सिंधु वा दन्तेषु मूले- नेत मलेन प्तित्वात् सूक्ष्माः क्रिमयो जायन्ते ।</p>
+<p>बित प्रकरणात् । कफास्रान्द्रेतोर्षद्ररास्थिनि- ततश्चाहेरवकारणमेव तीव्रातिर्जायते । अ-</p>
+<p>भो घनस्तविरुक् च शोफो भवति । स.च कारणमेव तस्याः शमश्र ा सस्रम्भ इत्यादि</p>
+<p>श्रीवं पच्यते अनाम्ना दन्तपुरपुटः ॥ प्रकरणादन्ताः । प्रऌन उद्धूतः । छिन्न इ- 2019</p>
+<p>अष्टाङ्गसङ्घहः सटीकः दन्तमांसे मलेः साम्नेर्वाद्यान्तः श्वयथुर्गुरुः ।</p>
+<p>स विद्रभों नामाभिवातजो रोगो भव- सरुग्दाहः स्रवेन् भिन्नः पूर्यासं दन्तविद्रधिः॥</p>
+<p>ति । यो येन केन चित् घृष्टेषु दन्तमांसेषु मन</p>
+<p>हान् संरम्भो जायते । यस्मिन् दुन्ताश्चाचळा</p>
+<p>सास्तै: सरकैर्वातादिभि ाम्निभिद्देषिद्द-</p>
+<p>श्वलन्ति ॥ न्तमांसे अन्तर्वहिश्च गुरुः सरुग्दाहश्च श्वयथु- भेवति सच भिन्नः पूयाझं स्रवेत् स रोगो नाम्ना</p>
+<p>दन्तमांसाश्रितात्रोगान् यः साध्यानप्युपेक्षते । दन्तविद्रधिः ॥</p>
+<p>अन्तस्तस्यास्रवन दोषः सक्ष्मांसञ्जनयेदगतिम</p>
+<p>पूर्यं मुहुः साखवति त्वङ्मांसास्थिपभेदिनी ॥ श्वयशुईन्तमूलेषु रजावान्नक्तपित्तजः । लालासावी स सुषिरो दन्तमांसमज्ञातनः ।</p>
+<p>यः पुरुषः साध्यानपि दन्तमांसाश्रिता-</p>
+<p>त्रोगानुपेक्षते तस्यान्तरस्रवन् गृह्णन् दोषुः सु-</p>
+<p>दन्तमूळेषु दन्ते।ल्पत्तिस्थानेषु रक्तापत्त-</p>
+<p>क्ष्मां गतिं नाडीं सज्जनयेत । साच नाडी- जो रुजावान् रुजायुक्तः लालास्नावी लाला-</p>
+<p>त्वगादिभेदिनी मुहु: पूर्य स्नवति । यि: पुरुष: स्रावयुक्तो दन्तमांसप्रशातनश्च यः श्वयथुः</p>
+<p>साध्यान् सार्धायतव्वान् शीतादादीनुपेक्षते न नाझा सुषिर: । दन्तमांसं प्रकर्षेण शातयतीति</p>
+<p>साधयति अपिशव्दान्नकेवलमन्यरोगोपेक्षया दो- दन्तमांसप्रशातनः ॥</p>
+<p>षादिभिः स्वयमपि जायत इति सुचितम् ।</p>
+<p>तस्थान्तः स्थितो दोषः अस्रवन् स्नोतोरोधाद- ससनिपातज्वरवान् सपूयरुधिरस्रुतिः</p>
+<p>निर्गच्छन् दोषशव्देन पूर्य गृहाते ॥ महासुषिर इत्युक्तो विशीर्णद्विजबन्धनः ॥</p>
+<p>स एव शोफ: सन्निपातज्वरादिना युक्तो</p>
+<p>ताः पुनः पश्चविज्ञेया लक्षणैः स्वैर्थथोदितैः ॥ विश्रिष्टदन्तबन्धनस्थानश्च नाम्ना महासुषिर इ- त्युक्तः ॥</p>
+<p>ताः पुनर्ज्ञाड्यः पञ्चाविज्ञेयाः । कथ-</p>
+<p>मियाह । खेर्जाडीविज्ञाननिद्दिष्टै: पृथग्दोष- दन्तान्तेकीलवच्छोफो हनुकर्णरुजाकरः ।</p>
+<p>सन्निपानशल्यभेदेन वातान् सहागित्यादिभिन्नेक्ष- मतिहन्त्यभ्यवहति श्लेष्मणासोधिमांसकः ॥</p>
+<p>णैर्यथोदितैः । एवं दुन्तमुले त्रयोद्शरोगाः ॥</p>
+<p>ऋेष्मणा हेतुना दुन्तान्ते दन्तमाछावि-</p>
+<p>शाकपत्रखरालस्ता स्फुटिता वातदूषिता । च्छेदे हन्वादिरजाकरो यः श्वयथुरभ्यवहति भो-</p>
+<p>जिह्वा पित्तात् सदाहोषा रक्तेमांसाङकुराश्विता जनं प्रतिहन्तनतरा शल्यभूतत्वात् । स रोगो</p>
+<p>श्वत्मलीकण्टकाभैस्तु कफेन बहळा गुरुः ॥ नाम्नाऽधिसांसकः ॥</p>
+<p>वातद्रषिता जिह्वा शाकतरूपत्रवत खरा घृष्टेषु दन्तमांसेषु संरम्भो जायते महान् ।</p>
+<p>स्नस्ता च निबन्धनात् भवति स्फुटिता च यास्मिश्र्लान्त दन्ताश्र स बिदेभोभिघातजः ॥ विज्ञानीयम् अ. २५]</p>
+<p>े उत्तरम्थानम</p>
+<p>2099 पित्ताद्वेतोद्दीहादियुक्ता जिह्वा भवति । कफे-</p>
+<p>तालुमूलेकफात्सासान्मत्स्यवस्तिनिभो मृदुः । न हेतना दषिता जिह्वा त शल्मली कण्टकाभे-</p>
+<p>प्रलम्बः पिच्छिलः शोफो नासयाहारमीरयन्। मीसाङकुरेश्चिता व्याप्ता बहळा घना गुरूख</p>
+<p>कण्ठोपरोधतृट्कासवामिक्ठत गळ्छुण्डिका । भवति ।</p>
+<p>साह्यात् कफात्तालुमूले यः शोफो भव- कफपित्तादधः शोफो जिह्वास्तम्भकृद्वतः।</p>
+<p>ति । किम्भूत इसाह । सत्सवस्तिनिभत्वा- मत्स्यगन्धिभवेत् पकः सोलसो मांसशातनः ॥</p>
+<p>दिखरूपः । मत्सवास्तीः शुक्तमत्सेषु मध्ये</p>
+<p>दृश्यते । सशोफो सुज्यसानमाहारं नास-</p>
+<p>जिह्वाया अधोभागे कफपित्ताच्छोफो</p>
+<p>येरयन् प्रेरयन् कण्ठोपरोधादिकृत् भवति । स- जिह्वास्तम्भकृदुन्नतश्च भवति स च पकः सन्</p>
+<p>रोगो नाम्ना गळग्रण्डिका ॥- मत्स्यगन्धिभवेन्मांसज्ञातनश्च । स रोगो ना- म्नाडलसः</p>
+<p>तालुमध्य निरुद्धांसं संहतं तालुसंहतिः ॥ मबन्धनेधो जिह्लायाः ग्रोफो जिह्लाग्रसान्नेभः</p>
+<p>तालुमध्ये रुजया विना यन्मांसं संहतं साङ्क्ररःकफपित्तास्त्रैर्छालोषास्तम्भवान् खरः</p>
+<p>भवति सरोगस्तालुसंहतिन्नामा । संहतनेकत्र अधिजिहः सरुकण्डू वाक्याहारविघातकृत् ॥</p>
+<p>पुजीभूतम् ॥</p>
+<p>जिह्वाया अथोभागे प्रबन्धने मुळे जि-</p>
+<p>पत्माकृतिस्तालुमध्ये रक्ताच्छ्वयथुरर्बुदय् ॥ ह्वाग्रसन्निभः सांकुरश्चयः शोफः कफादिभिर्छा-</p>
+<p>रक्ताद्वेतोस्तालुमध्ये यः पत्माक्ठतिः लादियुक्त: खरः खरस्पशों हगादिछच भवति स रोगो नाम्ना अधिजिह्नः । विधातशब्दोवा-</p>
+<p>श्वयथुः सनाम्नार्बदं भवति ॥ क्याहाराभ्यां सम्बध्यते ॥</p>
+<p>कच्छपः कच्छपाकाराश्चेरद्वाद्धिः कफादरुक् ॥ तादगेवोपजिह्नस्त जिह्वाया उपारीस्थितः ॥</p>
+<p>तसैव तालुमध्ये कफाद्धेतो श्चिरवृद्धी ह-</p>
+<p>ताहगेवैवं छक्षण एव जिह्वाया उपरि स्थितः शोफ उपजिह्वाख्यो रोगः । इति जि-</p>
+<p>जारहितश्च यः कच्छपाकारः श्रयथुः स नाम्ना ह्वायां षट् ॥</p>
+<p>कच्छपः ॥ तालुमांसेनिलाइष्टे पिटकाः सरुजाः खराः ।</p>
+<p>कोलाभःश्लेष्ममेदोभ्यां पुष्पुटो नरिजःस्थिरः॥ बह्योघनास्रावयुता स्ता स्ताछापिटकाः स्मृताः ।</p>
+<p>ततैव ऋष्ममेदोभ्यां बद्रसहशः ख़िरो</p>
+<p>अनिलात्तालुमांसे दुष्टे सरुजात्वादिग्</p>
+<p>नीरुजश्च यः श्वयधुः सनाम्ना पुष्पुटः ॥ णायाः पिटका भवन्ति ता नाम्रा तालुपिटकाः स्मृताः ॥</p>
+<p>पित्तेनपाकः पाकाख्यः प्रयास्नावी महारुजः ॥ 360</p>
+<p>अष्टाङ्गसङ्ग्रहः सटीकः</p>
+<p>ु छिखरोग</p>
+<p>पित्तेन तालुमध्ये पूर्यासावी महारुजश्च</p>
+<p>तप्राङ्गारानिभेत्युक्तत्वाद्खतापरागाद्यतिशयोध्व - यः पाकः सरोगो नाम्ना पाकः ॥</p>
+<p>न्यते ] निचयात् सन्निपाताद्रोहिणी गभीरपा-</p>
+<p>काऽवगाढपाका सर्वे वातादिरोहिणीलिङ्गै: स- वातापत्तज्वरायासैस्तालुशोषस्तदाहयः ॥</p>
+<p>मन्विता च भवति</p>
+<p>वातपित्तादिभिस्ताछानि शेषों भवति स</p>
+<p>दोपैः ककोट्वणैः शौफः कालवत् प्रथितोन्नतः। ोगनदा ह्वयसालुशोषनामेलर्थः ा इल्हो तालुरोगाः ॥</p>
+<p>श्रूककण्ठकवत् कण्ठे शाल् को मार्गरोधनः ॥ जिह्वामबन्धजाः कण्ठे दारुणा मार्गरोधिनः ः</p>
+<p>कफोद्बणैस्निाभेदोंपैर्वदरवत् प्रधित- मांसांछराः शघिचया रोहिणी शीघ्रकारिणी</p>
+<p>श्रोन्नतश्च शूकवत् कण्टकवच स्रोतो रोधनो यः</p>
+<p>श्वयथुः कण्ठे भवति स नाम्ना शाऌ्कः ॥</p>
+<p>कण्ठे कण्ठस्यान्तर्भागे जिह्वाप्रबन्धने जिह्नामूले जाता ये दारुणादिगुणा मांसांकुरास्ते</p>
+<p>टन्दो टत्तोचतो दाइज्वरकृत् गळपाइर्वगः ॥ रोहिणी नाम रोगो भवति । साच शीवका-</p>
+<p>ते रेव दोषैगेळखपार्श्व गोवृत्तोन्नतो दाह- रिणी शीव्रमेवस्वं कर्म मारणाख्यं करोति ॥</p>
+<p>ज्वरकुंच यः श्रयथुः सनाम्ना वृन्दः । अनु- कण्ठास्य शोष कुद्दातात् साहनु ओत्र रुकरी</p>
+<p>क्तकारणविशेषत्वात् पूर्वोक्तैरेव दोषैः छतो गळ- पित्ताज्वरोषातृण्मोहकण्ठधूमायनान्विता ॥</p>
+<p>पार्श्वगः गळमार्गस्य वामदाक्षणान्यतरपार्श्वगतः क्षिमजाक्षिमपाकातिर गिणी स्पर्शना सहा ।</p>
+<p>वृत्त्रआंत्रतश्च वृत्तोत्रतः वृत्तो वर्तुळ:</p>
+<p>। दाहं कफेन पिच्छिला पाण्डु रसजास्पाटेकाचिता ॥</p>
+<p>ज्वरं च करोतीति दाहज्वरकृत दाहादिज्वरं क</p>
+<p>रोतीति वा य एवंविधः शोफः एवृत्दाख्यो तप्ताङ्गारनिभाकणेरुकरी पित्तजाक्वतिः गंभीरपांका निचयात् सर्वछिङ्गसम्निता 🔡</p>
+<p>रोगः । ]</p>
+<p>हनुसन्ध्याश्रितः कण्ठे कार्पासीफलसन्निभः ।</p>
+<p>कण्ठेत्यादि । रुक्पर्यन्तं वातजरोहिणी</p>
+<p>पिच्छिलोमन्दरुक्रोफःकठिनस्तुण्डिकोरिका॥ छक्षणम् । ज्वरादिकं स्पर्शनासहान्तं पित्तरो हिण्याः । कफेन रोहिणी पिछिला पैच्छिल्ययु</p>
+<p>तैरेव यः श्वयथुः कण्ठे हनुसन्धिमाश्रिः का पाण्डुः पाण्डुरवणी च मवति । असूजा</p>
+<p>ल जातः कार्पासीफलसटगः पिच्छिलत्वादिगु- दोषदुष्टेन रोहिणी स्फोटकाचितत्वादिगुणा पि-</p>
+<p>णश्व भवति स नाम्ना तुण्डिकोरिका ॥ त्तजाकृतिः पित्तरोहिणीसमानलक्षणा विप्ताङ्गोरानेभावप्राङ्गारसंहशीं वापाहिनाङ्गा-</p>
+<p>वाह्यान्तः अयथुघीरो गळमागगिळोषमः । रस्थासम्भवादङ्गारशब्देनैव तापे सिद्धे पुनरपि</p>
+<p>गळौचो मुर्द्धगुरुतातन्द्रालालाज्वरमदः ॥ विज्ञानीयम् अ. २५]</p>
+<p>उत्तरस्थानम्</p>
+<p>तैरेव यः श्वयथुः कण्ठे बाह्यान्तः बहि-</p>
+<p>थोक्तः । [ व्याप्तसर्वगळः गळे समन्ताच्याप्तः । भागेडन्तर्भागे च घोरो भयङ्करः गळस्रोतसोडर्ग-</p>
+<p>अल सर्वशव्देनगळस्य वाह्याभ्यन्तरपारेग्रहः ळोपमो द्वारबन्धनसहज्ञो मूर्द्धगुरुतादिप्रद्श्च</p>
+<p>पूर्तीपूर्यानेभास्रावी पूरीापूर्यतुल्य: आस्राव आ- सनाम्ना गळौधः ॥</p>
+<p>स्रवणं तेन युक्तः । अत्र पूर्यानेअशव्देन प-</p>
+<p>कोप्यन्यविद्रधिवत् पूर्यं न स्रवति तत्तुल्यं कफ- वलयं नातिरुक्रशोफस्तद्वदेवायतोन्नतः ।</p>
+<p>मेव स्नवतीत्यतर्थः ।। ]-</p>
+<p>तैरेव दोषेस्तद्वदेव बाह्यान्तर्गळमागर्ग-</p>
+<p>जिह्वावसानेकण्ठादावपाकं श्वयथुं मलाः। ळोपमो नातिरुगायतोन्नतश्च यः शोफः स व-</p>
+<p>जनयान्ति स्थिरं रक्तं नीरुजं तद्गळार्वुदम् । लयमिति नाम्ना भवति ॥</p>
+<p>मला वातादयो जिह्वाया अवसाने कण्ठ- मांसकीलो गळे दोषैरेकोनेकोथवाल्परुक् ।</p>
+<p>सादौ प्रारम्भे वा पाकरहितं सिरमचढं लो क्रुच्छ्रोच्छ्वासाभ्यवहुतिःपृथुमूलोगिलायुकः॥</p>
+<p>हितं रुजारहितं च यं श्वयशुं जनयान्ति तत् ग-</p>
+<p>ळार्चुदं भवति । [जिह्वाया अवसाने अन्त</p>
+<p>दोषैर्वातादिभिगळे एको वानेको वा कु-</p>
+<p>हृद्ये जिह्नावसानामिति धन्वरि: हृद्यात् च्छ्रोछ्वासः कृच्छ्राभ्यवहृतिश्च यो मांसांकुरो</p>
+<p>पच्यमानानामाध्मानादुक्मसारवत्</p>
+<p>কদ্ন- भवति स नाम्ना गिलायुक: ॥</p>
+<p>शोणितमांसानां सारो जिह्वा प्रजायते । अत्र</p>
+<p>कण्ठरोगप्रसङ्गात् जलोरुपरि जिह्वावसानामिति भूरिमांसांकुरवता तीव्रत्ड्ज्वरम्द्रिक्क्</p>
+<p>मन्तव्यम् ॥ ] शतव्रीनिचितावर्त्तिः शतव्रीवातिरुक्ररी ॥</p>
+<p>पवनश्हेब्ममेदोाभिर्गळगण्डो भवेत् वहि</p>
+<p>तैरेव दोषै: कृता भूरिभिः प्रभूतैर्मासां-</p>
+<p>वर्द्धमानः सकालेन मुष्कुवलुस्वतेनिरुक् ॥ कुरैर्घृता परिवृता तीव्रतृडादि्युक्ता गळे निचिता कण्ठस्रोदसि समन्ताच्याप्ता या वर्तिरतिरुकरी</p>
+<p>पवनादिभिर्वहिस्त्वग्भागे गळगण्डाख्यो भवति सा रजयाSकृत्या च शतन्नीसादृश्याच्छ-</p>
+<p>रोगों मवेन् । स च कालेन वर्द्धमानो नि- तन्नी । शतव्न्याख्यश्चायुधः कण्टकाचिता य-</p>
+<p>रुक् सन् मुङ्कवद्वृथणवहम्वते ॥ ष्टिभेवति ॥</p>
+<p>कृष्णारुणोवातोद्ाड्यः स वातात् कृष्णरा- व्याप्तसर्वगळःशीघ्रजन्मपाको महारुजः ।</p>
+<p>जिमान्। पूर्तिपूर्यानेभास्तावी श्वयधुर्गळविद्राधिः ॥</p>
+<p>दृद्ध्तालुगळे शोषं कुर्याच विरसास्यताम्॥ व्याप्तसर्वगळत्वादियुक्त: श्वयथुन्नां मना</p>
+<p>स्थिरः सवर्णः कण्हमान् , शतिस्पर्शो गुरु गळविद्रधि: । शीवं जन्मपाकौ यस्य स.त--</p>
+<p>विकास स्टिप्त के कि कि कि कि कि कि कि कि कि कि कि कि कि १७२</p>
+<p>अष्टाङ्गसङ्ग्रहः सटकिः</p>
+<p>[ मुखरोग</p>
+<p>सर्वसरोव्याप्तिमानानेलोडन्तर्वदुनं स - दृद्स्तालुगळे लेपं कुयांच मधुरास्यताम् ॥</p>
+<p>अवार्यादिगुणान् त्रणान् करोति । सञ्चारि- तत ऋष्ण इसादिना पवनहेतुकस्य ग</p>
+<p>णो नियतस्थानाः । ततश्चोष्ठौ ताम्रौ ताम्रव- ळगण्डस्य लिङ्गम् । श्लेष्मजस्य स्थिर इ-</p>
+<p>णें मलत्वचा च भवतः । जिह्वा शीतासह- सादि ।</p>
+<p>त्वादिगुणा । स चातुरः कुच्छ्रेण मुखं विष्टु.</p>
+<p>णोति स रोगो जाम्ना मुखपाकः ॥ मेदसा श्लेष्मवद्धानिष्टध्योः सोनुविधीयते। देहं दृद्ध कुछते गळे शब्दं स्वरेल्पताम् ॥</p>
+<p>अधः मतिहतो वायुरर्शोगुल्मकफादिभिः ।</p>
+<p>यात्यूध्वेवक्त्रदौर्गन्ध्यंकुर्वत्रूध्वंगुदस्तु सः गा</p>
+<p>मेंद्सा देतोंगळगण्डे स्रेब्मवत् कफग- ळगण्डवत छिङ्गम् । स मळगण्डो हानिवृ-</p>
+<p>अर्शोगुल्मादिभिवायुरधःप्रतिहतो व ध्योश्च देहमनुविधीयते । यदैव देहो वर्द्धते</p>
+<p>क्त्रदेगिध्यं कुर्वन्न्ध्वे याति । स रोगो नाम्नो- तदैव गळगण्डोपि वर्द्धते । यदैव देहोऽपची-</p>
+<p>र्ध्वगुदः ॥ यते तदैव सोपी सत्र्थः । स च मेदोजो गळ-</p>
+<p>मुखस्य पित्तजे पाके दाहोषे तिक्तववत्रता । गण्डो वृद्धो गळशव्दादिकं कुरुते ॥</p>
+<p>क्षारोक्षितक्षतसमा त्रणा स्तद्वच रक्तजे । श्लेव्मरुद्धानिलगतिः शुष्ककण्ठो हतस्वरः । ताभ्यन् प्रसक्तं श्वासिति येनसस्वरहानिलात् ॥</p>
+<p>पित्तजे मुखपाके दाहादिकं लिङ्गम ।</p>
+<p>क्षारेणोक्षितं सिक्तं यत् क्षतं व्रणस्तत्समा दाह</p>
+<p>पेन रोगेण पुरुष: ऋष्मरुद्धानिलगतिः</p>
+<p>वेदनादिगुणा त्रणाः । तद्वदेव रक्तजे ॥ ज्ञुष्ककण्ठत्वादियुक्तो भवति सोनिलाजायते स नाम्ना खरहा । इसष्टादश गळरोगा: ।</p>
+<p>कफजे मधुरास्यत्वं कण्ड्रमत्पिच्छिला वणाः ॥ ऋिःमणा रुद्धा अनिलस्य प्राणाख्यास्य मरुतो गतिर्गमनं यस्य । शुष्कमनाई कण्ठं यस्य ।</p>
+<p>कफजे मुखपाके मधुरास्यत्वादि लिङ्गम् । हतत्वरः सन्नस्वरः ताम्यन् ग्लपितेन्द्रियः । प्र-</p>
+<p>कण्डूमन्तश्चते</p>
+<p>पिच्छिलाश्च कण्डूमनपि - सक्तं कफावृतकण्ठमार्गत्वात् प्रकर्षेण सक्तं ।</p>
+<p>चिछला: ॥ श्वसिति श्वासमुक्तिं करोति ॥ ]</p>
+<p>अन्तःकपोल्लमाश्रित्य च्यावपाण्डु कफोर्बुदम् । करोति वदनस्यान्तर्वणान् सर्वसरोनिलः ।</p>
+<p>कुर्यात्तत् घटितं छिन्नं मृदितं च विवर्द्धते ॥ सञ्चारिणोडरुणान्नूक्षानेष्ठिौताम्रौ चलत्वचौ ॥ जिह्वा श्रीतासहा गुर्वो स्फुटिता कण्टकाचितां ।</p>
+<p>अन्तःकपोछं कपोछान्तर्भागमाश्रित्य विद्रणोति च क्रुच्छ्रेण मुखं पाको मुखस्य सः ॥ विज्ञानीयम् अ. २५]</p>
+<p>उत्तर स्थानम्</p>
+<p>१८३ यहितं शाकपतादिनावष्ष्ठं छिन्नं वृद्धिपत्रादि-</p>
+<p>एकादरोत्यादिन आष्ठेषु खण्डोष्ठः, वातोष्ठ- नाः । मृदितं विलायनाय कृतमईनमपि पुन-</p>
+<p>कोपः, पि तेष्ठिकोपः । कफोष्ठकोपः, सन्निपातोष्ठ- र्वर्द्धते । [सर्वास्यरोगस्यास्यान्तः कपोल्लक -</p>
+<p>कोपः, रत्तोष्ठकोपः, अर्बुदम्, मांसोष्ठकोपः, थनमास्यान्तर्भागद्योतनात्थम् । आश्रिसेत्यु-</p>
+<p>मेदोष्ठकोप:, क्षतोष्ठकोप:, जलार्बुदाख्य:, इस-</p>
+<p>कादश रेगगः ) गण्डे गण्डलाज्याख्य एको कत्वात् प्रवृद्धस्य पुनर्वहिर्गति: सूचिता । विवर्द्धेत इत्युक्तत्वात् छेदनाद्यनन्तरजानितस्य</p>
+<p>रोगः । द्विजे दन्ते शतिदन्त, दन्तहर्ष, दन्तभे- पूर्वसादाधिक्यमपि सूचितम् ॥ ]</p>
+<p>द, चाल, कराळाडाधेदन्त, शर्करा, कपालिका,</p>
+<p>इयात्र, क्रिमिदन्ताख्या दश रोगाः । मूछे प्र- सुखपाको भवेत् सास्नैः सवैंः सर्वोक्ततिमेलैः॥</p>
+<p>करणाइन्तमूळे शीतादोऽपकुश, दन्तपुष्पुट, द-</p>
+<p>न्तविद्रधि, सुषिर, महासुषिराडधिमांस, विद-</p>
+<p>सास्तैः सरक्तैः सर्वेमेलैः वातादाभेर्मुख-</p>
+<p>भौख्याः पञ्चभिन्नीडीमिः सह त्रयोदश रोगा पाको नाम सर्वळक्षणो रोगो भवेत् । [सर्वा-</p>
+<p>भवन्ति । जिह्वायां वातदूषिता, पित्तदूषिता, क्रति: सर्वछक्षणः सर्वेषां वातादिमुखपाकानां छ-</p>
+<p>कफदूषिता, ऽछसा, Sधिजिह्वो, Sपाजिह्विकाख्या: अणैर्युक्त इत्यत्थे: ॥ ]</p>
+<p>षड्रोगा भवन्ति । तालुके तालुपिटका, गळ-</p>
+<p>गुण्डी, तालुसंहति, स्ताल्वर्चुद, कच्छप, तालु- पूल्याख्यता च तैरेव दन्तकाष्ठादिविद्विषः ॥</p>
+<p>पुप्पुट, तालुपाक, तालुशोषाख्या अष्टौ रेगाः।</p>
+<p>दन्तकाष्ठादिविद्विषः अननुष्ठितद्वन्तका-</p>
+<p>गळे वातरोहिणी, पित्तरोहिणी, कफरोहिणी. ष्ठादिकस्य पुरुषस्य आदिशब्देना जननस्यधूम-</p>
+<p>रक्तरोहिणी, सन्निपातरोहिणी, जालूक, बुन्द, गण्डूषादिपरिंगहः । तैरेवेति स स्नैर्मलैः पूचा</p>
+<p>तुण्डिकेरी, गळौघ, वलय, गिलायुक, शतन्नी, स्यनामा रोगो भवति । इत्यष्टौ सर्वास्य</p>
+<p>गळविद्रधि, गळार्बुद, पवनगळगण्ड, क्रेझ्मग, रेगगाः ॥</p>
+<p>ळगण्ड, मेदोगळगण्ड, खरहाख्या अष्टादज्ञ रा-</p>
+<p>गा भवन्ति । सर्वत्राशेषे वक्त्रे वातमुखपा- एोष्टे गण्डे द्विजे मूले जिह्वायां तालुके गळे ।</p>
+<p>को,ऽध्रेगुद, पित्तमुखपाक, रक्तमुखप्राक, कफ्त- वक्ते सर्वत्र चेत्युक्ताः पश्चसप्तातिरामयाः ॥</p>
+<p>मुखपाक, कफाबुंद, सन्निमातमुखपाक, पून्या-</p>
+<p>स्याख्या अष्टौ रोगा भवन्तीति कमात्थी: । एव</p>
+<p>इत्यनन्तरोक्तप्रकारेणोष्ठादिब्बष्टसु स्थानेषु पञ्चसप्ततिरामया उक्ता: ||</p>
+<p>मेकीकृत्यैते पञ्चसप्तती रोगा: ॥</p>
+<p>केनविभागेनेत्याह ॥</p>
+<p>तेष्वचुप्रकमाः 📕</p>
+<p>कराळो मांसरक्तोष्ठावर्चुदानि जल्लाद्विना ॥ एकादशैकोदश च त्रयदिश तथा च षट् । अष्टावछादशाष्ट्रौ च क्रमात्</p>
+<p>कच्छपस्ताछापिटका गळौघः सुषिरो महान्।</p>
+<p><em>Scan pages 177–185 of the <a href="https://archive.org/details/Astangasangraha1913-1924">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. नासारोगप्रतिषेधः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. नासारोगप्रतिषेधः
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. मुखरोगप्रतिषेधः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. मुखरोगप्रतिषेधः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
