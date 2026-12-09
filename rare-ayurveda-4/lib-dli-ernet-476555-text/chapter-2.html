@@ -1,0 +1,506 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-dli-ernet-476555-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>मूल ग्रन्थकारकी भूमिका - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+मूल ग्रन्थकारकी भूमिका
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jala Chikitsaa Pahalaa Khand-dʼa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+जल-चिकित्सा
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+मूल ग्रन्थकारकी भूमिका
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+मूल ग्रन्थकारकी भूमिका
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+मूल ग्रन्थकारकी भूमिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. तन्दुरुस्ती ओर बोमारीके मानी क्या हैं १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. पञ्च तत्वोंसे बना हुई देह और उसका संचिन्त तत्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. मनुष्यकी देह और मिटीके साथ उसको सम्बन्ध ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. मनुष्यका शरीर और जलके साथ उसका सम्बन्ध।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. मनुष्यका शरीर और उसके साथ उत्ताप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. मनुष्यके श्रीरके साथ हवाका सम्वन्ध ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. गन् ज्यके शरीरके साथ आकाश या शन्यका विशेष सम्बन्ध।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. स्टोम-वाथ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sun-bath.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. सूर्य किरण स्नान-(SUN-BATH )
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. द बारहवाफूअडिच्छे र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. कुछ जानकार और तजरिवेकार चिकित्सकोंकी राय।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. खभाव चिकित्साके मतानुसार खास्थ्य रचाके विषयमें सरल उपदेश।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. सब रोगोंका परस्पर सम्बन्ध।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+परिशिष्ट।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+मूल ग्रन्थकारकी भूमिका
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">मूल ग्रन्थकारकी भूमिका<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">मूल ग्रन्थकारकी भूमिका<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>पर भी अपनी पुस्तकोंके नाम "Water-Cure" "Water- Healing" अर्थात् "Hydropathy या जलचिकित्सा" ही रखे हैं। इसी लिये इस ग्रन्थका नामकरण करनेमें भी मैंने उन्हींके पथका अबलम्बन किया है। और भी एक वात है। इन पाँचों उपादानोंमेंसे जलकी ही सहायता सर्वत्र अधिक</p>
+<p>परिमाणमें आवश्यक हैं। इसलिये जलकी श्रेष्ठताको बनाये रखनेके लिये भी मैंने इस पुस्तकका नाम Hydropathy या जल-चिकित्सा रखना ही अच्छा समभा।</p>
+<p>इस पुस्तकमें मैंने स्वाभाविक चिकित्सा करनेवाले Louis Kuhne (लुईकुने) Lindlahr (लिण्डलेयर) Adolph Just (ऐडाल्क ज़ूस्ट) और कें० पल० शर्मा, बी० पल० आदिकी ही व्यवस्थाका अधिकांश स्थलमें अवलम्बन किया है। स्थान- स्थान पर फ़ादर निपकी ( father Kneipp ) ब्यवस्था भी प्रहण की गयी है। कहीं कहीं योगी रामचरककी व्यवस्था भी है। मतलब यह कि जिस-जिस ब्यवस्थाके विषयमें प्राय: सभी एकमत हैं और मैंने जिन-जिन ब्यवस्थाओंको अपने अनुभव द्वारा फलदायक पाया है, उन सभीका मैंने इस पुस्तकमें सन्निवेश कर दिया है।</p>
+<p>अत्यन्त सरल और सहज होनेके हो कारण बहुत से लोग इस चिकित्सा-प्रणालीको नीची निगाहसे देखते हैं, परन्तु वर्त्त- मान सभ्य जगत्के विज्ञान-तत्व-विशारदगण मामूळी-से-मामूळी विषयोंमें भी गम्भीर सत्यका तथ्य ढूँढ़ा करते हैं और यही उन लोगोंकी सभी उन्नतियोंका मूल है। आलोच्य विषयकी अनेक व्यवस्थाएँ हमारे हिन्दू-शास्त्रोंमें और आयुर्वेद शास्त्रमें पायी जाती है। आजतक हम उन्हें बेमतलब और व्यर्थको ही बातें समभा करते थे। परन्तु उन्नतिशील युरोप और अमेरिकाकी स्वाधीन जातियाँ उन सब सत्योंको उपेक्षाकी द्रष्टिसे न देखकर उलटे उनकी उन्नतिके लिये और यथार्थ तथ्यका निर्द्धारण करनेके लिये चेष्टाकर रही है, जिसका फल यह हुआ है, कि उन सब पुरानेसत्योंकी कार्यकारिता दूढ़ भावसे प्रतिष्ठित हो रही है।</p>
+<p>जर्मनी और अमेरिकाके स्वाभाविक चिकित्सकोंमें छई- कुनेकी प्रथा ही भारतके अधिकांश स्थानोंमें प्रचलित है और लुईकुनेकी "New Science of Healing" नामक पुस्तकका मनुवाद आजसे बहुत पहले भारतकी हिन्दी, उर्दू, गुजराती, तामिल आदि भाषाओंमें प्रकाशित हो चुका है । यह इमलोगोंके लिये बड़े दुर्भाग्यकी बात है, कि ऐसी सहज, सरल, आश्चर्यप्रद फल देनेवाली और अल्पव्यय-साध्य स्वामाविक चिकित्सा- प्रणाली अवतक बङ्गालमें एक प्रकारसे अज्ञात हो बनी रही। जो हो, मैंने उसा अभावको दूर करनेके लिये यह छोटी-सी पुस्तक लिखनेको चेप्रा की है।</p>
+<p>मैंने यह पुस्तक लिखी है, पर मैं कोई डाक्टर नहीं हूं। मेरा पेशा वकालतका है। इसलिये, मेरा चिकित्साके सम्बन्धमें अथवा मानव देह-तत्वके सम्बन्धमें पुस्तक लिखना एक प्रकारकी ढिठाई ही कही जा सकती है। बहुत से लोग पूछ सकते हैं, कि मैंने ऐसी ढिठाई या अनधिकार-चर्चा क्यों की ! यद्यपि यह बहुतोंको अनधिकार चर्चा मालम एड् सकती है, तथापि मैं स्वयं इसे कोरी अनधिकार-चर्चा नहीं मान सकता। कारण, जब सबकी तरह मुझे भी मानव-देह मिली है, तब इस देहकी भलाई-बुराईके सम्बन्धमें दो-दो बातें कहनेका अधिकार सबकी तरह मुझे भी है। इसी लिये पंगुके पहाड़ लाँघने या वामनके चाँद छूनेकी चेष्टाके समान ही मेरी यह तुच्छ और अकिञ्चित्कर चेष्ठा मात्र है। अपने इस क्षुद्र जीवनकी थोड़ी- बहुत अभिज्ञताको सर्वसाधारणके सामने प्रकाशित करनेका यदि यह परिणाम मेरे सुननेमें आये, कि एक भी परिवारको कुछ लाभ पहुँचा, तो मैं अपनो सारी चेष्टा और समस्त परि- श्रमको सार्थक मानता हुआ अपने जीवनको धन्य समभूँगा।</p>
+<p>ग्रन्धकार ।<sup id="fnref:p7-1"><a class="footnote-ref" href="#fn:p7-1">1</a></sup></p>
+<p>दिकका बक्तव्य ।</p>
+<p>गत विजयादशमोके अवसर पर मैं कुछ मित्रोंके साथ दक्षिण भारतकी थोर गया और वहीं एकाएक बीमार पड़ गया। स्वास्थ्य पकदम नष्ट हो गया और संप्रहणी पूरी तरह मेरे ऊपर अधिकार कर बैठो । आयुर्वेदिक, हकीमी, डाक्टरी-सभी चिकि- त्साएँ करके पूरे दो महीने दुःख भी उठाया और पैसा मी गँवाया। जीवनसे ही निराशा होने लगी। मेरा मोटा-ताजा शरीर अस्थिचर्मावरोष हो गया-देखनेवर सुरत भी पहचानमें न आने लगी। इसी समय अपने पूज्य ज्येष्ठ भ्राता, गया- जिला-स्कूलके अध्यापक श्रीयुत पण्डित गुरुद्देवप्रसादजी शर्म्मा, बी० ए०-एल० टो० के पास पहुंचा। वे मेरा यह हाल देख बढ़े दुःखित हुए और बोले, कि तुम दवा-दारक के फेरमें अब न पड़ो और जल चिकित्साका आश्रय ग्रहण करो। भाई साहब इस चिकित्सा-पद्धतिके गत कई वर्षों से कायल हो रहे हैं और वे अपने परिवारमें किसीको कोई व्याधि होनेपर जल, मिट्टी और क्षाग-धूपके ही सहारे दूर किया करते हैं। उनको ऐसा करते देखकर में खयं उपेक्षा और अनाद्रकी हँसी हँसा करता था और इस चिकित्सा द्वारा उन्हें रोग दूर करनेमें सफल होते देलकर भी इस चिकित्सा-पद्धतिपर विश्वास नहीं करता था। मानों मेरा यही विश्वास दूर करनेके लिये इस बार मेरा रोग किसी प्रकारकी चिकित्सासे दूर नहीं हुआ। मैं भाई साइबके आधानुसार जलविकित्ना करने लगा। कहनेसे आश्चर्य मालुम द्वोगा, पर पाठकवृन्द् ! सच जानिये, मैं एक-ही-दो दिनोंमें अपने महीनोंके पुराने रोगमें आश्चर्यजनक कमी और अपने शक्ति- द्दीन शरीरमें बलका अनुभव करने लगा । प्रायः २०—२५ दिनोंकी चिकित्साने तो जड़ जमाती हुई संग्रहणीके पैर ही उखाड़ दिये मौर अब मैं उस रोगसे मुक्त हूं। मेरा स्वास्थ्य बडी शीव्रतासे सुधर रहा है और मैं आशा करता हूँ, कि यह चिकित्सा कुछ ही दिनोंमें मुफे पहलेसे भी अधिक सबल, सुस्थ और हृए-पुष्ट बना देगी।</p>
+<p>ऐसे ही समय, जब कि मैं स्वयं इस चिकित्सा-पद्धतिसे लाभ उठा चुका हूं, और अब भी उठाता जाता हूं, मेरे प्राचीन मित्र मौर सहपाठी बाब श्रीरामजी बेरी बी० ए० बी० एल० ने यह पुस्तक मुझे अनुवाद करनेके लिये दी। इससे मैं बड़ा ही सुखी हुआ। कारण, मैं भी मूल प्रन्थकारकी भाँति चाहता हूँ, कि जिस पद्धतिसे मैं अपनेको आगम्यमान मृत्युके प्राससे छुड़ा सका हूँ, उससे संसारके और लोग भी लाभ उठायें। हिन्दीमें बह अपने ढङ्गकी अद्वितीय पुस्तक होगी। कारण, अभीतक र्खुईकुनेकी हो पुस्तकके आधार पर लिखी एकाध पुस्तकें निकली र्थीं; परन्तु इसमें बहुतसे डाकृरोंकी पद्धतियोंका सार-सङ्कलन किया गया है; और केवल जल ही नहीं, बल्कि मिट्टी, आग, धूप मौर आकाशकी भी सहायतासे रोग दूर करनेकी किया इसमें बतलायी गयी है। यह पुस्तक कई खण्डोंमें पूरी होगी। आज यह प्रथम खण्ड आप लोगोंके सामने है। आशा है, कि इसे सब- लोग ध्यान देकर पढें गे और अपने अमूल्य शरीरकी रक्षाके लिये इस अमूल्य तथा स्वल्प-श्रम-साध्य साधनसे लाभ उठानेकी चेष्टा करेंगे। यह पुस्तक मनुष्य-जातिके उपकारके लिये ही प्रकाशितकी जाती है और प्रत्येक मनुष्य इसके पाठसे लामा- न्वित होगा, इसमें कोई सन्देह नहीं।</p>
+<p>अन्तमें मूल ग्रन्थकारकी तरह मैं भी कहना चाहताहूँ, कि यदि इस ग्रन्थ द्वारा एक भो मनुष्य रोग-ब्याधिके पंजेसे छुट- कारा पाकर संसारमें सुन्दर स्वास्थ्यका लाभ उठानेमें समर्थ हुआ, तो मेरा भो परिश्रम सार्थक हो जायेगा। साथ ही मै प्रत्येक पाठकको यह आशा और विश्वास भी दिला देना चाहता इँ, कि जब आप संसार-भरकी चिकित्सा-पद्धतिसे निराश हो चुके हैं, तब एक बार इस पद्धतिसे लाभान्वित होनेकी भी अवश्य चेष्टा करें। परमात्माने चाहा, तो जिन पाँचों तत्वोंसे आपका यह शरीर रचा गया है, उन्हीं तत्वोंकी सहायतासे यह पद्धति आपको आनन्द, आयुष्य और आरोग्य प्रदान किये बिना न रहेगी ?</p>
+<p>ई।३ बलराम दे स्ट्रीट,</p>
+<p>निवेदक---</p>
+<p>कलकत्ता ।</p>
+<p>ईश्वरीप्रसाद शम्मा ।</p>
+<p>4-6-24 १०४ और १०५ पृष्ठमें वर्णित हिप-बाथ और स्पाइन-बाथके चित्र ।</p>
+<p>हिप-बाथ</p>
+<p>स्पाइन-वाथ<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">2</a></sup><sup id="fnref:p11-2"><a class="footnote-ref" href="#fn:p11-2">3</a></sup></p>
+<p>जल-चिकित्सा।</p>
+<p>A STORE 40</p>
+<p>Louis Kuhne, लुई कुने कौन था ! किय प्रकार उसने केवल मिटी, जल, धूप, आग, हवा और आकाशके ( छिति, जल, पावक, गगन, समीरा ) सहारे सब प्रकारके रोगेंकी चिकित्सा करनेका तरीका हूँ ढु निकाला ?</p>
+<p>महातमा लुई कुने जर्मनीके अन्तर्गत 'लिपजिक' नामक नगर में पैदा हुआ था। सव तरहके प्राकृतिक पदार्थोंके प्रति उसका आन्तरिक अनुराग था । किस प्रकार जगत्-सरके प्राणी और उद्भिद्-पदार्था पुष्ट होते और बढ़ते हैं, इस विषयकी जांच पड़- ताल और खोज ढूंढ़ करनेमें उसे मज़ा मालूम होता था। रोगोंके दूर करनेकी चिकित्सा ढुंढ़ निकालनेमें मन लगानेके बहुत पहले- सेढी उसके मनको गति इसी तरहकी थी। शारीरिक स्वास्थ्यके सम्बन्धमें एक महा अभावसे प्रेरित होकर ही उसे चिकित्सा- कार्यमें मन लगाना पडता था। जेले- निकित्सा</p>
+<p>बीस बरसकी उमर होनेके थोड़े दिन बाद ही लईकुनेने देखा कि उसका स्वास्थ्य नष्ट हो गया है उसके सिर और फैफडेमें भयानक रोग हो गया है। पहले-पहल वह डाकुरोंकी शरणमें गया । परन्तु जब उन लोगोंकी दवा-दारूसे कुछ लाभ नहीं हुआ तब उस परसे उसका विश्वास दूर हो गया। उसकी मांकी तन्दुरुस्ती भी अच्छी नहीं थी। वह भी बहुत दिनों तक बोमार रहीं और उस समयके डाक्टरोंकी सहायतासे उनका रोग ज़रा भी कम होता नहीं दिखाई देता था। इसलिये वह अकसर अपनी पुत्र-कन्याओंसे कहा करती थीं;—“देखना,जीवनमें कभी डाकृरों- के फेरमें न पड़ना । मेरे सारे दुःख-कप्टोंकी जड़ ये डाक्र ही हैं।” लुईकुनेका पिता भी पाकस्थलीमें ‘कैन्सर’ [ फोड़ा ] हो जानेके कारण बहुत दिनोंतक डाक्टरोंकी देख-रेखमें रहा और बड़ी तकलीफ़से मरा। यह घटना सम् १८६४ ई० की है। उन दिनों स्वाभाविक उपायसे रोग दूर करने वाले चिकित्सकोंका एक दल था। लुईकुनेके कानोंमें यह बात पड़ी। सुनतेही वह उन लोगोंके पास जा पहुंचा और उनकी सहायता चाही। उस समय इस दलके अगुआ और प्रधान मि०मेलज़र (Meltzer) थे। उन लोगोंके पास जाकर ऌईकुनेने उनमेंसे एक आइमीसे पूछा, कि किस उपायसे मेरी यह फैफड़ेकी बोमारी दूर हो सकती हैं ? उस आदमीने एक प्रकारके कम्प्रेस (Compress)की ट्यवस्था की। इस कम्प्रेससे छुई कुनेको बहुत जल्द लाभ पर्डुचा। उसी समयसे वह इस सम्प्र- दायके अधिवेशनमें शामिल होने लगा। कई वर्ष बाद अर्थात्</p>
+<p>जलर्जिकित्सा सन् १८६८ ई० में लुईकुनैके भाईको बडी कडी बीमारी हो गयी। उस समय जो प्राकृतिक विकित्सा चल रही थी, वह पूर्णताको नहीं पहुंची थी, इसी लिये कुनेके भाईको इससे लाभ नहीं हुआ। लुईकुने और उसके भाईको उसी समय थियोडर हैनकी (Theodor Hann) स्वाभाविक चिकित्साकी बात माल्रम हुई । उसके भाईने इसी पद्धतिके अनुसार अपनी चिकित्सा करानेका सङ्ख्य किया और कई सप्ताह बाद इस चिकित्सा द्वोरा अपने स्वास्थ्य- की बहुत कुछ उन्नति करके लौट आया । धीरे-धीरे लुईकुनेको इस स्वाभाविक चिकित्साकी उपकारिताका पूरा पता चल गया और उसकी यह दूढ धारणा हो गयी, कि यह चिकित्सा स्वास्थ्यके सुधारके लिये सबसे अच्छी है।</p>
+<p>इसी बीच लुईकुनेकी अपनी बीमारी भी धीरे-धीरे बढती चली गयी। पैतृक व्याधिका जो बीज उसके शरीरमें छिपा हुआ था, वह अबके पूरी तरह विकसित हो उठा। पहले उसने जो पेलोपैथी-चिकित्सा करायी थी, उसका नतीजा यह हुआ, कि और-और नयी-नयी व्याधियाँ दिखाई देने लगीं । धोरे-धोरे उसकी दशा ऐसी बिगड़ गयी, कि उसे तकलीफ़ बर्दाश्तसे बाहर माऌम पडने लगी। पिताकी कॅन्सर-व्याधि उसको पाकस्थलीमें भी हो गयी और उसके फेफड़ेका कुछ अंश नष्ट हो गया। सिरके स्नायुओंमें पेसा दर्द होता, कि उसे घरके बाहर खुले स्थानके सिवा कहीं चैन नहीं आता था। उसमें काम करनेकी शक्ति नहीं रह गयी और रातको नींद आना हराम हो गया। उस समय जल-चिंत्तराष् भें वह बाहरसे देखनेमें हुए पुष्ट मालूम पड़ता था; परन्तु उसकी भीतरी अवक्ष्या बेहद बिगड़ गयी थी। जो हो, जब वह ऐसी अवस्थाको पहुंच गया, तब उसने उन दिनोंको पद्धतिके अनुसार स्वाभाविक चिकित्सा करानी आरम्भ की । वह बाथ ( Bath )- स्नान---लेता, जलकी पट्टी बाँधता, एनिमा और डुशके द्वारा अपना कोठा साफ़ करवाता; परन्तु इससे केवल थोड़ी सीही शान्ति मिलती थी। इसके बाद ही प्रकृति अर्थात् स्वभावके कार्यों का खूब बारीकीसे निरीक्षण करते-करते ऌईकेनेने अपनी स्वभाव-चिकित्सा-पद्धतिका आविष्कार किया, जो इस समय खूब चल रही हैं और सब जगह जारी हो गई हैं। अपनी ईजाद- की हुई चिकित्सा-पद्धतिका प्रयोग उसने अपने ही शरीर पर करना शुरू किया और आशाके अनुकुल फल पाया—उसका शरीर दिन-दिन उन्नति करने लगा। कुनेके तरीकेको जिन-जिन लोगोंने अपनाया, उन्हें भी तन्दुरुस्ती हासिल होने लगी। चेहरेका रङ्ग- ढङ्ग देखकर ही भीतरके छिपे हुए रोगों या भावी रोगोंका लक्षण लुईकुने बतला देता था और वह सचमुच ठीक उतरता था। अकसर वह लोगोंका चेहरा ही देखकर होनेवाले रोगोंकी बात कह देता था, यद्यपि स्वयं रोगी उस समय तक अपने शरीरमें उन रोगोंका अनुभव नहीं कर पाता था। इसी तरह ऌईकुनेके मनमें यह धारणा हुढ होती चली गयी, कि रोगके निर्णय करनेका जो तरीक़ा मैंने निकाला हैं, वह निराधार और मिथ्या नहीं है; बल्कि सत्य और यथार्थतासे भरा है। इतने पर भी वह जब कभी</p>
+<p>जेले जिंक त्या लोगोंपर अपनी यह वातें प्रकट करता, तब कोई तो अविश्वास और आश्चर्य प्रकट करने लगता, कोई उपेक्षाकी द्रष्टिसे देखता और कोई मज़ाक़ उड़ाने लगता था। इस तरहके मज़ाक़ उड़ा- नेवालोंमें पुराने तरीकेके स्वभाव-चिकित्सक और ऐलोपैथिक डाक्टर लोग ही थे। सर्वसाधारणका रोग दूर करनेके उद्देश्यसे बेचारेने अपने तैयार किये हुए यन्त्र आदि इन सब डाक्टरोंके पास बिना दाम ही भेज दिये, कि बे लोग इनको काममें लायें: परन्तु उन लोगोंने इस बातकी परीक्षा किये बिना ही, कि इनके द्वारा रोग दूर होता है, उन सव चीजोंको घुछ और क्रुडेमें फैंक दिया। इल प्रकार इन चिकित्सकोंके व्यवहारसे निराश होकर अन्तमें ऌईकुनेने यही निश्चय किया, कि मैं स्वयं ही अपनी ईजाद की हुई इस चिकित्सा-प्रणाठीका सर्वसाधारणमें प्रवार करूंगा और इसके अचरज-भरे कारनामे लोगोंको दिखा दूँगा, जिससे सवको यह मालूम हो जायेगा, कि मेरी यह चिकित्सा-प्रणाली ऐलोपैथी, होामयोपैथी और प्राचीन स्वभाव चिकित्सा आदि सभी तरहकी चिकित्सा-प्रणालियोंसे अधिक लाभदायक है।</p>
+<p>मनमें यह बात बैठते ही उसके सामने एक बड़ी भारी समस्या उठ खड़ी हुई। उसने सोचा, कि यदि मैं इस नये ढङ्गसे चिकित्सा करने लगू गा, तो मुझे २४ वर्षका स्थायी फैक्टरीका काम छोड़कर इसीमें अपना सार। श्रम और सारी बुद्धि लगानी पड़ेगी, जिसका नतीजा यह होगा, कि पहले-पहल न केवल लोग मेरी दिल्लगी उडायोंगे, मुझे लाञ्छित और घृणित करेंगे, बल्कि जलन्तितमा मुझे खूब आर्थिक क्षति भी उठानी पड़ेगी। कई वर्षीं तक इसी सोच-विचाग्में पड़े रहने बाद अन्तमें उसने चिकित्साकार्य कर- नेका ही निश्चय कर लिया ।</p>
+<p>सन् १८८३ ई० की १० वीं अक्टूबरको लईकुनेने अपनी इस नुतन आविष्कृत चिकित्सा-प्रणाली द्वारा रोग दूर करनेवाला चिकित्सालय ( अस्पताल ) क्रोला । उसके दिलकी बहुत दिनोंकी मुराद पूरी हुई। परन्तु उसने जैसा सोचा था, वास्तवमें वैसा ही हुआ। आश्चर्यजनक रीतिसे कठिनसे कठिन बीमारी दूर होनेपर भी कई वर्षों तक लुईकुनेके चिकित्सालयमें बहुत कम लोग आते रहे। कुछ दिन बाद धीरे-धीरे रोगियोंकी संख्या बढ़ने लगी। पहले-पहल तो कुछ लोग सिर्फ ‘बाथ’ लेनेके लिये आते और थाड़े बहुत लोग चिकित्सा कराने आते थे। क्रमशः रोगियोंकी संख्या और भी बढ चली। कुनेको चिकित्सा द्वारा वीमारी दूर होनेपर रोगी लोग आपसे आप उसकी चिकित्सा- पद्धतिकी बड़ाई करने लगे । चेहरा देखकर रोगका निदान करने- वाली प्रणालीके सहारे हजारों रोगी भावी रोग-दुःखसे छुटकारा पाने लगे।</p>
+<p>लुईकुनेने जितने रोगियोंकी चिकित्सा की, उन सबकी बीमारी दूर हो गयी । पहले आठ वर्षों में इस नयी चिकित्साके सम्बन्धमें उसकी अभिन्नता बहुत बढ़ गयी और उसका अपना रोग, जो पहले असाध्यसा मालूम पड़ता था. इस तरह अच्छा हो गया, कि हज़ारों रोगियोंकी चिकित्साके काममें लगे रहनेपर भी उसे</p>
+<p>जलन्तित्सा कभी थकावट नहीं मालूम होती थी। कुनेकी तन्द्रहरूतो सुधा- रनेमें उसकी अपनी ईजादकी हुई "सिज़-बाथ" ( Sitzbath- German Pronounciation ) लेनेकी व्यवस्था हो प्रधान कारण हुई। इस "सिज़ वाथ" के द्वारा उसका केन्सर रोग इस प्रकार हर हो गया, कि उसने ऊंचे स्वरसे पुकारकर कह दिया, कि चाहे जैसा ही बोमारी क्यों न हो, इस सिज़-वाथके द्वारा वह निश्चय ही दूर हो सकती है। सभी व्याधियोंके दूर होनेसे कोई यह न समर्फ, कि प्रत्येक रोगीको आराम होगा हो; क्योंकि जब किसी रोगोकी देह बहुत दिनोंतक रोगी रहनेके कारण भीतरसे एकदम खोख ठी और जीवनीशकिसे शन्य हो जाती है, अधवा ज़हरोली द्वाएँ खा-खाकर जिसने अपनी देहको जर्जर बना डाला है, उसकी तकलीफ़में लुईकुनेकी चिवित्सासे बहुत कुछ कमी हो जायेगी सही: पर सम्भव है, उसका रोग एकबारगी दूर न हो।</p>
+<p>लईकुनेने खुले कण्ठसे मनुष्य-समाजको यह बात बतलायी हैं, कि मैंने २५ वर्ष तक कठिन कैन्सर-रोगके साथ युद्ध किया और अन्तमें उसपर विजय रांयी एवं अपने प्राण बचाये; साथ ही साथ सर्वसाधारणका उपकार करनेके लिये रोग दूर करनेका सबसे सइज और सबसे बढ़ियां तरीक़ा भी ईजाद किया। लुई- कुनेकी बहुद्र्शिता चिशेषतया उसकी इस बातसे भी प्रमाणित होती हैं, कि यद्यपि किसी किसी रोगीकी प्राणरक्षा न भी हो, तो भी मेरी इस चिकित्सा प्रणालीसे उसकी देहमें इतनी उन्नति जलन्ति में में किस्ता अवश्य मालूम पड़ेगी, जिससे वह रोगी इस चिकित्सा-पद्धतिकी सफलताकी सत्यता तो अवश्य ही समभ जायेगा।</p>
+<p>[ लुईकुनेकी इस नयी चिकित्सा-विधिका अर-और चिकित्साविधियों ---- मर्थात् ऐलोपैथी, होमियोपैथी और प्राचीन स्वभाव चिकित्साक साथ सम्बन्ध ]</p>
+<p>पेलोपैथीके साथ लुईकुनेका इतना ही मेल है, कि पेलोपैथी- वाले भी मनुष्यके शरीरकी चिकित्सा करते हैं और लुईकुने भी। अन्यान्य विधि-व्यवस्थाओंमें इन दोनोंक रास्ते विल्कुल जुदे-ज़ुदे े हैं। ऌई कुनेका कहना है, कि औषधियों द्वारा शरीरमें विष फैलनेका ही यह फल है, कि आजकल पूर्ण रूपसे स्वस्थ शरीर- वाला आदमी शायद ही कभी कहीं दिखाई देता है और “भीतरी बुखार” आदि आभ्यन्तरिक ( छिपे हुए ) रोगोंकी संख्या वहुत बढ़ गयी है। वह और भो कक्ष्ता है, कि यदि मेरी इस बिना औषधि और बिना अस्त्र-प्रयोगके प्राकृतिक विकित्सा-पद्धतिसे ठीक समयपर और ठीक-ठिकानेके साथ काम लिया जाये, तो अस्त्र और औषध द्वारा चिकित्सा करानेकी कभी जरूरत ही न पहे ।</p>
+<p>लुईकुनेका कहना है, कि दवा खानेसे रोग आराम हो जाता है, यह समम्बना भूल है। इसी समफकी भूलको दूर करनेके लिये “होमियोपैथी चिकित्सा” ऌईकुनेकी प्रधान सहयोगिनी कही जा सकती हैं। होमियोपैथी औषधियां जिन ऐलोपैथी औषधियोंके मूलसे तैयार की जाती हैं, उनमें उन ऐलोपैथी औषधियोंका तनिक भी हिस्सा नहीं रहता, यह भी कहा जा सकता है। साथ ही होमियोपैथी और हाइड्रोपैथो दोनों हीमें पथ्यकी व्यवस्था प्रायः एकसी है, परन्तु कुनेका कहना है, कि होमियोपैथोकी अत्यन्त सूक्ष्म क्रमवाली औषधियां भी रोगीका कुछ अपकार नहीं करतीं, ऐला नहीं है—अर्थात अपकार करती हैं।</p>
+<p>लईकुनेकी स्वाभाविक चिकित्सा-विधि ईजाद होनेके पहले, Natural method ar स्वसाव-चिकित्सा नामकी जो चिकि- त्सा-प्रणाली प्रचलित थो, वह और सद चलनसार चिकित्मा- पद्धतियोंसे अच्छी थी। कुनेकी चिकित्सा-विधि इसी पुरानी स्वाभाविक चिकित्साकी नींवपर खड़ी की गई है। ऌईकुनेने प्रधानतः नीचे लिखे जल-चिकित्मकोंकी प्रथाका अनुसरण करके ही अपनी नयी प्रथा निकाली है :---</p>
+<p>१, Priessnitz ( प्रिसनिज ) २, Scroth (स्काथ) ३, Rausse ( रसे ) और 8. Theodor Hann ( थियोडर हैन )।</p>
+<p>इन लोगोंके बाद जिन सब जल-चिकित्सकोंने इस पथका अवलम्बन किया है, वे लोग अपनी ओरसे कुछ नये-नये तरीको मिला कर इस तरह स्वभाव अर्थात् प्रकृतिके मार्गसे बाहर चले गये हैं, कि उनको प्रचलित प्रथाओंमें अस्वाभाविकता आ गयी है। बहुत दिन पहलेकी स्वाभाविक चिकित्साको मानने- गेल-चितित्सा वाले शरीरके भीतर स्वास्थ्यको हानि करनेवाले पदार्थों का ठीक- ठीक स्वरूप निर्णय नहीं कर सके थे। लुईकुनेने यह बात दिखला दी है, कि किस प्रकार सब रोग-मूलक-पदार्थ खभावतः शरीरके भीतर एक स्थानसे दूसरे स्थानमें घूमते रहते हैं और किस प्रकार एक ही रोग भिन्न-भिन्न आकार धारण कर देहमें विकास को प्राप्त होता रहता है। ऌईकुनेकी प्रथाके अनुसार रोगका निर्णय करना अत्यन्त सरल और सहज है। उसके अनुसार रोग का निर्णय केवल चेहरे और गलेके रंग-ढंग तथा आकार प्रकार- की परीक्षा द्वारा ही किया जो सकता है। यह चेहरा-मोहरा ( Facial Expression ) देखकर रोग-निर्णय करनेका तरीका एकमात्र लईकुनेकी ही ईजाद है।</p>
+<p>पुरानी स्वभाव-चिकित्सा-प्रणालीमें रोगोंको दूर करनेके लिये नीचे लिखे नरोक़े काममें लाये जाने थे :--</p>
+<p>पैक ( Pack ); पनिमा ( Enema ); डूश ( Douche ), शावर-बाथ ( Shower bath ); हाफ़ वाथ ( Half bath ) अर्द्ध-स्नान; होल बाथ (Whole bath) सम्पूर्ण स्नान, सिज़- दाथ और हर तरहका स्टीम बाथ ( Steam-bath )</p>
+<p>इस प्रकार तरह-तरहके उपाय काममें लानेका तरीका ही गड़वड़ और बेढंगा माळूम पड़ता है। इसमें कितने तरीक़ों बिलकुल अनावश्यक मालूम होते हैं। सच पूछिये, तो रोगका ठीक-ठोक ज्ञान हो जानेपर इतने कंकटकी कोई ज़रूरत ही नहीं हो सकती । लुईकुनेकी व्यवस्थाने—जलका व्यवहार करनेको</p>
+<p>Martaian Al विधिने यह सारा भांभट दूर कर दिया है। उसका तरीका बहुत सीधा सादा और आसान है।</p>
+<p>पुरानी स्वभाव-चिकित्सा-प्रणालीमें ( Nature-cure system) पथ्यके सम्बन्धमें किसो तरहका नियम नहीं रखा गया था। परन्तु ऌईकुनेकी आरोग्यता प्राप्त करनेकी नयी बिद्याने ( New science of healing ) बिलकुल सीधे-सादे भोजनके सिवा खट्टे, कड्वे और चरपरे पदार्थोंसे परहेज़ रखनेकी पूरी-पूरी व्यवस्था कर दी है।</p>
+<p>पुरानी स्वभाव-चिकित्सासे ( The old nature-curesystem) लुकुईनेकी नयी स्वभाव-चिकित्सा-प्रणालीकी व्यवस्था अनेक अंशोंमें निराली हैं। इसीलिये लुईकुनेने इसका निराला ही नाम-अर्थात् New science of healing without drugs and without operations औषध और अस्त्र-प्रयोग-रहित अभिनव चिकित्सा विद्या-रख छोडा है।</p>
+<p>रोगोंके प्रतिकारके सम्वन्धमें लुईकुनेने जो सब परीक्षाएँ करके अन्तमें इस नयी चिकित्सा-पद्धतिका आविष्कार किया, उन सबका पूरा-पूरा व्योरा लिखना तो एक प्रकारसे असम्भव ही दीखता है। चाहे जो हो, उन सब भ्रान्ति-पूर्ण बातोंको छानबीन करनेसे कोई विशेष लाभ नहीं है। इस समय तो हमारे लिये यही उचित है, कि हम महात्मा लुईकुनेके दिखाये हुए सीघे और सुगम रास्ते पर चलें।</p>
+<p><em>Scan pages 4–22 of the <a href="https://archive.org/details/dli.ernet.476555">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p7-1">
+<p>प्रन्थकारके वक्तव्यके भनावश्यक अंशोंका अनुवाद मैंने जान मकर छोड दिया और वहां ऐसे××× तीन तार लगा दिवे हैं ।&#160;<a class="footnote-backref" href="#fnref:p7-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>टवका नाप—तला—२४ इञ्ची लम्बा, १२ इञ्ची चौड़ा ।&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-2">
+<p>ऊपरका किनारा-४० इञ्ची लन्या, २२ या २३ इञ्ची चौड़ा।</p>
+<p>मूल्य साधारण १०॥) बढ़िया १५) नोट—टबके लिये आधा मुख्य पेशगी आनेपर वी० पी० द्वारा भेजा जायगा।&#160;<a class="footnote-backref" href="#fnref:p11-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: जल-चिकित्सा">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+जल-चिकित्सा
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. तन्दुरुस्ती ओर बोमारीके मानी क्या हैं १">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. तन्दुरुस्ती ओर बोमारीके मानी क्या हैं १
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1650 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-dli-ministry-09889-text/chapter-28.html">
+<link rel="prev" href="chapter-27.html">
+<link rel="next" href="chapter-29.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>रोगपरीक्षाप्रकरणम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+रोगपरीक्षाप्रकरणम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">अष्टाङ्गसङ्ग्रहः (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयुर्वेदकल्पतरुः तृतीयः प्ररोहः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टाङ्गसङ्ग्रहः निदानस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टाङ्गसङ्ग्रहनिदानस्थाने संक्षिप्तो विषयानुक्रमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+संपादकीयं निवेधनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैद्यवराणामाभिप्रायाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयप्रवेश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+निदानस्थानस्य विस्तृतो विषयानुक्रमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+निदानपरिशिष्टम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. श्रीमद्वाग्भटविरचितः निदानस्थाने
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतुर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अष्टाङ्गसङ्ग्रहसारभूतम् निदानस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+निदानपरिशिष्टप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+रोगपरीक्षाप्रकरणम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-28.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+रोगपरीक्षाप्रकरणम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+रोगपरीक्षाप्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+आतुरपरीक्षाप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+अञ्जननिदानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैद्यविनोदनिदानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+निदानस्थानस्य सूत्रसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+रोगलक्षणकोशः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+रोगपरीक्षाप्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">रोगपरीक्षाप्रकरणम्<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">रोगपरीक्षाप्रकरणम्<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>नाईाम् ।</p>
+<p>५९-अङ्गुष्ठमूलतो बाद्ये द्यर्ङ्गुले यदि नाडिका । ३९-पित्ते च काकलावकभेकादिगातें विदुः सुधियः।</p>
+<p>प्रहरार्घाद्वहिर्म्टत्युं जानीयाच विचक्षणः । ४०-राज्हंसमयूराणां पारावतकपोतयोः ।</p>
+<p>६०-साूर्ध द्ययूाङ्गुलाद्वाद्ये यदि तिष्टति नाडिका । कुक्कुटादेगेति धत्ते धमनी कफसंवृता ।</p>
+<p>प्रहरैकाद्रहिम्देयुं जानीयाच विचक्षणः। ४१-मुहुः सर्पगति नाडीं मुहुर्भेकगति तथा।</p>
+<p>६१-पादाङ्गुलगता नाडी चच्चला यदि गच्छति ।- वातपित्तद्वयोङ्ग्तां भाषन्ते तद्विदो जनाः ।</p>
+<p>त्रिभिस्तु दिवसैस्तस्य मृत्युरेव न संशयः । ४२--भुजगादिगतिस्थानां राजहंसगातें तथा।</p>
+<p>६२-पादाङ्गुलगता नाडी कोष्णा वेगवती भवेत् । वातश्ठेष्मसमुद्रूतां प्रवदन्ति महाधियः ।</p>
+<p>चतुर्भिदिवसैस्तस्य मृत्युरेव न संशयः । ४३-मण्डूकादिगातें नाडों मयूरादिगतिं घराम् ।</p>
+<p>६३-पादाङ्गुलगता नाडी मन्दमन्दा यदा भवेत् । पित्तश्लेष्मसमुद्भूतां प्रवदन्ति मनीषिणः ।</p>
+<p>पद्वभिदिवसैस्तस्य मृत्युर्भवति नान्यथा। ४४-कदाचिन्मन्द्रेग नाडी कदाचिच्छीघ्रगा भवेत् ।</p>
+<p>६४-स्वस्थानच्यवनं यावद्धमन्या नोपजायते । त्रिदोषप्रभवे रोगे विज्ञेया च भिषग्वरैः।</p>
+<p>तत्स्थचिन्हस्य सत्त्वेऽपि नासाध्यत्वामिति स्थितिः । ४५-यदा यं धातुमाप्नोति तदा नाडी तथा गातिः ।</p>
+<p>६५-पुष्टिस्तैलगुडाहारे मांसे च लगुडाकृतिः । तदा हि सुखसाष्यत्वं नाडीज्ञानेन बुध्यते।</p>
+<p>क्षीरे च स्तिमिता वेगा मधुरे भेकवद्गतिः। ४६-भुक्तस्य वान्तस्य च मेदुरस्य</p>
+<p>रम्भागुडवटाहारे रूक्षज्ञुप्कादिभोजने ।</p>
+<p>निद्रारतस्याति तथा रिरंसोः।</p>
+<p>वातर्पित्तार्तिरूपेण नाडी वहाति निष्कमम् । कफाकुलस्याति सुखे रतस्य</p>
+<p>मधुरे बहिर्गमना तिक्ते स्यात्स्यूलता गतेः ।</p>
+<p>स्थोल्यं दधाना शिथिलं प्रयाति॥</p>
+<p>अम्छे कोष्णा प्रवगतिः कटुकैर्म्ट्रेकसान्निभा । ४७-मन्दं मन्दं शिथिरुाशिथिरुं व्याकुरुं व्याकुरुं वा</p>
+<p>कषाये कठिना म्लाना लवणे सरला दुता । स्थित्वा स्थित्वा वहाति धमनी याति नाशं च सूक्ष्मा</p>
+<p>एवं द्वित्रिचतुयोंगे नानाधर्मवती धरा।</p>
+<p>भम्लैश्व मधुराम्लैश्व नाडी शीता विशेषतः। नित्यस्थानात्स्ललति पुनरप्यङ्गुलिं संस्पृशेषा</p>
+<p>चिपिटैर्म्टटद्वव्येश्व स्थिरा मन्दतरा भवेत्। भावैरेवंविधबहुविधैः सन्निपातादसाध्या ।</p>
+<p>कूष्माण्डमूर्खकेश्रैव मन्दमन्दा च नाडिका। ४८-महादाहेऽपि शीतत्वं शीतत्वे तापिता शिरा।</p>
+<p>शाकेश्व कद्लैश्चेव रक्तपूर्णेव नाहिका। नानाविधगतिर्यस्य तस्य छत्युर्न संशयः।</p>
+<p>मांसात्स्थिरवहा नाडी दुग्धे शतिा बलीयसी । ४९-भारप्रवाहमूच्छाभयशोकप्रमुखकारणास्नाडी</p>
+<p>गुद्दैः क्षीरेश्व पिष्टेश्व स्थिरा मन्दवहा भवेत् । संमृर्च्छितापि गाढं पुनरपि सा जीवितं धत्ते ।</p>
+<p>६६-रमणान्ते निशि प्रातस्तप्ता दीपशिखोपमा । ५०-पतितः संधितो भेदी नष्टशुक्रश्च यः पुमान् ।</p>
+<p>६७-कामात्कोधाद्वेगवती क्षीणा चिन्ताभरप्लुता । शाम्यति विस्मयस्तस्य न किञ्चिन्मृत्युकारणम् ।</p>
+<p>६८-मध्ये करे वहेबाडी यदि सन्तापिता ध्रुवम् । ५१-स्वस्थानहीने शोके च हिमाकान्ते च निर्गदाः ।</p>
+<p>तदा नूनं मनुष्याणां रुधिरापुरिता मलाः । भवन्ति निश्वला नाड्यो न किञ्चित्तत्र दूषणम् । ५२-भूलता-भुजगाकारी नाडी देहस्य संक्रमात्।</p>
+<p>६९-ज्यायामे अमणे चैव चिन्तायां धनशोकतः।</p>
+<p>नानाप्रभावगमना नाडी भवाते निश्चितम्। विशीर्णे क्षीणतां याति मासान्ते मरणं धुवम् ।</p>
+<p>७०-असुक्पूर्णा भवेत्कोष्णा गुर्वी सामा गरीयसी । ५३-क्षणाद्वच्छाति वेगेन शान्ततां रूभते क्षणात्</p>
+<p>सुखितस्य स्थिता ज्ञेया चपला क्षुधितस्य सा ॥ सप्ताहान्मरणं तस्य यद्यङ्गे शोथवर्जितः । • ५४-हिमवद्विशदा नाडी ज्वरदाहेऽपि तापिनाम् । त्रिदोषस्पर्शं भजतां तदा मृत्युर्दिनन्रयात्।</p>
+<p>७१-अङ्गग्रहेण नाडीनां जायन्ते मन्थराः छवाः ५५-निरीक्ष्य दाक्षिणे पादे नाडीमेकां विशेषतः ।</p>
+<p>ष्ठवष्ठवलतां याति ज्वरदाहाभिभूतये।</p>
+<p>७२-सान्निपातिकरूपेण भवन्ति स्ववेदनाः । मुखे नाडी वहेकित्यं ततो दिनचतुष्टयम् । जहाति यस्य स्वस्थानं यवार्द्धमपि नाडिका।</p>
+<p>७३-उब्रम्नकोपे धमनी सोध्मा वेगवती भवेत् ।</p>
+<p>७४-साम्या सूक्ष्मा स्थिरा सन्दा नाडी सहजवातला। न स जीवितमामोति ग्रिदिनाभ्यन्तरे मृतिम्।</p>
+<p>७५-स्थूला च कठिना शीवा सम्दते तविमारुते । ५६-गति अमरकस्येव वहेरेकदिनेन तु ।</p>
+<p>७६-हुता च सरला दीर्घा शीघा पितज्वरे भवेत्। स्कन्धे न सान्द्ते नित्यं पुनर्गलति नाङ्गुलौ ।</p>
+<p>७७- शीव्रमाहननं नाभ्याः काठिन्याचलते तथा । मध्ये द्वादशयामानां सृत्युभवति निश्चितम् ।</p>
+<p>नाडी तन्तुसमा मन्दा शीतला श्ठेष्मकोपतः । ५७-स्थित्वा नाडी मुखे यस्य विद्युज्ज्योतिरिवेक्ष्यते ।</p>
+<p>७८-चच्चला तरला स्थूला कठिना वातपित्तजा दिनकं जीवितं तस्य द्वितीये मरणं भवेत् ।</p>
+<p>१०३-निशान्त्ययामे घटिकाचतुष्टये ८१-रूक्षवातभवे तस्थ नाडी स्यात्पिण्डसन्निभा।</p>
+<p>उत्थाप्य वैद्यः किल रोगिणं च । ८२-सूक्ष्मा शीता स्थिरा नाडी पित्तश्ठेष्मसमुद्रवा।</p>
+<p>मूत्रं धतं काचमये च पात्रे ८३-ऐकाहिकेन कचन प्रदूरे</p>
+<p>सूर्योदये तत्सततं परीक्षेत् ॥</p>
+<p>क्षणान्तगामी विषमज्वरेण।</p>
+<p>तस्याचंधारां परिहृत्य मध्य- 🗣 द्वितीयके वाऽथ तृतीयत्यें</p>
+<p>धारोद्धवं तत्परिधारयित्वा ।</p>
+<p>गच्छन्ति तप्ता अमिवत्कमेण ।</p>
+<p>सम्यक्परिज्ञाय गदस्यं हेतुं ८४-ज्वरे च रमणे नाडी क्षीणाङ्गा मन्दगामिनी ।</p>
+<p>कुर्याच्चिकित्सां सततं हिताय॥ • ज्वरे कामार्तिरूपेण भवान्ति विकलाः शिराः</p>
+<p>१०४-वाते त्वापाण्डुरं मूत्रं सफेनं कफरोगिणाम् । ८५-ब्यायामे अमणे चैव चिन्तायां धनशोकतः।</p>
+<p>रक्तवर्णं भवेत्पित्ते द्वन्द्वजे मिश्रितं भवेत्॥ नानाप्रभावगमना शिरा गच्छाती विज्वरे। ८६-अजीणे तु भवेन्नाडी कठिना परितो जडा।</p>
+<p>सान्निपाते च कृष्णं स्यादेतन्मूत्रस्य लक्षणम् ॥</p>
+<p>१०५-परीक्षा विधिवत्कार्या रोगिमूत्रस्य तत्त्वतः । ८७-प्रसन्ना तु दुता शुद्धा त्वरिता च प्रवर्तते । ८८-पकाजीर्णे पुष्टिहीना मन्दंमन्दं वहेत्तु या।</p>
+<p>तृणेन दाप्येत्तेलेबिन्दुं तत्रातिलाघवात् ॥ ८९-ख़ध्वी भवति दींसाम्रेस्तथा वेगवती मता।</p>
+<p>१०६-विकासि चेत्तैलमथाशु मूत्रे ९०-मन्दांभेः क्षीणधातोश्च नाडी मन्दतरा भवेत् ।</p>
+<p>साध्यः स रोगी न विकासितं चेत्। मन्देऽग्रौ क्षीणतां याति नाडी हंसाइतिस्तथा।</p>
+<p>स्यात्कष्टसाध्यस्तलगे त्वसाध्यो ९१-पादे च हंसगमना करे मण्डूकसंप्लवा ।</p>
+<p>नागार्जुनेनैव कृता परीक्षा॥ तस्याप्नेमेंन्दता देहे त्वथवा प्रहणीगदः ॥</p>
+<p>१०७-नीलं च रूक्षं कुपिते च वायौ ९२-भेदेन शान्ता प्रहणीगदेन।</p>
+<p>पीतारुणं तैलसमं च पित्ते।</p>
+<p>निर्वीर्थरूपा त्वातिसारमंदे॥</p>
+<p>रिनग्धं कफे पल्वलवारितुल्यं विरुम्बिकायां प्रवगा कदााचि-</p>
+<p>स्निग्धोष्णरक्तं रुधिरप्रकोपे॥</p>
+<p>दामातिसारे प्रथुला जढा च ॥</p>
+<p>१०८-मातुलुङ्गरसाभासं सौवीराभं जलोपमम्। ९३-निरोधे मुत्रशकृतोर्विड्प्रहे त्वितराश्रिसे।</p>
+<p>प्रपाकरहितानां च मूत्रं चन्दनसन्निभम् ॥</p>
+<p>विषुचिकाभिभूते च भवन्ति भेकवत्क्रमाः।</p>
+<p>अज्ञीर्णप्रभवे रोगे मूत्रं तण्डुरुतोयवत्। ९४-आनाहे मूत्रकृच्छ्रे च भवेबाही गरिष्ठता।</p>
+<p>नवज्वरे धूम्रवर्णं बहुमूत्रं च जायते ॥ ९५-वातेन शुर्छेन मरुत्छवेन</p>
+<p>१०९-पित्तानिले धुम्रजलाभसूष्णं</p>
+<p>सदातिवका हि शिरा वहन्ति।</p>
+<p>श्वेतं मरुच्छ्रेष्माण बुद्बुदाभम् । ज्वालामयी पित्तविचेष्टितेन</p>
+<p>सश्हेष्मपित्ते कलुषं सरक्तं</p>
+<p>सामेन शूलेन च पुष्टिरूपा। ९६-प्रमेहे ग्रन्थिरूपा च सुतप्ता चामदूषिता।</p>
+<p>जीर्णज्वरेऽस्रसहर्शं च पीतम् ॥</p>
+<p>स्यात्संक्रिपातादथ सिञ्जवर्ण ९७-उर्दिपत्सुरूपा विषारिष्टकाले</p>
+<p>तूणं विधिज्ञेन विचारणीयम् ॥</p>
+<p>विष्टम्भगुल्मेन च वकरूपा। अत्यर्थवातेन अधः स्फुरन्ती</p>
+<p>११०-पूर्वस्यां वर्धते बिन्दुर्यदा शीघ्रं सुखी भवेत् ।</p>
+<p>१११-दक्षिणस्यां ज्वरो ज्ञैयस्तथाऽऽरोग्यं क्रमाझवेत्॥</p>
+<p>उत्तानभेदिन्यसमासिकाले। ९८-गुल्मेन कम्पोऽथ पराक्रमेण</p>
+<p>११२-उत्तरस्यां यदा बिन्दोः प्रसरः संप्रजायते ।</p>
+<p>अरोगिता तदा नूनं पुरुषस्य न संशयः॥</p>
+<p>पारावतस्येव गतिं करोति।</p>
+<p>११३-वारुण्यां प्रसरेडिन्दुः सुखारोग्यं तदादिशेत्। ९९-वणेऽतिकठिने देहे प्रयाति पैत्तिकं क्रमम् ।</p>
+<p>१९४ ईशान्यां वर्धते बिन्दुर्धुवं मासेन नइयति ॥ भगन्दरानुरूपेण नाडी व्रणनिवेदने। १००-प्रयाति वातिकं रूपं नाडी पावकरूपिणी ।</p>
+<p>१९५-आमेय्यां तु तथा ज्ञेयं नैर्कत्यां प्रसरेचदि। १०१-वान्तस्य शल्याभिहतस्य जन्तो-</p>
+<p>छिदितं चेद्रवेत्पश्चाद्धुवं मरणमादिशेत् ॥</p>
+<p>११६-वायन्यां प्रसरेद्धिन्दुः सुंघयापि न जीवति ॥</p>
+<p>वैंगावरोधाकुछितस्य भूयः।</p>
+<p>गतीर्विधत्ते धमनीगजेन्द्र-</p>
+<p>१९७-विकाशितं हरूं कूमें सैरिभाकारसंयुतम् ।</p>
+<p>मरालमालेव कफ़ोल्बणा च ॥</p>
+<p>करण्डमण्डलं वापि नरं मूर्धविवर्जितम् ॥ १०२-दोषसाम्याच सादइयादनुक्तासु रुजास्वपि</p>
+<p>गत्रिखण्डं च शस्त्रं च खड्गं मुसलपटिशम् । शातच्या धमनधिर्मा युक्तिभिश्वानुमानतः ॥</p>
+<p>शरं च लगुडं चैव तथैव त्रिचतुष्पथम्।॥<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">1</a></sup> छत्रं वा तोरणं हम्र्यं सुपूर्णं दइयते यदि ॥</p>
+<p>१२८-इयामं क्षये त्वामवाते पीतं सकाटिवेदनम् ॥ अरोगिता धुवं ज्ञेया तदा कुर्यात्यतिक्रियाम्॥</p>
+<p>१२९--आतिकृष्णं चातिशुञ्रमातैपीतं तथारुणम् ।</p>
+<p>मरणाय मलं किन्तु भृशोष्णं मृत्यवे धुवम् ॥ ११९-तैलबिन्दुर्यदा मूत्रे चालनसिरको भवेत्।</p>
+<p>१३०-वातस्य च मरूं कृष्णं तथा पित्तस्य पीर्तावर्। कुंलदोषों ध्रुवं ज्ञेयः प्रेतदोषसमुद्रवः ॥</p>
+<p>रक्तवर्णमयं किाब्चिन्मलं श्वेतं कफोद्धवम् ॥ १२०-नराकारं प्रजायेत यद्वा स्यान्मस्तकद्वयम्।</p>
+<p>आमं वा श्लेष्मजं प्राहुर्मिश्रितं द्वन्द्वजं वदेव्र भूतदोषं विजानीयाद्र्तविद्यां तदाचरेत्॥</p>
+<p>अपकं स्यादर्जार्णे तु पकं स्वस्थमरं भवेत् ॥ १२१-मंझिष्ठामं धूम्रवर्णं च नीखं</p>
+<p>१३१-अत्यप्रौ पांडितं शुष्कं मन्दाप्तों तु दवात्मकम्</p>
+<p>स्निग्धं मूत्रं वारितुल्यं च शीतम् ।</p>
+<p>१३२-दुर्गन्धि चन्द्रकैर्युक्तमसाध्यमललक्षणम् ॥ 🔹 ज्ञात्वा चित्ते बुद्धिमान्मानुषाणां</p>
+<p>१३३-बद्धं झ्यामं मरुति कुपिते</p>
+<p>कुर्यात्त्वन्तर्भेषजं रोगिणां च ॥</p>
+<p>पित्तकोपे तु पतिम् १२२-सर्पांकारं भवेद्वाताच्छत्राकारं तु पित्ततः ।</p>
+<p>पानीयाभं सफेनं कफरुजि च मले मुक्ताकारं श्लेष्मणा स्थादित्येतन्मूत्रलक्षणम्॥</p>
+<p>सान्द्रपाण्डूरवर्णम् ।</p>
+<p>–नि.र.अ.प.</p>
+<p>१३४-रक्ते कुद्धे सरक्तं जलनिभमथ तत् वातेन पाण्डुरं मूत्रं रक्तं नीलज्ज पित्ततः।</p>
+<p>द्रन्द्रकोपे द्विलिङ्गं रक्तमेव भवेदक्ताद्धवर्छ फेनिलं कफात्।</p>
+<p>सवैंदोंषेः सरोपैर्भवति किल मलं अहोरात्रेण विसृजेत्स्वस्थो मृत्रमनाविलम् । आपाण्डुरं च तरलं पलानामष्टसंमितम् ।</p>
+<p>रोगिणः सर्वछिङ्गम् ॥ बाहुल्येन जलं तन्न कठिनं स्वल्पमेव हि।</p>
+<p>१३५-दुर्गन्धि श्यामवर्णं मलमरुणनिभं दइयते पलमूत्रे तु चतुर्गुआऽद्रवस्थितिः ।</p>
+<p>पाण्डुराभं विचित्रं बस्तिदेशे समुद्विग्ने मलेष्वन्त्रे चितेषु च।</p>
+<p>मांसाभं मेचकं तत्प्रभवति मरणा- तस्मिन्क्रमिगणाकीणे दाहैवांपि सुदारुणेः।</p>
+<p>यैव रोगान्वितस्य । नार्याश्वापन्नसत्त्वाया अझ्मर्या वापि निःस्रवेत् ।</p>
+<p>विस्नं शौथिल्ययुक्तं मुहुरातिनिपत- सुकृच्छ्रं बिन्दुशस्तद्वा न स्नवेद्वापि किंचन ।</p>
+<p>त्स्यादजीर्णांच वची बस्तौ विस्तीर्णतां याते तद्ग्रविाकुञ्चनात्तया।</p>
+<p>हिजात्रं चैतदेवं निगदितमगर्द- मस्तुलुङ्गरुजा मूत्रं संचितं चापि न स्रवेत्।</p>
+<p>र्छक्षणं वर्चसोऽपि ॥ विद्धिर्मूत्रपिण्डे चौद्विषूची वापि दारुणा।</p>
+<p>५ ज्ञब्दपरीक्षा । नोत्पद्यते ततो मूत्रं तद्प्रन्थावपि किञ्चन।</p>
+<p>१३६-गुरुस्वरो भवेत् श्ठेष्मी स्फुटवक्ता च पित्तछः। बस्तेः प्रदाहतो मूत्रं बिन्दुशस्तु स्रवेत् सदा।</p>
+<p>उभाभ्यां राहितो वातात्स्वरतश्चैव एक्षयेत् ॥ द्रवातियोगाच्छेत्येन संयोगाचाति वर्धते । न्याधिक्षीणवाशीरस्य नष्टसंज्ञस्य देहिनः।</p>
+<p>६ स्पर्शपरीक्षा । तस्य स्वेदस्य वाऽत्यर्थं वृद्धिः स्यान्मृत्यवे मता।</p>
+<p>१३७-पित्तरोगी भवेदुष्णो वातरोगी च शीतलः । विरत्या द्ववपानव्ति स्वेदाधिक्यात्खुतेऽसृजि ।</p>
+<p>पिच्छिलः श्लेष्मरोंगी स्यात् त्रिलिङ्गात्सन्निपातवान् जछोदरेऽतिसारे च मत्रं स्तोकं स्नवेश्रृणाम् ।</p>
+<p>७ मुखपरीक्षा।</p>
+<p>---आ. वि. स. ४७</p>
+<p>१३८-वाते कपायमुखता पित्ते च कटुकास्यता ।</p>
+<p>४ मलपरीक्षा।</p>
+<p>मधुराम्ह कफे चैव सर्वछिङ्ग त्रिदोषजे ॥ १२३--वातान्मले तु दृढता ग्रुष्कता चापि जायते ।</p>
+<p>१३९-अजीणें घृतपूर्णं स्यात्कषायं चाग्निमान्यतः ॥ पतिता दवता पित्ताच्छुक्रता श्लेष्मतो भवेत्॥ सन्निपाते च सर्वाणि रुंक्षणानि भवन्ति हि॥ १२४-त्रुटित फोनेलं रूक्षं धूमलं वातकोपतः ।</p>
+<p>८ नेत्रपरीक्षा । वातश्लेष्मविकारे च जायते कपिशं मछम् ॥</p>
+<p>१४०-नेत्रं स्यात्पवनादुक्षं धूम्रवर्णं तथारुणम् । बद्धं सुत्रुटितं पीतझ्यामं पित्तानिस्रान्नवेत् ।</p>
+<p>कोणगतं प्रविष्टे च तथा स्तब्धविलोकनम् । श्वेतश्यामं श्रेष्मापत्तादीषदाईं च पिच्छिलम्</p>
+<p>१४१-हरिद्राखण्डवर्ण वा रक्तं वा हरितं तथा। इयामं त्रुटितपीतामं बद्धं श्वेतं त्रिदोषतः ॥</p>
+<p>दीपद्वेषि सदाहं च नेत्रं स्वात्पित्तकोपतः। १२५-दुर्गन्मः शीतल्श्वेव विष्ठोत्सर्गो यदा भवेत् ।</p>
+<p>१४२-चक्षुर्बलासबाहुल्दात्स्निग्धं स्यात्सलिलं प्लुतम् तदा जीर्णमलं वैद्येदेाषज्ञैः परिभाष्यते ॥</p>
+<p>तथा धवरुवणं च ज्योतिर्हीनं बरुान्वितम् । १२६--कापिलं प्रन्थियुक्तं च यदि वर्चोऽवलोक्यते ।</p>
+<p>१४३-नेत्रं द्विदोषबाहुल्यात्स्याद्दोषद्वयलक्षणम् । प्रक्षणिमखदुर्षिण दूषितः परिकथ्यते ॥</p>
+<p>१० इद्यपरीक्षा।</p>
+<p>त्रिदोषदृषितं नेत्रमन्तर्ममं भृशं भवेत् ।</p>
+<p>१७१-ह्रदयपरीक्षाशब्देनात्र फुप्फुसो हृदयं चेत्युभ</p>
+<p>दिछिङ्गं सहिछन्नावि प्रान्तेनोन्मीखयत्यपि ।</p>
+<p>योरेव शोणितयन्त्रयोरुरःस्थितयोः परीक्षणमवगन्त- १४५-हण्मौत्रपिण्डयोर्बाधाद्विषमे ह्युदरे गदे ।</p>
+<p>म्यम् । पवनः प्रतिनियतं प्रविइय कुप्कुसं तत्रस्थं</p>
+<p>उत्पस्यमाने नेत्रस्य जायते शूनवत्मेता ।</p>
+<p>शोणितं विशोधयति । अयमेव वायुः प्राण नाम्ना 🗸 १४६-न वर्त्सोन्मीलने शक्ति अमरोगे लभेत ना ।</p>
+<p>व्याख्यातः, ततसाद्विषांशमाकृष्य बहिःनिसरत्यु- 👞 वेपते च स्मृतौ वर्त्म मुहुर्मुहुरपूर्ववत् ।</p>
+<p>दानः । असौ श्वासक्रिया । एकस्मिन् श्वासक्रिया १४७-फुप्फुसे मस्तुलुङ्गे च हादि रुद्धे च शोणिते।</p>
+<p>काले नाडीनां चत्वारि स्पन्दनानि भवन्ति। जाग्रतः</p>
+<p>तदुष्मवेगान्नयनं संपद्येत सुविस्तृतम् ।</p>
+<p>स्वपतसिष्ठतश्चासीनस्यासीनाच्छयानस्योपलभ्यते १४८-अतिशोणितसंस्रावात्तथा चातिविरेचनात् ।</p>
+<p>संख्याऱ्हासः श्वासस्य ।</p>
+<p>क्षयादनशनान्नेत्रमन्तर्मग्नं भृशं भवेत्।</p>
+<p>१७२-अतःपरमभिघातपरीक्षाविधिः कथ्यते-फुप्कुसम १४९-यद्येकं कोटरं गच्छेदन्यत्प्रकृतिमावहेत्ं ।</p>
+<p>भितो वक्षासे वामहस्तस्य प्रदेशिनीं मध्यमां वा</p>
+<p>दक्स्नायोः पक्षाघातं वा जानीयाद्वा शिरोरुजम्</p>
+<p>स्थापयित्वेतरकराङुगुल्क्य्रेरेकत्रयोजितराभिहत्याभि- १५०-संरुद्धासाजि मस्तिष्के नयनं लोहितं भवेत्।</p>
+<p>घातशब्देन जानीयादुरोऽभ्यन्तरावस्थां विशेषेणा- १५१-पाण्डौ पीतं प्रतिश्यायाद्द्यते गुक्लमण्डलम् ।</p>
+<p>वधानपरः।न च सकृदेव परीक्षया मीमांस्य किञ्चित् १५२-मस्तुलुङ्गे समुद्धिन्ने तत्र रुद्धे च शोणिते ।</p>
+<p>पुनः पुनरेव तु परीक्षा कर्त्तव्या । असंन्यस्ताङ्गु-</p>
+<p>अपस्मारे च संन्यासे तथाहिफेनसेवनात् ।</p>
+<p>लिकं केवलमेवोरोऽप्याभेहत्य परीक्ष्यते । आमयपरि-</p>
+<p>संकोचं तारका याति विवृता सा सुसेऽसाजि।</p>
+<p>रहितात्फप्फुसादुद्भवति शब्दोऽतिपोरस्कुटोऽभिता- १५३-मस्तिष्के त्वथ संन्यासमूच्छांचे दृष्टरिष्टके ।</p>
+<p>च्छून्यगर्भपात्रादिवोति वेद्यम्।इढीभूते वायुपारेशून्ये</p>
+<p>धुस्तरभक्षणात्तेन समन्ताच प्रऌेपनात् ।</p>
+<p>वा फुफ्फुसस्य कचिदंशे तत्राभिघाताज्जडो मन्दोऽती-</p>
+<p>वेंपुल्यं त्वरया याति नयनस्य कर्नानिका।</p>
+<p>क्ष्णश्चोद्भवति शब्दो विवृद्धहृदयेऽभिघाताच। क्षय- १५४-ज्योतिष्मन्नयनं नृणामुन्मादाद्वलिनो भवेत्।</p>
+<p>कासादिविंकृतिमापने सम्यज्जन्दीभवति सः।</p>
+<p>स्नायूनामवसादेन हीयते नयनप्रभा।</p>
+<p>१७३-अभिघातेनेव वक्षांसे केवलकर्णसंयोगेनापि निर-</p>
+<p>९ जिह्वापरीक्षा।</p>
+<p>म्तरं प्रकृत्यैवोत्पद्यमानशोणितयन्त्राभ्यम्तरीणविवि- १५५-शाकपत्रप्रभा रूक्षा स्फुटना रसनाऽनिछात् ।</p>
+<p>धशब्दोपरुब्ध्या तद्यन्त्रयोरवस्थाविशेषः प्रतीयते ।</p>
+<p>रक्ता श्यावा भवेत्पित्ताछिप्ताईा धवला कफात्।</p>
+<p>स्वस्थानां पञ्चरे प्रहिते कर्णे फुप्कुसे वायोः प्रवेशाचतो १५६-५रिदग्धा खरस्पशो ऋष्णा दोषत्रयेऽधिके ।</p>
+<p>बहिनिंःसरणाच निरन्तरं श्रयते शब्दविशेषः स</p>
+<p>सैव दोपद्वयाधिक्ये दोपद्वितयलक्षणम् ।</p>
+<p>एवोपलभ्यते गम्भीरतरश्रोप्रतरश्र कण्ठे। विक्रियां १५७-आधिभयादसजां दाहाजिह्वोण्णा लोहिता भवेत्</p>
+<p>याते कुष्कुसे सर्पश्वासवद्वंशध्विनिवच्च शब्दः प्रादु- १५८-विषूचिकायां मुर्च्छायां रुद्धे श्वासे च शतिला ।</p>
+<p>भेवात। श्रेध्मणि शोणिते पूर्ये वा तत्र सज्जिते १५९-खर्वाइतिस्तु दौर्बल्ये याति वृद्धिं प्रदाहतः।</p>
+<p>पङ्कमयक्तिन्नोदिजनिकरपल्वलसंघट्टनादुद्रुदोत्पाद १६०-विरूक्षणात्समुद्धिन्ना तीक्ष्णाया च कनीयसी ।</p>
+<p>शब्द इवोत्पद्यते शब्दः। 🤉 १६१-अवसादात्प्रशस्ता सा तथा मृदुतरा मता।</p>
+<p>द्विविधौँ त्रादुर्भवत-</p>
+<p>१७४-हृदयाकुञ्चनप्रसराभ्यां १६२-मलिना शोणितस्रावाद्विकृत्या शोणितस्य च ।</p>
+<p>शद्वौ । वामस्तनवृन्तान्निम्ने वक्षस्याकुञ्चनशब्द- १६३-आमाशयान्त्रयोदोहात् पार्श्वयोरथवाम्रतः ।</p>
+<p>ब्यक्ततरः श्रूयते। प्रसारजस्तु तत ऊर्ध्वं हृदांस्थिसन्निः</p>
+<p>सर्वतो वापि लौहित्यं विपुलं भजते च सा। १६४-कण्ठाभ्यन्तरदाहेन कृष्णतां यात्यसंशयम् ।</p>
+<p>हिते । अयमद्यात्तीक्ष्णतरोऽगम्भीरः स्वल्पकालाव-</p>
+<p>स्थायी च। आद्यस्तु दीर्घोऽतक्ष्णिश्र । हृदये विवृद्धिं / १६५-सुस्था सार्डा सदा जेया, नीरसा ज्वरदाहयोः ।</p>
+<p>गते स एव मन्दतरो भवाति।नियतस्पन्दनस्थानान्त्रि-</p>
+<p>शुप्का चेदाईतां याति कुर्यादुपशमं रुजाम्।</p>
+<p>म्नतरप्रदेशे स्पन्दनं लक्ष्यते च। उरःक्षतार्थेः क्षयरो- १६६--उवरिणामवसादेन स्नायृनां वा शिरोरुजा ।</p>
+<p>न वहिनिंःसरेजिह्वा निःसरेचेत् सवेपनाः</p>
+<p>गैई्टदयपरिपचनात्ततो, बुब्दु दस्येव जायते शब्दः ॥ १६७-अन्तयेन्त्ररुजा राजरोगान्ते व्रणपीडिता ।</p>
+<p>११ औदरयन्त्राणां परीक्षा। १६८-यइहोपात् पित्तरोधात् तथा मलनिरोधतः ।</p>
+<p>१७५-यकृदामाशयः ष्ठीहामहण्यन्त्राणि वृक्कौ।</p>
+<p>युज्यते पाण्डुभिर्लेपैविदीणीं मद्यपायिनाम् ।</p>
+<p>मस्तमूत्राशयौँ यन्त्राण्यौदराण्यपराणि च। १६९-आमवाते नवे साम् उवरे दाहे च दाहणे।आमाजीणे च धवललेप्रेपुज्यत सा स्ट्राम् ।</p>
+<p>तेषां विकृतितो यानि रुक्षणानि अर्थन्ति हि । १७०-- रृथुभिर्मेचकैः शुष्कैःर्वरे दोषत्रयोज्ञवे ।</p>
+<p>आन्नेयो वश्तुमारेभे तत्सर्वं शिष्यवत्सरूः॥</p>
+<p>लेपैलिंप्ता खरस्पर्धा निर्वाणालातवज्रवेत् ।</p>
+<p>१७६-उदरे सवेहस्तस्य स्थापयेन्मध्यमाङ्गुलीम्।</p>
+<p>----आ, वि. ४८</p>
+<p>तामन्यस्य करस्याप्रैरङगुष्ठीनां विधानतः ।</p>
+<p>ब्याभीअनयतो दुष्टा ग्रहणी वह्निमन्दताम् ।</p>
+<p>क्रियाविशेषान्यन्त्राणां विद्यादुद्रवर्तिनाम् ।</p>
+<p>१९३-इत्यौदराणां यन्त्राणां विक्रियायां समासतः । १७७-यकृदेशान्मन्दतरः शब्दः प्रकृतितो भवेत् । १७८-- झून्यामाधयतः शटदो जायते शौन्यगर्भिकः ।</p>
+<p>यान्युजननित चिह्नानि मया प्रोक्तानि वत्सकाः !</p>
+<p>१२ बाह्याक्वतिपरीक्षा। १७९-वात्तैर्वा यदि वा बाष्पैः पूर्णश्चामाशयो भवेत् ।</p>
+<p>१९४-अथावधीयतां वत्सा बहिराकृतिवेदुने ।</p>
+<p>ततः प्रादुर्भवेच्छब्दो वाताभ्मातादातिर्यथा।</p>
+<p>तद्विज्ञानाद्विषङ्नूनं भवेद्रोगविशेषवित् । 🛩 १८०-वायुना स्फीतिमापन्ने प्रहते च मलाशये।</p>
+<p>१९५--शयानो भजते दुःखमासीनः सुखमश्रते।</p>
+<p>प्रतिष्वनिर्भवच्छब्दो मन्दस्यान्मरुपूरिते ।</p>
+<p>श्वासाचैरुपसृष्टस्तु हृत्कोष्टार्तियुतो नरः । १८१-उदकोदरिणं कृत्वा सर्वथा पार्श्वशायिनम् ।</p>
+<p>१९६-आमयं सुचिरं सुक्त्वा क्षणिन्द्रियवलो नरः ।</p>
+<p>तस्योर्ध्वपार्श्वं विधिना परीक्षेताभिघाततः । १८२-स्वभावात्सच्चितं तोयमधो वजति निश्चितम्।</p>
+<p>उत्तानः सततं शेते सादं परमभृच्छाते ।</p>
+<p>तदूर्ध्वमुपतिष्ठन्ते क्षिप्रमन्त्राणि वत्सकः ।</p>
+<p>१९७–औदरं शिथिऌीकृत्य चर्म संकोच्य सक्थिनी ।</p>
+<p>जर्ध्वं गतेभ्यश्चाम्भोभ्यः शब्दश्चाध्मानिको भवेत्</p>
+<p>उत्तानशायी भवाति विकृतोदरकोष्ठकः ।</p>
+<p>अभिघातात्परीक्षेयं मया प्रोक्ता समासतः।</p>
+<p>१९८-क्षणमुत्तानशयनं भजते क्षणमन्यथा।</p>
+<p>न शर्म कथमप्येष लभते शूलपीडितः। १८३-भोजनादुदरस्योर्ध्वं गौरवं जायते महत्।</p>
+<p>१९९-संज्ञा सम्यक् शयानस्य बलं घेंर्यं रतिः स्मृतिः ।</p>
+<p>शिरोरुग्वंक्त्रवैरस्यं हृहाहो वमथुस्तथा ।</p>
+<p>रसना मलसंपूर्णा क्वान्तिईदयवेपनम् ।</p>
+<p>प्रवर्तनं च दोषाणां गद्यते ग्रुभलक्षणम् ।</p>
+<p>२००-आमाशये फुप्फुले च विकृते हृदये तथा ।</p>
+<p>निद्रानाशोऽग्निमान्दे स्याजाड्यं दुःस्वमदर्शनम्।</p>
+<p>सहसा वर्धते कार्श्य नातिकल्याणदं हि तत् । १८४-आमाशयवणे नूणां जायते परिकर्तिका ।</p>
+<p>२०१-शोणितादिसृतेः स्तन्यदायिनीनां चयोषिताम्</p>
+<p>वान्त्या तदाशये शून्ये वेदना सा प्रशाम्याति ।</p>
+<p>क्रुशः कायो भवेत्तत्र प्रतिकुर्याद्यथाविधि। १८५-भोजनाद्वान्तिरेवस्याच्छ्रेष्मशोणितसंयुता ।</p>
+<p>२०२-सहसा चेदतिस्थूलः कश्चित्तर्द्वातिकारणम् ।</p>
+<p>रुधिर्स्यापि वमनं रक्तपिण्डस्य वा भवेत् ।</p>
+<p>उत्पत्स्यमाने संन्यासे प्रायेणैवं प्रदश्यते ।</p>
+<p>पुरीवेर्मछिनं रक्तं निर्यायादगुदतोऽपि च।</p>
+<p>२०३-विक्रियां ऊुष्फुसे याते हृदये वृक्तके तथा।</p>
+<p>प्रायशो योषितामेव व्याधिः स्यादतुरोधतः ।</p>
+<p>प्रायो नृणां मुखे शोफो बाह्वोश्वापि प्रजायते । १८६--पर्श्चकाधो यक्रन्हीहा नाविक्रतोऽनुभूयते ।</p>
+<p>२०४-ज्याधिते यकृति झीह्नि हृदि वृक्वे च पाट्योः ।</p>
+<p>दक्षिणाच्च्चुकान्निम्ने सङ्गुलाद्यकृतः स्थितिः।</p>
+<p>प्रायः शोथो भवेनृणामादितोऽपि दकोदरे ।</p>
+<p>अतीत्यैकाङ्गुलिस्थानं पर्शुकाभ्यश्व निश्चितम् ।</p>
+<p>२०५-शीतदेहस्य चेत्स्वेदः शैत्यं याति च देहिनः।</p>
+<p>उरः प्राचीरसंकोचाद्विवृद्धया हृदयस्य च।</p>
+<p>संज्ञानाशो भवेत्तर्हि सशीघ्रं विजहात्यसून् ।</p>
+<p>वायुना फुष्फुसस्फीत्या क्षोभणैरपरैरापि।</p>
+<p>२०६-अवसादो हिमः स्वेदो जाड्यं वेपथुरेव च ।</p>
+<p>यकृत्स्थानात्प्रच्यवेत न तद्वृद्धं विधारयेत् ।</p>
+<p>तूर्ण कायो न चेदुष्णो भवेत्तन्न ग्रुभावहम् । १८७--दक्षिणे शकले प्रायो विद्रधिर्यकृतो भवेत् ।</p>
+<p>२०७-प्रायः गुभावहः स्वेदो यचनौषधजो अवेत् ।</p>
+<p>हिका श्वासो वर्मिः कासो जायते तीववेदना ।</p>
+<p>परं स्वास्थ्यं भवत्तासि आते रुक्षु उवरादिषु ।</p>
+<p>न शाकिः शयने तस्य सन्ये पार्श्वे भवेच नु।</p>
+<p>२०८-चह्निमान्द्यं निशास्वेदो व्याधेश्व पुनरागमः ।</p>
+<p>इति॰प्रोक्तं समासेन यकृद्विद्रधिरुक्षणम् ।</p>
+<p>क्विरनाति रोगिणं भूयम्तत्र पथ्याशनं हितम् । १८८-अनुभूयेत हस्तेन प्रीहा च यदि कस्यचित् ।</p>
+<p>२०९-धमनीस्पन्दनं तापो दैहिको रसना तथा।</p>
+<p>दोषप्रवृत्तिः प्रकृतिं भवेत्कल्याणहेतवे ।</p>
+<p>तदा तं व्याधितं विद्यात्तेन रक्तक्षयो भवेत्। १८९-पश्चान्मलाशयाद्वृक्तौ वर्तेते चोदरान्तरे।</p>
+<p>२१०-इति संक्षेपतो यानि लक्षणानि रुजां मया ।</p>
+<p>कीर्तितान्यवधानेन तानि धार्याणि चेतसा ।</p>
+<p>तत्र रक्तावरोधेन मूत्रं स्तोकं त्यजेन्नरः ।</p>
+<p>२११-नाडीमेकां भिषाग्भेः सुविदितनिगमैर्नेत्रमेकं</p>
+<p>मत्रं सशोणितं वापि वेदना तत्र दारुणा।</p>
+<p>तथा स्पर्शासहत्वं च वृक्वविकृतिरुक्षणम् ।</p>
+<p>च मूत्रम् ।</p>
+<p>जिह्नां वैकां परीक्ष्य प्रचुरमतिधरेर्वणनीया १९०-विक्वते तिरूके नृणां मरुं मेदोयुतं भवेत् ।</p>
+<p>वन्द्विमान्द्यं भवेचापि दौर्बरुयं चाप्यजणिता ।</p>
+<p>न रोगाः।</p>
+<p>कोष्ठार्धं चापि सर्वं हृदुदरपिहितं देहसंस्थानमन्य- १९१-अन्त्रान्सोधाद्वान्तिः स्यादवसादश्च चेतसः ।</p>
+<p>^ कृत्स्नं निगदिताविधिभिः</p>
+<p>क्विर्णेया वीक्ष्य</p>
+<p>विट्सङ्गो वेदनाऽत्युम्रा पुरीषवमनं तथा।</p>
+<p>सर्वधा सर्वभावैः</p>
+<p>रोगस्थानाद्धश्रान्त्रे शून्यतोपरि पूर्णता</p>
+<p>-आ. वि. सू. ४९</p>
+<p>रोगेणानेन चाक्रान्तो नरः प्रायस्त्यजत्यसून्।</p>
+<p>(च,ाने.१)</p>
+<p>१ निदानपर्यायाः ।</p>
+<p>वर्डन-गमनयोः, स्वादिः, कृद्योगे हेतुरिति रूपम्, निष्वं-</p>
+<p>इह खलु हेतुनिमित्तमायतन कर्तां कारणं प्रत्ययः</p>
+<p>मिदे रूपं निमित्तम्, आइष्तुर्वं यतते रूपमायतनम्, तृजन्त- समुत्थानं निदानमित्यनर्थान्तरम् ॥ २ ॥</p>
+<p>क्रञः कत्तों, णिजन्तस्य क्रञः कारणम्, प्रतिपूर्वस्येणः \~गङ्गाधरःः≏ननु को उवर:</p>
+<p>किमस्य निदानम् ?</p>
+<p>प्रत्ययः, समुपूब्वंतिष्ठतेः समुत्थानम्, निपूर्वदाधातो रूपं रत्याकाङ्क्षां अतिलोमतन्त्रयुक्तथा प्राग् ज्वरोपदेशाबि-</p>
+<p>निदानम् । भावानामुत्पत्तिसम्पादके</p>
+<p>हेत्वादयः</p>
+<p>सवें दानमुच्यते । अत्र निदानशब्देन निदान-पूर्वरूप-लिङ्गो-</p>
+<p>वर्तन्ते । तेन तन्निदानमिहोच्यते—निदीयते निष्पधते पत्तय सम्प्राप्तयो विवक्षिताः । समास-व्यासाभ्यां तज्ज्ञाप-</p>
+<p>यरमात्र तु येन तन्निदानम् । ध्वंसक्षयचयप्रकोपप्रसरस्थान- यितुं समासेन निदानादानि पञ्च क्रमेणोपदिशति । रोगाणां</p>
+<p>संश्रयादीनामप्युत्पात्तिरस्ताति तैषां हेतौ न निरुक्तयन्तरं स्युत्पत्तावादौ निदानं, ततः पूर्वरूपं, ततः सम्प्राप्तिः, ततो</p>
+<p>कियते । उपलब्धिकारणेऽथेंऽपि न कियते निरुक्तयन्तरम्• रूपं, तत उपशयः, इत्यत आदौ समासेन निदानमाह-</p>
+<p>उपलब्धेरप्युत्पत्तिरस्ति न चास्त्युत्पत्तेरुत्पत्तिरिति । निदी-</p>
+<p>यते निर्दिश्यते व्याधिरनेनेति निदानं, दिशेः पृषोदरादि- श्हेत्यगरि । खलुशब्दो वाक्यालङ्कारे । इह संसारे हेतुरि. त्यादिकम् । अनर्थान्तरमर्थान्तररहितमेकार्थकम् । भावानामु-</p>
+<p>त्वेन रूपासीदिः, इत्येवं व्युत्पन्ननिदानशब्दो नेह हेतुसा. रपत्तिसम्पादक इत्येष एक एवाथों छेवां हेत्वादीनां पदानाम्।</p>
+<p>मान्यपर्यायत्वात् । अथ निश्चित्य दीयते अतिपद्यते व्याधि- उत्पत्तिस्तु सत्ता, तत्समानाधिकरणं तदनुकुल्ज्यापारश्च</p>
+<p>रनेनेति निदानामित्येवञ्च व्युत्पन्ननिदानशब्दो नेह प्रतिपत्ति- इत्यभयात्मिका</p>
+<p>तदुभयार्थरयेकानिष्ठत्वादकर्मकत्वमुत्प-</p>
+<p>हेतुमात्राभिधायित्वात् । एतदर्थंकनिदानझब्दस्तु ज्वरनिदानं स्यर्थभातूनाम् । सदिति यतः सा सत्ता द्रव्यगुणकर्मसु ।</p>
+<p>व्याख्यास्याम इत्यत्रीपादत्तम् । इति ॥ २ ॥ सातु गुणकर्मसु सद्भावात्र गुणो न कर्म । द्रव्याणि</p>
+<p>२ सर्वरोगाणां सामान्यं निदानम् । नान्तरेण गुणकर्मभ्यां सन्तीति द्रव्याणां गुणतः कर्मतो वा</p>
+<p>तत् त्रिविधमसात्म्प्रोन्द्रियार्थसंयोगः, प्रज्ञापराधः, सद्भावप्रतीस्या द्रव्याणां सत्ता गुणो वा कर्म वेति चेत्र</p>
+<p>परिणामरुचेति । अतस्त्रिधा व्याधयः प्रादुर्भवन्त्या-</p>
+<p>सद्भावात् । गुणाः सन्ति कर्माणि सन्तीति गुणकमंसु</p>
+<p>मेयाः सौम्या वायव्याश्च, द्विविधाश्चापरे राजसास्ता- गुणेषु कर्मसुच सत्तायाः सद्भावात् । तींह चानेकद्रव्या-</p>
+<p>मसाश्च ॥ ३ ॥ रब्धेषु द्रव्येषु द्रव्यं कारणभूतं यत् सा किं सत्तां ? नैवं.</p>
+<p>मङ्गाधरः---निदानं समासत उक्त्वा सर्वेषां रोगाणां सामान्यविशेषाभावेन च । सत्तायां हि नारित सामान्यं</p>
+<p>सामान्यतो निदानमाइ---तत् त्रिविर्थमित्यादि । असा- नास्ति विशेषः, कारणभूतद्रव्येषु पुनरस्ति सामान्यं विशे-</p>
+<p>त्म्येत्यादि । असात्म्येन्द्रियार्थसंयोगादिहेतुत्रयमुत्तरोत्तरं- षश्च । अनेकद्रव्यसत्त्वात् तु तेषां द्रव्यत्वमुक्तं, तथा कार्य-</p>
+<p>प्राधान्येन दर्धिञ्जीवितीयेऽध्याथे &amp;प्राग्रक्तम् । कालबुद्धी. गुणानामप्यनेकगुणारब्धत्वेनानेकगुणसद्भावाद्</p>
+<p>न्द्रियार्थानां योगों मिथ्या न चाति च । इत्याश्रयाणां</p>
+<p>गुणत्वमु-</p>
+<p>तथा कार्यकर्मणामनेक्कर्मभिः सजातीयविजाती- क्तं,</p>
+<p>व्यार्थानां त्रिविधो हेतुसङ्ग्रहः । इररारं सत्त्वसंद्वञ्च व्याधी- यैरारब्धत्वेनानेककर्मसत्त्वात्</p>
+<p>कर्मव्यमुत्तं, न तु तेषां</p>
+<p>नामाश्रयो मतः *॥ इति । तत्र तेषां मिथ्यायोगायोगातियो- कायाणां</p>
+<p>द्रव्यगुणकमेणामारम्भकाणि</p>
+<p>गानां विशेषज्ञानार्थमनुवादः कतिथापुरुषी येऽकृतः । तद्</p>
+<p>द्रव्यगुणकर्माणि सत्ताः सामीन्यविश्ववेत्त्वात्, सत्तायास्तु सामान्यविशेषा-</p>
+<p>यथा--- धधितिस्पृतिविभ्रंशः संप्राप्तिः कालकम्मणाम् । भावान् । तहि पुनः सत्ता कः पदार्थः ? पारिशेष्यात्</p>
+<p>असात्म्यार्थागमञ्चेति ज्ञातव्या दुःखहेतवः । ॥ इति । तत्र समवायः । स हि भावोऽनु इत्तेरेव हेतुत्वात् वस्तुनां याव-</p>
+<p>कालस्य मिष्यायोगायोगातियोगाः परिणाम्छंज्ञा उक्ताः स्कालं स्वारम्भकाणां मेलकरूपः समवायो वर्तते तावत्काल-</p>
+<p>तिस्तैषणयिऽध्याये + । इतिोष्णवर्षरुक्षणाः पुनर्हेमन्तम्राष्म- मनुवृत्तिर्भवर्ताति कार्थेषु कारणसमवायः सत्ता, सा च</p>
+<p>वर्षाः स्वत्सरः, स कालः । तत्रातिमात्रस्वलक्षणः काल- तत्समानाधिकरणस्तदनुकूल्थ्यापारश्च</p>
+<p>कालातियोगः, इनिस्वलक्षणः कालः कालायोगः, यथास्व</p>
+<p>इत्युभयात्मिकैवो- त्पत्तिः । सामान्यविशेषयोरेतद् द्रव्यगुणकर्भसमव।यानति-</p>
+<p>ल्ध्रणावेपरोतलक्षणस्तु कालः कालमिथ्यायोगः । कालः रिक्तत्वात् सत्तायाः सत्त्वामावात् द्रव्यगुणकर्मणामुत्पत्ति-</p>
+<p>पुनः परिणाम उच्यते इति । परिणाम इति । कालो हि सम्पादकौः हेतुनिामित्तमित्यादिशब्दैराभिधेयः । तत्त्वन्तु-</p>
+<p>स्वे परिणमयतोत्यतः परिणामः, तस्मिन् काल्रे च यत् कार्याणां नियतपूर्ववत्तिष्वेव भावेषु सम्भवाते नान्येषु ।</p>
+<p>परिणमति स च सब्वॉऽपि परिणाम इत्युच्यते । यदिह तत्र प्रयोजकस्य हेतुसंज्ञत्वेन प्रयोजककर्तारे चाथे हेतुसुब्दः,</p>
+<p>शुभाशुभानि कर्माणि कुर्वन्ति तानि खल्विह लोके शकुनादौ च निमित्तशब्दः, आयतनशब्दः स्थाने, कियाः</p>
+<p>फर्ङन्ति कानिचित्, कानिचित् परत्र फरुन्ति । तच्छुमाः निमित्तेषु स्वतन्त्रे कर्तृशब्दः, क्रियाहेतुव्यापारे कारणशब्दः, स्रोप्तडादिषु प्रत्ययशब्दः, उद्रमादिषु उत्थानशब्दः । पूर्व-</p>
+<p>शुमकर्मजी धर्माधमाँ</p>
+<p>कालान्तरफलौ ‘न तु सब:फलौ रूपादिषु चतुर्षु तदधिकरणग्रन्थेषु च निदानशब्दो वर्तते,</p>
+<p>गोदोइनवत् । ततः काले परिणामेन शुभाशुभफलहेतुत्वात् तेष्वयेषु सेकार्यत्वामावादर्थान्तरत्वान्न हेतुर्भवतीति । हि</p>
+<p>परिणामसंज्ञी । भावानां स्वभावीऽपि परिणामसंज्ञः । काल्रस्य</p>
+<p>😂 वि. सू. १ 🔹 च. स. १. ५४-५५ ८ च. शा. १। च. शा. १.९८ 🕂 च. स. ११ व्याधयः स्वभावात् जायन्ते । पूर्वदेद्दकृतौ शुभाशुभकर्मजौ</p>
+<p>वातेन स प्राण: प्राणिनः स्मृतः । तेनैव रोगा जायन्ते तेन धर्मश्राधमश्र कर्मसंगः, कालेन परिणामेन शुभाशभहेतु-</p>
+<p>चैवोपरुष्यते ⊹ा इति । इत्येवं प्राकृतवैकृतद्विविधकालयोग: रबात् परिणामः । अस्मिन् जन्मनि च यानि कर्माणि</p>
+<p>काल्सम्प्राप्तिस्तथा काले परिणतकर्मफलाधर्मश्च कालस्य श्वभाशुभानि तज्जौ च धर्माधर्मों काले परिणामात फल-</p>
+<p>भिथ्यायोगायोगातियोगा उच्यन्ते । तद यथा कतिधापुरु- हेतत्वात् परिणामसंज्ञौ भवतः। एतदुक्तं कतिधापुरुषीये--†</p>
+<p>र्भाये× ‘भौभंतिस्मृतिविभ्रंशः सन्प्राप्तिः कालकर्मणाम् । 'कालस्य परिणामेन जरामृत्युनिमित्तजाः । रोगाः स्वाभा-</p>
+<p>असात्म्यार्थांगमरचेति झातव्या दुःखहेतवः’। धति। अत्र-मा विका दृष्टाः स्वभावो निष्प्रतिक्रियः । निर्दिष्टं दैवशब्देन</p>
+<p>कालसम्प्राप्तिरुक्ता</p>
+<p>तत्रैव चयादयोऽन्तर्भुता: । तथा कर्भ यत् पौर्वदेहिकम् । हेतस्तदपि कालेन रोगाणामुपल-</p>
+<p>चोक्तम्+।‘निदिष्टा काल्सम्प्राप्तिव्याधीना हेतुसंग्रहे। चय- भ्यते । नाहि कर्म महत् किञ्चित् फलं यस्य न भुज्यते ।</p>
+<p>प्रकोपप्रशमाः पित्तादीनां यथा पुरा। मिथ्यातिहीत्र- कियाध्नाः कर्मजा रोगाः प्रशमं यान्ति तत्तक्षयात् । इति ।</p>
+<p>लिङ्गाश्च वर्षान्ता रोगहेतवः । जीर्णभुक्तप्रजीर्णाज्ञ-कालाः यस्त्वाह प्रशापराधेनाञ्चमकर्माणि कुर्वन्ति प्रशासमयागेन</p>
+<p>कालस्थितिश्च या। पूर्वमध्यापरात्नाश्च राध्या यामास्त्रयश्च शुभानि तज्जातावपि धर्माधर्मों, तत्र प्रज्ञापराधे प्रज्ञासम-</p>
+<p>ये। येषु कालेषु नियता ये रोगास्ते च काल्जाः’। इति । थोगऽन्तर्भूताविति तदसाधु, चरकस्यैतद्वचनविरोधात्।</p>
+<p>इति काले परिणामेन फलोन्मुखी मूतेनाज्ञ भकर्म्भजफलेना- प्रशा च यदपराध्यति तदपि कृतत्रेतादिकालवशेन । न</p>
+<p>धर्मेण यदा बुद्धिराधिष्ठीयते, तदा धार्वा धतिर्वा स्पृतिर्वा द्यादिकाले पूर्वकृतमासदिशुभकर्मजं फलं किमपि थेन</p>
+<p>अस्यति, धीधतिस्मृतिअंशो हि बुद्धेरतियोगायोगमिथ्या- बुद्धिरपराध्येत । तदा कालविशेष एव प्रज्ञापराधे हेतुः.</p>
+<p>योगाः, तैस्तु त्रिविधैयोंगैर्युक्ता प्रश्वा वाङमनःशरीरारम्भे- कालो हि स्वभावतः शुभाज्ञभहेतुः प्रसिद्धस्तिथ्यादियो-</p>
+<p>ष्वपराध्यतीति प्रज्ञापराध उच्यते । प्रज्ञापराधे सति वाग् गेनानुमेयः, तद्वेतुकञ्च प्राक्ंकर्म यदशुर्भ कृतम् । अशुभ-</p>
+<p>तिप्रवर्तते न वा प्रवर्तते मिथ्या वा प्रवर्तमाना सूत्रकानता काले समागते प्रज्ञातत्त्वविदामतत्त्वाविदा आपराध्याते, तत्त</p>
+<p>कालकलहाभियाबद्धानुपचारपरुषवचनादीनि भाषते । मन काल्डजं प्रज्ञापराधजं तत्फल्मधर्भः परिणाम एवोच्यते।</p>
+<p>आति प्रवर्त्तते न वा प्रवर्तते निथ्या वा प्रवर्तमानं भयशोक- आदिकारणतो हि संशा भवति, फलजननञ्चेदानीं कालेन</p>
+<p>कोधलोभमोहमानेष्पर्धिमथ्यादशनादिकमाचराते। शरीरज्ञा- परिणामादेवेति, परिणामे धर्माधर्मान्तभावो न अज्ञापरा-</p>
+<p>तिप्रवर्तते न वा प्रवर्तते मिथ्या वा प्रवर्तमानं वेगधारणो,</p>
+<p>दीरणविषमस्खलनगमनपतनाङ्गप्रणिधानाङ्गप्रद्रषणप्रहाराव- धतमयोगयोरिति ।</p>
+<p>मर्दनप्राणोपरोधसंक्लेशनादोनि करोति । एक्मुक्तं कतिधान ननु भवत्वेवं कालस्य त्रिविधा योगा व्याधिहेतवः,</p>
+<p>पुरुषीये 🕴 । ‘उदीरणं गतिमतामुदीर्णानाज्य निग्रहः । सेवनं शीतोष्णवर्षलक्षणो यः संवत्सरः कालस्तस्य यथास्वलक्षण-</p>
+<p>साइसादीनां नारीणाञ्चातिसेवनम् । कर्मकालातिगातश्च योगेऽपि दोषाणां चयप्रकोपप्रशमाः प्रावृडादिषुं जायन्ते,</p>
+<p>भिथ्यारम्भश्च कर्भगाम् । विनयाचारऌोपश्च पूज्यानाञ्चा• जीर्णभुक्तप्रजीर्णान्नकाले च प्रकोपो जायते, पूर्वाह्नादिषु च</p>
+<p>भिधर्षणम् । ज्ञातानां स्वयमर्थानामहितानां निषेवणभ् । स च कालः को हेतः किंचतुर्थः, तथात्वे त्रिविथत्वव्यावात</p>
+<p>परमौन्मादिकानाच्च प्रत्ययाना निषेवणम् । अकालादेश- इति; उक्तं * प्राक् 'शीतोब्णवर्षलक्षणः संवत्सरः स कालः'</p>
+<p>सञ्चारौ मैत्री संछिष्टकर्माभेः । इन्द्रियोपक्रमोक्तस्य≖ इति, तस्य स्वलक्षणस्य कालस्यातियोगायोगमिथ्यायोग-</p>
+<p>सदवृत्तस्य च वर्जनम् । ईर्थामानभयकोध-लेभमोहमद्र व्यतिरिक्तसमयोगास्तत्कृताश्चयप्रकोषप्रशमा</p>
+<p>वातादीनां</p>
+<p>भ्रमाः । तज्जं वा कर्भ यत् छिष्टं छिष्टं यदू देह केर्मजम् । प्राकृती गतिः । अतिमात्रस्वलक्षणस्य कालस्यातियोगः</p>
+<p>यचान्यदीट्टरां कर्म रजोमोहसमुस्थितम् । प्रज्ञापराधं तं कालातियोगः, हीनलक्षणकालस्य योगः कालायोगः, यथा-</p>
+<p>शिष्टा बुवते व्याधिकारणम् । बुद्धया विषमविज्ञानं विष- स्वलक्षणविपरी तलक्षणस्य कालस्य योगः कालमिथ्यायोगः,</p>
+<p>मञ्च प्रवर्तनम् । प्रजापराधं जानीयान्मनसो गोचरं हि इति त्रिविधयोगो वैक्रतः, तस्माद्वातादीनां चयप्रकोपप्रशमाः</p>
+<p>तत्र'। इति । इत्येवञ्च प्रज्ञापराधे नक्वतकर्मकलेनाधर्मेण वातादीनां प्राकृती गतिः, इत्युक्तं कियन्तःशिरसीथेइं।</p>
+<p>फलोन्मुखीभूतेन अधिधितः पुरुषोतिमात्रस्तनितपटहोत्- भ्वयप्रकोपप्रशमाः पित्तादीनां यथाक्रनम् । भवन्त्येकैकशः,</p>
+<p>क्रष्टादीनां शब्दानामतिमात्रं अवणं करोति । सर्वशो वा षट्स कालेष्वभ्रागमादिषु । गतिः काल्कृता चैषा चयाद्याः</p>
+<p>शब्दान् न श्रणोत्यतिसक्ष्मान् वा श्रणोति । परुषष्टविना- पुनरुच्यते। भातिश्व द्विविधा दृष्टा प्राकृती वैकृती तथा’ इति।</p>
+<p>ज्ञोपधातप्रधर्षणभीषणादीन् वा शब्दान्</p>
+<p>श्वणोतीत्येवं वातादीनामपरा च प्राकृती वैकृती गतिर्यथा-‘पित्तादेवोष्मणः</p>
+<p>शम्दानामातियोगायोगहनियोगामिथ्यायोगेभ्य: अवणेन्द्रियं पक्तिर्गराणामुपजायते । पित्तञ्चैव प्रकुषितं विकारान् कुरुते बहून । प्राकृतस्तु बलं इलेष्मा वैकृतो मल उच्यते ।</p>
+<p>व्यापंचते । तदुक्तं कतिधापुरुषाँये § ‘अत्युग्रशब्दश्रवणात्</p>
+<p>रित. शा. १.११५-११७। "त. वि. ८.१२५। &#36;त. सू. १७.११४-११५। ÷त स. १७.११६-११८। ×त. धा. १.९९ । +च. द्या. १.११०-११२ । ‡च. ठा. १.१०३-१०९ । ⇒व. स. ८. ८. । §व. ठा. १.११८-११९ ।</p>
+<p>१४-वि.</p>
+<p>तत्र मधुरादिकं द्रव्यं द्रव्यगुणकर्मारब्धं समयोगेन मात्र- अवणाज्जहाः । परुषोद्धीपणाशस्ताऽप्रियव्यसनुसूचकैः ।</p>
+<p>याऽभ्यवहृतजाठराभ्रिना विपकं रसाख्यं सामान्यावेज्ञे। राष्ट्रै: अवणसंयोगो मिथ्य थोगः स उच्यते' (१) । तथा-</p>
+<p>षाभ्यां समान् धातून् समवेत्य रक्षति अयोगेन विशेषेण तिशीतोष्णानि स्पृड्यानि स्पृडांत स्नानाभ्यअनोत्-</p>
+<p>हासयति मिथ्यातियोगाभ्यां सादादीनि चातिशीतोष्णानि अत्युपसेवते । सर्वशो वा</p>
+<p>वर्थयति</p>
+<p>सामान्येन ।</p>
+<p>क्षीणान् सामान्येन वर्डयाति वृद्धान् विशेषेण हासयतीति ग्रुश्यानि न स्प्र्याति स्क्ष्माणि वा रप्रशति । विषम</p>
+<p>समवायिकारणम्। एवं शब्दादिकम् । प्रज्ञा चायोगमिथ्यायो- स्थातासनाभिधाताज्ञचिभूतादीनि वा अष्टरयानि स्पृश्रती-</p>
+<p>गातियोगयुक्ता वाङमनःशरीरातियोगभिध्यायोगायोगेभ्यः त्येवं स्पर्शनेन्द्रियस्पृश्यातियोगायोगहनियोगांमेथ्यायोगेभ्यः</p>
+<p>कल्पते । तया बुद्धऱ्या च प्रवृत्ताऽतिप्रवृत्ता मिथ्याप्रवृत्ता रपर्शनेन्द्रियबाधा भवति । तदुक्तं कतिधापुरुषीये ¶ ‘असं- रपश्चोंऽतिसंस्पर्शो हीनसंस्पर्शे एव च। स्पृश्यानां संग्रहे-</p>
+<p>वा वाङ्मनःशरीरप्रवृत्तिः समवेत्य</p>
+<p>शरीरमनोधानून</p>
+<p>क्षीणान् सामान्येन वर्द्ध्याते वृद्धान् विशेषेण हासयति णोक्तः स्पर्शनेन्द्रियबाधकः । यो भूतविषवातानामकाले</p>
+<p>समान् सामान्येन वर्द्धयति विशेषेण हासयाति । समयोग- नागतश्च यः। स्नेहज्ञीतोष्णसंस्पर्शो मिथ्यायोगः स उच्यते'। (२)। तथातिप्रभावतां दृझ्यानामातिमात्रं दर्शनमाचराति</p>
+<p>युक्ता तु प्रशा वाङमनः शरीरप्रवृत्तिसमयोगाय कल्पते। सर्वशो वा न पश्याते । अतिसक्ष्माणि वा पश्याते । आते-</p>
+<p>तया बुद्धया समप्रवृत्ता वाङ्मनः शरीरप्रवृत्तिः सामान्य</p>
+<p>विशेषाभ्यां कियासाम्येन समान् धातून् समवेत्य रक्षति विप्रकृष्टरोद्रमेरवाद्भुतद्रिष्टवीभत्सविकृतादिरूपाणि पर्यतीत्येवं चक्षर्यातियोगायोगई।नयोगमिथ्यायोगेभ्यो</p>
+<p>विशेषेण हासयाती सामान्येन वर्धयतीति समवायिकारणम् ।</p>
+<p>प्रज्ञाया एव समयोगातियोगाादीभीः कृताद वाङमनः- नयनं व्यापयते । तदुक्तं कतिधापुरुषीये * रूपाणां भारवतां रिष्टिविनश्यत्य हि दर्शनात् । दर्शनाचातिसूक्ष्माणां सर्व-</p>
+<p>शरीरारम्भाज्जातं कर्म्भफलं धर्माधर्म्स संस्कारविशेषरूपं-</p>
+<p>दिष्टमैरववीभत्स-दूरातिक्तिष्टदर्शनम् ।</p>
+<p>शरीरेण समवेत्य वर्तमानं तत्र कालेन परिणतं धर्म्भाख्यं शश्चाप्यदर्शनात् तामसानाञ्च रूपाणां मिथ्यासंयोग उच्यते' ऽ (३) । तथासौ</p>
+<p>सामान्यविशेषाभ्यां समान् धातून् रक्षति, अधर्माख्यन्तु</p>
+<p>हासयाति विशेषेण, वर्द्धयाते सामान्येनेति । अयोगादि- पुरुषोऽतितीक्ष्णोग्राभिष्यन्दिनो गन्धानातिमात्रं जिघ्रति सर्वशो वा न जिन्नति जिन्नति वातिसक्षमान् । पूतिदिष्टा-</p>
+<p>युक्तप्रज्ञाजातस्त्वधर्म्मः । इति धर्म्माधर्म्ममपि समवायि- मेध्यक्तिन्नविषपवनकुणपगन्धादीन् वा जिन्नतीत्येवं झाणार्थ-</p>
+<p>कारणम् । कालोऽपि समल्क्षणशरीरं समवेत्य समान्</p>
+<p>थातून् रक्षति सामान्यविशेषाभ्यां हीनातिमिध्यायोगलञ्च- गन्धातियोगायोगहीनयोगभिथ्यायोगेभ्यो व्यापद्यते घाणे- न्द्रियम् । तदुक्तं कतिधापुरुषीये- ‘अतिमृद्धतितीक्ष्णानां</p>
+<p>णस्तु शरीारं समवेत्य समान् धातुन् सामान्येन वर्धयति गन्धानामुश्सेवनम् । असेवनं सर्व्वराश्च घाणेन्द्रिय विनाश-</p>
+<p>विशेषण हासयतीति समवाायिकारणम् । इत्येवं रोगा- नम् । पूर्ति भूतविषद्विष्टा गन्धा ये चाप्यनार्त्तवाः । तैर्गन्धे-</p>
+<p>रोग्ययोः समयोगायोगादियोगरूपं कारणत्रयम् असात्म्ये- र्षाणसंयोगो मिथ्यायोगः स उच्यते' (४) । तथैवासौ पुरुषः</p>
+<p>न्द्रिंयार्थंसंयोगप्रज्ञापराधपरिणामाख्यं समवायिकारणम् । षड्सानेकैकशो दिशस्त्रिशो वा चतुरः पञ्च वातिमात्र-</p>
+<p>निमित्तं कारणन्तु जनकं मातापित्रादिकं घटादिषु कुलाला- मादत्तेऽथवा सर्वशो नादत्तेऽत्यल्पं वा मिथ्या वादत्ते.</p>
+<p>दिकमिव भूताभिषङ्गादिकं रोगारोग्ययोभिषगादिपादत्रयञ्च यान्याहारविधिविशेषायतनान्यष्टौ राशिवर्ज</p>
+<p>तद्विपर्य-</p>
+<p>द्रव्यवर्जं सन्निकृष्टम् । विप्रकृष्टन्तु सर्वरोगाणां मृत्युनाम्नी</p>
+<p>रसनार्थातियोगायोगद्दीनयोगमिथ्या - येणादत्त. इत्येवं</p>
+<p>कन्या, तस्या रोदनजाश्रुविन्दवो हि रोगाः । दक्षयत्रे योगेभ्यो . ज्वरादयो व्याथयो जायन्ते । तदुक्तं कतिधा</p>
+<p>कपितरुद्रश्व ज्वरस्येति । देशस्तु खल्वसात्म्येन्द्रियार्थ पुरुषीये-X अत्यादानमनादानमोकसात्म्यादिभिश्च यत् ।</p>
+<p>संयोगेऽन्तर्भवति तत्तदेशगुणानामिन्द्रियैयोंगात् । एषान्तु रसानां विषमादानमत्यादानज्ञ द्रपणम्'। इति (५)।</p>
+<p>त्रयाणां</p>
+<p>स्वस्वकार्यंजनने</p>
+<p>सामान्यविशेषयोर्धर्भयोर्भू- १रयेवं परिणाम-प्रधापराधामात्म्योन्द्रयार्थसंयोगास्त्रिविधा</p>
+<p>यस्त्वाल्पीयस्त्वाभ्यां जयाजये सति व्यभिचीराव्यभिचारौ हेतवः प्रागभिहिताः ।</p>
+<p>भवतः । वक्ष्यतेऽत्रैव स्थाने प्रमेहनिदाने=। ‘इह खलु निदाना नन्वेवंविधेषु त्रिविधेषु हेतुषु काांनेचिद्द्रव्यभूतानि</p>
+<p>दोषद्रष्यविशेषेभ्यो विकाराणां विघातभावाभावभावप्रतिः कानिचित गुणभूतानि कानिचित कर्मभूतानि । तानि.</p>
+<p>विशेषा भवन्ति । यदा होते त्रयो निदानादिविशेषाः क व्याधि प्रति समवायिकारणानि यानि विकियमाणानि</p>
+<p>परस्परं नानुबध्नन्ति न तदा विकाराभिनिर्वृत्तिर्भवति कार्यदेवमापचन्ते, यथा घटं प्राते मुद्दालकादीनि । अथवा</p>
+<p>अथाप्रकर्षादबलीयांसो वानुबध्नन्ति, न तदावझ्यं विकारा- निभित्तकारणानि यानि कार्यंऽसम्बध्यमानानि कार्यं</p>
+<p>भिनिर्श्वतिभेवति । चिराद्वाप्यभिनिर्वर्तन्ते विकारास्त- - जनयन्ति, यथा घटं प्रति कुलालादीानि इति । तत्रोच्यते-</p>
+<p>नवो वा भवन्त्यथवाध्ययथोक्तसर्वलिकाः, विषर्यये विष.</p>
+<p>¶च, शा. १. १२०-१२१ । अ.च. शा. १. १२२-१२३ । ऽ च. शा. १. १२५-१२६ ४ च. शा. १ू. १२४ । च च. नि.४-४।</p>
+<p>त्वयसमांसादिवैषम्यजा एव, किञ्चित्कालं प्रथमं यद्वाता- भिनिर्वृत्तिहेतुर्भवत्युक्तः । इति । यथा दुग्धं मधुरं मधुरणाकं</p>
+<p>दिदोषसम्बन्धरहितास्तावत्तकालं पित्तकफानिलेभ्यो विशिष्टा शीतवीर्थ स्निग्धं गुरु पिच्छिलं द्रवं सरम्र । कफस्य च</p>
+<p>न पित्तादिद्येषात्मकाः । तस्मादाभ्यन्तरहेतवो न सन्ति तादृशगुणस्य स्थिरस्य</p>
+<p>स्थैर्यगुणवर्जं सर्वगुणसामान्य-</p>
+<p>धातुवैषम्यरूपव्याधिजन्यरवाट्</p>
+<p>ज्वरादयो हि</p>
+<p>व्याधय भूयस्त्वात् स्थिरगुणहू।सकारिणं सरगुणमवजित्य सर्व-</p>
+<p>उच्यन्ते। यथा पञ्चभूतारच्धं वस्तु द्रव्यारम्धत्वात् द्रभ्यं गुणतः कर्फं वर्धयति । न तु सरत्वेन दुग्धं माधुर्य्यादिकम-</p>
+<p>तदुक्तम् 'सेन्द्रियं चेतनं द्रव्यं निरिन्द्रियमचेननम्' इति। एवं वजित्य कर्फ स्थिर गुणतो हासयत्य ल्पीयस्त्वात् । काझिक-</p>
+<p>वक्ष्यते चात्रई । 'कश्चिद्धि रोगो रोगस्य हेतुर्भूत्वा प्रशुध्यति' न्त्वम्लम् उष्णं तीक्ष्णं विशदं लघु चेषत्रिनग्धं द्रवञ्च।</p>
+<p>इति । स च रोगजत्वाद रोगः इत्यतो रोगाख्यहेतुर्नाधिक</p>
+<p>इति । यथा पञ्चभूतजमन्नमन्नजञ्च शुक्रामित्यन्नं न पृथग्- द्रवरवसामान्येऽपि कफमम्लादिविशेषैर्भूयस्त्वात् द्रवत्वम- वजित्य हुासयांते न तु द्रवत्वेन कर्फ वर्धयाति। तथा हिभे</p>
+<p>द्रव्यं भूतेभ्य इति । सञ्चितस्य कफस्य वसन्ते वमनलङ्घनकटुकादिसेवनं सन्नि-</p>
+<p>एवं त्रिविधे हेतौ सिद्धान्ते तत्कार्यमाह-अत इत्यादि। क्रष्टं जीवनीयष्टतादिकं बाथित्वा च विषं सद्यो जीवनं</p>
+<p>अतस्तिविधात् असात्म्येन्द्रियार्थसंयोगादितः । यथा धातु- हन्ति । इत्येवं प्राधान्याप्राधान्यं बोध्यम् । अभिव्यक्ति-</p>
+<p>वैषम्यं स्यात् तद्दिभं शस्तादिजसबोव्रणाद्यागन्तुकं वातादि- रप्युत्पत्तिविशेषः । तद्धेतुत्वात् अभिव्यअकञ्च हेतुभेद-</p>
+<p>वैषम्यञ्च । तद्वातादिवैषम्यानिमित्ता ज्वरादयद्वेति । माह कश्चित् । हेतुत्रयमिदं किञ्चिद्धातुप्रदूषणवचनेन =</p>
+<p>त्रिविधा आधिमौतिका आध्यात्मिका आधिदीविकाइचेति दोषहेतु-व्याधिहेतु-दोषग्याध्युभयहेतुत्वेन बोध्यम् । दोष-</p>
+<p>मिनिधाः आग्नेयादिनिदंशेनैव त्रिविधत्वे सिद्धे त्रिविध- हेतवो यथर्तत्पन्ना मधुरादयः । व्याधिहेतवो मृद्रक्षणादयः</p>
+<p>वचनात् ख्यापिताः । आग्नेया इत्यादि पृथक्पदनिदेंशेन पाण्डुरोगादेः । यथा क्ष 'कषाया मारुतं पित्तमूषरा मधुरा</p>
+<p>त्रिविधाद्धेतोर्ययाई न तु यथाक्रमम् । त्रिधा व्याधीनाइ- कफन्। कोपयेन्मृद्रसादींश्च रैक्ष्याद् मुक्तञ्च रुक्षयेत्’।</p>
+<p>आन्नेया इत्यादि । ज्ञारीराक्त्रिधान्नेयादिभेदात् । तत्र इति कषायादिसृद्धभणतः कुपितवातादीनां पाण्डुशोफरोगे-</p>
+<p>मातृजधातुर्वेषम्यरूपा आग्नेयास्तथा पैत्तिकाश्च । पितृजधातु- तररोगानारम्भकत्वेन पाण्डुरोगशोफरोगभात्रारम्भकत्वात्</p>
+<p>वैषम्यरूपाः सौम्याः इर्लेष्मिकाश्च । वातवैषम्यं तन्निभित्ताश्च तु व्याधिहेतुत्वात् । उभयहेतवो वातरक्तादौ D हरत्यश्वादि-</p>
+<p>वायव्या इति । अत्रागन्तवोऽन्तर्भवन्ति । द्विविधाश्चापरे यानादय:। ते हि दोषं कोपयित्वा वातरक्तादिप्राती-</p>
+<p>मानसा राजसास्तामसाश्च। आग्नेयस्य राजसत्वं वायव्यस्य नियतमेव व्याधि जनयन्ति नान्यविकारमिति कश्चित्;</p>
+<p>च तथा सौम्य क तामसत्वम् यद्यपि तथापि साक्षात्</p>
+<p>हत्त्वश्वादियानादेर्थाधिहेतत्वात् ।</p>
+<p>कारणन भूतेन ानदेंशा न त्वतिपरम्पराकारणेन गुणेन।</p>
+<p>मृद्भक्षणस्येव तत्र, हस्त्याश्वादियानादेरिव च मृद्भक्षणस्योभयहेतुत्वापत्तेः।</p>
+<p>इति ॥ ३ ॥ तेन व्याधिहेतवोऽभिवातादयः, उभयहेतवो मृद्भक्षणहरूत्य-</p>
+<p>३ रोगपर्यायाः । श्वयानादय इति ।</p>
+<p>२१४-तत्र व्याधिरामयो गद आतङ्को यक्ष्मा उवरो यस्तु बाह्याभ्यन्तरभेदेन द्विविधं हेतुं नुवाणोऽसात्म्ये-</p>
+<p>विकार इत्यनर्थान्तरम् ॥ ४ ॥ न्द्रियार्थं संयोगादित्रयं बाह्यं कारणं दोषा दूष्याश्चाभ्यन्तरम्।</p>
+<p>गङ्गाधरः---अथ वातादिरसादिस्वेदादीनां शारीराणां तत्र दोषा वातादयः शारीराः; रजस्तमसी मानसौ दोषौ</p>
+<p>धातूनां रजरंतमसोर्मानसयोश्च धारवोः सत्त्वस्यण्व वैषम्येभ्यां दृष्याश्च रसादयो धातव? । पुरीषादयश्च शारीराः सन्व-</p>
+<p>जातानां ज्वरादीनां कामकोधादीनाञ्च गुणस्त मानसो दूष्य इति व्याचष्टे तदनेन प्रत्याख्यातं</p>
+<p>विकारेभ्यो</p>
+<p>विकारत्वं किमस्ति नास्ति वा इ।ति ? अत उच्यते---- भवति, क्लोऽस्मिन्नुक्तं विकारो धातुवैषम्यं साम्यं प्रकृति-</p>
+<p>तत्रेत्यादि । तत्राम्नेयादिषु त्रिविधेषु राजसतामसेषु च रुच्यते ’+। इति । वातादिधातुवैषम्यं व्याधि प्राति हि न</p>
+<p>धातुवैषम्यनिभित्तेषु रोगेषु व्याधिः इत्यादि विकार इत्यन्तं दोषादिको हेतुः । तद्धातुवैषम्यहेतुकास्तु ज्वरादयो व्याध-</p>
+<p>सर्वं प्रातिपदिकमनर्थान्तरमेकार्थकम् । परस्परमेकार्थकं यस्तेषूपादानं दोषा वातादयो रसादयश्च दूष्याः । मानस-</p>
+<p>सद् यमर्थमाभिदधाति सोऽथों रोगों रोगत्वात् । यथा गो- दोषरजस्तमोवैषम्यानिमित्ताः कामकोथादयश्च ये तेषपादानं</p>
+<p>जातो गौरश्वजातश्चाश्व इति। तत्र व्यथ ताडने इत्यस्य विषमरजस्तम इति वातादिभ्यः पृथङ् न ज्वरादयः कामा-</p>
+<p>रूपं व्याधिः । अम रोगे चौरादिस्तस्य रूपमामय हाते । दयश्व न पृथग्रजस्तमोभ्यामिति; तचोक्तं‡ ‘स्वधातुवैषम्यानि-</p>
+<p>गद व्यक्तायां वाचीत्यस्य रूपं गद इति संशायाम् । ताके मित्तजा ये विकारसङ्घा बहवः शरीरे । न ते ’ प्रथक् पित्त-</p>
+<p>दौःस्थ्ये इत्यस्याङ्पूर्वस्य रूपमातङ्कः । यक्ष पूजने इति कफानिलेभ्य आगन्तवस्ते तु ततो विशिष्टाः'। इति । ये</p>
+<p>चारादिकस्य संज्ञायां यक्ष्मा । ज्वर रोग इत्यस्य रूपं ज्वन चागन्तवः शरीरेऽभिधातादिभ्यो जायन्ते क्षतादयस्तेऽपि</p>
+<p>= च. स. १. ६७। अठ च. चि. १६. २७-२८। D च. चि. २९। + च. सू. ९. ४.। ‡ च. सू. १९. ६ *च. सू. १. १. ४८ । &#36; च. नि. ८. २१ । कारणमिति । कुष्ठाख्यौषधिविशेषस्य</p>
+<p>पैत्तिकत्वान्यतरसंशयात् । व्याधिप्रभावेण चावग्यतिमि-</p>
+<p>व्याधिग्यायिवा- च्यत्वेऽर्थान्तराभावाद् व्याधित्वं न प्रसज्यते, तत्रेतिपदे-</p>
+<p>रादीनां कफजत्वनिश्चयों न वमनेन स्यात् इति । न वा नाग्नेयादीनामनुकर्षणात् । यक्ष्मा ज्वरश्चेति रोगसामान्ये</p>
+<p>केवल्या सम्प्राप्त्या व्याधिनिश्चयः स्यात् । वातादिः यथा वर्तते तथा रोगविशेषे च वर्तते । यथा शालशब्दो</p>
+<p>प्रत्येकमेव प्रतिरोगं सर्वरोगस्य नियमतः स्थानसंश्रया- ८ बृक्षसामान्ये वृक्षविशेषे च वर्तते । विस्तरेण रोगस्वरूपं</p>
+<p>दिमत्तया व्याधिजनकत्वात् । स्वस्वलिप्तं विना वाताष- ‘विकारो धातुवैषम्यामति श्लोके÷ व्याख्यातम् इति ॥ ४ ॥</p>
+<p>वगमाभावात् । तस्मान्निदानादिपञ्चकात् समस्तादेव व्याधे-</p>
+<p>रुपलन्धिर्भवति सर्वथैव । एकैकस्मात् तु</p>
+<p>कस्याचित</p>
+<p>४ पद्धरोगा विद्यानानि ।</p>
+<p>कदाचित् क्यांब्रित् काचित्पलान्धभवति ।</p>
+<p>तस्योपरुहिधर्निदानपूर्वरूपछिङ्गापेशय- २१५</p>
+<p>व्याधिनिश्चयश्चतुर्भिरिति निदानं</p>
+<p>अथ भविष्याति</p>
+<p>सम्प्राप्तितश्च ॥ ५ ॥</p>
+<p>नोक्त्वा शेषाणि चत्वार्युच्यन्तामिति चेत् ? न । भूताब- ् गङ्गाधरः---अथास्य व्याघेः कुत उपलब्धिर्मवतीति अत</p>
+<p>भिषकादिजानां व्यार्थानां निदानं भूतादिकमन्तरेण भूत- उच्यते-तस्येत्यादि । तस्य धातुवैषम्यनिभित्तस्य तद-</p>
+<p>लक्षणसमानलक्षणवातादि।लिङ्गैः</p>
+<p>बातादिजत्वेन</p>
+<p>ज्ञाना- निमित्तस्य चासात्म्येन्द्रियार्थसंयोगादिजस्य व्याधेः स्वरूपतः</p>
+<p>भावात् । एवमग्निःग्धादिषु बोध्यम् । मतादिनिदानेन हि प्रभेदतः साध्यत्वासाध्यत्वादितो बलाबलतोऽनुबन्ध्यानु-</p>
+<p>तज्झानात् । तस्मान्निदानं वक्तव्यम् । निदानेनैव चानुपन्न. बन्धादितश्च× सर्वतोमावेनोपलन्ध्वियंथासम्भवं प्रत्यक्षमनु-</p>
+<p>यात्मकेन गूढालं कानां व्याधीनां झानाच । यत् तु ‘संक्षेपत. मानज्ञ निदानादिभ्यः पूर्वमाप्तोपदेशेन ज्ञातस्य। यथा</p>
+<p>कियायोगो निदानपरिवर्जनम् ' ‡इति सुश्रुतवचनदर्शनेन हिकादौ राब्दः श्रोत्रेण प्रत्यक्षमुपलभ्यते । शैत्यौध्ण्यादिक</p>
+<p>निदानज्ञानमन्तरेण निदानपरिवर्जनं न स्यात् अतो मातरगतं स्पर्शनेन । कृष्णारुणश्वेतपीतादिकं चक्षुषा कृश-</p>
+<p>निदानमवश्यं वाच्यामिति व्याचष्टे, तन्न, व्याधेरुपलन्ध्यर्थ त्वाक्रशत्वञ्च । रसश्चातुरगतो रसनेनानौचित्याद् प्रहणा-</p>
+<p>हि न निदानं ज्ञातव्यं भवाते, क्रियार्थन्तु भवतीति क्रियो- नुक्तेः परन्त्वनुमानेनोपलभ्यते ।</p>
+<p>गन्धस्तु घ्राणेनेति ।</p>
+<p>पदेशे वक्तव्यं स्यादिति । प्रत्यक्षमन्यत् सर्वमनुमानेनेति ।</p>
+<p>अथ तर्हि पूर्वरूपं नोष्यतां निदानरूपोपशयसम्प्राप्त- अथैवमस्तु---निदानेन रोगस्य भूविध्यतो वर्तमान.</p>
+<p>यस्तूच्यन्तामिति चेद ? न। विना हि पूर्वरूपं निदानादि- स्यानुपद्ययेन निदानेनानुमानादुपलव्यौ सत्यां पुनः कथं</p>
+<p>मिश्चतुर्मिनं व्याधेनिश्चयः स्यात् । यथा- ‘‘हारिद्रवर्ण पूर्वरूपादिभिर्ज्ञानमिष्यते; ज्ञातस्य पुनर्ज्ञाने प्रयोजना-</p>
+<p>रुभिरञ्च मूत्रं विना प्रमेहस्य हि पूर्वरूपैः । यो मूत्रयेत् तं भावार्दिति चेत् ? न, निदानेन हि व्याधिरयं भविष्यतीति</p>
+<p>न बदेव प्रभेइं रक्तस्य पित्तस्य हि स प्रकोपः” + इति। यव् विज्ञायते, स च कीट्रों व्याधिरिति न विज्ञायते, न वा</p>
+<p>तु व्याधिज्ञानहेतुषु निदानादिषु पूर्वरूपस्यानुपादाने पूर्व- निदानादिपञ्चकान्यतममेकमप्यन्तरेण व्याधेः सर्वथा ज्ञानं</p>
+<p>रूपावस्थायां विद्वितकियाविशेषों न कर्तुं शक्यते भिषग्मिः, भवति, तस्मादपरे ज्ञानदेतवो वक्तव्यः । एकनिदानकानाम्</p>
+<p>पूर्वरूपशानाभावात् । उक्तञ्च सुश्रुते-वातिकज्वरपूर्वरूपे अनेकव्याधीनाञ्च समानानेकनिदानकानां वा न निश्चयेन</p>
+<p>धतपानमिति=। वक्ष्यते चात्र ज्वरस्य पूर्वरूपे लब्बजनम व्याधीनां क्रानं भवति को व्याधिभाविष्यतीति संशयात् ।</p>
+<p>पतर्पणं वेति§ । तदपि व्याध्युमरुग्ल्यिपादाने साधकं न - निदानस्य सन्निकर्ष-विप्रकर्षादिना जयपराजयविघाता-</p>
+<p>भवाते । चिकित्सार्थं पूर्वरूपस्य ज्ञानस्यावस्यकत्वात् तत्रै- दितो व्याध्युत्पत्तिव्यभित्राराच्च। तस्मात् पूर्वरूपादीनां</p>
+<p>वोपदिश्यतां पूर्वरूपमिति । झानदेतुषु उपादाने झानार्थ बक्तन्यत्वे सामान्यपूर्वरूपात् केवलात् व्याधेर्वातजस्वादिः</p>
+<p>यत् तत् साथकं भवतीति । विशेषावधारणं न स्यात्, न वा विशेषेण पूर्वरूपात् केवलात व्याधीनां निश्चयज्ञानं स्यात् । रक्तपित्तप्रिमेह-</p>
+<p>अथ लिङ्गं नोच्यतां निदानपूर्वरूपोपशयसम्प्राप्तयस्त् सन्देहे हि वक्ष्यते ‘‘हारिद्रवर्ण रुधिरज्र मूत्रं विना प्रमेहस्य</p>
+<p>च्यन्तामिति चेत् १ न। लिनं हि विना व्याधेः स्वरूपहानें हि पूर्वरूपैः। यो मूत्रयेत तं न वदेत प्रमेहं रक्तस्य</p>
+<p>न स्याद् वातादिजत्वविशेषश्चानञ्च। यत् तु रूपावस्थायां पित्तस्य हिं स प्रकोपः ॥ ” +इति । हारिद्रवर्णरु।धेरवर्ण</p>
+<p>विहिता सर्वा चिकित्सा विना लिजनानं न सम्भवति, मूत्रदर्शने पूर्वमस्मात् प्रमेष्टपूर्वरूपमभूत् किं नाभूत् तं</p>
+<p>तस्माझिङ्गं वक्तव्यमिति व्याचष्टे, तन्न । व्याष्युपलव्धिहेतुषु विज्ञाय निःसंशयो भवाति न केवलहारिद्रवर्गरुधिरवर्ण-</p>
+<p>लिङ्गोपादाने साधकं मवति । चिकित्सार्थ लिङ्गझानावश्य- मूत्रस्य रूपस्य दर्शनमात्रेण निःसंशयः स्यात्, तस्माद-</p>
+<p>कत्वे तत्रैव वक्तव्यं भवतीति । इत्यन्त्र व्याघेः साध्यत्वा- रूपज्ञानमात्रतो न व्याधिज्ञानं भवति । नाप्युपशयात्</p>
+<p>साध्यत्वादिश्रानार्यञ्च निदानपूर्वरूपलिज्ञान्यवद्यं</p>
+<p>बस्त-</p>
+<p>× प्रधान्याप्राधान्यतश्चेत्यर्थः ।</p>
+<p>+ च. चि. ६. ५४।</p>
+<p>🖡 झ. च. १. २५। = सु. र. ३९.९७–९८।</p>
+<p>§ च. नि. १. ३६।</p>
+<p>तत्र निदानादानि क्रमेण लक्षय।ति---तत्र</p>
+<p>निदान- गर्वरूपाणि रूपाण्यल्पानि यस्य वा' इत्यादिः । क्रच्छ्साध्य-</p>
+<p>मित्यादि । कारणमित्युक्तमझे इति । यदिहेवाझे उक्तं हेतु- लक्षणे च-‘निर्मित्तपूर्वरूपाणां रूपाणां मध्यमे बले’ हाते ।</p>
+<p>निमित्तमित्याद्रिपययिण उत्पत्तिकारणं</p>
+<p>तदिह</p>
+<p>व्याभे- तथा ज्वरस्यासाध्यलक्षणे—‘हेतुभिर्बहुर्भिर्जातो बलिभिर्बहु-</p>
+<p>निंदानमिति । यदा तु व्याधिरपरं व्याधि जनयति ;+यथा- लक्षणः । ज्वरः प्राणान्तकृत्' ३ एवं, 'पूर्वरूपाणि सर्वाणि</p>
+<p>‘ज्वरसन्तापाद् रक्तांपत्तं जायते ' इत्येवमादि, तदा तद्रक्त- • ज्वरोक्तान्यातिमात्रया । यं विशन्ति विशत्येनं मृत्युज्वर-</p>
+<p>पित्तकरो ज्वरो निदानाथकरी रोग एव न तु निदानम्। यथा पुरःसरः । अन्यस्यापि च रोगस्य पूर्वरूपाणि यं नरम् ।</p>
+<p>धटादि द्रव्यं द्रव्यारम्थद्रव्यं तदारम्मकमृदादि द्रव्यं द्रव्यार्थकरं विशन्त्यनेन कल्पेन तस्यापि मरणं धुवम्’∻ इति। सुखसाध्य-</p>
+<p>द्रव्यं न तु नवद्रव्यान्तर्गतं द्रव्यम्। तस्मात् असात्म्येन्द्रियार्थ- लादिज्ञानार्थब्रावस्यं धक्तव्यानि निदानपूर्वरूपालेक्वानीति ।</p>
+<p>संयोगादित्रिविधानदानातिरिक्तं निदानं नास्तीति । यच्च अथोपशयोऽप्यवश्यं वक्तव्यः । न हि गूढलिङ्गच्याधी-</p>
+<p>सेतिकर्तव्यताको व्याध्युत्पत्तिहेतु।नेंदानमित्युक्त्वा त्रिविधे- नामनाभिव्यक्तत्वेन सङ्कीर्णलक्षणानाञ्चोपशयानुपशयाभ्या-</p>
+<p>ष्वसात्म्येन्द्रियार्थसंयोगादिषु द्रव्यभूतेषु यथा समन्वेति, मन्तरेण विशेषज्ञानं भवति । वक्ष्यते× ‘ आत्र गूढल्झिं</p>
+<p>तथा वातादिषु च विषमेषु समन्वेति । हेतुश्च वाह्य आभ्य- व्याधिमुपशयानुपशयाभ्यां परीक्षेत' इति ॥ ५॥</p>
+<p>न्तरश्चेति द्विविधः । बाद्यस्तिविधः, आभ्यन्तरास्तु दोष-<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">2</a></sup><sup id="fnref:p144-2"><a class="footnote-ref" href="#fn:p144-2">3</a></sup> तस्मान्निदानशब्देन कुर्गितवातादयो नोच्यन्ते । शास्त्रेऽ</p>
+<p>त्यन्ने च कुप्यति॥ एतान्यासेवमानस्यादौ पित्तं संचीयते. स्मिन् वाह्यहेतोः पर्यायेण निदानशब्द उत्तः । एवमेषाम-</p>
+<p>तत्र चोक्तानि स्तब्धपर्णकोष्ठतादीनि रुक्षणानि भवन्ति। सात्म्ये न्द्रियार्यं संयोंगप्रज्ञापराधपरिणामानां</p>
+<p>निदानानां</p>
+<p>यश्च वा पूर्वकर्मकृताधर्मविशेषेणाधिष्ठितो वक्ष्यमाणपित्तज्वरा- कानिचित् दोषान् वर्धायत्वा ज्वरादीन् जनयन्ति कानि-</p>
+<p>दीनां कारणमासेवते तस्य चादौ पित्तं संचीयते, तत्राप्य- चित् कारणान्तरतः सञ्चितान् दोषान् व्यअयन्ति विका-</p>
+<p>क्तानि लक्षणानि भवन्ति न विशेषापरलक्षणानि; तस्माद- रार् जनयन्ति । दोषप्रकोपपूर्वकज्वरादिव्याधिहेतून् प्राते-</p>
+<p>नुमीयतेऽस्य पित्ताजो व्याधिर्मविष्याते, पित्तलाहारादि- रोगाध्याये वक्ष्याते । हेमन्ते साञ्चितं इलेष्माणं घृतामिव</p>
+<p>जातस्तब्धपूर्णकोष्ठतादिनत्त्वात् । एवमेव पूर्वं प्रज्ञापराधकृत- सूर्यंसन्तापो विलयन् कफरोंगं जनयति । "तदुक्तं-‘हेमन्ते</p>
+<p>कर्भविशेषफलेनाधर्भविशेषेण काले परिणमता फलोग्मुखी- निँचितः इलेष्मा वसन्ते कफरोगकृत्’ इति । ‡मुश्रुते च वाता-</p>
+<p>भूतेनाधिष्ठितः प्राकृसव्चितं रलेष्माणं न प्रतिकुरुते, कुरुते दानां चयप्रकोपादिहेतुरुक्तः एकविंशतितमेऽध्याये। इतदयथा-</p>
+<p>पुनः प्रज्ञापराधादहितसेवनम् , रोगसामान्यकारणं रोग- प्राक्संचितहेतुरुक्त इति ऋतुमेदेन। §तत्र संचितदोषाणां</p>
+<p>विशेषकारणं वा सेवते । तत्र कफसामान्यकारणमुक्तं सुश्र स्तब्धपूर्णकोष्ठता पीतावभासता मन्दोष्मता चाङ्गानां गौरव-</p>
+<p>तेन - + दिवास्वप्ताव्यायामालस्यमधुराग्ललवणशीत-सिग्ध- मालस्यं चयकारणविशेषरचेति लिङ्गानि भवन्ति । तत्र प्रथमः</p>
+<p>गुरु.-पिच्छिलाभिष्यन्दि-हायनकयवकनैषथकेत्कटकमाष- क्रियाकाल इति । एप प्राकृतचय ऋतुस्वभावादेव भवति । समयोगयुक्तानामपि । एवं संचिते दोषे पूर्व प्रशापराधकृत-</p>
+<p>महामाष-गोभूम---तिरुपिष्टविकृति-दधिदुग्धकुरारापायसेक्ष-- कर्मफलेनाधर्मविशेषेण काले परिणमता फलोन्मुखाभूतेनाधि-</p>
+<p>विकारानूपौदक–मांसवसाविस-न्ष्रणाल–कशेरुक–श्रङ्गाटक– ष्ठितः; तत्प्रतिकारं न करोति, करोति पुनः प्रज्ञापराधाद-</p>
+<p>मधुरवङ्णीफल-समज्ञनाध्यशनप्रभृतिभिः इलेष्मा प्रकोपमाप-</p>
+<p>विशेषरोगकारणं हितसेवनम् । रोगसामान्यकारणं</p>
+<p>बते । स शीतैः शीतकाले च वसन्ते च विशेषतः । पूर्वाके सेवते । तत्र वातसामान्यकारणमुक्तं 🥤 सुश्रुतेन । तद्यथा-</p>
+<p>च प्रदोषे च भुक्तमात्रे प्रकुप्यांते इति ॥ एतान्यासेवमान- अत ऊर्ध्व प्रकोपणानि वक्ष्यामः । तत्र बलवद्विमहातिव्याया-</p>
+<p>स्यादौ इलेष्मा सञ्जीयते तत्र चोक्तानि स्तब्धपूर्णकोष्ठतादानि मन्यवायाध्ययनप्रपतनप्रधावनप्रपीडनाभिघातलङ्घनप्लवनतर -</p>
+<p>लक्षणानि भवन्ति । यश्च वा पूर्वकृताधर्मविशेषेण अधिष्ठितो ण-रात्रिजागरण-भारहरण--गजतुरगरथपदातिचर्याकटुकषाय-</p>
+<p>वक्ष्यमाणकफज्बरादिकारणमासेवते तस्य चादौ इल्रेष्मा तिक्तरुक्षलघुशीतवीर्थ-शुष्कशाक-बल्लूरवरकोद्दालककोरदूष-</p>
+<p>सर्ब्रायते । तत्राप्युक्तानि स्तन्धतादीनि लक्षणानि भवन्ति इयामाकनीवारमुद्रमस्राढकीहरेणुकलाय-निष्पावानशनविष-</p>
+<p>न विशेषापरल्क्षणानि । तस्मादनुमीयतेऽस्य इलेष्मज- माशनाध्यशन-वातमूत्रपुरीषशुकच्छार्देक्षवयूद्रारवाष्पवेगवि-</p>
+<p>व्याधिभांविष्याती, इलेष्मलाहारादिजातस्तव्धकोष्ठतादिम- धातादिभिविंशेर्षेवांयुः प्रकोपमापद्यते । स शीताभ्रप्रवातेषु</p>
+<p>स्वात्×। एवं सञ्चितवातादिदेहस्य पुनः प्रज्ञापराधात् पित्त- धर्मान्ते च विशेषतः । प्रत्युषस्य पराक्षे च जीणॅंडन्ने च प्रक्र-</p>
+<p>भनोषणैः सेव्यमानैश्वामीक्षणमेव द्रवद्रव्यस्निग्धगुरुभिश्चाहारै- प्यतीति। इतान्यासेवमानस्यादौ वायुः</p>
+<p>संचीयते तत्र</p>
+<p>दिवास्वमन्नोधानलातपश्रमा।भिधाताजीर्णविरुद्धाध्यश्रनादि- चोक्तानि लक्षणानि यश्च वा पूर्वकर्मकृताधर्मविशेषेणाधिष्ठितो</p>
+<p>भिरसक प्रकोपमापद्यते । यस्माद् रक्तं विना दोषैर्भ कदा- वक्ष्यमाणानि वातज्वरादिकारणान्यासेवते तस्य चादौ वायः</p>
+<p>चित् प्रकुप्याते । तस्मात् तस्य यथादोषं कालं विद्यात् संचीयते । तस्य चोक्तानि लक्षणानि भवन्ति न विशेषापर-</p>
+<p>प्रकोपणे ॥ इति । इत्येवमेकऋमे द्विराः समस्ता वा दोषारु लक्षणानि, तस्मादनुमीयतेऽस्य वातजो व्याधिर्भविष्यति,</p>
+<p>शोणितसहिता वा सञ्चिता यदा प्रकुप्यन्ति तलक्षणमुक्तं वातलाहारादिजातस्तब्धपुर्गकोष्ठतादिमरुवात् । एवमेव पूर्व</p>
+<p>सामान्येन सुश्रुते । ∻तदयथा–तेषां प्रकोपात् कोष्ठ-तोद- प्रज्ञापर्राधकृतकर्मविशेषफलेनाथर्मविशेषेण काले परिणमता</p>
+<p>सञ्चरणाम्लिकाभिपासा-परिदाहान्नद्वेषहृदर्योद्यक्वेदा फलोन्मुखीभूतेनाथिष्ठितः प्राक्संचितपित्तसंचयप्रतिकारं न</p>
+<p>यन्ते । इति । तदानुमीयतेऽस्य देहे कोष्ठतोदादिभिर्वाता- करोति, करोति पुनः प्रज्ञापराधादहितसेवनम् , रोगसामा-</p>
+<p>दिप्रकोपोऽभूदित्यस्य वातादिजव्याधिर्मविष्यतीति न चानुः न्यकारणं रोगविशेषकारणं वा सेवते । तत्र पित्तसामान्य-</p>
+<p>मीयते को व्याधिः भविष्यतीति । एष द्वितीयः क्रियाकालः। कारणमुक्तं सुश्रुतेन = । तदयथा-कोथशोकमयायासोपवास-</p>
+<p>यधप्यत्र सामान्यतः प्रकोपलिङ्गान्युक्तानि, तथाप्येतानि विदग्ध-मैथुनोपगमनकटवम्ल-लवण-तीक्ष्णोष्णलघुविदाहिति-</p>
+<p>दोषविशेषतो विभज्य प्रकोपलिङ्गानि विद्यात । तत्र कोष्ठ- ल्तैलॉर्पण्याककुल्थ-सर्षपातसीहरितकशाक-गोधामत्स्याजा-</p>
+<p>तोदसञ्चरणाभ्यां वातप्रकोपोऽनुमीयेत । अम्लिकापिपासा- विक्रमांस --दधिन्तक--कूचिकामस्तुसौवीरकसुराविकाराम्ल--</p>
+<p>ैंच. स. ६. २२ । ‡. स. २१. १८ – २३ । &#36;3 स. स. ६.११ । § स. स. २१. १८ । ¶ स. स. २१. १९ ।</p>
+<p>२१.२१ + स. स. २१. २३ । × स. २१. २५ - २६ । ÷ स. स. २१. २७ । त्वलेदाभ्यां इलेष्मप्रकोप इति । एवं प्रकुपितवातादिदेहः</p>
+<p>२१७ -पूर्वरूपं प्रागुत्त्पत्तिलक्षणं व्याधेः । ॥ ७ ॥ पुमान् यदि तदा तत्तप्रतिकारं प्रज्ञापराधान्न करोति तदा</p>
+<p>गङ्गाधर:- इत्यंव निदानसेवनानून्तरं चयप्रकोपप्रसरान- यद्याधि जनयिष्यति दोषस्तं देशमाभिप्रसरति । तदयथा</p>
+<p>न्तरस्थानसंश्रये पूर्वरूपाणि भवन्तीत्यांभेप्रायेण निदानलक्ष- यदुक्तं सुश्रुतेन । 1 अत ऊर्ध्वं प्रसरं वक्ष्यामः । तेषामेभिरात-</p>
+<p>णानन्तरं पूर्वरूपलक्षणमाह-पूर्वरूपं प्रागुत्वत्तिलक्षणं व्याधे-</p>
+<p>प्रकुपितानां पर्युपितक्तिक्नोदकपिष्टसमवाय</p>
+<p>रिति । व्याधेरूपत्तेः पूर्वं यह्नक्षणं तत् पूर्वरूपं व्याधेः । तच्च • इदित्विशेषैः</p>
+<p>प्रतिरोगं वक्ष्यते । सुश्रुते तेषामेवमभिनिविष्टद्रोषात् प्रादुभं- इवोद्रिक्तानां प्रसरो भवति । तेषां वायुर्गतिमत्त्वात् प्रसर-</p>
+<p>विष्यतां व्याधीनां पूर्वरूपप्रादुर्भाव इत्युक्त्या तथाविक्षस्था- णहेतुः । सत्यप्यचैतन्ये स हि रजोभूयिष्ठो रजश्च प्रवर्तकं सर्वभावानाम् । यथा महानुदकसञ्चयोऽतिवृद्धः सेतुमवदी-</p>
+<p>नसंश्रितदोषादेव भवन्ति;इमविष्यतोज्वरस्य पूर्वरूपाणि मुख र्यापरेणोदकेन व्यामिश्रः सर्वतः प्रधावति एवं दोषाः कदा-</p>
+<p>वैरस्यादीनि भवन्ति चरकेणोक्तानि।=पुश्रुतेनोक्तानि श्रमो- stतिविवर्णत्वमित्यादीनि×यक्ष्मिणाञ्च धुणतृणकेशपतनीनि चिदेकशो द्विशः समस्ता वा शोणितरुहिता वाऽनेकथा प्रसरन्ति । वातः पित्तं इलेष्मा शोणितं वातपित्ते वातरले-</p>
+<p>तत्तस्थानसंश्रितदोषादेव भवन्ति तज्जनकाधर्माधिष्ठितदोषा- •माणौ पित्तरलेग्माणौ वातशोणिते पित्तशोणिते श्लेष्म-</p>
+<p>णामधिष्ठातुरधर्भप्रभावात् । यथा धर्माधर्माभ्यामधिष्ठितपुरुष- शोणिते वातपित्तशोणितानि वातश्लेष्मशोणितानि पित्त-</p>
+<p>स्यानन्विच्छतो रूभ्यारुभ्यादीनि गजतूरगपुत्रपौत्रमणि-</p>
+<p>रत्नादीनि धर्माधर्मप्रभावात् स्वयमेवावगम्यन्ते दूरतोऽ- इलेष्मशोणितानि वातवित्तकफाः वातपित्तकफशोणितानी-</p>
+<p>दरतश्च इति । एवंव्याख्यानमाविद्वासो दूषयान्ति; लक्षण- त्येव पञ्चदशधा प्रसरः । तत्र वायोः पित्तस्थानगतस्य</p>
+<p>मिदं-स्थानसंश्रयिणः कुद्धा भाविव्याधिप्रबोधकम् । दोषा पित्तवत् प्रतिकारः । पित्तस्य कफस्थानगतस्य कफवत् । कफस्य च वातस्थानगतस्य वातवत् । एवं क्रियाविभागः ।</p>
+<p>कुर्वन्ति यहिङ्गं पूर्वरूपं तदुच्यते ॥ इति । यक्षिमणां युगतृण- एवं प्रकुपितानां प्रसरताञ्च वायोविमार्भगमनाटोपौ ।</p>
+<p>केशपतनानामदृष्टजन्यत्वेन दोषजन्यत्वाभावान्न तत् पर्व- ज्याचे। षपरिदाहधूमायनानि पित्तस्य । अरोचकाविपाका-</p>
+<p>रूपस्य लक्षण)मेति । केचित् प्रमादिनश्च---सुश्रुते; श्रमोऽ- इसादाइछाईश्व रलेभगो लिङ्गानि भवन्तीति। तत्र तृतीयः</p>
+<p>रतिर्विवर्णत्वं वैरस्यं नयनप्लवः । इच्छाद्वेषो मुहुश्चापि</p>
+<p>शीतवातातपादिषु। जभाङ्गमदों गुरुता रोमहपोंऽरुचिस्तमः। क्रियाकालः । इति ।</p>
+<p>अप्रदर्षश्च शीतञ्च भवत्युत्पतस्यति ज्वरे । सामान्यतो एतस्मिन् काले विमार्गगमनाटोपाभ्यामनुमीयते प्रकु-</p>
+<p>विशेषात् तु जुम्भात्यर्थं समीरणात् । पित्तान्नयनयोर्दाहः</p>
+<p>वायुः प्रसराति वातजो रोगो भविष्यतीति, पितो</p>
+<p>कफान्नान्नाभिनन्दनामीति</p>
+<p>सामान्यविशेषवचनमालोच्य न तु को रोगो भविष्यति सोऽनुमीयते । एवमो-</p>
+<p>दिविधं पूर्वरूपं व्याचक्षते; सामान्यपूर्वरूपं विशिष्टपूर्व-</p>
+<p>प्रकुतितपित्तमस्य षंत्रोषादिभिरनुनथिते</p>
+<p>∙प्रसरति</p>
+<p>रूपण्च। तच पुर्वरूपमव्यक्तलक्षणं, व्यक्तलक्षणन्तु रूपामिति पित्तजो व्याधिः भविष्यतीति, न तु यो व्याधिभौविष्यति</p>
+<p>कृत्वा विप्रतिपद्यन्ते । जुम्भात्यर्थं समीरणादित्यत्यर्थत्वं सोऽनुमीयते । एवमरो चकादिभिरनुमीयतेऽस्य प्रकुपितः</p>
+<p>व्यक्तत्वं ततो जुम्भाया रूपत्वप्रसङ्गः । तत्रान्ये समादधति; इलेभ्मा प्रसरति इलेभ्मजोऽस्य व्याधिर्मावेभ्यतीति, न तु</p>
+<p>प्रभूताव्यक्तपुर्वरूपसहचारतत्वेन व्यक्तस्याप्यव्यक्तत्वं छ- यो व्याधिर्मविष्यति सोऽनुमीयते तद्याधिविशेषलिङ्गामा-</p>
+<p>त्रिणो गच्छन्ति माषराशिरित्यादिवत्। तदसाधु, श्रमादीनां वात् । अस्मिन् कियाकाले प्रज्ञापराधात् प्रतिकारमकुर्वतो</p>
+<p>सर्वेषामेव व्यक्तःवात् । अग्येषामपि अतिसारादीनां पुर्व- यो व्याधिर्भविष्याते तद्यार्थ्युत्पत्तिस्थानं दोषाः संश्रयन्ति ।</p>
+<p>रूपाणि किमव्यक्तानि ? सर्वाणि हि व्यक्तानि ट्रुझ्यन्ते.</p>
+<p>तस्मादव्यक्तलक्षणं पूर्वरूपमित्यसाधु । परे चात्र यदाहु:--- §तदुक्तं सुश्रुतेन-अत ऊर्ध्व स्थानसंश्रयं वक्ष्यामः। एवंप्रकु-</p>
+<p>श्रमादीनामिवाव्यक्तव्याधिवोधकत्वाज्जुम्भाया अव्यक्तत्व-</p>
+<p>शरीरप्रदेशानागत्य पिताः प्रख्ताश्च देषास्तांस्तान्</p>
+<p>मित्यप्यसाधु । न हि भविष्यद्याधिरव्यक्तः किं नास्तित्वम- तांस्तान् व्याधीन् जनयन्ति । तत्र स्थानविशेषान् कियत</p>
+<p>व्यक्तत्वं? नास्ति हि व्याधिः पूर्वरूपे। तच्चेादेष्टमतीतो<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">4</a></sup> नथिष्ठित इति विशेषणानर्यंक्यम् । दोषविशेषेणानथिष्ठिते हि</p>
+<p>यो दाह उक्तः स चेन्नयनयोरत्यर्थ स्यात् तदा स पित्तात्, उत्पद्यमानो व्याधिरुत्पन्नश्च व्याधिर्नच सः उत्पित्सुः ।</p>
+<p>केवरुपित्तात् पित्ताधिकवातपित्तात् पित्ताधिककफांपेत्तात् दोषविशेषेणानधिष्ठित आतझो येन लक्ष्यते तत् पूर्वरूपामीति</p>
+<p>पित्ताधिकसन्निपाताच्च भवति। तथा श्रमादिषु याऽरुचि-</p>
+<p>रुक्ता सा चेदत्यर्थ भवति । तदा कफात केवलकफात कफा- वा भवत व्यर्थमुरिपत्सुरिति विशेषणम् । तस्मात् असाधु चैतत्-तत्प्राग्र्पं येन रुक्ष्यते । उत्रापेत्सुरामयो दोष-</p>
+<p>धिकवातकफात् कफाधिकपित्तकफात् कफाधिकसन्निपाता- _ विशेषणानधिष्ठित इति । अत्र ययुच्यते दोषविशेषेण अन-</p>
+<p>च्चेति सामान्यभूतविशेषादन्त्यभूतविशेषाच्च। ततोऽन्त्य- धिहित इति दोष-विशेषवातादिजन्यासाधारणवेपथ्वादिना-</p>
+<p>भतो भावी दोषविशेषो न लक्ष्यते इति । द्विविधं सामान्यं</p>
+<p>सर्वसामान्यं तदपेक्षविशेषसामान्यामिति। विशेष-सामान्य- लक्षणेनानथि। छत इति * तदप्यसाधु । दोषविशेषवाता- दिजन्यासाधारणवेपथ्वादिनाधिष्ठितो यो वातादिजातः</p>
+<p>पर्वरूपमत्यर्थजुम्भादिकं न त्वन्त्यविशेषपूर्वरूपामेति न परा-</p>
+<p>शरवचनाविरोधः । सुश्रुतेनापि ज्वरचिकित्सिते § ज्वरपूर्व स खिलु नोत्पित्सुन्थांधिरुत्पन्नो व्याधिहि</p>
+<p>नात्पिःसुः</p>
+<p>रूपचिकित्सोक्ता । ज्वरस्य पूर्वरूपेषु वर्तमानेषु बुद्धिमान् ।</p>
+<p>विशिष्टपूर्वरूपम्---लि- भवतीति । एवं यदुच्यते</p>
+<p>पाययेत् घतं स्वच्छं ततः स लभते सुखम् । विधिर्मारुत- क्रमन्यक्तमल्पत्वाद्यार्थनिां तद्</p>
+<p>यथायथमिति, तद्प्य</p>
+<p>जेष्वेष पैत्तिकेषु विरेचनम् । मृदु प्रच्छर्दनं तद्वत् कफजेषु</p>
+<p>अनार्षत्वादयौक्तिकत्वचि ।</p>
+<p>अल्पत्वाद् हि साथ, अन्यक्त लिङ्गमुत्पद्यमानस्यैव व्याधेर्भवाति न भविष्यतो</p>
+<p>विधीयते । सर्वं त्रिः दोषजेषुक्तं यथादोषं विकल्पयेत् । अस्ते-</p>
+<p>हनीयोऽशोधश्च संयोज्यो लङ्घनादिना । रूपप्रायपयो- व्याधेः । पूर्वरूप व्याधेः इति किं व्याध्युत्पत्तेः पूर्वं यद्र्पं तत् पूर्वरूपम् ? अथ किमुत्पन्नाद्याधेः पूर्वं यद्रपं तत् पूर्वं-</p>
+<p>विद्यान्नानात्वं वह्विभूमवत् । इति । अत्र मारुतजेषु पैत्तिकेषु</p>
+<p>कफजेब्त्रिति बहुवचनाद् वातजवाताधिकवातापेत्तजाद- रूपमिति ? तत्रोत्पद्यमानस्य यद्र्पं तन्नात्पत्तेः पर्वं किन्तु उत्पत्तिसमानकालम् । अथोत्पन्नात् पर्वमिति चेत् ? तदा</p>
+<p>भ्वित्युक्तम् । तत्र पर्वरूपेषु वर्तमानेषु न त्वतीतेषु । स्वच्छ- चरकाटृषिवचनविरुद्धं, चरकेणोक्तं ।हे पर्वरूपं प्रागुत्पत्ति-</p>
+<p>वृतपानादिभिर्ज्वरकारिदोषनाञ्चात् दोषजश्रमादिनाज्ञः</p>
+<p>स्वात् तेन च दूष्यसंयोगोऽपि न दोषेण भवतीत्यतो न लक्षणं व्याधेरिति न तु प्रागुत्पन्नलक्षणामित्युक्तम् । सुश्र्ते- नाष्युक्तमातुरापक्रमणीयेऽध्याये । यो भविष्यद्याधिख्यापकः</p>
+<p>ज्बरों भविष्यतीति। भविष्यज्ञ्चरस्यापीयं पुर्वरूपाचिकि- स पूर्वरूपसंज्ञ इति । उत्पद्यमानस्याल्पत्वादव्यक्तल्ख्यणस्य</p>
+<p>त्सया चिकित्सा भवति, इत्यभिप्रायेण कतिधापुरुषीयेः ख्यापकं लिई न भविषद्याधिख्यापकामिति । पराशरेणा-</p>
+<p>प्युक्तम् ∻। पूर्वरूपं विकाराणां दृष्ट्वा प्रादुर्भविष्यताम् ।या प्युक्तं--- पर्वरूपं नाम तत् येन भावी व्याधिविशेषो लक्ष्यते,</p>
+<p>किया कियते साच वेदनां इन्त्यनागताम् ॥ इति दिथेव न त दोषाविशेष इति । अत्र कश्चिद्विप्रतिपद्यते । ननु दोष-</p>
+<p>सामान्यपूर्वरूपमिति । विशेष इति वचनानर्थक्यम्; दुश्रुते स्युत्तं× ---सामान्यतो विशेषात् तु जुग्भात्यर्थं समीरणात् । वित्तात् नयनयोर्दाहः</p>
+<p>अथ दूष्यसंयोगे दोषाणां यथा यथा व्याधिर्जायते तत कफान्नानभिनन्दनीमति, सत्यमेतत् । पराशरेण यदुक्तं येन</p>
+<p>सर्व प्रातिरोंगं सम्प्राप्तौ वक्ष्यते । तत्र दोषाणामल्पत्वात् भाविव्याधिविशेषो लक्ष्यत इत्येतन्मात्रेणैव वचनेन सिध्यति</p>
+<p>तत्तद्याध्यारम्भसमाप्तिपर्यन्तं यद् यछक्षणं तत् सर्वमव्यक्तं भाच्येव व्याधिविशेषो ज्वरादिर्रुक्ष्यते इति भाविपदेन</p>
+<p>स्वल्परूपत्वात् । यथा गर्भे बालकस्य लक्षणमिति । लिङ्गम- भविष्यदर्तमानोभयव्याधिकोधकानां निदानोपशयादीनां</p>
+<p>व्यक्तमल्पत्वाद व्याधीनां तद् यथायथ।मिति विशिष्टप्राय- व्यावृत्तेः, व्याधिविशेष इतिपदेन चयप्रकोपप्रसरलक्षणानां</p>
+<p>षम् । तदेव व्यक्ततां यातं रूपमित्यभिधीयते । यत उक्तं व्यावृत्तेश्च । व्याधिपदेन भावी दोषाणां सामान्यभूतान्त्य-</p>
+<p>चरकेण क्षतक्षीणे। अव्यक्तं लक्षणं तस्य पूर्वरूपामीते भूतोभयविशेषो व्यावृत्तौ प्रसज्यते । अत्रान्त्याविशेषव्यावृ-</p>
+<p>स्मृतमिति चेत् ? नैवं, ज्वरादीनां सामान्यजारां व्याधीनां स्यर्थमुक्तं न तु दोष विशेष इति । थेन भावी दोषाणामन्त्य-</p>
+<p>स्वरवलक्षणातिरिक्तमस्ति पूर्वरूपं क्षतक्षीणस्य तु खःवेक- विशेषों न लक्ष्यते भावी व्याधिविशेषों लक्ष्यते तत् पर्व-</p>
+<p>विधस्य प्रभेदहीनत्वात् नास्ति स्वलक्षणातिरिक्तं पूर्वरूपं, रूपमित्यर्थः । सामान्यं दिथा विशेषश्च दिथा, सर्वसामान्यं</p>
+<p>तेन लक्षणातिदेशेन संक्षेपोक्त्यर्थमुक्तम् । अव्यक्तं लक्षणं यथा सत्ता, विशेषसामान्यं यथा द्रव्यत्वं गुणत्वं कर्मत्वञ्च।</p>
+<p>तस्य पूर्वरूपामीति स्मृतमिति, यदेव क्षतक्षीणस्योत्पन्नस्य सत्तापेक्षविशेषश्च । तत्त्वमन्त्यविशेषः । तथैव वाताचेकेक-</p>
+<p>रुक्षणं तदेव दोषदूष्यसंयोगात् पूर्वमापि चाव्यक्तरूपेण दोषोऽन्त्यविशेषः । यच्च सुश्रतेनोक्तं+ ---सामान्यतो विशे-</p>
+<p>भवति तदस्य पूर्वरूपं न तु दोषदूष्यसंमूर्च्छनावस्थायाम- षात् त्विति, तत् सर्वसामान्यानि अमादांनि पूर्वरूपाणि</p>
+<p>व्यक्तं यत्त तत् पूर्वरूपम् उत्पत्तेः समकाल्कित्वेन पूर्वत्वा- ज्वरस्य ततो विशेषात् तु सामान्यभुतविशेषा श्रमादिषु</p>
+<p>भावादिति, तरमात् तत्तप्रमाणतो दोषदूष्थसंमूर्च्छना- या जम्भा सा चेदत्यर्थ तदा समीरणादिति केवलवाताद्वा-</p>
+<p>वस्थातः पूर्वमन्येषां व्याधीनां ज्वरादीनां अमादिवदव्यक्त. तार्थिकवातपित्तादा अधिकवातकफाद्वाताधिकसन्निपाताच ।</p>
+<p># अ. इ. नि. १न्द-४ 1 स. २५-१८ अस. ७. ३९-२७ § स. उ. ३९-९७. १०० ⊹ च. शा. १. ९१ दोषदूष्यसंमूच्छंनावस्थातः पूर्वमव्यक्तलक्षणात् अव्यक्तस्व-</p>
+<p>श्रुवम् , इत्युनेन चरकवचनेन § पूर्वरूपानुवृत्तिरुत्पन्ने च लञ्चणे स्वस्वलक्षणातिरिक्तश्रमादिपूर्वरूपाणामुक्तत्वादिति।</p>
+<p>व्यार्थों भवतीरित तदसाधु । तत्पूर्वरूपाणि हि सर्वाणि वस्य तस्मादनार्षमयौक्तिकञ्च तद् यदुक्तं लिङ्गमव्यक्तमल्पत्वा-</p>
+<p>खुरतस्य मरणं स्यादुत्तपन्ने व्यार्थो यं विशन्तीत्येवमुक्तिर्नं द्यार्थानां तद् यथायथमिति प्रायूपम् । तत् तु सम्प्राप्त्यवस्था-</p>
+<p>कृता, कथं तथा व्याचक्षते इति । उपद्रवास्तु नोत्पन्नव्याधि- जातं लक्षणं गर्भस्थवालस्याकृतिवत् ७</p>
+<p>रुक्षणानि । किन्तूत्पत्रव्याध्यारम्भकदोषप्रकोपाःजातोऽन्यो</p>
+<p>व्याधिः । &#36;सुश्रुतेनोक्तं-यः पूर्वोत्पन्नं व्याधि जधन्यजात.</p>
+<p>व्याधिरुपसजति स तन्मूल उपद्रवसंज्ञ इति । अत्र स तन्मूल</p>
+<p>८ रूपलक्षणम् ।</p>
+<p>इति तन्मूलं मूलं यस्योति तन्मूलः । तुद्याधेर्यन्मूलमारम्भको २१८-प्रादुर्भूतलक्षणं पुनलिंङ्गमाकृतिर्रुक्षणं चिद्ध-</p>
+<p>दोषः अपचारादिना भूयः प्रकुपितः स दोषस्तस्य मूळं तं संस्थानं व्यञ्जनं रूपमित्यनर्थान्तरामित्यासम्बर्थे ॥ ८ ॥</p>
+<p>व्याधिं जनयतीत्याहुरेके । तत्रापरे चाहुः । अत्र जिशास्थं</p>
+<p>यो दोषो दूष्यसंयोगेन विक्रियमाणे। यद्याधिरूपेण जायते, गङ्गाधरः---अथ ताहें किं तद् व्यक्तं लिङ्गं व्यापे रूपं नेत्याह--प्रादुर्भूतेत्यादि । प्रादुर्भूतलक्षणं पुनलिङ्ग</p>
+<p>स किं कात्रन्येंनैकदेशेन वा ? यादे कात्रन्येंन मृदादिर्थया</p>
+<p>धटादिरूपेण जायते तथा दोषो व्याधिरूपेण जायते, तदा मिति। प्रादुर्भूत स्यात्पन्नस्य व्याधेः यद्यक्षणं तद्याधेलिन्नं</p>
+<p>तव्याध्यारम्भकदोषः पृथङ् न वर्तते, कः पुनरपचारादिना न तु भविष्यतो भवतो वा व्याधेरिति। प्रादुर्भूतपदस्थभूतार्थ-</p>
+<p>प्रकृपित उपद्रवं कुर्यात् ?ं अथ चेदेकदेश उपद्रवं करोत्वेक. निष्ठाप्रत्ययेन भाविभवद्याधेर्लक्षणनिदानोपश्चयसम्प्राप्तीनां व्यावृत्तिः कृता । उत्पन्नस्य च व्याधेलिङ्गं न सर्वे व्यक्तं भवति</p>
+<p>देशों व्याधिरूपेण जायत इति तर्हि स एकदेशों न व्याधे-</p>
+<p>र्मूलं, कथं तन्मूलं मूलं यस्येति सिध्यति ? तस्मात स किञ्चित् तु व्यक्तं किञ्किचाव्यक्तम् । यथा जातस्य बाल-</p>
+<p>पर्वोत्पन्नो व्याधिर्मूलं यस्य स तन्मूल इाती। यत्तकारणेन कस्य पाणिपादादिकं सर्वमङ्गं व्यक्तं इमश्रुदन्तलोमविशेष-</p>
+<p>कुपितो दोषो व्याधिरूपेण जायते तत्तकारणेन सेव्यमानेन शुक्रादिकमव्यक्तं बालायाः स्तनार्तवादिकामिति । उक्तञ्च</p>
+<p>पुनः स व्याधिः रुब्धवल्लो ह्यपद्रवं करोति । ततो वा तन्मूलं श्वासाधिकारे ---- स साध्य उक्तो वलिनः सर्वे चाव्यक्त-</p>
+<p>मुलं यस्योति स तन्मूल इति। यथातथा तन्मूलो भवतु लक्षणा इति । अत्राव्यक्तलक्षणा जायमाना एव जातानां</p>
+<p>व्याधिकृत प्वोपद्रवों न व्याधिरुक्षणम् । वह्निकार्य धूमो व्यक्ताव्यक्तलक्षणत्वात् । तस्मात् तदेव व्यक्ततां यातं</p>
+<p>वद्विलिङ्गं तद्वत् पूर्वोत्पन्नव्याधिकृतो व्याधिर्नं कथं लिङ्गं रूपमित्याभिधीयते इति यदुक्तं † तदसाधु । व्याधेः स्वरूपं</p>
+<p>भवति लक्षणत्वाभावात्र पूर्वोत्पत्रव्याधेलिङ्गं तद्याधिकृतो यछक्षणं तदपि लिङ्गं, यथा षडङ्गः पुरुषस्तस्यैकैकमङ्गं</p>
+<p>व्याधिः । लक्षणं तत् तस्य भवति, व्यक्ताव्यक्तयद्रूपापन्नः लिङ्गं, तथा सन्तापलक्षणो ज्वरः, मांसाङ्कुरलक्षणमर्शः, मन्थिविशेषरूपों गुल्मः, न चात्माश्रयदोषः । सक्ष्मशरीरी</p>
+<p>सन् य उत्पन्नों भवति तत्तवक्ताव्यक्तरूपं तस्य लक्ष्णं तत्त-</p>
+<p>बाधेलिंङ्गमिति। न हि पितु पुत्रों न वा धूमो वहेरिति। हि पुरुषो यथा देवनरतिर्थग्योनिषु जायमानः षडक्रलक्षणो जायते तत्तपडङ्गेनानुमीयतेऽयं देवोऽयं मनुष्योऽयं पशुरितिः</p>
+<p>किन्तु कार्यं कार्येण लिक्नेनानुमीयते, यथा वाह्वः तथोपद्र- एवमेव मृत्युकन्यारोदनात् यावन्तोऽश्रुविन्दवोऽपतन् प्राक्-</p>
+<p>वेणानमीयते व्याधिर्वलवान् कष्टसाध्योऽसाध्यो वा, न काले तावन्त एव रोगाख्या अभवन् तेषामेकैक एव बिन्दुरे-</p>
+<p>चानुमीयते वाताद्यात्मक इति । कष्टसाध्यत्वादौ व्याधे- कैकव्याधिरभूत्-कश्चित् ज्वरः कश्चिद्रक्तपित्ताख्यः कश्चित्</p>
+<p>लिङ्गं न तु व्याधेर्लक्षणं लिङ्गमिति । व्याधिस्तु यथा</p>
+<p>स्वाधिकारे वक्ष्यमाणसन्तापादिल्क्षणः स्वरूपसो ज्वरादि- यक्ष्मेत्येवमादिः, तेषां ज्वरी दक्षाध्वरध्वंसे जातस्य वीरभद्र- स्यैकस्य शिवाज्ञया तिस्रो मूर्तयः स्वरूपरूपेण प्रथमगण-</p>
+<p>र्यथा गलकम्बलादिलक्षणः स्वरूपतो गवादिः स शुक्कोऽ- पतिवींरभुद एव द्वितीया मूर्तिः भूमिसम्भवा मङ्गल्यहा-</p>
+<p>ब्बहुलस्तेजोबहुलो लोहितः श्यावो वायुबहुल इति । एवभेव रिमका तृतीया मूर्तिः लोके ज्वरः । स प्राणिनां जन्म-</p>
+<p>ससन्तापादिलक्षणो ज्वरादिवेपथ्वादिलक्षणो वातात्मकः</p>
+<p>तीक्ष्णवेगादिल्छणः पित्तात्मकः स्तैमित्यादिल्खणः कफा मात्रे महामोहरूपः मरणकाले तमोरूपः मध्ये सन्तापल्रक्षणः।</p>
+<p>त्मक इति । समुदायात्मको व्याधिः प्रत्येकं तस्य लक्षणम् । इति स्वरूपलक्षणमपि लिङ्गं न चात्माश्रयो दोषः । एवं</p>
+<p>समुदायात् पृथक समुदायोे । यथा खदिरवणं देवदारुवण- प्राग्भूतरक्तपित्तादयोऽपि लोकेऽपचारादिना जायमाना ्यथा स्वलक्षणा जायन्ते । तेषाञ्चापरे व्याधयो ये लिङ्गानि</p>
+<p>मित्येवमादयः । तत्रापि वनाधिष्ठाता कश्चिद् भावो वनं</p>
+<p>तस्य रुक्षणं प्रत्येकं वृक्षः । यथा च कालः षडृतुकैः षडङ्ग- ते तद्याधिबोधने तु न व्याधयः पृथग्भूत। यदा तदा</p>
+<p>स्तत्राधिष्ठाता कलनलक्षणः कश्चिद् भावस्तस्य लक्षणं शीतो- पृथगेव व्याधयः । वक्ष्यतेऽत्रैव ! शनार्थ यानि चोक्तानि</p>
+<p>ष्णवर्षं तत्तल्लक्षणा ऋतवः षट्च रुक्षणानि । यथा च व्याधिलिङ्गानि संग्रहे। व्याधयस्ते तदात्वे हि लिङ्गानी-</p>
+<p>पर्वतस्तत्राधिष्ठितः कश्चिद् भावस्तस्य लक्षणं प्रस्तरतरुल्तां- ष्टानि नामयाः । इति । प्रमादिनः कोचिदाहुः । पूर्व-</p>
+<p>दिकम् । एवं मांसाङ्कुरादिकमर्शोव्याधिः स्वरूपतो भव- रूपाणि सवाणि ज्वरोक्तान्यतिमात्रया । यं विशन्ति<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">5</a></sup><sup id="fnref:p148-2"><a class="footnote-ref" href="#fn:p148-2">6</a></sup></p>
+<p>तद्वेषम्यनिमित्ताश्च ज्वरादयः । वायव्या वायुवैषम्यं तद- तिरित्यादि । अनर्थान्तरमिति । योऽथों लिङ्गुशब्दस्य स</p>
+<p>वैषम्याश्च ज्वरादयः । एषु द्रन्द्रसन्निपातजा अन्तर्भवन्ति । एवार्थ आकृतिशब्दस्य सः चार्थो लक्षणशब्दुस्य स एवार्थ-</p>
+<p>राजसा रजोगुणवैषम्यं तद्वैषम्यनिमित्ताः श्विह्रशब्दस्य संस्थानशब्दस्य स एवार्थः सोऽर्थश्च व्यअन-</p>
+<p>कामादयश्च।</p>
+<p>तामसास्तमोगुणवैषम्यं तद्वैषम्यनिमित्ता मोहादयक्ष । एषु शब्दस्य रूपशब्दस्य च स एवार्थं इत्येकोऽयों लिङ्गादि</p>
+<p>प्रइापराधजा आगन्तवो ज्वरादयश्चान्तर्भवन्ति । विपरी- 🦟 शब्दानां: न त्वर्थान्तरमिति । कथांमेति चेत् १ लिंकथते</p>
+<p>तानाभिति । यद्गुणकियो हेतुस्तद्गुणकियाविपरातगुण- प्रादर्भतो भादः स्वरूपतो इायतेऽनेनेति लिङ्गं न त्वस्व- रूपतो येन तदिह लिःगं, एवम् आक्रियते ज्ञायतेऽने-</p>
+<p>कियावताम् औषधान्नविहाराणाम् । यद्गुणकियो-व्याधि-</p>
+<p>स्तद्गुणाक्रियाविपरीतगुणक्रियावताज्जीषधात्रविहाराणाम् । नेत्याकृतिः, लक्ष्यते ज्ञायतेऽनेनेति लक्षणं, चिह्रयते ज्ञायतेऽ-</p>
+<p>यदगुणकियौ हेतुव्याधी चोभौ तदुभयस्य च तदगुण- नेन्भते चिह्नं, संस्थीयते ज्ञायतेऽनेनेति संस्थानं, व्यज्यते शायतेऽनेनेति व्यजनं, रूप्यते शायतेऽनेनेति रूपम् इति ।</p>
+<p>कियाविपरीतगुक्रियावतामौषधान्नविहाराणाम् । विपरी-</p>
+<p>तार्थकारिणामिति औषधात्रविहाराणामित्यस्य विशेषणम्। लक्ष्यतेऽनेनेति सामान्यतो ज्ञानकरणेऽपि लक्षणशब्दो वर्तते</p>
+<p>तेनान्वाचये द्रन्द्वात् । यदौषधं यचान्नं वा यो विहारोे वा इति इापनार्थ लक्षणे लक्षणशब्दोपादानं कृतम् । यो</p>
+<p>यदौषधान्नं ये चौषधान्नविहारा वा हेत्विपरीता न भवन्ति यथारूपो ज्ञायते येन तस्य तल्लक्षणभिति तस्याप्येकार्थमा-</p>
+<p>व्याधिविपरीता ना न भवन्ति हेतुव्याध्योरुभयोनी विप- क्रत्यादिकमिति द्यर्थकत्वख्यापनार्थं लक्षणशब्दः पुनर्लिङ्ग-</p>
+<p>रीता न भवन्ति भवति च हेतुविपरीतमौषधं वान्नं वा पर्याये गृहीतः । व्याधेर्ज्ञानं त्रिविधं कस्यचित् प्रक्लेन</p>
+<p>विहारो वा यमर्थ तद्व्याधिप्रशमनं करोाति तदर्थकारिणः कस्यचित् प्रत्यक्षेण कस्यचिदनुमानेन । अरोचकादौ मुख-</p>
+<p>स्वप्रभावेण तेषान्त्रीषधान्नविहाराणाम् औषधस्य वान्नस्य वा रसे। ज्ञायते पृष्टेनोक्तप्रतिवचनात् । तद्यपदेशेऽन्तर्भतम्।</p>
+<p>विहारस्य वा द्वन्द्वस्य समुदायस्य वा सुखानुबन्धः उपयोग दाहादी स्पर्शनेन्द्रियादिना प्रत्यक्षम् । ज्वरादिज्ञानं सन्ता-</p>
+<p>उत्तरकालं सुखं बध्नाति य उपयोगः स उपशयः । अनु- पादिना लिङ्गेनानुमानामिःयेवं त्रिविधक्वानकरणं लिङ्ग-</p>
+<p>शब्देन आपाततः सुखकरं यन्नोत्तरकालं सुखं बध्नाति मिति । तत्रादौ स्वरूपलक्षणेन स्वरूपतो व्याधि ज्ञात्व-</p>
+<p>तदुपयोगो नोपशयः । यथा सदाहपिपासस्य नवज्वरिणः वातादिलिङगेन वातजत्वादिकं जानाति ततः स्वरूपतो</p>
+<p>तत्कालसुखकरं सुशीतलजलपानं नोत्तरकालं सुखकरं इातस्य वातादिलक्षणं न्थभिचारी भवाते। यस्य हि सन्तापलक्षणो ज्वरो जातो शातस्तस्य वेपथ्वादीनि</p>
+<p>तन्नोपशयः । सुखमत्र सुखसंग्रकमात्मगुणविशेषः दुःख-</p>
+<p>निवृत्तिः । यदा यथा दुःखं भवति तदा तद्दःखनिवृत्तिः । लिङगानि तं ज्वरं वातजमेव ज्ञापयन्ति न त्वन्यं व्याधि</p>
+<p>निःशेषा दुःखनिवृत्तिस्तु मुक्तिः । औषधमुक्तं चतुष्पादं सन्तापलक्षणखाभावात् ; एवं सर्वे एव व्याधिः स्वरूपेण शातः प्रभेद लिङ्गेन च शायते नान्यो विशायते स्वरूप-</p>
+<p>षोडझकलं युक्तियुक्तं भेषजमिति। तेषु चतुर्षु पादेषु द्रव्यपाद</p>
+<p>इहौषर्थं तत्र देशकालयोरप्यन्तर्भावः । तत्र देशा जाङ्ग- लिङगाभावादिति । तस्मादिदं वक्ष्यमाणं न विरुद्धं भवति ।</p>
+<p>लानुपसाधारणभेदाः । तत्र शीतदेशे जातस्य व्याधेरुष्ण- लिङगमेकमनेकस्य तथैकस्यैकमुच्यते । बहून्येकस्य च</p>
+<p>देशेऽवस्थानम् उष्णदेशे जातस्य शीतलदेशेऽवस्थानमित्येव- व्याधेबेहूनां स्युर्वहूनि च ” ।</p>
+<p>मुपयोगः । एवं कालस्थापि, यत्काले जातो यो व्याधिस्त-</p>
+<p>९ उपरायलक्षणम् ।</p>
+<p>तकालविपरीतगुणकालोपयोगः । वक्ष्यते च § शतिनोष्ण- - २१९--- उर्पशयः पुनर्हेतुब्याधिविपरीतानां विपरीतार्थ...</p>
+<p>कृतान् रोगान् शमयन्ति भिषग्विदः । ये च शतिकृता कारिणाञ्च औषधाहारविहाराणामुपयोगः</p>
+<p>सुखानु।</p>
+<p>रोगास्तेषामुण्णं भिषगुजितम् ॥ अमजे अमहरं द्राक्षादिद- सन्धः ॥ ९ ॥</p>
+<p>शकम् । श्रमजायामनिलवृद्धौ श्रमजे ज्वरे वा रसौदनः ।</p>
+<p>इत्यन्नम् । स्तिग्धदिवानिद्राजायां कफबृद्धौ तज्जे च ज्वरे गङ्गाधरः---अथोदेशकमेगोपशयमाह--उपशयः पुनरित्या-</p>
+<p>रात्रिजागरणं रुक्षं दिवानिद्राविपरतिम् । इति विहारः । दि। हेतुःयाधिविपरीतानामिति। हेतुश्च व्याधिश्चेत्यन्वाचये</p>
+<p>इत्युक्ता हेतुविपरीता औषधात्रविहाराः । व्याधिविपरीत- द्रन्द्रः । हेतुस्तिविध उक्तः†-असात्म्येन्द्रियार्थसंयोग-प्रज्ञाप-</p>
+<p>मोप्धं यथा--- रौक्ष्यगुणतो वातवृद्धौ स्निग्धं भद्रदार्वादि- राध-परिणामभेदात् । न तु ज्वरादीनां दोषा दृष्याश्च ।</p>
+<p>कम् । अतीसारे स्तम्भनं पाठादि । विषे झिरीषः । कुष्ठे ते तपदेशे तेपामुपदेशाभावात् । व्याधिश्च प्रागिहैवाेकः : 1।</p>
+<p>खदिरः । प्रमेद्दे हरित्रा । तृष्णाझादिकं दशकं दशकम् । अतारित्रविधा व्याधयः प्रादुर्भत्रन्ति । आझेयाः सौग्या</p>
+<p>व्याधिविपरीतमन्नं यथा। रौक्ष्यगुणतो वायुवृद्धौ स्निग्धं बायव्याश्च; द्विविधाश्चापरे राजसास्तामसाइचेति । तथा रांगस्य निदानार्थकरो रोगश्चेत्युक्तं, तत् कुतो हेतुराभ्य-</p>
+<p>इतादिकम् । अतीसारं स्तम्भनं मसरयूषादि । व्याधि-</p>
+<p>विपरीतविद्वारस्त रौक्ष्यगणतो वातवृद्धौ दिवानिद्रा। न्तरो दोषदण्यात्मकोऽभिधीयते ? तस्मादाग्नेयाः पित्त-</p>
+<p>* च. नि. ८. २७। 1 च. स. ११. ४३। ‡ च. नि. १.४। § च. वि. ३. ४६। उदावतें अवाहणम् । उभयविपरीतमौषधं यथा--- शीत-</p>
+<p>सम्यगयोगेन विषमा-विषमयोगेन तत्स्वभावप्रशमार्थ</p>
+<p>तदेतुविपरीतार्थकारिणामौषधादीनाम् उपयोग इति न गुणतो वृद्धवातशोथं दशमूलमुल्गं शीतहेतुविपरतिं वात-</p>
+<p>तद्वचनानर्थवयम् । ये च व्यान्वक्षते--दोषा दूष्याश्च शोधविपरीतञ्च। उभयविपरीतमन्नं यथा---शीतनिमित्त-</p>
+<p>व्यार्थानां हेतव इति दोपविपरीतार्थकारिणामेंषिधान- बृद्धवातजे ज्वरे यवागूरुष्णा ज्वरध्नी च। ज्वरध्नी ज्वर-</p>
+<p>विहाराणां सुख़ानुबन्ध उपयोगोऽप्युपझयः।</p>
+<p>व्याथयो सात्म्यत्वादित्युक्तम् । उभयविपरातो विहारो यथा---</p>
+<p>ज्वरादयस्तेषां विपरीतविपरीतार्थकारिणामौषधान्नविद्दा- स्निग्धदिवास्वप्नजायां कफवृदौँ तज्जायां</p>
+<p>तन्द्रायाञ्च</p>
+<p>राणां सुखानुबन्ध उपयोगश्चोपशयः । दोषन्याध्युभयविप- तदभयविपरीतं रात्रिजागरणन् । अथ हेतुविपरीतार्थकारि</p>
+<p>रीतविपर)तार्थकारिणामौषधात्रविद्याराणां</p>
+<p>संखानुबन्ध</p>
+<p>शुकक्षये</p>
+<p>वृष्यं</p>
+<p>उपयोगश्च उपशय इति । तत्र यत् तु ज्वरादिच्याधिहरं</p>
+<p>पच्यमानत्रणशोथे</p>
+<p>षित्तप्रधाने पिप्पर्लाशण्ठ यादिकं,</p>
+<p>तदवद्धं दोषहरमन्यथा स रोगो जित एव न स्यात् कारण- पित्तकर उष्ण उपलेपश्च । हेुविपरीतार्थकायंत्रं यथा---</p>
+<p>तादवस्थ्यात् । दोपविषरीतादस्यायं घेदः । यद् द्रव्यं दीप- रुक्षाहारातियोगजे शुक्रक्षयं रुक्षः पुराणगोधूमो वृध्यः,</p>
+<p>विपरीतं तन्नाव द्यं व्याधि हरति । यथा वमनलङ्गने कफहरे पित्तप्रधाने पच्यमानव्रगशोधे चात्रं विदाहि द्रव्यम् ।</p>
+<p>कफगुब्मं न हरतः । उक्तंई हिन्न्नके लङ्घनसाध्ये तु कर्तरि उभयविपरीतार्थकारी विहारो यथा---भयजायां वातवृद्धौ</p>
+<p>ज्वरगुल्मयोः । तुल्येऽपि देशकालादौ लङ्घनं न च सम्मतम् ॥ भयजे च ज्वरे कामः । कामजे वा ज्वरे शोकः कोधश्च ।</p>
+<p>तथा। न वामयेत तैमिरिकं न गुल्मिनमिति । तन्नातिसक्न- भयजे वातोन्मादे त्रासनम् । अथ व्याधित्रिपरीतार्थकारि</p>
+<p>तमित्यन्ये । दोषो हि तत्र समवायी न च सभवायिकारणा- चौषधं यथा-वातजे वृद्धिसंत्ररोगे झुण्ठयादिकं यावचौषधं</p>
+<p>भावान्नियमेन कार्याभाव इति । यदि दोपो निमित्तकारण- तन्त्रेषु प्रोक्तं, छर्द्या वमनकरं मदनफलादिकम् । व्याधि-</p>
+<p>मुच्यते किमर्थ तर्हि वमनादिना दोषहरगं विथीयते न हि विपरीतार्थकारि चात्रं यथा---कफवृद्धिजं प्रमेहे पुराणा-</p>
+<p>घटादेनिमित्तानां दण्डसूत्रकुलालादीनां विनाशो घटाादि- मधुयवगोधूमाः, वातातीसारे रेचनार्थ क्षीरम् । व्याधि-</p>
+<p>विनाशार्थ विधीयते । तत्राह । दोषो निमित्तकारणं यत् त् विपरीतार्यकारी विहारस्तु-सरनेहपित्तवृद्धिजाते रिनग्धे</p>
+<p>निमित्तकारणस्थायि कार्यं तन्निमित्तकारणाभावादापे कार्य- दिवास्वप्तः, छद्यां वमनार्थ प्रवाहणञ्च। अथोभयावेपरीं-</p>
+<p>नाशो भवति, यथा वतितैलविनाशात दीपनाशः पद्भजल- तार्थकारि चौषधं यथा । कटूम्लोष्णाहारात् पित्तवृद्धौ</p>
+<p>नाशात् पद्भजनाश हाते। तरमादनियमात् समवायिनि- अम्लमामलकं पित्तहरम्। जाङ्गमाविषे मौलविषं माले</p>
+<p>मित्तामावे कार्यनाश हाते। असमवायिकारणामावात् जाङ्गमम् । अग्निप्लुष्टे चोष्णोऽगुर्वादिलेपः । उभय-</p>
+<p>तु नियमेन कार्याभावः । यथा घटरय कपालमालासंयोग- विपरीतार्थकारि चान्नं यथा---तीक्ष्णरुक्षाहारजाते पित्तरोगे</p>
+<p>स्यासमवायिकारणस्य नाशाद् घटनाशः । एवं रोगस्यापि मन्दं रिनग्धं ष्टतम् । मद्यपानोत्थे मदात्यये मदकारणं</p>
+<p>सम्प्राप्तिलक्षणस्य संयोगस्यासमवायिकारणस्य व्याधिर्श्वेषरी- मग्रञ्च । उभयविपरीतार्थकारी विहारस्तु--व्याथामाति-</p>
+<p>ताद्यौषधादिना नाशाद् विनाशः । दौषस्तत्र स्वयं निवर्तते योगजे बुद्धे वाते सम्यग्व्यायामः । तथातिव्यायामज</p>
+<p>कियान्तरेण वा। यदि व्याधिहरं यत् तदवदयं दोषहरं चोरुस्तम्मे जलप्रतरणं स्थलाकमणञ्च इति । वक्ष्यते 📫 च</p>
+<p>स्यात् तदा पुनरुभयद्विपरीताद् व्याधिविपरीतस्य भेदो रसविमाने । तत्र खल्वनेकरसेषु द्रव्येष्वनेकदोषात्मकेषु</p>
+<p>दुरुपादः स्यादिति । इत्येवमुक्तमुभयमेवासाधु । तथा हि विकारेषु रसदोषप्रभावमेकैकश्येनाभिसमीक्ष्य ततो द्रव्य-</p>
+<p>दर्श्यते । पाठादिकं यदतीसारादिहरं न तद दोषहरण- विकारप्रभावतत्त्वं व्यवस्थेत् । न त्वेवं खलु सर्वत्र । न हि</p>
+<p>पूर्वकमिति यदुक्तं तत् कथमुपपत्रं स्यात् ? दोषदूष्या दि विकृतिविषमसमवेतानां नानात्मकानां परस्परेण चोपद्दत-</p>
+<p>संयुक्ता विकियमाणा ज्वरादिरूपेण जायन्ते । ततो ज्वरा- प्रकृतिकानामन्यैश्व विकल्पनैविंकल्पितानामन्यवप्रभावानु-</p>
+<p>दयो न दोषदृष्यातिरिक्ता व्याधिहरणभेषजादिना तस्य मानेन समुद्दीयप्रभावतत्त्वमध्यवसातुं शक्यम् । तथायुक्ते</p>
+<p>नाशः स्यात् सुतरां विकृतदोषदूष्यनाशः स्यात् यतो हि समुदाये समुदायप्रभावतत्त्वमेवोपरुभ्य ततो द्रव्य-</p>
+<p>दोषदृष्यास्तत्र प्रकृतिभूतहेतवः समवायिन एव । यथा विकारप्रभावतत्त्वं व्यवसेत् । ततो द्रव्यं प्रयुक्षीतेति । अत्र</p>
+<p>मृद्रालुकादिव्यतिरिक्तो न घटः । इति वाप्यचन्द्रव वर्न जिज्ञास्यं, हेतुर्यदि असात्म्येन्द्रियार्थसंयोगप्रज्ञापराधपारि-</p>
+<p>साधु । दोषस्य हेतुज्ञम्देनानुक्तत्वाद् व्याधित्वेन ग्रइणात । णामा एवेति त्रिविधो भवति तत उत्पन्ने व्याधौ चिकि-</p>
+<p>तत्र यदुक्तमन्यैः तन्नातियुक्तं यतस्तत्र दोषः समवायी त्सार्थ हेतुविपरीतविपरौतार्थकारिणामौषथादीनामुक्योग-</p>
+<p>निमित्तं वा । न च समवायिकारणाभावान्नियमेन कार्या- वचनं व्यर्थ भवति, रोगे झृत्पन्ने निदानानामस झावात् ।</p>
+<p>मावः, किन्त्वसमवाधिकारणाभावप्रयुक्तोऽपि । सम्प्राप्ति- नैवं प्राणिनामभ्यवहृतमाहारजातं जाठरेण अझिना पकं</p>
+<p>लक्षणस्य संयोगस्यासम्वायिकारणस्य व्याधिहरीषधादिना रलेष्मादिभिः सहेकीभूतं इलेष्मादिधातुरूपेणाभिनिष्पधते,</p>
+<p>नाज्ञाद्याधिनाज्ञः स्याद, दोषस्तु स्वयं क्रियान्तरेण वा ततः इलेष्माद्धयो धातवस्तद्धेतुरुवभावा भवन्ति समाः</p>
+<p>* च. वि. १. ९। † सु. चि. ३३. १४ । निवर्तते इति । तदिदं दूषणमयुक्तं विक्रियमाणा दोषदृष्या</p>
+<p>गुणांश्च सजातीयगुणान्तरमारम्भयन्ति तथा तदा निजा-</p>
+<p>न्यपि परस्परं समवायेन मिलित्वा सजातीयविजातीयानि हि ज्वरादिरूपेण जायन्ते नातो व्याभेः पृथग्दोषदृष्या न</p>
+<p>कर्मान्तराण्यारभमाणानि</p>
+<p>विकारसमुदायात्मके वा दोषदूष्येभ्यः पृथग् जगरादय इति । दोषदूष्यसंयोगनाशो</p>
+<p>कार्ये</p>
+<p>समवयन्ति वर्तन्ते इति समवायिकारणान्येव कर्माणि यदि व्याधिहरौषधादिना भवति ततः किं स्वरूपो व्याधि-</p>
+<p>न त्वसमवायीनि कारणानि । द्रव्यगुणकर्मविकारसमुदाया- नैझ्याते, किं विकृतदोषद्रष्यव्यतिरिक्तोऽपरो व्याधिरस्ति;</p>
+<p>त्मकं हि कार्यद्रव्यम् उक्तमिति । यदि निमित्तकारणं दोष यस्य नाशो व्याधिहरौषधादिना संयोगनाशे भवति ?</p>
+<p>इति कृत्वा दोषस्थायी च ज्वरादिः व्याधिर्वतितैलनाशे सन्तापलक्षणोनहि ज्वरो दोषदूष्यव्यतिरिक्तः किं भवति ?</p>
+<p>दीप इव नक्ष्यति तर्हि कोऽन्यो दोषादिव्यतिरिक्तो दुर्ष्येण सह दोषसंयोगस्य हेतुस्तु दोषप्रकोपविशेषस्तत्सत्त्वे</p>
+<p>ज्वरादिः किं प्रकृतिको वा ? तदभावात् तद्वचनमसाधु । तत्संयोगनाशस्यासम्भवस्तस्माद् व्याभिहरौषधादिना दोष-</p>
+<p>विक्रियमाणदोषदूथ्य विकारात्मको व्याधिनोंच्यते</p>
+<p>यदि सलयप्रकोपनाशो वक्तव्यस्तत एव दोपहरत्वमुपपद्यते व्याधि-</p>
+<p>दोषतः पृथक् चोच्यते कथं तर्हि व्याधिनामानभिज्ञस्य हराणामेषभादीनामिति । यथा यथा हि दोषसञ्चयप्रकोप-</p>
+<p>तदव्याधिचिकित्सायां सामर्थ्यं दोषज्ञानेनोपपवते। नाशः स्यात् तथा तथैव द्रष्यसंयोगः शिथिलीभवाति दोष-</p>
+<p>उक्तं स्वयमेव । व्याधयोऽपरिसंख्येया भिद्यमाना भवन्ति बलहानेः । निःशेषेण दोषबलहानौ दूष्यबलहानौ च तयोः</p>
+<p>हि । रुजावर्णसमुत्थान-स्थानसंस्थाननामभिः ॥ व्यवस्था- संयोगो विनश्यति शिथिलीभावेऽपि हि वर्तते । तस्मात</p>
+<p>करणं तेषां यथा स्थूलेन संग्रहः । तथा प्रकातिसामान्यं समवायिकारणाभावात्रियमेन कार्याभावः स्यात् । न चास-</p>
+<p>विकारेषूपदिश्यते ।। विकारनामाकुशलो न जिह्रीयात् मवायिकारणं तयोः संयोगः । सोऽपि समवायिकारणं</p>
+<p>कदाचन । न हि सर्वविकाराणां नामतोऽस्ति धुवा स्थितिः॥ गुणत्वात् । अन्यथा संयोगस्य गुणत्वं व्याहन्यते । उक्तं हि</p>
+<p>स एव कुपितो दोषः समुत्थानविशेषतः । स्थानान्तरगत- पूर्वाध्याये *---समवायी तु निश्चेष्टः कारणं: गुण इति ।</p>
+<p>श्वापि विकारान् कुरुते बहून् ॥ तस्माद्विकारप्रकृतीर- कणादेन अप्युक्तम्--द्रव्याश्रय्यगुणवान् संयोगविभागेष्व-</p>
+<p>धिष्ठानान्तराणि च । समुत्थानाविशेषांश्च बुद्धवा कारणमन्यापेक्षो गुण इति समवायिकारणमित्यनुवत्योक्तम् ।</p>
+<p>कर्मे</p>
+<p>समाचरेत्।। यो द्येतत्त्रितयं ज्ञात्वा कर्माण्यारभते भिषक्।</p>
+<p>द्रव्यगुणयोः तथा ।</p>
+<p>सजातीयारम्भकत्वं साधम्यम् ।</p>
+<p>ज्ञानपूर्व यथान्यायं स कर्मसु न मुद्यति ॥ नित्याः प्राण- द्रव्याणि द्रव्यान्तरमारभन्ते गुणाश्च गुणान्तरमित्युक्तम् ।</p>
+<p>भूतां देहे वातपित्तकफास्त्रयः । विकृताः प्रकृतिस्था वाःतान् तत्र गुणस्य सजातीयगुणारम्भे यदि समवायिकारणत्वं</p>
+<p>बुभुत्सेत पण्डितः ॥ इति । एतेन विकृता दोषा एव विकारा- नोच्यते, तर्हि यो गुणो यमपरं गुणामारभते तमपरं गुणे</p>
+<p>स्तत्प्रकृतिका ज्वरादयस्तेषां प्रकृतिसमुत्थानविशेषाधिष्ठान- किंप्रकृतिकमारभते ? नान्तरेण विक्रियमाणं स्वं कोऽपि</p>
+<p>विशेषज्ञानेनानामकव्यार्थानामापे प्रक्वतिविधातेन एवोप- गुणः सजातीयमपरं गुणं शक्नोत्यारब्धुमिति । विक्रिय-</p>
+<p>घातो भवतीति कथं निमित्तकारणं दोषः स्यात् ? एवं माणो हि गुणः सजातीयमपरं गुणमारभते । यथा लोहित-</p>
+<p>पूर्वरूपावस्थायां प्रयुक्तभेषजादीनां सुखकरानुबन्धः कथ- शुक्तकृष्णा गुणाः स्वाश्रयद्रव्याश्रितकर्मणा</p>
+<p>तत्ततद्रव्य-</p>
+<p>मसमवायिकारणदोषदूष्यसंयोगलक्षणसम्प्राप्तिनाँज्ञाद्भवति १ संयोगविभागाभ्यां</p>
+<p>विक्रियमाणाः</p>
+<p>परस्परं</p>
+<p>समवायेन</p>
+<p>नास्ति हि पूर्वरूपेसम्प्राप्तिः । उक्तं हि स्वयमेव । ‡ भवि- एकीभूय पीतरूपेण निष्पद्यन्त दाति</p>
+<p>पीतगुणमारंभन्त</p>
+<p>ष्यन्त्या असम्प्राप्तिरतीताया अनागमः । साम्प्रातिक्या अपि इत्युच्यते । तत समवायिकारणानि लोहितादयः पीतगु-</p>
+<p>स्थानं नारुत्यतेंः संशयो हातः । इति । विषमा धातवो णस्य । इत्येवं निरचेष्टसमवायिकारणं गुण इति गुणत्वे</p>
+<p>दोषा दुष्याश्च व्याधय एव न तु हेतव उक्ताः। हेतवस्त त्रयोऽ- संयोगस्यापि संयोगान्तरारम्भे समवायिकारणत्वं द्रव्यस्य</p>
+<p>सात्म्येन्द्रियार्थसंयोगप्रज्ञापराधपरिणामा उक्ताः । ततो सजातीयद्रव्यान्तरारम्भे समवायिकारणवत् । कार्यद्रव्यं</p>
+<p>व्याधिविपरीताद्यौषधाहाराविहाराणा मुभयविपरस्तादिभ्यो हि द्रव्यगणकर्मविकारसमुदायात्मक तत्रारम्भकाणि द्रव्य-</p>
+<p>भेदः सुव्यक्त एव, न दुरुपपादः। यथा कामजे ज्वरे कामहरः गणकर्माणि विक्रियमाणानि स्वस्वविकारसमुदायात्मके कार्ये</p>
+<p>क्रोधः कामज्वरहरइचेति । अतीसारे पाठादिस्तदारम्भक- समवयन्त्येव वर्तन्ते नासमवायीानि । एवं साति संयोगो</p>
+<p>दोषवैषम्यात्मकव्याधितत्रिमित्तातिसारहर एवन तु गुर्वति- यद्यसमवायी स्याद द्रव्यमप्यसमवााये भवतु; तस्मात्</p>
+<p>रिनग्धाहारादिहेतुहर इति । विपरीतार्थकारिणामिति संयोगेऽपि गुणः समवयन् कार्यद्रव्ये वर्तते । इति कथमसम-</p>
+<p>निदानसमानधर्मिणामपि प्रभावाद् रोगोपशमकारिणामिति वायिकारणमुपपद्यते । तस्नादसमवाधिकारणमेव नास्ति</p>
+<p>नार्थः । निदानसमानथमिणो न व्याधिविपरीतार्थकारिणः गणकर्मणामसमवायिकारणत्ववचनं भ्रान्तानां ततस्तद-</p>
+<p>किन्त निदानविपरातार्थकारिण इति । तस्माद हेतुव्याध्यु- साधु । कर्माण्यापि स्वस्वाश्रयद्रव्याणि परस्परं संयोज्य</p>
+<p>भयसमानधर्माणोऽपि प्रभावाद् हेतुव्याध्युभयविपरतिानाम् विभज्य यथा तत्सजातीयद्रव्यान्तरमारम्भयन्ति</p>
+<p>औषधादीनामर्थकारिण इत्यर्थ: ।</p>
+<p>तदा</p>
+<p>च. स. १. ५१। ीच. स. १८. ४२-४८।</p>
+<p>मैच, श्रा, १, १२।</p>
+<p>१० संप्राप्तिलक्षणम् ।</p>
+<p>₅यापारविशेषः । प्रकारश्च व्यापारभेदः । निदानस्वभावेन</p>
+<p>यादृशस्वभावो दोषो भवति स तस्य प्रकारः । यावतांशेन २२०----सम्प्राप्तिरागतिर्जातिारत्यनर्थान्तरं च्याधेः।</p>
+<p>यस्य दोषस्य, चयप्रकोपौ तत्करपना च व्यापारभेदः । सा सङ्ख्याप्राधान्यविधिविकल्पबलकालविशेषे भिं-</p>
+<p>बलकालश्च दोषाणां व्यापारभेदः । चते ॥ १० ॥</p>
+<p>इत्येते दोषाणां दूष्यसंयोगे स्वस्वक्रियेव व्यापारा- एष उपशयः पूर्वरूपे प्रयुक्तो भविष्यवाधि बोधयाति।</p>
+<p>स्तानाह---सा सङ्खया प्राधान्यविधिविकल्पूबल्कालविशेषे- उत्पन्ने व्याधी प्रयुक्तो वर्तमानं व्याधि बोधयति। जाय-</p>
+<p>भिंचते । इति । सा सत्तानुकूला किया सम्प्राप्तिः सङ्घया- मानन्तु व्याधि किं वोधयाति न वाऽथ चेद्वोधयांते कदा</p>
+<p>दिभिः पञ्चभिर्भेदैभिषते ॥ ५ ॥ प्रयुक्तो बोधयतीत्यतः सम्प्राप्तिमाह-सम्प्राप्तिरित्यादि । सम्प्राप्तिरागतिर्जातिरित्यनर्थान्तरं व्याधेः इति । सम्प्राप्ति</p>
+<p>११ संख्यालक्षणम रिति भावे क्तिच। जातिरित्यपि जनेभीवे क्तिच्। आग-</p>
+<p>२२१-सङ्ख्या तावदष्टौ ज्वराः पञ्च गुल्माः सप्त तिरित्यपि आगमेभावे क्तिन् । य एवाथों जनेः स एवार्थः</p>
+<p>कुष्ठानीत्येवमादि ॥ ११ ॥ सम्प्राभ्यामापेः स एव आङ्रेपूर्वगमेरित्यनर्थान्तरमित्युक्तम्। जनी प्रादुर्मावे इति सत्तानुकूलव्यापारो जनिधाल्वर्थः ।</p>
+<p>गङ्गाधरः---सङ्खया तावदित्यादि । सङ्खया तावत हो जन्यर्थस्वरूपो वाह्यभावः क्तिचप्रत्ययार्थः । स च सत्तानु-</p>
+<p>ज्वरौ पुनरष्टौ ज्वराः पञ्च गुल्मा इत्येवमादयः । यद्यपि कुल्व्यापारस्वरूपः । सदिति । यतः स सत्ता सङ्घावः</p>
+<p>यों भावो जायते स एक एव जायते नानेकतया जायत प्रकातिभूतकारणानां रूपान्तरेण अभिनिष्पन्नानामनुष्टत्ति-</p>
+<p>इति, तथापि स भावः सर्व एव कतिथा जायत इति । तत् हेतुः । उत्पन्नो येनोत्तरकालं वर्तते स स्वकारणसमवाय एव</p>
+<p>सामान्यस्य सङ्ख्याज्ञानार्थं सङ्ख्योपदेशः । सत्ता। सा द्विधा सामान्यं विशेषश्च। आरम्भकद्रव्याणां स्वस्वक्रियाजन्यपुनःपुनःसंयोगविभागाभ्यां विक्रियमाणानां<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">7</a></sup><sup id="fnref:p152-2"><a class="footnote-ref" href="#fn:p152-2">8</a></sup><sup id="fnref:p152-3"><a class="footnote-ref" href="#fn:p152-3">9</a></sup></p>
+<p>भिव्यज्यते व्यज्यते चास्ये। त्तरकालं यथावलं प्रकृतिसम- २२४-समवेतानां पुनदेषिणामंशांशबरूविकल्पो</p>
+<p>विषमसमवायतो लक्षणं किञ्चिदन्यद बालस्य रेतःश्मश्र- विकल्पोऽस्मिन्नर्थे ॥ ५४ ॥</p>
+<p>दन्तादिवदिति । एवमेषा सम्प्राप्तिर्व्यार्थानां प्रत्यश्चादि- गङ्गाधरः-अथ विकल्पः । समवेतानामिति । रोक्ष्यादि-</p>
+<p>भिरुपलब्धौ कारणम् । यदि होवं नाभविष्यन्न तदा तादु- गुणानां यावता गुणेन कुपितो यो यो दोषः कार्यमारभमाणः</p>
+<p>व्येण प्रत्यश्चादिभिव्धंशास्यत। सम्प्राप्तिश्चेषा व्याधीनां परस्परं समवैति, तस्य तस्य दोषस्य तावान् गुणोंऽशस्त-</p>
+<p>समानप्रसवात्मिका सामान्यभूता जातिराकृतिग्रहणा। त्ततू प्रत्येकमंशीशस्ततो दोषाणां तेषां समवेतानां बलस्य</p>
+<p>स्वस्वा तु विशेषभूता जातिर्जन्मोच्यते । प्रातिक्षणं हि विकल्पः विशेषेण कल्पना, कस्य दोषस्थ किम्मितं वल तस्यावधारणं कल्पनेत्यारेमन्नथें विकल्प इति । एप विकल्प-</p>
+<p>भावानां नित्यगत्वस्वभावादुपादानसातत्याचारम्भकहेतवः</p>
+<p>प्रागयथामृतत्वं प्रकृतिस्थं धिकृतिस्थं वा तथामृतत्वेनोत्तरा- श्चिकित्साविशेषार्थ भवति। एवं विकल्पेन दोषवलं विद्यायते</p>
+<p>वस्था यथोपादानमारभमाणाः प्रागवस्थाभङ्गं कुर्वन्तीति तथा कार्लवरोषेणापि ।</p>
+<p>प्रतिक्षणमवस्थान्तरगमनमपि जन्मोच्यते, तच स्वा स्वा</p>
+<p>१५ वलकालविशेषलक्षणम्</p>
+<p>जातिः सम्प्राप्तिरागतिरित्यनर्थान्तरत्वात् । ततः पुरुषस्य २२५-बलकालविशेषः पुनर्व्याधीनामृत्वहोरात्रा-</p>
+<p>बाल्ययौवनमध्यमस्थाविर्यवद्यार्थानामुत्तरकालं वृद्धिहासा- हारकालविधिविनियतो भवति ॥ ६ ॥</p>
+<p>दिकं यथोपादानं भवति । तत्रापि प्रागवस्थायां भविष्यदु- गङ्गाधरः--ततो वलकालविशेषमाह- बलकालविशेषः</p>
+<p>त्पत्तिरुत्तरावस्थारञ्भपूर्वकप्रागवस्थाभङ्गो वर्तमानोत्पत्तिस्त- पुनरिति । ऋतवो वसन्तादयः अहोरात्रः आहारश्च तेषां</p>
+<p>रसमाप्तौ त्वर्तातोत्पत्तिरित्येवमुत्पत्ति र्जातिः स्वा स्वा सम्प्रा- कालविधिना विनियतोऽवधारितो भवति । यस्य दोषस्य यो</p>
+<p>प्तिस्त्रिकाला । बलकाल विशेषः स ऋत्व। दिभिरवधार्यते तद्देषजः याधेरपि तैः</p>
+<p>आगन्तुव्यार्थानामापे प्रागेव कारणतो जायमानानाम- कत्वादिभिर्बलकालविशेषोऽवधार्यते । वसन्ते वलवांश्चे-</p>
+<p>न्तरेणादोषसम्बन्धं धातुवैषन्ये जाते तद्विषमधातुव्यापारेण द्याधिर्भवति, तद्याध्यारम्भकं कर्फं श्रापयाति वसन्तः,</p>
+<p>तथैव सत्ता निष्पद्यते। इति सम्प्राप्तिर्जातिरित्यस्य नाप्रसङ्गः। कफजदचेद् याथिर्वसन्ते स वलवान् भवाते । यस्य यीष्मे</p>
+<p>यस्तु यथा दुष्टेन दोषेण यथा चानुविसर्पता । निर्वृत्तिराम- बलं तस्यारम्भकं पित्तमिति मीष्मो ज्ञापयाति । यस्य</p>
+<p>यस्यासौ सम्प्राप्तिजातिरागतिरिति व्याचष्टे* तदसाधु, प्रावृषि बलं तस्वारम्भको वायारोति प्रावृट ज्ञापयाति ।</p>
+<p>दोषसम्बन्धामावादागन्तुषु । तसाज्जन्मापि ज्ञानकारणं वर्षासु यस्य बलं तस्यारम्भकः कफ इति वर्षा झापयन्ति ।</p>
+<p>भविष्यदुत्पत्तिमान् भावः पूर्वरूपेेग ज्ञायते । वर्तमानोत्पत्ति- यस्य शरदि बलं तस्यारम्भकं पित्तामीति शरजुज्ञापयाति ।</p>
+<p>मांस्तु सम्प्राप्तिकाल्कितत्तल्लक्षणेन । अतीतोत्पत्तिमांस्तु वस्य हेमन्ते वलं तस्यारम्भको वायुरिति ज्ञापयति हेमन्तः।</p>
+<p>वर्तमानो भावो व्यक्तलक्षणेन । यस्यैवं त्रैकालिकोत्पत्ति- एवं पूर्वोक्ने यस्य बलं तस्यारम्भकः कफ इति ज्ञापयति</p>
+<p>र्नास्ति तत्रास्ति न च ज्ञायते। सर्गावस्थायां परं ब्रह्म पूर्वातः । यस्य मध्याहे बलं तस्यारम्भकं पित्तभिति</p>
+<p>चावस्थान्तरमासाद्य गायत्री बभुवेति तत् सर्व यज्जः- मध्दाहो ज्ञापयति । यस्यापराके वलं तस्यारम्भको वाय-</p>
+<p>पुरुषीये दर्शितमिति । तस्माज्जन्मापि भावानां प्रत्यक्षादि- रित्यपरात्नो ज्ञापयांते । एवं प्रदोषे यस्य बलं तस्यारम्भवः</p>
+<p>ज्ञानहेतुर्निदानादिवट्र्बोधकमेव न तुरूपादिवद्विषयत्वेन, कफ इति प्रदोषो शापयाति । यस्य मध्यरात्रे बलं तस्यार-</p>
+<p>विषयो हि घटादिवदाक्वतिसमुद्रायो वातादिज्वरादिस्तेन * म्भकः पिन्नमिति ज्ञापयति मध्यरात्रः । यस्य रात्रिशेषे</p>
+<p>च कपालादीनामिव वेपथ्वादीनामाक्रतीनां स्वज्ञाने विषयत्वे बलं तस्यारम्भको वायुरिति ज्ञापयति रात्रिशेषः । आहा-</p>
+<p>सिद्धे समुदायस्य ज्ञाने लिङ्गल्वेनानुमित्यादिषु हेतुत्वात् रकालस्तु भुक्तमात्रं पच्चमानकालः जीर्णकाल्श्व। यस्य</p>
+<p>यावत्समवायिसमवायस्तु सत्ताजातिः सामान्यविंशेषरूपा- भक्तमात्रकाले वलं तस्यारम्भकः कफ इति ज्ञापयति</p>
+<p>सामान्यविशेषाक्वतिभ्यामनुमीयते इति । भूक्तमात्रकालः । यस्य पच्यमानकाले बलं तत्यारग्भकं पित्तामिति ज्ञापयति पच्यमानकालः । यस्यान्ने जीर्णे वलं</p>
+<p>यत् तु फलांवेशिष्टव्यापारात्मकं व्याधेर्जन्म सम्प्रााप्ति- •</p>
+<p>रित्यभिप्रायेणोक्तं— तस्यारम्यको वायुरिति ज्ञापयति जीर्णकालः । इत्येवं</p>
+<p>यथा दुष्टेन रोषेण यथा चानुविसर्पता। निर्वृत्तिराम- सत्तानुकुलव्यापारः सम्प्राप्तिः । प्रतिरोगं वध्यते हि</p>
+<p>यस्यासौ सभ्याप्तिर्जातिरागातीः इति । अत्रामयस्येक्ते ज्वर- सम्प्राप्तिः सर्वत्रेव । तत्तत्स्थानसंश्रयिणो दोषाः पूर्वरूपाणि कुर्बन्तः प्रज्ञापराधात्र प्रतिक्रियन्तेऽथ ते दूग्यानादाय</p>
+<p>त्वादिरूपेण दोषस्य दोषात्मकत्वाच्छारीरव्याधीनामिदन्तु स्वस्वक्रियाभिः परस्परं संयुज्य विभज्य समवेत्य सर्वत्रैवे-</p>
+<p>लक्षणं निजमानसव्याध्यभिप्रायेण बोध्यम् , अन्यथागन्तु- की भूय तत्तद्याधिरूपेण जायन्त इति स म व्याधिर्मवती-</p>
+<p>व्याधिसम्प्राप्तौ तस्याव्याप्तिः दोषदुष्ट्रचभाव।त् । चरका- स्यच्यते । तदा स्वरूपते जातः सर्वेच्यार्थिगर्भान्निष्कान्तो</p>
+<p>चार्यस्तु सर्वसम्प्राप्तिव्यापकत्वाभिप्रायेण सम्प्राप्तिः आग-</p>
+<p>† अ. ह. नि. १. ८।</p>
+<p>* अ. ह. नि. १.८।</p>
+<p><em>Scan pages 134–153 of the <a href="https://archive.org/details/dli.ministry.09889">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p135-1">
+<p>बिन्दुरूपं नरो दृष्ट्वा न कुर्वात क्रियां क्रसित्&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>निदानलक्षणम् ।</p>
+<p>दूष्या इति व्याख्याय दोषाणामिःतिकर्तव्यतायाश्च इति-</p>
+<p>तत्र निदानं कारणमित्युक्तमंग्रे ॥ ६ ॥ २१६-</p>
+<p>कर्तव्यतान्तरभावात्र निदानत्वं किन्तु सम्प्राप्तित्वामेति गङ्गाधरः-अथ सम्प्राप्ति।रेह व्याधिविद्यानहेतुषु नोच्यता-</p>
+<p>सुश्रुतेन वातादीनां निदानत्वमुक्तम् । [Skt.] मिति चेन्ना । यतो निदानेन जातस्यापि व्याधेः आरम्भक-</p>
+<p>व्याधीनां वातपित्तश्रेष्माण एव मूलं तछिङ्गरभाद दृष्टफल- दोषाणामंशांशविकत्पानुबन्ध्यानुबन्धरूपप्राधान्याप्राधान्य --</p>
+<p>त्वादागमाच' इति व्याचष्टे, तन्न सङ्गतम् ; अद्रव्यभूतेष्व- बल्कालादिझानं सम्प्राप्तिमन्तरेण न स्यात् ततो व्याधेर-</p>
+<p>साल्प्येन्द्रियार्थादिष्वत्युग्रज्ञब्दादिषु परुषवागादिषु लक्षुग- शेषविशेषेण स्यात् न चाविशेषविशेषेण व्याधेर्ज्ञानमन्तरेण</p>
+<p>रयाप्रसङ्गात सेतिकर्तव्यताकरवामावात् द्रव्यभूतानाभिति- विशेषेण चिकित्सा भवाति । वक्ष्यते च ‘रोगमादौ परीक्षेत</p>
+<p>कर्तव्यतास्वप्रसङ्गाच्च । निदानार्थकरेषु विषमवातादिषु ततोऽनन्तरमौषधम् । ततः कर्माभिषक् पश्चाज्झानपूर्व</p>
+<p>ज्यरादिषु चातिप्रसङ्गात्। ऽसुश्रते तु ‘सर्वेषाञ्च व्याधीनां समाचरेत्' ॥ इति । इत्यन्न व्याधिज्ञानार्थमिहोपदिष्टेषु</p>
+<p>वातापत्तरहेष्माण एव मूलं तछिङ्गल्वात्' इत्युक्तं न निदान- पश्चसु निदानादिषु चिकित्सार्थं पुनस्तत्र नैतानि वाच्यानि</p>
+<p>वातादिप्रकृतिकत्वमुक्तं तेन</p>
+<p>मुक्तम् तछिङ्गरवादित्यनेन मबन्ति ।</p>
+<p>सर्वेषां व्यार्थानामिति वातादिप्रकृतिकानां</p>
+<p>व्यार्थनिां पञ्चानामेषां निर्देशान्निदानस्थानग्रन्थोऽपि निदान-</p>
+<p>ज्बरादीनां मूलमित्युक्तं न त्वागन्तुव्याधीनां न वा कामा- शब्देनोच्यते । तत्रार्थं निरुक्तिरियं--निदीयते निबध्यते</p>
+<p>दीनां मानसव्याधीनां मूलमुक्तं तस्माद् विषमवातापित्त- हेत्वादिसम्बन्धो व्याधिरनेनास्मिन् वेति निदानं निदान-</p>
+<p>श्रेष्माणो न निदानं किन्तु क्किारा एव।=पत उक्तं विकारो स्थानम् । या गौः कामदुघा न तां निददीतेति निवन्धनाथं</p>
+<p>धातुवैषम्यम्' इति तच भातुवैषम्यं निदानार्थकरं निदानार्थ- निष्र्वदाञो व्यासेन प्रयुक्तत्वात् । हेतुलक्षणनिदँशान्नि-</p>
+<p>करज्वरादिव्याधिवद्वयाधिरेव । तत्र †सुश्रुते च पुनरुक्तं तद् दानानीति षोडशेति सुश्रुतवचनाच । नैषा निरुक्तिः</p>
+<p>यथा--- ‘‘ भयोऽत्र जिह्नास्थं--- किं वातादीनां ज्वरादी- ूष्ठश्रुतवचनेन संगच्छते हेतुलक्षणनिदेशादित्युक्तेः, निवन्ध-</p>
+<p>नाञ्च नित्यः संरलेषः परिच्छेदो वेति ? शर्दि नित्यः नोक्स्यभावात् । करणाधिकरणयोश्च ल्यूट प्रन्थायें पुंलिङ्ग-</p>
+<p>संस्लेगः स्यात् ताईं नित्यात्राः सर्वे एव प्राणिनः स्युः। खप्रसङ्गाच्चाध्यायार्थे च । स्थानार्थे चेन्निदानार्नति</p>
+<p>अथाप्यन्यथा वातादीनां ज्वरादीनाञ्चान्यत्र वर्तमानाना- षोडशेति अभ्यायायं निदानानीति नपुंसकरवानुपपत्तिश्च ।</p>
+<p>मन्यत्र लिङ्गं न भवतीति इत्वा यदुच्यते वातादयो ज्वरा- हेतुलक्षणनिर्देशादिति निर्देशोक्त्या निदीयन्ते निर्देश्यन्ते</p>
+<p>दीनां मूलानीति । ’’ तरमात् सर्वेषां व्याधीनामिति निदानादीनि याद्मिन् तन्निदानं निदानस्थानं पृषोदरा-</p>
+<p>ज्वरादीनां न तु धातुवैषम्यागन्तुव्याधीनाम्; किं हि वात- दित्याद रूपसिद्धिः । इयमपि निरुक्तिर्न साधुः । निदा-</p>
+<p>वैषम्यस्य वातवैषम्यं मुलम् ? तत्रोत्तरञ्चोक्तं---‘‘ दोषान् नानीति षोडरोति षोडहाध्यायपरत्वान्नपुंसकत्वानुपपत्तेः ।</p>
+<p>प्रत्याख्याय ज्वरादयों न भवन्ति, अथ च न तित्यः .हेतुलक्षणनिर्देशा दित्युक्त्या निदानशब्दे निपूर्वदिशेः प्रयो-</p>
+<p>सम्बन्धो यथा हि विद्युदाताशानिवर्षाणे आकाशं प्रत्याख्याय गाभावात् । एवञ्च निदानशब्दस्य हेतुलक्षणवचनस्य</p>
+<p>उपचार्रतत्तद्रयाधेहेत्लक्षणानेदेशादाते.</p>
+<p>न भवन्ति, सत्यप्याकाशे कदाचिन्न भवन्ति अथ च तत्तदध्यार्थ</p>
+<p>निमित्ततस्तत प्वोत्पधन्ते । तरङ्गुदुदुदुदादयश्च उदकविशेषा अन्यया नपुंसकालिङ्गानुपपात्तीर्निदानानति,</p>
+<p>अध्याय- विशेषणस्वेन पुलिङ्गप्रसङ्गदचेति।</p>
+<p>एव। एवं वातादीनां ज्वरादीनाञ्च नाप्येवं संइलेषो न</p>
+<p>‡ च. स. १०. ११। "+ च. स. १०. १४।</p>
+<p>इ.च.च. इ. ५०-५१। ÷च. इ. ५.४-५।</p>
+<p>× च. वि.&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-2">
+<p>८। [Skt.] च. सू. २०. २०। + च. नि. ८. १७।</p>
+<p>[Skt.] स. स. २४.८।</p>
+<p>ऽ स. स. २४. ८।</p>
+<p>ी छ. स. २४. ११ ।&#160;<a class="footnote-backref" href="#fnref:p144-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-1">
+<p>उक्त्वा चोवाच । तेषामेवमभिनिविष्टदोषात् प्रादुर्भविष्यतां</p>
+<p>व्याधिरापि नास्ति, तस्य लक्षणमप्यव्यक्तव्याधिवोधकत्वाद- व्याधीनां पूर्वरूपप्रादुर्भावस्तत् प्रतिरोगं वक्ष्याम इति ‡</p>
+<p>व्यक्तं लक्षणं तच पूर्वरूपं भवतु; तरमादव्यक्तलक्षणं न</p>
+<p>पूर्वरूपम् । अथाव्यक्ताखमीषद्यक्तांखामिति चेन्न, ज्वराति- तत्र पूर्वरूपागते चतुर्थः क्रियाकालः । अत जर्म्व व्याधि-</p>
+<p>सारादीनां यानि पूर्वरूपाणि तानि व्यक्तान्येव नेषद्यक्तानि दर्शनं, तत्र पञ्चमः कियाकाल इति । भवाते वचात्र । सञ्च-</p>
+<p>न च येन दोषविशेषेणानधिष्ठित उत्पित्सुर्व्याधिर्लक्ष्यते यञ्च प्रकोपञ्च प्रसरं स्थानसंश्रयम् । व्यक्ति मेदञ्च यो</p>
+<p>तत पूर्वरूपम् । एकशो दिशो वा समस्तावा दोषा हि वेत्ति दोषाणां स भवेदाभिषगिति ॥ ६ ॥</p>
+<p>सङ्चिताः प्रकुपिताः प्रसताः तत्तत् स्थानं संश्रिताः पर्व-</p>
+<p>† सु. स. २१. २८। [Skt.] सु. सू. २१. ३३। ‡ सु. सू. २१. ३४। [Skt.] सु. स. २१. ३६। इ. च. नि. १.३३ँ। = सु. उ. ३९.२५-२६ । X च. चि. ८.३५।&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>त्यस्य लक्षणं कृष्णत्वङ्नखाँदिकं तत्समुदायात्मकमर्शं इति विश्तत्येनं मृत्युर्ज्वरपुरःसरः । अन्यस्थापि च रोगस्य&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-2">
+<p>च. चि. १७. ६७। 1 अ. इ. ाने. १. ५। ‡ च. नि. ८. ४०। [Skt.] च. इ. ५. ४-५। &#36; स. २५.१८।</p>
+<p>१५-नि.&#160;<a class="footnote-backref" href="#fnref:p148-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>प्राधान्यलक्षणम् रूपान्तरेण समानप्रसवात्मिका सत्ता सामान्यं जातिरिख-</p>
+<p>२२२-प्राधान्यं पुनर्दीषाणां तरतमाभ्यामुपलभ्यते च्यते। यथा ब्राह्मणानां निखिलानां समान एव प्रसत्रः ।</p>
+<p>तत्र द्वयोस्तरास्त्रिषु तमः ॥ १२ ॥ असमानप्रसवात्मिका सत्ता प्रत्येकशो जातिः । जन्मविशेष</p>
+<p>गङ्गाधरः-प्राधान्यामित्यादि। व्याध्यारग्भे खल्वेकैको उच्यते । यथा बाह्यणानामेकैकस्य प्रसवोऽसमानः, उक्तञ्र</p>
+<p>दोषरचेद्याधिमारभते तत्र प्राधान्यं न सम्भवति । प्राधान्यं</p>
+<p>सामान्यजन्मनोरिति । तत्रेदं सामान्यजाति- जातिः</p>
+<p>हि सापेक्षम् । यडच व्याधि द्वौ वा त्रयो वा दोष। आरमन्ते लक्षणम्, विशेषजातिस्तु प्रतिरोगं वक्ष्यते । उत्पन्नानां</p>
+<p>तत्र प्राधान्यमेकमपेक्ष्यापरस्य भवति । तत्र द्वयोस्तरः । भावानां समवायिकारणसमवायो यावन्तं कालं वर्तते</p>
+<p>द्वयोर्मध्ये यस्तर उत्कृष्ट: अधिकलिङ्गस्तस्य प्राधान्यम् । तावन्तं कालं तेषामुत्पत्तेरनु पश्चाद्वतिरित्यनुवृत्तेहेंतुः</p>
+<p>त्रिपु तम इति त्रिषु दोषेषु मध्ये यस्तम उत्कृष्टोऽधिकलिङ्ग- समवायः सत्तोच्यते । तस्याश्च सत्ताया अनुकूल्व्यापारः</p>
+<p>स्तस्य प्राधान्यम् । लिङ्गतारतम्याभ्यां प्राधान्यं दोषयो- प्रकृतिभूतद्रव्याणां स्वस्वकियाभिः परस्परं पुनःपुनःसंयोग-</p>
+<p>दोंबाणां विज्ञायते। विभागों जनायेत्वा निष्पाद्यते तत्तत्कार्याणां स्वरूपनिष्पत्तौ सर्वावयवसमवाय इति । ज्ञारीरव्याध्युत्पत्तौ तु स्वकारणैः&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-2">
+<p>विधिलक्षणम् दुष्टानां दोषाणां दृष्टिवेंद्रुया, संग्रहेण द्विधा प्राकृती वैकृती</p>
+<p>२२३-विाधिर्नाम द्विविधा व्याधयो निजागन्तुमेदेन च। प्राकृती यथा स्वलक्षणर्तुंकसंवत्सराहोरात्रभुक्तांशका-</p>
+<p>त्रिविधास्त्रिदोषभेदेन चतुर्विधाः साध्यासाध्यमृदु- लकृतचयुष्क्रोपो । वैकृतो दुष्टिः पुनः ऋतूनां यथाखलक्षण-</p>
+<p>दारुणमेदेन पृथक् ॥ १३ ॥ धीनातिविपर्ययेण या दुष्टिर्निदानसेवाभिश्च। सा च द्विया दुष्टिरेकशो दिशः सर्वश्र । वृद्धौ क्षये च । रजस्तमसोइचैव</p>
+<p>गङ्गाधरः-विधिस्तु प्रकारः सङ्खया भेदमात्रम् । सजातीय दुष्टिरेकशो द्विशश्च । तत्र शारीरदोपाणां सांसर्गिकी</p>
+<p>विजाती देषु पञ्च बाह्यणाः पञ्च बाह्यणक्षत्रियाः। दुष्टिद्विंधा प्रकृतिसमविषमसमवायाभ्यां भवाते *। तत्र सम-</p>
+<p>प्रकारस्तु सजातीयेषु भिन्नेषु धर्मान्तरेण उपपत्ति: । निजः समवायात् षट्पञ्चाशत्, एकशः पडिति, वृद्धिश्वयोर्दाष-</p>
+<p>शारीर दोषजत्वेन धर्मेणैकप्रकारः । आगन्तुकरणजत्वेन धर्मेण ष्टिथा। विषमसमवायात् तु नियमो नास्ति। एवं दुष्टौ</p>
+<p>अपरप्रकारः । इति तत्तद्वर्भ झापयति विधिः । तस्य स्वामावाद् यस्मिन् व्याधी यावती दुष्टिस्तावती संख्या</p>
+<p>प्रयोजनं यथोदुर्वगत्वधर्मकं रक्तपित्तं नोद्र्वहरणसाध्य तस्य व्याधेः सर्वश इति सत्तानुकूला सङ्घवा व्यापारविशेषः।</p>
+<p>किन्त्वधोहरणसाध्यमधोगत्वधर्मकमूद्ध्वंहरणसाध्यं नाधोहरण- आगन्तुजेष्वपि सङ्ख्या सत्तानुकूला व्यापारभेद एव ।</p>
+<p>साध्यामीति । एष विधियेन नोक्तस्तस्य भ्रमः । दोषाणां तथे दुष्टानां दिशो बहूनाञ्च प्राधान्यमप्राधान्यव्च&#160;<a class="footnote-backref" href="#fnref:p152-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-3">
+<p>च. वि. १, १०।&#160;<a class="footnote-backref" href="#fnref:p152-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-27.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: निदानपरिशिष्टप्रकरणम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+निदानपरिशिष्टप्रकरणम्
+</div>
+</div>
+</a>
+<a href="chapter-29.html" class="md-footer__link md-footer__link--next" aria-label="Next: आतुरपरीक्षाप्रकरणम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+आतुरपरीक्षाप्रकरणम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

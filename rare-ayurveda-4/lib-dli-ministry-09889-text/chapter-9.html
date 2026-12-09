@@ -1,0 +1,803 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-dli-ministry-09889-text/chapter-9.html">
+<link rel="prev" href="chapter-8.html">
+<link rel="next" href="chapter-10.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. श्रीमद्वाग्भटविरचितः निदानस्थाने - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. श्रीमद्वाग्भटविरचितः निदानस्थाने
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">अष्टाङ्गसङ्ग्रहः (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+आयुर्वेदकल्पतरुः तृतीयः प्ररोहः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टाङ्गसङ्ग्रहः निदानस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टाङ्गसङ्ग्रहनिदानस्थाने संक्षिप्तो विषयानुक्रमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+संपादकीयं निवेधनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैद्यवराणामाभिप्रायाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयप्रवेश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+निदानस्थानस्य विस्तृतो विषयानुक्रमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+निदानपरिशिष्टम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. श्रीमद्वाग्भटविरचितः निदानस्थाने
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-9.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. श्रीमद्वाग्भटविरचितः निदानस्थाने
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_1" class="md-nav__link">
+<span class="md-ellipsis">
+रोगनिदानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 श्रीमद्वाग्भटविरचितः निदानस्थाने
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. प्रथमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. द्वितीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. तृतीयोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. चतुर्थोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. पञ्चमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. षष्ठोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सप्तमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अष्टमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. नवमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दशमोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. एकादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. त्रयोदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चतुर्दशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. षोडशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अष्टाङ्गसङ्ग्रहसारभूतम् निदानस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+निदानपरिशिष्टप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+रोगपरीक्षाप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+आतुरपरीक्षाप्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+अञ्जननिदानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+वैद्यविनोदनिदानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+निदानस्थानस्य सूत्रसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+रोगलक्षणकोशः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_1" class="md-nav__link">
+<span class="md-ellipsis">
+रोगनिदानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 श्रीमद्वाग्भटविरचितः निदानस्थाने
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: श्रीमद्वाग्भटविरचितः निदानस्थाने<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="_1">रोगनिदानम्<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p>a Gundhi Nillo Contro Jor He Arts 481 ANT S</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0038.jpg" alt="Page 38 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 38.</strong> Page 38 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 38–38 of the <a href="https://archive.org/details/dli.ministry.09889">original scan</a>.</em></p>
+<h2 id="11">1.1 श्रीमद्वाग्भटविरचितः निदानस्थाने<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>पुण्यपत्तनस्थायुर्वेदविद्यालयप्रधानाध्यापक-पण्डितरामचन्द्रशास्त्रिकिझवडेकरेण प्रतिसंस्कृत:</p>
+<p>महामहोपाध्यायेन्दुविरचितशशिलेखाख्यव्याख्यया्रसमेतश्च</p>
+<p>श्रीमद्वाग्भटविराचितः</p>
+<p>निदानस्थाने</p>
+<p>सर्वरोगनिदानं प्रथमोऽध्यायः ।</p>
+<p>२-इहेत्यादि । इह मनुष्यलोके कृतयुगे विगता राग-</p>
+<p>( उपोद्धातः )</p>
+<p>द्वेवादयो द्वन्दाः छेशा येषां ते तथोक्ताः । जितानि लोम- स्त्रस्थाने स्वस्थवृत्तमुतम्, आतुरवृत्तं तु वह्रभिधेय-</p>
+<p>अमादीनि यैः। निष्परिग्रहाः स्वच्छन्दचारिणः।तथाविधाः स्वात् सुत्रितम् । तस्य चातुरवृत्तस्य स्वस्थवृत्तस्य च शरीर-</p>
+<p>पुरुषा बभूबुः । तेषामिति । प्रथमयुगे तेषां पुरुषाणां पुण्य- परायत्तत्वात् द्वितीयस्थाने. जन्मनः प्रभृति शरीरं निर्णी-</p>
+<p>बलेन पृथिव्यादीनां सर्वगुणसमुदायाद्धेतोरचिन्त्यान्यत- तम् । सम्प्रति तु व्याधिनिर्णयस्यावसरः । तेषां च व्याधीनां</p>
+<p>क्याण्यतिशयितानि रसादीनि येषां सस्यादीनाम् । ते निर्णयेऽयं कमः-प्रथमं तेषां कारणं प्रदर्शयितव्यम् । तदनु</p>
+<p>पुरुषास्तानि सस्यादीन्योषधीश्रोपयुञ्जानास्तदा सत्यादि- लक्षणानि, एतावता चाधिगतस्वरूपाणां यथारवं प्रतीकारः।</p>
+<p>गुणयोगाच सुरसमानतेजसो रूप।दिसंपन्ना नीरुजो दार्धा- अतो निदानलक्षणपरिज्ञानार्थ तृतीयस्थानस्यारम्भः ।</p>
+<p>युषश्च बभूवुः । प्रसादो निर्मलत्वम् । उपचयो महत्त्वम् । चिकित्सितं तु बहुवक्तव्यत्वाचतुर्थे वक्ष्यते । निदानप्रधान-</p>
+<p>संहननं काठिन्यम् । साराणि त्वयक्तादीन्युक्तानि २ त्वात् स्थानस्य निदानव्यपदेशः । निदानं च द्विविधम् ।</p>
+<p>टिप्पणी---टीकायामुक्तानीति अ. सं. शा. ५७७।</p>
+<p>किञ्चिदिशिष्टरोगाश्रयम् । किञ्चित्सकलरोगानुयातम् ।</p>
+<p>३ नष्टकृतयुगपरिणामः । तत्तु प्रत्यध्यायं निर्देध्यते । सव.लरोगव्यापकानिदानपारि-</p>
+<p>३-अइयति तु कृतयुगे युगस्वभाषात् क्रमेण परि- ज्ञामार्थ प्रथमोऽध्याय आरभ्यते-</p>
+<p>हीयमाणसर्वगुणेषु पृथिव्यादिषु र्शरोरेषु च धर्मात-</p>
+<p>१ प्रतिज्ञा।</p>
+<p>क्रमात् पुरुषेष्ववर्यंभाविनो निरपेक्षरूक्षाभिरुपेक्षिता १-क्रेथातः सर्वरोगनिदानं च्याख्यास्यामः। इति-</p>
+<p>देवताभिर्ज्वरादयः प्रादुरभूवन्निति सर्वरोगाणां सामा- हसाहरात्रेयादयो महर्षयः ॥</p>
+<p>न्यतः संभवः ३ १--अर्थत्यादि पूर्ववद्याख्येयम् । रोगा ज्वरादयोऽनुक्ताः ।</p>
+<p>३-पुराकल्पे च द्विविधो रोगाणां संभवहेतुः सामान्य- निदानं कारणम् । तच द्विविधम् । किञ्चित् पुराकल्पे</p>
+<p>विशेषभेदेन । तयोः पूर्व सामान्येनोच्यते-अश्व वतीति । असतां रेगगणां स्वरूपप्रतिलम्भद्देतुः । किञ्चित् दृष्टादृष्टा-</p>
+<p>ततः कृतयुगे अश्यति पुरुषेषु ज्वरादयः प्रादुरभूवन् । कथ- शुभकर्मकृता शरीरे तत्संभवनिमित्तम् १</p>
+<p>मिलाइ- पृथिव्यादिषु युगस्वभावात् अत्र्यमानसर्वगुणेषु,</p>
+<p>शरीरेषु च अत्रयमानसर्वगुणेषु । किंभूता ज्वरादयः आह-</p>
+<p>२ कृतयुगवर्णनम् । • २-ईह छत्तयुगे विगतरागद्वेषादिद्वन्द्वा जितलोभ-</p>
+<p>धर्मातिक्रमान्निरपेक्षाभी रूक्षाभिश्व निःस्नेहाभिदेवता-</p>
+<p>भिरुपेक्षिता अविहितप्रतिक्रिया अवश्यंभाविन इति क्रोध-श्रम-क्लमालस्यभया निष्परिग्रहाः पुरुषा बभुवुः। तेषां पुण्यबलेन पृथिन्यादीनां सर्वगुणसमुदायादैचि-</p>
+<p>सामान्येन रोगाणामुत्पत्तिः ३ ल्बरसवीर्यादिसुमुदितानि सस्यान्योदधयश्चासन् । ते</p>
+<p>४ ज्वरोत्पत्ती रूपं च।</p>
+<p>४-ज्वरस्तु स्थाणुशापात् प्राचेतसत्यमुपागतस्य • तानि जित्तेन्द्रियत्वात् काले मात्रया चोपयुआनाः</p>
+<p>प्रजापतेः करतौ भागमपरिकल्पयतस्तद्विनाशार्थं पूर्व सत्यार्जवानृशंस्यादिगुणयोगाच सुरसदशतेजसो रूपा-</p>
+<p>जन्मीवमानितया रुद्राण्या प्रेरितस्य पशुपतेर्दिष्यमब्द- कृतिप्रमाणप्रसादोपचयसंहननसच्वसारसंपन्ना दीर्घा-</p>
+<p>परिरक्षितवतः</p>
+<p>कोधमतिचिरकालसंभू ते</p>
+<p>सहस्रं यचो नीरुजश्च बभूवुः २</p>
+<p>१ अग्रेगणेशाय नमः । अ°--; श्रीगणेशाय नमः । ॐ धन्वन्तरये । अ°--क. २ पुरा छ°-क. ख. ३ °याविचिन्त्यर°-क. ख. ४ °रीरगुणेषु च ध°--क. ख. ५ प्राचेतसतामु°--क. ख. ६ °न्मामानित°--क. ख. छोचनो दंष्टी शङ्कुकर्ण: कृष्णतनुरुत्तमाङ्गान्निश्च-</p>
+<p>क्राच्छेषदुहित्रसंभोगकृताश्च प्रजापतिकोधान्नक्षत्ररा- चार ।) ४</p>
+<p>जस्य राजयक्ष्मा तत्सहोन्नवाश्च</p>
+<p>कासश्वासादयः । ४-ज्वरस्तिवत्यादिना विशेषेणोच्यते-इतिहासेन सुबो-</p>
+<p>सोऽपि हि न विना उवरेणानुबन्नातीति सकलोऽपि थम् । राङ्क्वाकारौ कणौँ यस्य स राङ्कुकर्णः । रोदसी</p>
+<p>रोगमामो ज्वरपूर्वको ज्वरशब्दवांच्यो वा॥ ९ द्यावाष्ट्रीयव्योरन्तरालम् ४..</p>
+<p>९-तेन च ज्वरेण सह तदा जाता अरोचकादयः। शेषोऽ-</p>
+<p>तिस्पष्टतया न व्याख्यायते। ज्वरेण विना नानुबन्नाति</p>
+<p>५ ज्वरस्य ाशव प्रात गमनम्। ५-स देवीविनिर्मितया सह भद्रकाल्या प्रतिरोम-</p>
+<p>अनुबधतोऽवश्यंभावी ज्वर इत्यर्थः ९ कूपमभिनिःस्तैर्विविधविकृताकृतिभिरनन्तैर्भयानक -</p>
+<p>१० ज्वरस्य पर्यायाः तन्निश्चयकारणानि च । वाक्यक्रियाव्युभिरनुचरैः पश्वितश्चतुर्युगान्तकरकाला-</p>
+<p>१०-ज्वरस्तमो विकार आतङ्कः पाप्मा गदो ब्याधि- म्भोदसहस्रनिनदोऽनुनादयन् रोदसी ज्वालागर्भेण</p>
+<p>राबाधो दुःखमामयो यक्ष्मा रोग इत्यनर्थान्तरम् । परीतः कलकलारावेण महाभूतसंष्ठवकारिणा विधाय</p>
+<p>तत्र रुजतीति रोगः । तस्योपलाब्धिर्निदानपूर्वरूपरूपो- दानववधमश्वमधाध्वरविर्ध्वंसनं च प्राञ्जलिर्विज्ञाप-</p>
+<p>पशयसंत्राप्तिभिः १० यामास शिवम् ॥ ५</p>
+<p>१०-सर्वेषां रोगाणां ज्वरादीनि नामानि । रोगशब्दः ५- संप्लवः उपप्लवः इ</p>
+<p>प्रसिद्धत्वान्निरुच्यते पर्यायाणामर्थावत्रोधनाय । तस्य रोग-</p>
+<p>स्योपलब्धिर्जिज्ञासितुर्वुद्धावुपारोहो निश्चयश्च निदाना-</p>
+<p>६ ज्त्ररस्य शिवं प्राते विश्वप्तिः। ६-शिवीभूतोऽसि देव देव, देवैः पितामहप्रभृति-</p>
+<p>दिभिः पञ्चभिहेतुभूतैः १० भिर्जगतः पित्रा च धात्राऽभिष्ट्रयमानः । संप्रत्यहं किं</p>
+<p>११ रोगाणां सामान्यं कारणम् । करवाणीति ६</p>
+<p>११-तत्र निदानं वाय्वादिप्रकोपः । तस्य पुनरहि-</p>
+<p>७ शिवस्याज्ञा ।</p>
+<p>ताहारविहारसेवा ॥ ११ ७-तं शूली कोधमादिदेश। यस्मात् त्रिदशैरप्य-</p>
+<p>११-निदानं कारणम् । ज्वरादीनां वातादयो वातादीनां जैय्य ! मकोध ! वतविन्नं चिकीर्षुर्दैत्यसैन्यं दक्षो</p>
+<p>प्रतिषिद्धानुष्ठानम् । तदुभयमापि रोगविशेषावच्छेदे हेतुः । दक्षहव्यं च त्वया जीर्णमतो जगतोऽस्य संस्थावरस्य</p>
+<p>न हि यत्र स्तम्भपारुष्यादि दृश्यते, यत्र वा लघुरूक्षादि- ज्वरायिता उवरो भवान् भवतु। त्वं हि सर्वरोगाणां</p>
+<p>गुण्युक्ताहारसेवातिव्यायामादिकं वा चिरकालातीतज्वरा- मथमः प्रवरो जन्ममरणेषु तमोमयतया महामोहः</p>
+<p>दिकं वा संजातं तत्र कदाचिदपि कफकारणतां रोगस्य प्राग्जन्मनो विसारयिताऽपचारान्तरेषु 'चौष्मायमाण-</p>
+<p>वक्तं पार्थते । प्रतिरोगमापे च विशिष्टं कारणमाम्नातम् । त्वात् संतापात्मा द्वयेष्वपि ध्रुवो ज्वरों भवेति ॥ ७</p>
+<p>यथा अर्शसामतिव्यवाययानसंक्षोभकठिनोत्कुटिकासनादि । ७-शूली भगवान् महेश्वरः । अपचारान्तरेष्वपथ्यविशे-</p>
+<p>प्रमेहे च नवधान्यादि । तेन यथोक्तेन रोगस्येदन्ता परि- षेषु । द्वयेष्वपीत्यक्तेषु जन्ममरणेष्वपचारान्तरेषु । ध्रुवोऽ-</p>
+<p>च्छिद्यते ११ वश्यंभावी ७</p>
+<p>१२ निदानपर्यायाः ।</p>
+<p>८ ज्वरस्य सर्वतो विचरणम्।</p>
+<p>१२-निदानपर्यायास्तु-हेतुनिमित्तमायतनं कारकः ८-सोऽयमेवसुमापातिनानुःगृहीतो नानानामभिः</p>
+<p>कर्ता कारणं प्रत्ययः समुत्थानं मूलं योनिरिति ॥ १२ सर्वतोऽनुभुवि विचरति । तद्यथा-पाकस्रो गजेष्व,</p>
+<p>१२-हेत्वादीन्यस्य पर्यायाः १२ भितापो वाजिप्वलर्कः कुश्कुरोष्विन्द्रमदो जलजेषु,</p>
+<p>१३ पूर्वरूपव्याख्या । ज्योतिरोपधीषु, चूर्णको धान्येष्वप्सु नीलिका, भूमाव</p>
+<p>१३-पूर्वरूपं नाम येन आविब्याधिविशेषो विज्ञां- षरो, मनुष्येषु ज्वर इति ॥ ८</p>
+<p>यते न तु दोषविशेषः । तेद्ध्युत्पत्स्यमानस्य व्याधेरत्य-</p>
+<p>९ संभूतस्य ज्वरस्यानुवन्धिनो रोगाः ।</p>
+<p>त्वादच्यक्तं रूपम् ॥ १३ ९-तत्सहजाश्रारोचकाङ्गमर्दशिरोच्यथाभ्रमक्कमग्छा-</p>
+<p>१३-निदानं चैकमप्यनेकस्य रोगस्य कारणं संभाव्यते नितृप्णासंतापादयः । तत्संतापाच रक्तपित्तम् । तत्रैव</p>
+<p>यतस्तत एव निश्चयेन पूर्वरूपादीन्यप्रेक्ष्यन्ते । पूर्वरूप च यज्ञे क्रोधभयाभिभूतानां परितो विद्रवतां लङ्घ-</p>
+<p>दोषविशेषानपेक्षं व्याधिविशेषस्य भविष्यतो गमेकम् ह नप्लवनाद्यदेहविक्षाभणेर्गुल्मविद्राधिवृद्धिजठरादयो ह-</p>
+<p>वयमेवं बुध्यामहे-विशिष्टस्य स्वरूपमात्रेण रोगस्य सकल- ७ °न्तकराम्भो °--क. ख. ८ °ध्वंसाज्ञां च प्रा°-क. ख. ९ °जग्धो मम कोधो व्र°-क. ख. १० चोष्ममयत्वात्सं°-क.ख. ११ भावूषो म°-क. ख.</p>
+<p>१२ ●ग्यतिसङ्गा°--क. ख. १३ ●वाच्यश्च । ज्व●--क. ख.</p>
+<p>१४ वोज्ञा – क. ख. १५ तदुत्प-क. ख. स्वल्पत्वादन्यक्तं च स्वरूपमुच्यते न तु दोषविशेषेण ।</p>
+<p>पर्याप्तम् १६ तसिन् काले सर्वथा रोगस्यानधिष्ठानात् केवलं न तत्तस्य</p>
+<p>१७ संप्राप्तिविषरणम् । तथा गमकम् । तथा हि वातजेऽपि ज्वरे आरूस्यादयो</p>
+<p>१७--संप्राप्तिः पुनरेवंदुष्टा दोषस्तेन चैवमारम्धो भवन्त्येव। भवति च तदेव दोष्विशेषानधिष्ठाने । अन्यथा</p>
+<p>व्याधिः ॥ १७ किं तस्यामवस्थायां यो दोषो नाभूत, रोगे भवति स</p>
+<p>१७---अथ कदाचिन्निदानादीनि साधारणत्वाद्यामोद्दाद-</p>
+<p>न्यतोऽपि वा निमित्तादातइस्य स्वरूपमसमर्थानि प्रदर्शीय. व्यक्तावस्थायां कृत आगमिष्यति । शास्त्रकृतश्चेतदेवामि- मतम् । येन हृद्ये पठति-‘‘तदेव व्यक्ततां यातं रूपमित्य-</p>
+<p>तुं ततः संप्राप्त्या व्याधिविशेषं भिषगवगच्छेत् । अथ का भिर्थायते” इति। एवं च ‘स्थिते सपूर्वरूपाः कफपित्तमेष्टाः’</p>
+<p>पुनीरेयं संप्राप्तिनाम भवतीति ? या हि जनानां पद्धतिरिव इति यदा हृदयग्रन्थे व्याख्यायते तत्रैव चोदयिष्यामः १३</p>
+<p>गदानां निदानादिभिरधिगतानामपि सर्वेण प्रकारेण स्वरूपै- टिप्पणी-टीकायां हृदये पठतीति-नि. १. ५. सपूर्वरूपा-</p>
+<p>निःशेषनिराकाङ्क्षतामावहाते । इयमुच्यते-एवंदुष्टो दोष</p>
+<p>इत्यादिना। एवमित्यनेन प्रकारेण । प्रकारश्चाहितविशेष- इति-ह. नि. १०. ४१.।</p>
+<p>सेवनाइहुरूपः । तथा च तदेवैकं द्रव्यं तमेव चैकं स्वकार्य-</p>
+<p>१४ रूपलक्षणम् । ं १४-स्पष्टं पुना रूपम् ॥ १४</p>
+<p>भूतमन्यतमं दोषं प्रकृत्यादीनां नानाविधविशेषापेक्षया कदा- १४-यत् स्पष्टं व्याधेदोंधविशेषाधिष्ठितस्य गमकं तद्र-</p>
+<p>चिछाधवेन कोपयति, कदाचिद्रीक्ष्येण। कदाचित् काठि- पम् । तच निदानेन किञ्चिदधिगते रोगे पूर्वरूपेण दोष-</p>
+<p>न्येन, कदाचिदजीर्णेन । कदाचिद्दोषान्तरप्रकोपेण, कदा- विशेषं विना विशेषे ज्ञाते दोषविशेषाधिगमायावश्यमुप-</p>
+<p>चिच्छैत्थेन । कदाचिदन्येन वा यथासभंवं गुणविशेषेणेति ।</p>
+<p>तथा किञ्चिद्द्व्यमूर्ध्वंभागिकं भवाति तदन्यथा दोषं कोप- यज्यते । रोगविशेषानिश्चयाय च १४</p>
+<p>१५ रूपपर्यायाः ।</p>
+<p>यति । किञ्चिदधोभागिकं तदन्यथा अन्यदुभयभागिकं तद्र- १५-तस्य शन्दान्तराणि लिङ्गमाक्टातिर्रुक्षणं चिह्नं</p>
+<p>पान्तरेण। एतसाच कार्यविशेषादेवंदुष्टो दोष इति ज्ञायते -</p>
+<p>न हि मरिचस्य रौक्ष्येण यो दुष्टो वायुर्यश्च तस्यैव लाघवेन संस्थानं व्यझनमिति ॥ १५ १५–तस्य रूपस्य शब्दान्तराणि पर्यायाणि लिङ्गादीनि १५</p>
+<p>तावेकरूपौ भवितुमईतः । रौक्ष्येण हिं कुपितो रौक्ष्यमेवा-</p>
+<p>त्मगुणमुपबृंहयंस्तदनुगुणान्येव कार्याणि काठिन्योपशोषणा-</p>
+<p>१६ उपरायानुपराययोर्व्याख्या।</p>
+<p>दानि कुरुते। लाधवेन च कुपितः पवनो रूपमनुवर्धयन्</p>
+<p>हेतुच्याधिविपरीतैर्विपरीतार्थकारि- १६-उपशयो</p>
+<p>लाधवादीन्येव प्रदर्शयति । एवं सर्वमप्युह्यम् । संमोहभया- भिश्वौषधाहारविहारैः सुखानुबन्धः। स हि म्याधि-</p>
+<p>द्विस्तरेण न प्रतन्यते। तथा च इदमेव तावद् ट्रझ्यताम् । • सात्म्यसंज्ञः। तद्विपशेतोऽनुपर्शयः। एतेन देशकालौ</p>
+<p>इह हि प्रभअनप्रकोपकारणं तिक्तकटुककपायरूक्षलेषु शत- म्याख्यातौ ॥ १६</p>
+<p>विष्टम्भिविरूढकतृणधान्यादि बहुविधं निर्दिष्टम् । यत्र यस्ति- १६-एषां च किचिन्निदानसंयोगसंस्कारवशादाश्रितैविरुद्धै-</p>
+<p>क्तरसेन द्रव्येग कोपः स एव किं कटुकेनान्येन वा विरूढ- विरुद्धकार्यकरेश्च गुणैरनेक्कार्यहेतुतासम्भावनयाऽनेकत्र तक्षा</p>
+<p>कादिना भवति । द्रव्याणामनेककारणारब्धत्वात् । तथा पाठाच विशेषानधिगातिं सम्भावयतोपशयोऽपि विशेषगम-</p>
+<p>योऽपि पटोलात् कोपः स एव न त्रायन्तीवाल्कादिप्रत्य. कत्वहेतुतायां निश्चिप्तस्तरमादुपशयप्रदर्शनार्थमाह-उपशय</p>
+<p>यतामुपयाति । न चैवभेकं द्रव्यमेकस्यैव दोषस्यायतन इति। उपशय आहारविहारैः सुखानुबन्धः । किंभूतैहेतु-</p>
+<p>भवति । यतस्तददव्यमनुचितेन मात्रादिविशेषेण प्रयक्तं विगरीतैन्यांधिविपरीतैर्विपरीतार्थकारिभिश्च। एषांच लक्ष-</p>
+<p>सद्यथोक्तेन गुणेन किञ्चित् कोपयति । तथा गुणान्तरेण । णानि सूत्रस्थाने प्रदर्शितानि (अ. १२) । तस्यैव चोपरायस्य</p>
+<p>सदृरोन विल्क्षणेन वा । प्रभावादिभिर्वा । तमेव दोषान्तर व्याधिसात्म्यामिति संज्ञा। उपशयप्रसङ्गादनुपशयोऽपि लक्ष्यते।</p>
+<p>मेव वा प्रकोपयितुं किं बन्धुवर्गेण कारितशपयम्•। तेन्ते उपशयलक्षणाद्विपरीतलक्षणोऽनुपशयः । अनुपशयेन च</p>
+<p>सिमन्नापि दोषे कुपिते व्याधिकाारीणि चान्यो दोषो हेत्वांच ब्याधेः स्वरूपीवशेषः परिच्छिद्यते । अनेन चोपशयाख्येन</p>
+<p>पेक्षं कदाचिन्मात्रया तस्य व्याधेः समुत्थानतामप्राप्तोऽपि सुखानुबन्धेन देशकालावपि व्याख्यातौ । तेनैतदुक्तं भवाते⊷</p>
+<p>विकारविशेषमापन्नो भवत्येव । तथा च तम्त्रेषु दृश्यते । ज्वर यस्य व्याधिंविद्रे।∢स्य यो देशः कालो वा सुखानुबन्ध-</p>
+<p>चिकित्सिते तावत्--- हेतुः स तस्य सात्म्यामिति इयः । तेन चानूपादिमेदभिन्नेन</p>
+<p>• कषायपानपथ्यान्नैर्दशाह हति लङ्किते ।</p>
+<p>साधारणदोषविशेषनिमि- • शतिादिविशेषविशिष्टेन</p>
+<p>सर्पिर्दद्यात् कफे मन्दे वातापत्तोत्तरे ज्वरे । त्ततया व्याधिविशेषनिमित्ततया च. रोगस्य स्वरूपविशेषः</p>
+<p>पक्वेषु दोषेष्वमृतं तद्विषोपममन्यथा। परिच्छिद्यते । सर्वश्रायमुपशयो भिषकपरीक्षाकालात् ।</p>
+<p>दशाहे स्यादतीतेऽपि ज्वरोपद्रववृद्धिकृत् । पूर्वमथलेनेव संपन्नो वैद्यपरक्षियां</p>
+<p>विकारविशेषाधि-</p>
+<p>रुङ्घनादिकमं तत्र कुर्यादाकफसंक्षयात् ” गतेः कारणसामग्रीमनुप्रविशति । अथवा गूढालेङ्ग आवाध</p>
+<p>(अ. सं. चि. अ. १) आशक्तिमयपरिहारेण यत्नेनाप्युपशयानुपशयहेत्वाहारा-<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">1</a></sup></p>
+<p>वमनस्वेदकालाम्बुकषायरुघुभोजनैः ।</p>
+<p>ष्वं विकल्पादीनामपि वाच्यम् २०</p>
+<p>यः स्यादतिवलो बातुः सद्दचारी सदागतिः ’’</p>
+<p>२१ विकल्पस्य व्याख्या।</p>
+<p>( अ. सं. चि. अ. २ )</p>
+<p>२१-विकल्पः समनेतानां दोषाणामंशांशंकल्पना। रत्यादि। इदमेव तावद्विचार्यतां कि त्रिदोषजमेव ज्वरमधिकृत्यै-</p>
+<p>२१-मिश्रीभूतानां दोषाणामंशांशिका या कल्पना ′उ तदुच्यते। आहोस्वित्शामान्येन। यदि त्रिदाषजाधिकारेणेत्यु- च्यते तन्न । आप्रकरणमविशेषपाठाद्यथोक्तासम्भवाच्च । अथवा</p>
+<p>विकल्पः २१ सामान्येन । तत्रैकदोषाभिमतरोगपक्षे कर्य यथोक्तसंभवः ।</p>
+<p>२२ प्राधान्यस्य स्पष्टीकरणम् ।</p>
+<p>२२--प्राधान्यं व्याधीनामनुबन्ध्यनुबन्धकभेदात्तरत- यतो ज्वरकारणे कफे वमनादिभिः क्षीणे तत्कार्य च ज्वरोऽ- पि कयं न क्षीयते । अनपचितोऽपि वा किमि।ति स्वकारण-</p>
+<p>मयोगाद्वा ॥ २२ दोषविपरीतदोषान्तरकारणतामेकदैवासादयाति। उक्तं चैतत्-</p>
+<p>२२--प्राधान्यं सूत्रस्थानोदिता( अ. सं. सू. २२ )नुब-</p>
+<p>न्ध्यानुबन्धकभेदाट्द्रिविधं भवति । तत्रानुबन्ध्यः प्रधान- “ प्रयोगः शमयेद्याधि योऽन्यमन्यमुदीरयेत् ।</p>
+<p>मनवन्थकोऽप्रधानम् । अथवा तरतमयोगात् प्राधान्यं</p>
+<p>नासौ विशुद्धः शुद्धस्तु शमयेद्यों न कोपयेत् ''</p>
+<p>भवति । य एवान्यापेक्षयाधिकः स एकस्तस्य प्रधानमि-</p>
+<p>(च. नि. ८. २३, अ. सं. स. २१.) इति।</p>
+<p>ત્યર્થ: ૨૨ तसान्नापि कियापादहानौ व्यामूढकचिकित्सकविषये चैतदु-</p>
+<p>२३ बलाबलनिश्चितिः । च्यते अनवस्याप्रसङ्गात । एवमेकदोषजेभ्वापि रोगेषु दोषान्तरं</p>
+<p>२३-दोषाणां बैंछाबछविशेषो हेत्वादिकात्स्यांवयव- संप्राप्त्यभिमुखं भवत्येव त्कालादिकं सहायमासाच नाना-</p>
+<p>विभावनया ॥ २३ विर्धावकारकरणाय विजुम्भत इति । न चानेकमपिद्रव्यमेक-</p>
+<p>२३--दोषाणां बलाबलविज्ञानं हेल्वादीनां कारस्न्यांवय- नैव रूपेणैकस्य दोषस्य कारणं भवाति। तस्मादनेन प्रकारेण</p>
+<p>वविशेषेण। यदा कुत्स्ना हेत्वादयो दोषे दृष्टास्तदा बलत्त्वं दुष्टो दोष इति ज्ञायते।कथमनेन दुष्टेनापि सता व्याधिरारभ्यत</p>
+<p>तस्याध्यवस्येत् । यदा त्ववयवेन तदा अबलवत्वमित्यर्थः । इति विकल्प्यते । तस्माद् दुष्टो दोषो दोषकारणविशेषवशाद-</p>
+<p>आदिग्रहणेन पूर्वरूपादीनां ग्रहणम् २३ न्यथा चान्यथा च विकारहेतुतामनुगृकाति। तथा स एव दोषः</p>
+<p>२४ कालविवरणम्। सकलं शरीरमनुसरन् विशिष्टमेव रोगमभिनिर्वर्त्तयति।</p>
+<p>२४-कालविशेषः पुनर्दीषाणासृत्वहोर्राद्राहारसम- एकत्रावांस्थतोऽपि विशिष्टदोषान्तरेण विहतप्रसरोऽन्यं-</p>
+<p>यनियतः प्रकोप इति ॥ २४ दोषान्तरमनुगतोऽन्यभित्येवमादिनैकोऽपि दोषो नानाविध-</p>
+<p>२४-कालविशेषो वातादीनामृत्वादिपारतन्त्र्येण यथोक्तेन विकार्करः संपद्यते येन स एव वायुः कदाचित् ज्वरमभिनिर्व-</p>
+<p>प्रकोपः २४ र्तयति कदाचित् कुष्ठादिकमिति । एषा संप्राप्ती रोगविशेषा- 'धिगमे हेतु:।यसाद्यदैवं ज्ञायते-यथाऽनेन निदानविशेषेण यो</p>
+<p>२५ उपसंहारः । दोषः कुपितः स च कारणवशादासिन् देहे स्वत एवं-</p>
+<p>२५-एतावतैव समासतः कथितो निदानार्थः।</p>
+<p>विस्तरेण तु यथास्वं प्रतिरोगमुपदेक्ष्यते ॥ २५ व्यापारोऽनेनानुगतश्च वर्तते एवंविधश्चास्य रोगविशेषस्य</p>
+<p>२५-इत्यनन्तरोक्तेन प्रकारेण समासतः संक्षेपेण निदा- संप्राप्तिविशेषः प्रदर्शितस्तदावश्यमेवाधिगम्यते, अयं रोग</p>
+<p>नाथों व्याधिकारणस्वरूप उक्तः । विस्तरतस्त्वसाधारण्येन उत्पन्न इति । एतानि निदानादीनि पत्व परस्परसमन्वि-</p>
+<p>प्रतिरोगं पृथगध्यायेषूच्यते २५ तानि व्याधिविशेषाधिगमने निराकाङक्षतामनुबध्नन्ति १७</p>
+<p>२६-सर्वरोगभूतस्य वातस्य सामान्यं प्रकोपकारणम् ।</p>
+<p>१८ संप्राप्तेः शब्दान्तराणि ।</p>
+<p>२६-अथ तिक्तकटुकषायरूक्षलघुशीतविष्टम्भिवि- १८- तत्पर्याया जातिरागतिार्नेर्वृत्तिर्निष्पत्तिरिति॥</p>
+<p>इडकतृणधान्यकछायचणककररितुम्बकाछिङ्गचिद्रिट- ? १८-तत्पर्याया इति। तस्याः संप्राप्तेः पर्याया जात्या-</p>
+<p>बिसशाऌ्कजाम्बवतिन्दुकहीनशुष्कप्रमिततृषिताश -- दयः १८</p>
+<p>नक्षुधिताम् उपानासृक्क्षयीचेरचनादिकर्मातियोगवेग-</p>
+<p>१९ संप्राप्तेभेंदाः ।</p>
+<p>विधारणोदीरणरात्रिजागरणप्रवातव्यवायव्यायामब- १९-सा संख्या-विकल्प-प्राधान्य-बल-कालविशे-</p>
+<p>लवद्युद्धानिम्रहातिस्तरचापकर्षणात्युच्च्रविषमलङ्घना- षैभिंद्यते ॥ १९</p>
+<p>ष्वाध्ययनधावनसलिलतरणाभिधातदम्प्रगोवाजिगज- १९-सा च संप्राप्तिः पश्चाभिः संख्यादिविशेषेभिद्यते १९</p>
+<p>निग्रहाइमशिलालोहकाष्ठोत्क्षेपविक्षेपञ्रमणचालनगा-</p>
+<p>होच्छादनपराघातनादिसाहसमयशोकोत्कण्ठादिभि –</p>
+<p>२० संख्याकथनम् ।</p>
+<p>रातेसोवितैर्झीष्मवर्षापराहणापररात्राहारपरिणामान्तेषु २०--तन्न संख्या तावदष्टौ ज्वरास्निविधं रक्तपित्तं पञ्च कासा इति ॥ २०</p>
+<p>च वायुः प्रकोपमापचते ॥ २६<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">2</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">3</a></sup><sup id="fnref:p42-3"><a class="footnote-ref" href="#fn:p42-3">4</a></sup></p>
+<p><em>Scan pages 39–42 of the <a href="https://archive.org/details/dli.ministry.09889">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p41-1">
+<p>·· देहधात्ववलत्वाच ज्वरो जीणोंऽनुवर्तते ।. दिकं प्रयुक्तं तत्तु कर्मनिष्णातस्य भिषजोऽवधारणेयत्तामावो-&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>• णां बलावे • - क. ख.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>रात्र्याहा - ख.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-3">
+<p>•म्बकलिङ्गचिर्भटवि•--क. ख.&#160;<a class="footnote-backref" href="#fnref:p42-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-8.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: निदानपरिशिष्टम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+निदानपरिशिष्टम्
+</div>
+</div>
+</a>
+<a href="chapter-10.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. प्रथमोऽध्यायः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. प्रथमोऽध्यायः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
