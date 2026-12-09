@@ -1,0 +1,987 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-20260811-20260811-1940-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. বাতব্যাধি-চিকিৎসা। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. বাতব্যাধি-চিকিৎসা।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্বেদ শিক্ষা ৩য় খন্ড (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্ব্বেদ-শিক্ষা। তৃতীয় খণ্ড।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+সূচিপত্র।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+“আয়ুর্ব্বেদ-শিক্ষার” প্রশংসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্ব্বেদ-শিক্ষার পরিশিষ্ট।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্ক্বেদ-শিক্ষা। তৃতীয় খণ্ড।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. হিক্না ও শ্বাস-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. বাতব্যাধি-চিকিৎসা।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. বাতব্যাধি-চিকিৎসা।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 বাতব্যাধি-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. উন্মাদরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. অপস্মাররোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. মুচ্ছ বিরাগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. আমবাত-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বাতরক্ত-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. উরুন্তন্তরাগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. শূলরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. উদাবর্ত্ত ও আনাহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. হন্দোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বৃদ্ধি, অন্ত্রবৃদ্ধি ও ভ্রগ্নরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. শ্লীপদরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. কার্শ্য, স্থৌল্য ও মেনোরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. শীতপিত্ত, উদর্দ্ধ ও কোঠরোগ-চিকি ৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. উপদংশ ও ফিরঙ্গ-চিকিৎস।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. গলগশুদিরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ভগন্দর-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 বাতব্যাধি-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-">Chapter 2: বাতব্যাধি-চিকিৎসা।<a class="headerlink" href="#chapter-2-" title="Permanent link">&para;</a></h1>
+<h2 id="21-">2.1 বাতব্যাধি-চিকিৎসা।<a class="headerlink" href="#21-" title="Permanent link">&para;</a></h2>
+<p>6.09</p>
+<p>শাসরোগে-পথ্য।</p>
+<p>মহাখাস, উর্দ্ধখাস, ছিন্নখাস প্রভৃতি জ্বরাদিরোগের সহিত প্রকাশ পাইলে, মূলরোগান্থসারে পথ্যপ্রদান করিবে। তমকথাস ও প্রভমকথাস রোগে রোগীকে পুরাতন তণ্ডুলের অর, কুলখকলায় ও কাঁচামুগ প্রভৃতির যুব, বেতোশাক, কুদ্র নটেশাক, জীবস্তীশাক, কচিমূলা, পটোল, বেগুন, তেলাকুচা ও রস্থন প্রভৃতি তরকারী এবং শশক, তিত্তিরী, লাব, কুরুট ও মৃগ প্রভৃতির মাংসযুষ, ছাগত্ব, ছাগত্বত, উঞ্চল প্রভৃতি স্তব্যের পথ্য প্রদান করা কর্ত্তব্য। কফ ও বায়ুনাশক অথচ কোষ্ঠগুদ্ধিকারক অল্প ও পানীয় এইরোগে হিতকর। দিবানিদ্রা খাসরোগীর পক্ষে প্রশন্ত। দন্তধাবন. পথপর্য্যটন, ভারবহন, ধুলি, স্ত্রীসহবাস, তৈলভাজা দ্রব্য, মার্থকলায়, আলু, সর্যপ এবং শ্লেশ্ববর্দ্ধক দ্রব্য এই রোগে পরিত্যাব্য।</p>
+<p>বাতব্যাধি-চিকিৎসা।</p>
+<p>অশীতিপ্রকার বাতরোগের নাম।</p>
+<p>শেরোগ্রহ ( মন্তকে বেদনা ), শরীরের অল্প রুশতা, অত্যস্ত জ্ঞা, হতুগ্রহ, দিহ্বান্তন্ত, গলগৰতা, মিনমিনত, মুকত্ব, বাচালতা, প্রলাপ, রসজ্ঞানাভাব, বধিরতা, কর্ণনাদ, ত্বকশূরুতা ( স্পর্শজ্ঞানাতাব ), অর্দ্দিত, মন্তাস্তন্ত, বাহলোষ, অববাত্তক, বিষ্ঠচী, উর্দ্ধবাত, আগ্লান, প্রত্যাগ্লান, বাতাষ্ঠীলা, প্রত্যষ্ঠীলা, ত্ৰী, প্ৰতিত্ৰী, অগ্নিবৈষ্য্য, আটোপ (উদরে গুড়ুগুড়ু শব্দ), পার্শগুল, ত্রিকশূল, মুহুমু ত্রিণ, মৃত্রবন্ধ, মলের গাঢ়তা, মলের অপ্রর্ত্তি ( দান্তবন্ধ), গৃওসী, কলায়খন্নতা, খন্নতা, পঙ্গুতা, ক্লোষ্ট্রশীর্ঘক, ধন্ধী (খাইলধরা), বাতকণ্টক, পাদহর্ষ, পাদদাহ, দণ্ডক নামক আক্ষেপ, বাতপিতজ্জ- আকেপ, দণ্ডাপতানক, অভিঘাতজাক্ষেপ, অন্তরায়াম, বহিরায়াম, ধহুস্তন্ত, কুজক, অপতন্তু, অপতানক, পক্ষাণাত, খিলাঙ্গ, কম্প, গুস্ত, ব্যঞ্চা, তোদ ( হুচিকাধারা বিদ্ধবৎ বেদনা), ভেদ, ফুরণ, রুক্ষতা, কার্শ্য, রুঞ্চবর্ণতা,</p>
+<p>আয়ুর্বেবদ-শিক্ষা। 6 Or শীতাভাব, লোমহর্ষ, অঙ্গমন্দি, অঙ্গবিদ্রংশ, শিরাসঙ্কোচ, অঙ্গশোব, ভীরুত, মোহ, চলচিত্ততা, নিদ্রানাশ, স্বেদোনাশ, বলহানি, শুক্রকয়, রজোনাশ, গর্তনাশ ও ভ্রম; সাধারণতঃ এই অশীতিপ্রকার বাতরোগ শান্ত্রে নির্দিষ্ট হুইয়াছে।</p>
+<p>অশীতিপ্রকার বাতরোগের লক্ষণ।</p>
+<p>শিরোগ্রহের লক্ষণ। কৃপিতবায়ু রক্তকে আশ্রয় করিয়া শিরো- ধারক অর্ধাৎ মন্তক-আশ্রিত গ্রীবাগত শিরাসমূহকে রুক্ষ, বেদনাযুক্ত এবং কল্পবর্ণ করিলে, তাহাকে শিরোগ্রহ কহে। এই রোগ অসাধ্য।</p>
+<p>জন্তার লক্ষণ। কুপিত বায়্যারা একবার খাস গৃহীত হইয়া পুন- রায় বেগে পরিত্যক্ত হইলে, এবং তৎসহ অলসতা ও নিদ্রার ভাব ধাকিলে. তাহাকে ভুন্থা ( হাই ) কহে।</p>
+<p>হন্মগ্রহের লক্ষণ। জিহ্বা-মার্জন, শুষ্কদ্রব্য-ভক্ষণ, অথবা আঘাতাদি- ৰশৃতঃ গণ্ডদেশের বায়ু প্রকুপিত হইয়া হত্তবয়কে অধঃঝলিত করত মুখকে বিস্তৃত কখন বা মুখ বন্ধ ( দস্তকপাট বন্ধ ) করে, তাহাকে হত্নগ্রহ কহে। এই বোগ উৎপন্ন হটলে অতি কণ্টে চর্বাণ ও বাক্যোচ্চারণ হয়।</p>
+<p>জিহ্বাস্তস্তের লক্ষণ। বাগ্বাহিনীশিরান্থিত বায়ু কুপিত হইয়া দ্ধিষ্ণাকে স্তম্ভিত করিলে, তাহাকে জিহ্বাস্তম্ভ কহে। এই রোগ উৎপন্ন হইলে রোগী কোন দ্রব্য পান বা বাক্য উচ্চারণ করিতে অসমর্থ হয়।</p>
+<p>মুকত্ব, মিন্মিনত্ব ও গদগদতার লক্ষণ। কফের সহিত বায়ু প্রকুপিত ছইয়া শব্দবাহিনী শিৱাসমূহকে আচ্ছাদিত করত মুকত্ব ( বাক্রোধ ), মিন্- মিনত্ব (সাহুনাসিক বর্ণোচ্চারণ অর্থাৎ নাকীস্থরে অম্পষ্ট বাক্য উচ্চারণ) এবং গদৃগদত্ব অর্ধাৎ স্বিৎ ব্যক্তবাক্যোচ্চারণ এই তিন প্রকার রোগ উৎপাদন করে।</p>
+<p>প্রলাপের লক্ষণ। বিবিধকারণে বায় প্রকৃপিত হওয়ায় রোগীর অসংলগ নির্থক বাক্য উচ্চারিত হইলে, তাহাকে প্রলাপ করে।</p>
+<p>600</p>
+<p>রসাজ্ঞানের লক্ষণ। অন্নভোজন কালে মধুর, তিন্তু, কটু প্রভৃতি রস ৰিহ্বায় অন্থভূত না হইলে, তাহাকে রসজ্ঞানান্ডাব ( রসাজ্ঞান ) কহে।</p>
+<p>কর্ণনাদের লক্ষণ। কুপিত বায়ু কর্ণের ভ্রোত আত্রয় করিলে ভেরী, মৃদঙ্গ ও শঙ্গ প্রস্তৃতির শব্দ করে শ্রবণ করা যায়, তাহাকে কর্ণনাদ কহে।</p>
+<p>বাধির্য্যের লক্ষণ। কেবল কুপিত বায় বা শেষযুক্ত বায় শব্দবহ- স্রোতকে আচ্ছাদিত করিয়া যখন অবস্থান করে, তখন বাধিষ্য অর্ধাৎ বধিরতা জন্মে।</p>
+<p>ত্বকশ্ব্যতার লক্ষণ। কোনদ্রব্য স্পর্শকালে সেই বস্তর শীতলতা, উষ্ণতা, মৃত্রতা, কাঠিন্ত অন্থভূত না হইলে, তাহাকে ত্বকৃশূন্ততা অর্ধাৎ স্পর্শ- জ্ঞানাভাব কহে।</p>
+<p>অর্দ্দিতের লক্ষণ। অতি উচ্চেঃম্বরে বাক্যকখন, অতি কঠিন দ্রব্য- ভোজন, হাস্থ, হাই তোলা, ভারবহন, গ্রীবাদি বিপরীতভাবে রাধিয়া শয়ন বা উপবেশন, এই সকল কারণে মন্তক, নাসা, ওষ্ঠ, চিবুক, ললাট ও চক্ষু প্রভৃতি স্থানস্থিত বায়ু কুপিত হইয়া মুখমগুলের বক্রতা উৎপাদন করে, তাহাকে অন্দিত রোগ কহে। এই রোগে মুখের অর্দ্ধাংশ বক্র হয়, গ্রীবা বক্ত হয়, মস্তক কম্পিত হয়, বাকরোধ জন্মে ও নেত্র, নাসিকা, জ্র, গণ্ড প্রস্থৃতির বিকৃতি অর্থাৎ বেদনা, ফুরণ ও বক্রতাবাদি দুষ্ট হয় এবং যে পার্শ্বে অৰ্দ্দিত প্ৰকাশ পায়, সেই পাৰ্শ্বেই গ্ৰীবাদিতে বেদনা অন্ধুভূত হয়।</p>
+<p>অর্দ্দিতরোগের অসাধ্য লক্ষণ। যে অর্দ্দিতরোগী রুশকায় ও চক্ষুর নিমেষ শুরু এবং অস্পষ্টবাক্য উচ্চারণ করে, তাহার রোগ আরোগ্য হয়- না; অথবা তিন বৎসৱ অতীত হইলে বা মুখ, নাসিকা ও চক্ষুৰ্ণ্ন হইতে স্রাব হুইলে এবং বোগী কম্পিত হুইলে তাহার রোগ অসাধ্য।</p>
+<p>মন্যান্তন্তের লক্ষণ। দিবানিদ্রা অথবা অসমান স্থানে শয়ন বা উপ- বেশন বন্দতঃ গ্রীবাদির বিক্তৃতি হাইলে অথবা পার্শ্বে দিকে মুখ ফিরাইয়া উর্জদিকে নিরীক্ষণ বা সমীপস্থ দ্রব্য নিরীক্ষণ করিলে বায়ু প্লেমাছারা অবরুদ্ধ হয় এবং গ্রীবার পশ্চাৎভাগস্থিত মন্তানামক শিরাকে আশ্রয় করিয়া মন্তা- ন্তন্ত উৎপাদন করে।</p>
+<p>আয়ুৰ্বেন-শিক্ষা।</p>
+<p>বার্তশোষের লক্ষণ। ক্ষদেশস্থিত বায় ম্বদেশস্থিত বন্ধনগমূহকে শোষণ করিলে, স্বরদেশের শুষ্কতা বনতঃ বেদনার সহিত বাছশোষরোগ উপস্থিত হয়।</p>
+<p>অববান্তকের লক্ষণ। কুপিতবায় বাহুস্থিত শিৱাসমূহকে সন্থুচিত করিয়া অববাহুকরোগ উৎপাদন করে।</p>
+<p>বিশ্বচীরোগের লক্ষণ। হন্তের তালু হইতে হন্তের পৃষ্ঠ পর্য্যন্ত ৰষ্ট্ৰপ্ৰিন্ত যে সমন্ত কণ্ডৱা অৰ্থাৎ ব্বহংসায়ু আছে, কুপিতবায়ু তাঁহাদিগকে দুৰিত করিয়া বাহুর আকুঞ্চন প্রদারণাদি ক্রিয়া নষ্ট করিলে তাহাকে. বিশ্বচী কহে।</p>
+<p>উদ্ধিবাতের লক্ষণ। কক্ষ এবং অপানবায়্বারা সমানবায়ুর অধো- গমন ক্রিয়ার রোধবণতঃ অধিক উল্গার হইলে তাহাকে উদ্ধবাত কহে।</p>
+<p>আধ্যানের লক্ষণ। কুপিত বায়্ম্বারা উদর পরিপূর্ণ হইলে, গুড় গুড়্ শব্দ, অত্যস্ত বেদনা এবং জলপূর্ণ চামড়ার থলের ক্রায় উদর বোধ হয়, তাহাকে আশ্বান কহে।</p>
+<p>প্রত্যাধ্যানের লক্ষণ। কফমারা অবরুর বায়্ পার্ষ দেশ এবং হাদয় ব্যত্তীত আমাশয়ে যে আগ্রান জন্মায়, তাহাকে প্রত্যাগ্রান কহে।</p>
+<p>বাতান্ঠীলার লক্ষণ। নাভির নিমন্তাগে বর্ত্ত পাধান বণ্ডের ক্সায় উদ্ধদিকে বিস্তৃত ও উন্নত গ্রন্থি (গাঁইট) উৎপন্ন হইলে এবং উহা কখনও সঞ্চরণশীল কণনও বা নিশ্চস অন্থমিত হইলে, তাহাকে বাতাষ্ঠীলা কহে; এইরোগে মলমুত্ররোধ হয়।</p>
+<p>প্রত্যন্তীলার লক্ষণ। উচ্চ বাতাঞ্চিলারোগে যন্তপি নান্ডির নিয়ভাগে বেদনার সহিত তির্য্যক্ ভাগে গ্রন্থি উথিত হয় ও রোগীর অধোগত বায়ু, মল এবং মৃত্ৰ অবরুদ্ধ হয়, তাহাকে প্রত্যগীলা কহে।</p>
+<p>তৃণীর লক্ষণ। পৰুশেষ বা মৃত্রাশয় হইতে বেদনা উপস্থিত হইয়া যদি অবোগমন করে এবং সেই বেজনা যদি মলহারে অথবা জননেস্রিয় বা যোনিদেশে অধিক লক্ষিত হয়, তাহা হইলে তাহাকে তুণী কছে।</p>
+<p>283</p>
+<p>প্রতিতৃণীর লক্ষণ। জননেজির বা ওহলেশ হইতে বেদনা প্রকাশ পাইয়া যদি প্রতিলোমভাবে অর্থাৎ উদ্ধ দিকে পকালয়ে বা মুত্রালয়ে ধাবিত হয়, তাহাকে প্রতিত্বী কহে।</p>
+<p>विकंभुत्नित लक्ष । निरुषित्र अश्विषात्र अतः शृईतः वि अहि- ধয়ের মিলিত স্থানকে ত্রিক কছে। উহার কোন সন্ধিতে বেদনা হইলে, তাহাকে ত্রিকশূল কহে।</p>
+<p>মুছমূর্ত্রণ, মৃত্রবন্ধ ও মলের অপ্রের্তির লক্ষণ। যৃ খণ্ডপি বায়্ বন্তিদেশে স্বাভাবিক অবস্থায় থাকে, তাহা হইলে সম্যক্ প্রকারে মুত্র নির্গত হয়, কিন্তু বায়ু প্রতিলোমভাবে বস্তিদেশকে আশ্রয় করিলে পুনঃ পুনঃ মৃত্রত্যাগ বা মুত্ররোধ উপস্থিত হয়, ইহাই বন্তিবাতের লক্ষণ। বন্তিগত বায়ুৰারা অধোগত বায়ুর রোধ হইলে মলের অপ্ররুতি অর্থাৎ দান্ত বন্ধ হুইয়া থাকে।</p>
+<p>গৃধসীর লক্ষণ। কুপিতবায় প্রথমতঃ নিতম্ব আগ্রয়পূর্ব্বক তাহার বেদনা ও স্তরতা উৎপাদন করে, তৎপর ঐ স্থান স্পন্দিত হয়, অনস্তর রোগ ক্রমশঃ উক্ল, কটি, পৃষ্ঠ, জাহু, জঙ্ঘা ও পদধ্য আশ্রা করে, তথন সেই সকল স্থানেও বেদনা, স্তৰ্ধতা এবং স্পন্দন অন্থভূত হইয়া থাকে, ইহাকে গুএসী কহে। গৃঁধনী দ্বিবি। বাতিক ও বাতলৈ বিক।</p>
+<p>বাতিক গৃধনীর লক্ষণ। গৃধনীরোগে কেবলমাত্র বায়্র আধিক্য থাকিলে, গুধসীতে উৎকট বেদনা, দেহের বক্রতা, জাহু, জঙ্গা ও উরুসন্ধির অত্যস্ত স্তরভাব এবং স্ফুরণ লক্ষিত হইয়া থাকে।</p>
+<p>বাতন্নেম্মান্বিত গৃধুসীর লক্ষণ। গৃধসীরোগে বায়ু ও শ্লেমার আধিক্য থাকিলে শরীর ভারবোধ, অগ্নিমান্দ্য, তন্সা, মুথ হইতে লালাস্রাব ও আন্ন অরুচি এই সকল লক্ষণ লক্ষিত হয়।</p>
+<p>খঞ্জতা ও পঙ্গুতার লক্ষণ। কটিদেশাশ্রিত বায়ু কুপিত হুইয়া যদি একটি উরুর মহাসায়ুর আক্ষেপ জন্মায়, তাহা হইলে তাহাকে খঞ্জ অর্ধাৎ থোঁড়া কহে ; এবং কুপিত বায়ু ছুইটি উরুদেশের মহানায়কে আক্রমণ করিয়া গমনাগমন ক্রিয়া একবারে লোপ করিলে, তার্হাকে পল্প কহে।</p>
+<p>আয়র্কেন-শিক্ষা।</p>
+<p>কলাযুগ্রপ্রের লক্ষণ। গৰন করিবার সময় যে ব্যক্তির সমন্ত শরীর কম্পিত হয় এবং খোঁডার ন্তায় গতি হয়, তাহাকে কলায়ধঞ্চ কছে।</p>
+<p>ক্রোষ্ট কশীর্ষের লক্ষণ। বাতরজ জনিত শোধ যভপি জ্বান্থর মধ্যে প্রকাশ পাইয়া অত্যস্ত বেদনা উৎপাদন করে ও জারুদেশ স্থল হয়, বিশেষতঃ এ শোধস্থান শৃগালের মন্তকের তার আরুতি ধারণ করে, তাহা হইলে তাহাকে ক্ৰোষ্ট্ৰ কণীৰ্য কহে। ইহাকে চলিত কথায় শিবামুও কহে।</p>
+<p>খল্পীর লক্ষণ। পদ. জন্মা, উরু এবং হন্তের মূলদেশস্থ শিরা ষোচড়ানকে ধৰী অৰ্ধাৎ ধাইলধ্যা কহে।</p>
+<p>বাতকণ্টকের লক্ষণ। বিষমভাবে পদবিক্ষেপ বশতঃ অথবা শ্রম- মারা বাহু প্রকুপিত হইয়া পায়ের গোড়ালিতে বেদনা উৎপাদন করিলে, ডাহাকে ৰাতকণ্টক কহে।</p>
+<p>পাদদাহের লক্ষণ। কুপিতবায়ু পিত ও রক্তসহ মিলিত হওয়ায় পদৰয়ে দাহ উৎপন্ন হইলে বিশেষতঃ নিরস্তর ভ্রমণে ঐ দাহ বর্দ্ধিত হইলে ভাহাকে পাদদাহ কহে।</p>
+<p>পাদহুহোঁর লক্ষণ। কফ ও বায়ুর প্রকোপ বগতঃ পদময় ঝিন ঝিন বেদনাযুক্ত, স্পর্শজ্ঞানরহিত ও রোমাঞ্চিত হইলে, তাহাকে পাদইর্ঘ কহে।</p>
+<p>আক্রেপের সামান্য লক্ষণ। পুনংপুনং সঞ্চরণনীল কুপিতবায় ধৰনীসমূহকে আশ্রয় করিয়া গজারোহী ব্যক্তির শরীরের ভায় রোগীর শরীরকে দোলিত ( চালিত ) করিলে, তাহাকে আক্ষেপ বলা যায়। এই আক্লেপক রোগ চতুর্বিধ। (১) দণ্ডাপতানক (২) অঁতুরায়াম অর্থাৎ ধছুন্তম্ভ বিশেষ। (৩) বহিরায়াম অর্থাৎ ধহুন্তম্ভ বিশেষ ও (৪) অভিঘাতজ আকেপ।</p>
+<p>দগুপতানকের লক্ষণ। গেন্নাখ্রিতবায় বদি সমস্ত ধমনীকে আক্রমণ করে, তাহা হইলে দেহ গণ্ডবৎ স্তস্তিত হয়, তাহাকে স্তাপতানক ৰুহে। ইহা আক্ষেপকের অন্তর্গত।</p>
+<p>অভ্যন্তরায়ামের লক্ষণ। यখন অঙ্গুলি, ওদ্ফ, জঠর, হৃদয়, বক্ষঃ এবং গলদেশ আশ্রিত বায়ু ঐ সকল স্থানের শিরা ও কণ্ডরা (মহতীশিরা)</p>
+<p>680 সমূহকে সন্মুচিত করে, তখন রোগীর চক্ষুই য় ও হকুমরের স্তরতা, পার্ষবয়ে ভগ্নবৎবেদনা, কফবমন এবং অভ্যস্তর তাগ ধন্তুকের ক্রায় অবনত হয়, তাহাকে অন্তরারাম কহে। ইহাতে রোগীর সমুর্ণভাগ ধন্মকের ফ্রায় নত হয়। ইহা আক্ষেপকের অন্তর্গত।</p>
+<p>বহিরায়ামের লক্ষণ। বিবিধ কারণবশতঃ বায় অত্যস্ত কুপিত ও রদ্বিপ্রাপ্ত হ'ইয়া মত্তা এবং পৃষ্ঠদেশস্থিত শিরা, সায় ও রহৎ ধমনী সমু- হকে শোষণকরত পৃষ্ঠভাগ অবনত করে এবং রোগীর বক্ষঃস্থলে, কটা- দেশে ও উরুদেশে ভগ্গবৎ বেদনা অহুভূত হয়, ইহাকে বহিরায়াম কহে। ইহাতে বিপরীত তাবে পৃষ্ঠদেশ ধরুকের ন্যায় নত হয়। ইহা আক্ষেপকের অন্তর্গত।</p>
+<p>ধন্মস্তন্তের লক্ষণ। যে রোগে রোগীর শরীর বায়ুমারা ধহুকের ন্তায় অবনত হয়, তাহাকে ধহুস্তম্ভ কহে। ধহুস্তম্ভরোগে দেহের বিবর্ণতা, চিবুকের স্তরতা, শিধিলতা ও চৈতন্ত-লোপ হইলে, রোগী দশ রাত্রির অধিক বাঁচে না।</p>
+<p>অন্তরায়াম ও ধনুস্তন্তের প্রভেদ। অন্তরায়ামে অঙ্গুলি প্রভৃতির শিরাসমূহের আক্ষেপ ও নেত্রের স্তরতা হয়। ধহুস্তন্তে কেবলমাত্র শরীর ধস্থর ভায় অবনত হয়, কিন্তু উভয়রোগেই রোগীর অন্তঃশরীর অর্থাৎ ক্রোড- দেশ অবনত হইয়া থাকে।</p>
+<p>কুক্তের লক্ষণ। কুপিত বায়্খারা যদি হৃদয় বা পৃষ্ঠদেশ উন্নত- প্রায় বোধ হয় এবং ঐ স্থানে বেদনা প্রকাশ পায়, তাহা ছইলে তাহাকে কুজ কহে।</p>
+<p>কুজ, অন্তরায়াম ও বহিরায়ামের প্রভেপ। অন্তরায়ামে শরী- রের সমুখভাগ ( ক্রোড়দেশ ) ধহুকবৎ অবনত হয়, বহিরায়ামে পশ্চাৎভাগ (পৃষ্ঠদেশ) ধহুকের তায় অবনত হয়, কিন্তু কুব্জরোগে হৃদর বা পৃষ্ঠ উন্নত হয়।</p>
+<p>কেবলমাত্র কুপিত বায়ু ম্বারা পাণি, পাদ পৃষ্ঠ, নিতম্ব</p>
+<p>F341 আক্রান্ত হইয়া স্তন্তিত হুইলে এবং শরীর দণ্ডের স্থায় স্তন্ধ এবং পুনঃ পুন:</p>
+<p>আয়র্কেন-শিক্ষা। মাকিণ্ড বা চালিত হইলে, তাহাকে দণ্ডক বাতব্যাৰি কহে, এই বোগ শসাধ্য। ইহা আকেপের অন্তর্গত।</p>
+<p>অভিহাতজাক্ষেপ। আবাতৰত আক্ষেণ উপন্থিত হইলে পুৰ্ব্বোন্ধ আক্ষেপের লক্ষণ প্রকাশ পায়। ইহা আক্ষেপের অন্তর্গত।</p>
+<p>অপতন্ত্রকের লক্ষণ। স্বীয়কারণে বায়ু কুপিত হইয়া পৰাশয় হইতে উইছিকে গমনপূৰ্বক হৃদয়, মন্তক ও শঙ্খৰয়কে পীড়িত করত শরীরকে ধন্তকের ভায় অবনত করে এবং আক্ষেপ ও মোহ জনার। এই রোগে আক্রান্ত ব্যক্তি অত্যস্ত কষ্টের সহিত খাস পরিত্যাগ করে। রোগীর চক্ষুদর মুদ্রিত ও স্তর হয়, কপোতের স্তায় অব্যক্ত শব্দ উচ্চারণ হয় এবং জ্ঞান- লোপ হয়, এই সমস্ত লক্ষণ অপতন্ত্ররোগে প্রকাশ পাইয়া থাকে। এই রোগ আক্রেপের অবস্থান্তর।</p>
+<p>অপতানকের লক্ষণ। অপতানক বাতব্যাধিরোগে রোগীর দর্শন- শক্তি এবং জ্ঞান নষ্ট হয়। কণ্ঠদেশ হইতে কপোতের ক্রায় অব্যক্ত শব্দ উচ্চা- রিত হইয়া থাকে। বায়ু দ্বারা হৃদয় আর্ত হইলে, রোগী এইরপ অবস্থ। প্রাপ্ত হয় ; কিন্তু বায় অপদারিত হহলে পুনরায় স্বস্থ হয়। গর্ভপাত, অত্যধিক শোণিতস্রাব বা অভিঘাতজ্ঞ অপতানকরোগ অসাধ্য। এইরোগ আক্ষেপের অবস্থান্তর।</p>
+<p>পক্ষাঘাতের লক্ষণ। কুপিত বায়ু শরীরের অর্দ্ধাংশ ( বামহন্ত, বাম- পদও অভাৱ বামাংশ বা দকিণ হাত, দক্ষিণ পা এবং শরীরের অভ্যান দক্ষিণাংশ অথবা কটির নিয়দেশস্থ অর্দ্ধভাগ বা কটির উর্দ্ধশস্থ অর্দ্ধভাগ গ্রহণ করিয়া শিরা ও স্নায়ু সমূহকে শোষণ করে এবং সন্ধির বন্ধনের শিথিলতা উৎ- পাদন পূর্বাক সেই বাম বা দক্ষিণ ভাগ একেবারে অকর্ম্মণ্য করে এবং সেই সকল স্থান স্পর্শনস্তি-রহিত হয়, তাহাকে একাঙ্গবাত বা পঞ্চাঘাত কছে।</p>
+<p>পক্ষাঘাতের বাতাদিদোষনিরূপণ। পিতুসংযুক্ত বায়ুবারা পক্ষা- হাত হইলে দাহ, সন্তাপ, মুর্চ্ছা প্রভৃতি লক্ষণ প্রকাশ পায়।</p>
+<p>ক ফসংযুক্ত বাহৰাৱা পক্ষাঘাত হইলে শীতবোধ, শোধ ( হন্ত পদাদিতে ফুলা), দেহের ভারবোধ, এই সমন্ত লক্ষণ প্রকাশ পায়।</p>
+<p>280</p>
+<p>পক্ষাঘাতের সাধ্যাসাধ্য লক্ষণ। কেবল বায়ুয়ায়া পকাৰাত হইলে, তাহা কটসাধ্য। কফ বা পিন্তসংযুক্ত বাহু হারা পন্ধাযাত হটলে তাহা সাধ্য; কিন্তু ৰাতৃক্ষয়বনতঃ পকাৰাতরোগ অসাধ্য। গাউনী, স্নতিকারোগাক্রান্তান্ত্রী, বালক, রম্ব, ক্ষীণ এবং রক্তক্ষারোগীর পক্ষায়াতও অসাধ্য।</p>
+<p>সর্ব্বাঙ্গবাতের লক্ষণ। সর্বশরীরন্থিত ব্যামবায় কুপিত হইরা গাত্রের ম্ফুরণ ও ভগ্নবৎ বেদনা, সন্ধিসমূহে বেদনা ও কম্পন প্রকাশ পাইলে, তাহাকে সর্বাঙ্গবাত কহে।</p>
+<p>অন্যান্য বাতের লক্ষণ। এন্থলে যে আশীপ্রকার বাতরোগের লক্ষণ বর্ণিত হইল, তথ্যতীত হেতু এবং স্থানবিশেষে আরও অনেকপ্রকার ক্ষুদ্র ক্ষুদ্র বাতরোগ উৎপন্ন হয়। কম্প, ব্যথা, কেশের অল্পতা, খালিত্ব, (টাক), আটোপ ( উদরের গুড় গুড় শব্দ), পার্খন, দান্তবন্ধ, মলকাঠিক্স, ভরতা, রুক্লতা, রুশতা, শীতবোধ, রোমাঞ্চ, ভোদ ( হুচিবিদ্ধবৎ বেদনা ), ভেদ ( বিদীর্ণবৎ- (বদনা), অঙ্গমন্দ, অঙ্গশুষ্ঠতা, চিন্তচাঞ্চল্য, মোহ, নিদ্রাল্পতা, স্বেদনাশ, বলহানি, ভীরুতা ও সঙ্কোচ, এই সকল বাতরোগে, বায়ু, পিন্ত, ও লেম্বারু প্রকোপ বশতঃ যে সমস্ত লক্ষণ প্রকাশ পায়, সেই সকল লক্ষণদ্বারা লোবের নির্ণয় ও চিকিৎসা করিবে। এ সমস্ত বাতরোগ গোঁণ অর্থাৎ প্রায়শ: অক্সাক্ত রোগের সঙ্গে উপদ্রবরূপে প্রকাশ পায়।</p>
+<p>স্থানভেদে কুপিতবায়ুর লক্ষণ।</p>
+<p>কোষ্ঠগত বাতের সাধারণ লক্ষণ। কুপিতবায় কোষ্ঠদেশকে আশ্রয় করিলে মল ও মৃত্রের রোধ, কুচ্ কি ফুলা ও কুচ্ কিতে বেদনা, ছল্রোগ, অর্শ, পার্শন প্রভৃতি উৎপন্ন হয। আমাশয়, অগ্যাশয়, পর্কাশয়, মৃত্রাশয়, রক্তা- শয়, হাদয়, উভুক ও ফুস্ডুস্ এই সকল স্থানকে কোষ্ঠ বলে। এ সকল ° যন্ত্ৰ ও স্থানগত বায়ু প্ৰকুপিত হইলে, পূৰ্ব্বোক্ত লক্ষণ সমূহ প্ৰকাশিত হইয়া থাকে।</p>
+<p>বস্তিগত বাতের লক্ষণ। বায়ু প্রতিলোমভাবে বস্তিকে আদ্রয় করিলে, পুনঃ পুনঃ মৃত্রত্যাগ বা মৃত্ররোধ হয়। 685</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা।</p>
+<p>আমাশয়গত বাতের লক্ষণ। নাভি ও ভনষরের মধ্যবজীস্থানকে আনাশর কহে। তত্রন্থ বায়ু কুপিত হইলে, হুদর, পাখ, উদর ও নাভিদেশে বেৰনা, পিপাসা, উল্লাৱাধিক্য, অত্যস্ত লান্ত, বমন, কাস, কঠলোৰ ( গলা- ভকাইয়া যাওয়া ) এবং খাসরোগ উপস্থিত হয়।</p>
+<p>পর্কাশয়গত বাতের লক্ষণ। পর্কাশয়গত বায় কুপিত হইলে, উদরে খড় খড় শব্দ, বেদনা, বায়ুর ভরতা, মৃত্রকল্প, মল ও মৃত্রের রুত্বতা, উদরে- বন্ধনবৎ পীড়া এবং ত্রিকস্থানে বেদনা জয়ে।</p>
+<p>পর্কাশয়গত বাতের অপর লক্ষণ। পর্কাশয় বা গুহুদেশস্থিত বায় কুপিত হইলে মল, মৃত্র ও অধোগত বায়ুর অবরোধ, শূল, উদরাগ্নান, আন্মরী ও শর্করা উৎপন্ন হয় এবং জজ্বা, উরু, ত্রিক, পাখ, স্বন্ধ ও পৃষ্ঠদেশে বেদনা জন্মে। কোন কোন গ্রন্থকার গুহুগত বায়ুর এই সকল লক্ষণ নির্ণয় করেন, কিন্তু নিদানের টীকাকার মাধ্বকর পর্কাশরগত বাতের এই লক্ষণ নিরপিত করিয়াছেন এবং তাহাই যুক্তিযুক্ত।</p>
+<p>শ্রোত্রাদিগত বাতের লক্ষণ। শ্রোত্র অর্ধাৎ নাগা, কর্ণ প্রভৃতিগত ৰায়ু কুপিত হইলে ইন্দ্রিয়শক্তি ( প্রবণ, দর্শন প্রভৃতি ) নষ্ট করে।</p>
+<p>শিরাগত বাতের লক্ষণ। শিরাগত বায়ু কুপিত হইবে বেদনা. শূল, শিরার আকুঞ্চন ও স্থুলতা জন্মে এবং পূর্ব্বোক্ত অন্তরায়াম, বহিরায়াম, ধৰী, কুজতা প্রভৃতি রোগ উৎপন্ন হয়।</p>
+<p>সায়গত বাতের লক্ষণ। সায়গতবায় কুপিত হইলে, শূল, পূর্বোক্ত আক্ষেপক রোগ, কম্প এবং দেহের স্তরতা উৎপন্ন হয়।</p>
+<p>সন্ধিগত বাতের লক্ষণ। সন্ধিগত বায় কুপিত হইলে, সন্ধির বন্ধন- সকল শিথিল এবং শোধ ও শূল উৎপন্ন হয়।</p>
+<p>ত্বকগত বা রসগত বাতের লক্ষণ। কুপিতবায়ু রসগত হইলে, চর্ম্মের রুক্ষতা, প্রস্ফুটিততা, স্পর্শজ্ঞানাতাব, কর্কশতা, কুষ্ণাভা এবং ত্বকের বিস্তৃতির তাব প্রকাশ পায়।</p>
+<p>রক্তগত বাতের লক্ষণ। কুপিত বায়ু রক্তগত হইলে, শরীরে অত্যস্ত</p>
+<p>689 বেদনা, দেহের সন্তাপ, বিবর্ণতা ও রুশতা প্রকাশ পায় এবং আহারে অরুচি, শরীরে ত্রণের উৎপন্তি ও ভোজনান্তে শরীর স্তর হয়।</p>
+<p>মাংসগত বাতের লক্ষণ। কুপিতবায়ু মাংসগত হইলে, দেহের গুরুতা, স্তন্ধতা এবং দণ্ডদারা আহতবৎ বা মুষ্ট্যাদাতবৎ বেদনা অস্থ্রচব হয়, পরস্ত শরীর বেদনাযুক্ত ও নিশ্চলবৎ হইয়া থাকে।</p>
+<p>মেদোগত বাতের লক্ষণ। কুপিতবায়ু মেদকে আশ্রয় করিলে উক্ত মাংসগত বাতের লক্ষণ প্রকাশ পায়। বিশেষতঃ শরীরে গ্রন্থি, ত্রণ এবং অল্প বেদনা উৎপন্ন হইয়া থাকে।</p>
+<p>অস্থিগত বাতের লক্ষণ। কুপিতবায়ু অস্থিকে (হাড়) জাশ্রয় করিলে অস্থি বা পর্ব্ববন্ধি সমূহে বেদনা, শূল, মাংসক্ষয়, বলহ্রাস, অনিস্তা ও সর্বদা বেদনা প্রকাশ পায়।</p>
+<p>মজ্জাগত বাতের লক্ষণ। মজ্জাগতবাতের লক্ষণ অন্থিগত বাতের ন্থায়। ইহা কদাচিৎ প্রশমিত হয়।</p>
+<p>শুক্রগত বাতের লক্ষণ। কুপিতবায় শুক্রকে আশ্রন্ন করিলে অভি শীঘ্ৰ শুক্রকরণ বা শুক্রস্তম্বন হয় এবং স্ত্রীলোকের অকালে ৩৫/৬/৭ মাসে গর্ড- পাত অথবা গৰ্ভ শুষ্ক হইয়া যায়।</p>
+<p>পিত্ত বা শ্লেষ্মসংযুক্ত কুপিত বায়ুর লক্ষণ।</p>
+<p>পিতাশ্রিত প্রাণবায়ুর লক্ষণ। প্রাণবায়ু পিতকে আশ্রয় করিলে বমন ও দাহ উপস্থিত হয়।</p>
+<p>কফান্ডিত প্রাণবায়ুর লক্ষণ। প্রাণবায়ু কফকে আধয় করিলে,<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">1</a></sup></p>
+<p>পিন্তাঞ্জিত সমান বায়ুর লক্ষণ। সমানবার্ পিন্তাভ্রিত হইলে ঘন্দ, দাহ, শরীরের উঞ্চতা ও মুর্চ্চা প্রকাশ পাইয়া ধাকে।</p>
+<p>কফাঞিত সমান বায়ুর ব্রক্ষণ,। সমানবায় কফালিত হইলে মল ও মূত্ররোধ এবং গাত্রহর্ষ উৎপন্ন হয়।</p>
+<p>পিত্তান্ত্রিত অপান বায়ুর লক্ষণ। অপানবায় পিন্তান্রিত হইলে, শরীরের দাহ, গাত্রের উষ্ণতা, ও রক্তপ্রস্রাব হয়।</p>
+<p>অপানবায় কফাদ্রিত হইলে,</p>
+<p>কফাশ্রিত অপান বায়ুর লক্ষণ। শরীরের মধোভাগে ভারবোধ এবং শীতবোধ হয়।</p>
+<p>পিতাপ্রিত ব্যান বায়ুর লক্ষণ। ব্যানবায় পিঙাপ্রিত হইলে, গাত্ৰদাহ ও কান্তি জন্ম।</p>
+<p>কফাঞ্রিত ব্যান বায়ুর লক্ষণ। ব্যানবায়ু কফাশ্রিত হইলে, শরীরস্তন্ত, দণ্ডকবাতব্যাধি, শূল ও শোধ জন্ম।</p>
+<p>বাতব্যাধির অসাধ্য লক্ষণ। পক্ষাযাতাদি বাতরোগে বিদর্প.দাহ, বেদনা, মুচ্ছ্রা, অরুচি ও অগ্নিযান্য প্রভৃতি উপদ্রব থাকিলে এবং রোগীর শরীর অতি রুশ হইলে, তাহার রোগ অসাধ্য। শোধ, স্পর্শপক্রির হীনতা, অক্ষেঁ ভঙ্গবৎ বেদনা, কম্প, উদরাগ্মান এবং বেদনাধিক্য থাকিলে সেই বাত- বোগী বিনষ্ট হয়।</p>
+<p>বাতরোগ-চিকিৎসা বিধি।</p>
+<p>বাতৰনিতরোগ সমূহকে বাতব্যাধি কহে। চরকে বাতব্যাধি হুই ভাগে বিভক্ত হইরাছে। যথা---সামারুক ও নানাত্মক। সামারুক বাত- ব্যাধি অৰ্ধাৎ--বায় পিত ও শ্লেমা মিলিতভাবে বা এক একটা প্ৰকুপিত হইয়া অর, মতীসার প্রভৃতি উৎপাদন করে, এই জন্মই উহা সামায় বাত- রোগমধ্যে গণ্য। নানাত্মৰ বাতব্যাধি অর্থাৎ আক্ষেপাদি- ঐ সমস্ত বাত- রোগ কেবল পিন্ত বা লেয়াবারা অধবা মিলিত পিন্তলেয়বারা উৎপর হয় মা, ঐ রোগে সর্বতেই বাহুর অন্থবদ্ধ থাকে। গাত্রবেদনা শিরঃশূল,</p>
+<p>682- পৃষ্ঠশূল প্রভৃতি বাতের লক্ষণ অরাদিরোগের সঙ্গে বিক্তমান থাকিলেও তাহারা অরারন্তক দোবের প্রকোপ বশতঃ প্রকাশ পায় বা উৎপৎস্তমান অরামি প্রকাশ করে, কিন্তু তাহাতে বায়ুর প্রধানতা পরিলক্ষিত হয় না। বলিও বাতোম্বন সন্নিপাত বা বাতশেয়োম্বন সন্নিপাত প্রভৃতি জ্বররোগে আক্ষেপ- কাদি বাতের লক্ষণ প্রধানরপে পরিলক্ষিত হয়, তথাপি, উহাকে জার না বলিয়া বাতব্যাধি বলা ৰাইতে পারে না, কারণ আক্ষেপ, ৰন্ততা ও বুদ্ধিত্রংশ প্রভৃতি জন্বের আফুসঙ্গিক লক্ষণমাত্র, জন্ব-নিরুত্তির সঙ্গেই ঐ সমস্ত উপত্তব হ্ৰাস হইয়া যায় অথবা উপদ্ৰবনাশক ঔষণঘারা আক্ষেপাদি সহজেই হ্ৰাস হইতে পারে, কিন্তু মূলরোগ জুর হাদ হয় না। তদ্রপ আক্ষেপক প্রভৃতি বাত প্রবল হইলে, বিশেষ চিকিৎসাভির তাহা দুরীভূত হর না। অধিকত্ত অনেকস্থল তাহারা বরং অন্তাক্ত উপসর্গনহ অতি ভয়ঙ্কর হইয়া রোগীর প্রাণনাশ করিয়া ধাকে। বাতরোগকে শান্ত্রকারগণ স্থান ও লক্ষণ অন্থ্যপারে অণীতিভাগে বিভাগ করিয়াছেন। এই অণীতিপ্রকার বাতরোগ শরীরের শিরা, ধমনী ও আশয়ভেদে, ভিন্ন ভিন্ন নামে অভিহিত হইয়া থাকে। যথা,-- শিরা ও সায়- গত বায়ু কুপিত হইলে, আক্ষেপকের অন্তর্গত দণ্ডাপতানক, অভ্যন্তরায়ায়, বহিরায়াম • ও সাধারণতঃ আক্ষেপরোগ, খল্বী ( খাইলধরা ), কুজতা ও শরীরে বেদনা উৎপন্ন হয়। আমাশয়গতবায়ু কুপিত হইলে, হৃদয়, পার্খ, উদর ও নাতিদেশে বেদনা দাস্ত, বমন ও শ্বাস প্রভৃতি বিহুচিকারোগের যাবতীয় লক্ষণ প্রকাশ পায়। অনেকে বিহুচিকাকে পৃথক্রোগ মনে করেন, কিন্তু তাহা নহে, বিহুচিকা বাতরোগমধ্যে গণ্য। পর্কাশস্থ বায়ু কুপিত হইলে মল ও মৃত্ররোধ, মৃত্রকুচ্ছু ও উদরাগ্মান প্রভৃতি যে সকল লকণ প্রকাশ পায়, তাহা বিহুচিকায়ও প্রকাশ পাইয়া থাকে; স্নতরাং ঐ রোগ আমাশয় ও পরুশেষগত কুপিত বায়ুদ্বারা উৎপন্ন হয়। এতন্তির শ্বশ্বরী, মৃত্রখাত ও মৃত্রকল্ফ প্রভৃতি রোগও পন্ধাশয়গত কুপিত বায়ু- ৰারা উৎপন্ন হইয়া থাকে এবং পর্কাশয়গত বায়ুনাশক ঔষধ সেবনেই ঐ- সমন্ত রোগ দুরীভূত হয়। সন্ধিগত বায়ু কুপিত হইলে, আমবাতাদি রোগ প্রকাশ পাইয়া থাকে, উহাতে শোধ ও শুল উৎপন্ন হয়। শুক্রগত বাহুর প্রকোপ বনতঃ শুক্রস্রাব বা গর্ভপাত প্রভৃতি হইয়া থাকে, এইরপ 64.6 কুপিত বায়ু মারা দেহে বিবিধ রোগ প্রকাশ পায়। এই সমস্ত বাত- রোগের মধ্যে কতকগুলি অত্যস্ত কষ্টদায়ক এবং দীর্ঘকাল চিকিৎসাসাপেক ও কতকগুলি প্রায়শ: অসাধ্য।</p>
+<p>এক্ষণে দেখা যাউক কি কারণে বায়ু প্রকুপিত ও বাতরোগ উৎপন্ন হয়। বায়, পিত ও লেখা এই দোষত্রয় সমন্ত মানব-শরীরেই বিদ্যমান, তবে শরীরভেদে বাতাদির হ্রাস রদ্ধি—এই মাত্র প্রভেদ। কষায়, কটু ও তিক্তরগবিশিষ্ট দ্রব্য এবং অপরিমিত, রুক্ষ ও লঘুদ্রব্য আহার, পূর্বাদিক হইতে আগত বায়ু সেবন, সন্তরণ, আঘাত, হিমলাগান, মৈথুনাদি বশতঃ ধাতুক্ষয়, মল ও মৃত্রাদির বেগ ধারণ কামবেগ, শোক, চিন্তা, ভয়, অত্যস্ত রক্তস্রাব, ষাংসের ক্ষীণতা, অতিরিক্ত বমন, অত্যস্ত বিরেচন, আমদ্বারা শিরা- সমূহের অবরোধ, উপদংশদ্বারা রক্তবিকৃতি ও দূষিত প্রমেহ বা গণোরিয়া ; এবং বভাবতঃ বর্ষাকাল, শীতকাল, আহার জীর্ণ হওয়ার পর এবং দিবা ও রাত্রির শেষভাগ প্রভৃতি, বায়ু-রুদ্ধির যে সমস্ত মুধ্যকারণ ও সময় নির্দ্দিষ্ট রহিয়াছে, সেই সমন্ত কারণে ও সময়ে বায়ুর প্রকোপ হইলে, শারীরিক যন্ত্রের ক্রিয়ার ব্যতিক্রমবশতঃ বাতরোগের উৎপত্তি হয়। এস্থলে প্রশ্ন এই-ক্রষায়, কটু ও ভিজ্ঞাদি দ্রব্য-সেবন বায়ু-রদ্ধির কারণরপে সর্বদাই বিভয়ান, এমতাবস্থায় সর্বন্দাই বাতরোগ উৎপন্ন হয় না কেন ? তাহার উত্তর এই—জন্মাবধি যেমন আহার বিহার অভ্যস্ত হইয়াছে, তাহাদ্বারা স্বাভাবিক অবস্থায় কোন অনিষ্ট সংঘটিত হয় না। তবে তাহার অন্তথা ঘটিলেই রোগ উৎপন্ন হয়।</p>
+<p>সাধারণতঃ বায়ুর প্রকোপ-হুদ্ধির মুখ্যকারণ ভিন্নও অনেকস্থলে গৌণ- কারণে অর্থাৎ প্রমেহ, বহুমৃত্র ও শুক্রক্যাদি বশতঃ বায়ু কুপিত হইয়া ৰাতরোগ উৎপন্ন হয়। স্ত্রীলোকের স্তিকারোগে বা অত্যধিষ্ঠ রঞ্জস্রাব- বশতঃ বায়ুর প্রকোপ লক্ষিত হয় এবং ডব্জন্য বাতজ বিবিধ পীড়া উৎপন্ন হইয়া ধাকে। উপবাস, রাত্রিজাগরণ ও কঠিন পরিশ্রম প্রভৃতি কারণেও জনেক স্থানে হর্বন ব্যক্তির সহসা বায়ুজনিতরোগ উৎপন্ন হইতে দেখা যায়। এইরপ স্বভাবতঃ বৃদ্ধকালে বা বিবিধরোগ বশতঃ বায়ু প্রকুপিত হুইয়া শরীরের ভিন্ন ভিন্ন স্থানে অবঙান পূর্বাক ভিন্ন ভিন্ন রোগ উৎপাদন করিয়া</p>
+<p>বাতব্যাধি-চিকিৎসা।</p>
+<p>603 থাকে। বৃদ্ধকালে যে বায়ুরোগ জন্মে, তাহা বয়সের পরিণত অবস্থায় বায়ুর আধিকাৰশতঃ অসাধ্য।</p>
+<p>আক্ষেপক। আক্ষেপক বাতব্যাধি বিবিধকারণে উৎপন্ন হয়, যে সমন্ত কারণে ৰায় কুপিত হইয়া থাকে, পূর্ব্বোল্লিখিত সেই সমন্ত কারণই এই রোগের নিদান বৃঝিতে হইবে। এই রোগ উৎপন্ন হইলেই প্রথমাবস্থায় হাত পায়ে খিলধরা ও জ্ঞানলোপ প্রভৃতি নানারপ লক্ষণ প্রকাশ পাইয়া থাকে। প্রধমাবস্থায় প্লেমার প্রবলতা বিভয়ান থাকে, রোগী উঠিতে বসিতে অক্ষম হয়. এইরপ লক্ষণ প্রকাশ পাইলে. প্রথমতঃ বাতমেমনিবর্ত্তক উষধ প্রয়োগ করাই কর্ত্তব্য। যেহেতু আক্ষেপে বায়ুর সহিত শ্লেমা ও পিন্ত সংযুক্ত থাকে, স্থতরাং আক্ষেপের প্রথমাবস্থায় তৈল, ম্বতাদি প্রয়োগ করিলে রোগী অচিরাৎ বিপন্ন হইতে পারে; অতএব ঐ অবস্থায় স্বর্ণকন্তরী, রহৎ কন্তরী ভৈরব, বাতকুলাস্তক বা চতুভূঁব্দ রস প্রভৃতি অবস্থাভেদে প্রয়োগ করিবে। আক্ষেপরোগে বায়ু ও শ্লেমা এতদুর প্রবল হয় যে, বাতোম্বন বা বাতশ্লেমো- খন সন্নিপাত জ্বরের অনেক লক্ষণ প্রকাশ পাইয়া থাকে, কিন্তু জ্বররোগীর গ্রায় জার অর্ভুত হয় না, অজ্ঞানভাব বা জ্ঞানের বৈলক্ষণ্য লক্ষিত হইলে অধবা শরীর শীতল হইলে, স্বর্ণকন্তরী বা চতুভুর্জ রস প্রভৃতি ঔষধ দিনে ২াত বার ও রাত্রে ২াত বার সেবন করিতে দিবে। শ্লেমার অত্যধিক প্রকোপ বশতঃ রোগীর জ্ঞানলোপ হইলে, রুহৎকন্তুরীভৈরব প্রয়োগ করা ষাইতে পারে। আক্ষেপ প্রবল হইলেও পিতাধিক শরীরে বাতকুলান্তক ও চতুভূর্জ সেবন করিতে দেওয়া যায়। এই সমস্ত ঔষধ প্রয়োগ ছারা শ্লেমার বা পিত্তের আংশিক হ্রাস হইলে, পশ্চাৎ শাম্বনম্বেদ প্রয়োগ করিবে। রোগের প্রথম আক্রমণে ঐ স্বেদ প্রয়োগদারা অনেকস্থানে তাদৃশ উপকার পাওয়া যায় না, কিন্তু শ্লেমা ও পিতের আধিক্য কথঞ্চিৎ হ্রাস হইলে ঐ স্বেদ সমধিক উপকারী। "মাধবলাদি পাচন" তৎসঙ্গে সেবন করাইলে আরও উপকার হয়।</p>
+<p>উদ্ধগত বায়ুর বিহৃতি বশতঃ মাথার ভার, দৃষ্টিলোপ, শিরঃকম্প প্রভৃতি প্রকাশ পাইলে, স্বরণন্মীবিলাস, বৃহৎ লন্মীবিলাস প্রভৃতি ওষধ প্রয়োগ দারা ষথেষ্ট উপকার হয়। গাত্রবেদনা ও শরীর জ্ঞসার বোধ হইলে, বাত- 663 গজাছুশ বা মহাবাতগজাছুশ এই সঙ্গে প্রয়োগ করিবে এবং কোঠগুছির ৰুত্ত দশমূল বা রালাদশমূলকাথে এরগুতৈল প্রকেপ দিয়া সেবন করিতে দিবে। আক্রেপের প্রথমাবস্থায় রোগীকে সাগু অধবা যবমণ্ড সেবন করানই কর্ত্তব্য, শীতসন্ত্রব্য বা অন্নভোজন ও হান প্রভূতি পরিত্যাগ করা একাস্ত আবস্তক। এইরপ চিকিৎসাৰারা বায় ও লেমার লাবব হইলে, উক্ত পথ্য পরিবর্ত্তন করিয়া ছগ্নের সহিত সাগু বা ধবমগু প্রয়োগ করিবে; কিন্তু রোগীর শরীর অত্যন্ত হুর্বন হইলে, মাংসযুষ প্রয়োগ করা আবশ্রক; নচেৎ হর্বলতা প্রযুক্ত রোগ রুদ্ধি পাইতে পারে, এই সময় ঔষধেরও পরিবর্তন করা একান্ত কর্ত্তব্য ; নিতান্ত প্রযোজন বোধ করিলে, ঐ সমন্ত ঔষধের মধ্যে ২।১টি ঔষধ প্রয়োগ করা যাইতে পারে।</p>
+<p>এই রোগ উৎপন্ন হওয়ার পর ২০০ বা ৫ সপ্তাহ অতীত হইলে এবং রোগীর মেথার লাম্ব ও অমাহার সহু হইলে, রহৎ বাতগজাস্তুশ, বাত নিহুদন রস, ত্রৈলোক্যচিস্তামণি, যোগরাজগুগু গুলু, বাতারি রস, আমবাতারি গুগু গুলু বাৰাতারি গুগু গুলু অথবা বাতগন্ধেন্দ্রসিংহ প্রভৃতি ঔষধ অবস্থা- ভেদে বিবেচনাপূর্বক প্রয়োগ করিবে। এই সময় মধ্যে মধ্যে রান্নাদশমূলকাথ বা দশমলকাথে এরণ্ডতৈল প্রক্ষেপ দিয়া সেবন করাইবে, ইহা ঘারা কোষ্ঠ- শুদ্ধি হইয়া থাকে। যোগরাজগুগুগুলু সেবনে কুপিত মল নিঃস্ত হয় এবং বায়ু অনুলোম হইয়া থাকে। যাহাদের কোঠবদ্ধ বা সহজে দান্ত পরিষ্কার হয় না, তাহাদিগকে উভয়বিধ ঔষধ প্রয়োগ করিবে।</p>
+<p>গাত্রে বেদনা ধাকিলে বাতগলেন্দ্রসিংহ ও যহৎ বাতগলান্থশ সেবন অতি আবশ্বক। অবস্থাবিশেষে গাত্রবেদনাও তংসঙ্গে জব্ন থাকিলে অথবা শত্রীর সমধিক ছর্বল হইলে, বাতনিহুদন প্রয়োগ করা আবশ্রক, কিন্তু বায়ুর সহিত পিতাধিক্য লক্ষণ সমূহ বিভযান থাকিলে, বাতকুলাস্তক প্রয়োগ করা একাস্ত কর্মেরা।</p>
+<p>ৰায়ুৱ প্ৰবলতা বশতঃ অধিক আক্ষেপ পৱিলক্ষিত হইলে, ত্ৰৈলোক্য- চিন্তামণি বিশিষ্ট অন্থপানে সেবন করিতে দিবে। প্রমেহ, বছমুত্র, ধাতু- কয় প্রভৃতি রোগে শরীর চুর্বন হইলে এবং ঐ সমস্ত কারণে বায়ুর প্রকোপ বনতঃ আক্ষেণ প্রকাশ পাইলে, উহা ছগ্গসহ সেবনে বিশেষ উপকার</p>
+<p>644 হয়, কিন্তু বায়ুর সহিত মেন্নার প্রকোপ প্রকাশ পাইলে, আলার রস বা ভালের শাখার রস প্রভৃতির সহিত সেবন করাইবে। কেবলমাত্র বায়ুর প্রকোপ লক্ষিত হইলে, ত্রিফলার জল সহযোগে সেবন করিতে দিবে। এই- রপ বিভিন্ন অন্থূপানে সেবন করাইলে উহাষারা যাবতীয় রোগ দুরীভূত হয়৷ আক্ষেপরোগ ৫।৬ মাস অতীত অথবা বায়ুর আধিক্য লক্ষিত হইলে, তৈল ও ম্বত প্ররোগ ধারা সমধিক উপকার হয়। বলাতৈল, বায়ুজ্জারা- স্থরেন্দ্রতৈল, কুজপ্রসারিণী তৈল বা ত্রিশতী প্রসারিণীতৈল অবস্থাবিশেৰে অতি উপকারী। বায়ু ও পিতাধিক্য অবস্থায় বলাতৈল, বা বায়ুচ্ছায়াস্থরেল্ল- ভৈল উপকারী, বিশেষতঃ মেহ, বহুমুত্র হুতিকালোষ ও সমধিক রক্তস্রাব জনিত আক্ষেপরোগে ঐ সমন্ত তৈল মহোষণ। যাহাদের বায়ু ও প্লেমা প্রবল অধচ ঐ সমন্ত রোগ বিভ্তমান নাই, তাহাদের পক্ষে কুরুপ্রসারণীতৈল বা ত্রিশতীপ্রদারণীতৈ দমর্দন বিশেষ আবশ্রক। রোগ প্রবল হইলে হংসাদি- ন্বত মালিশ করা কর্ত্তব্য, এই অবস্থায় কোষ্ঠকাঠিন্স ধাকিলে বিষ্ণুতৈল প্রতিদিন ২০৷৩০ কোঁটা মাত্রায় উষ্ণহগ্ধসহ সেবন করাইলে আঁরও উপকার হয়, তৎসন্ধে অপরাহে ত্রৈলোক্যচিন্তামণি, প্রাতে যোগরাজগুগ গুলু বা বাতারিগুগ গুলু প্রয়োগ করা যাইতে পারে। প্রমেহরোগ ধাকিলে ত্রৈলোক্য- চিন্তামণির পরিবর্ত্তে যোগেন্দ্রেরস সমধিক উপকারী। নিদ্রার ব্যাঘাত হাইলে মাধায় ত্রিশতীপ্রসারণী বা মধ্যমনারায়ণতৈল অবস্থাতেদে প্রয়োগ করিবে। এই অবস্থায় পুষ্টিকর খান্স প্রদান একাস্ত কর্ত্তব্য।</p>
+<p>আক্ষেপক বাতব্যাধির অত্যন্ত পুরাতন অবস্থায় অর্থাৎ &gt; বৎসর বা ১। বৎসর অতীত হ'ইলে ঐ সমস্ত তৈল মালিশ এবং ত্রৈলোক্যচিস্তামণি. যোগেন্দ্রেস, চিন্তামণিরস, চতুর্শ্বুখ, ছাগলাদ্য ন্থত বা বৃহৎছাগলাদ্ভন্থত অবস্থাভেদে প্রয়োগ করিলে বিশেষ উপকার হয়।</p>
+<p>সাধারণত: আক্ষেপকবাতে যে সমস্ত</p>
+<p>অন্তরায়াম ও বহিরায়াম। লক্ষণ প্রকাশ পায়, অন্তরায়াম ও বহিরায়ামেও প্রায় সেই সমন্ত লক্ষণ প্রকাশ পাইয়া থাকে, যেহেতু অন্তরায়াম ও বহিরায়াম আক্ষেপকের প্রকারভেদমাত্র। মন্তরায়াম ও বহিরায়ামবাতব্যাধি শিরাগত বায়ুর কার্য্য। স্নতরাং আক্ষেপক ৰাতের শ্বায় ইহার চিকিৎসা করা উচিত। ইহাতে জজ্ঞানতা ও আকেগ</p>
+<p>আয়ুর্কেদ-শিক্ষা। 448 লকিত হইলে, প্রথমে চতুত্ জরস, বাতকুলাস্তক বা স্বর্ণকন্ধু রী প্রভৃতি ওবং প্রদান করিবে। অজ্ঞানতা বশতঃ রোগীকে ঔষধ সেবন করাইতে না পারিলে তীক্ষনন্ত অর্ধাৎ মহেন্দ্রস্থারস বা মরিচাদিনস্য প্রয়োগ করিয়া রোগীর জ্ঞান সঞ্চার হইলে, ঐ সমস্ত ঔষধ প্রদান করিবে, অথবা ত্রৈলোক্যচিস্তামণি ২৷&gt; বার রা রহৎ কফকেতু সময় সমন্ন সেবন ফরাইবে । অনেক স্থানে রোগীকে পুনঃ পুনঃ সংজ্ঞাহীন হইতে দেখা যায়, কিন্তু প্রথমাবন্থায় নস্তাদি প্রয়োগ ছারা জ্ঞান-সঞ্চার হইলে এবং ঐ সমস্ত ঔষধ প্রয়োগ করিলে, পুনরায় অক্তান নতা দীর্ঘকাল স্থায়ী হয় না অর্থাৎ রোগীর কিছুক্ষণ পরেই জ্ঞানসঞ্চার হইয়া ধাকে। এইরপে জ্ঞানসঞ্চার হইবামাত্র ঔষধ প্রয়োগ করা কর্ত্তব্য। রোগ পুরাতন হইলে অজ্ঞানতা ও আক্ষেপ দীর্ঘকাল পরে প্রকাশ পাইতে দেখা যায়, এমতাবস্থায় ঐ সমস্ত ঔষধ সেবন ও মহারালাদিকাথ বা দশমূলকাথ সেবন করান আবশ্রুক; অবস্থা বিশেষে রাসাদশমূল কাথ এরগুতৈলের সহিত প্রয়োগ করা যাইতে পারে। এইরপভাবে ৭৮১১০ দিন বা ২০০ সপ্তাহ অতীত ও দোষের লাঘব হইলে, রোগীকে অন্নপথ্য এবং বল অথচ পুষ্টিকারক অক্তান্ত পথ্য ও উষ্ণজলে স্নান ব্যবস্থা করিবে এবং অন্নপথ্য প্রদান করিবার পর পূর্ব্বোক্ত আক্ষেপকের তায় চিকিৎসা করিবে। কোষ্ঠগুদ্ধির জন্ত, ৰাতারিগুগু গুলু বা যোগরাজ গুগু গুলু প্রভৃতি প্রত্যহ প্রাতে সেবন করাইবে ও অক্তান্ত ঔষধ পূর্ব্বোক্ত অন্থপান সহযোগে সেবন করিতে দিবে। রোগ ক্রমশঃ পুরাতন হইলে সর্কাঙ্গে কুন্ধপ্রসারণী ব। ত্রিশতীপ্রসারিণীতৈল মালিশ করিতে দিবে; অবস্থাবিশেষে শরীর অত্যস্ত রুশ ও বায়ু বা পিতাধিক হইলে, বিশেষতঃ প্রমেহ, বছমূত্র প্রভৃতি রোগ পূর্ব হইতে ধিভমান থাকিলে, বলাতিল বা বায়ুচ্ছায়াস্থরেন্দ্রতৈল রোগীকে মর্দন করিতে দিবে। রোগীর ৰয়স অধিক হইলে রৃহৎমাষতৈল প্রয়োগ দারা বিশেষ উপকার হয়। ত্রৈলোক্য চিন্তামণি, চিন্তামণি চতুর্গুখ বা যোগেন্দ্রের অবস্থাবিশেষে সেবন করিতে দেওয়া আবশ্রুক। এই রোগ অতি পুরাতন অর্থাৎ ১৷২ বৎসর জতীত হইলে বৃহৎছাগলাদ্যত্বত বা নকুলান্তহ্বত সেবন করিতে দিলে বিশেষ উপকার হয়।</p>
+<p>দণ্ডক ও দণ্ডাপতানক। দণ্ডাপতানকরোগে বায়ু ও লেমার আধিক্য</p>
+<p>666 ধাকে, হুতরাং বাতলেম্বন্দনিত বিকার প্রবলভাবে প্রকাশ পার, কিন্তু প্রভক বাতব্যাধিতে কেবলমাত্র বায়ুরই প্রবলতা থাকে। এই ছই প্রকার বাত- ব্যাধির মধ্যে দণ্ডাপতানক কণ্টসাধ্য। আক্ষেপকরোগে যে সমস্ত ঔষধ নির্দ্ধ- পণ করা হইয়াছে, দণ্ডাপতানকের প্রথমাবস্থায় সেই সমস্ত ঔষধ প্রয়োগ করিবে। রোগী জ্ঞানশুত হইলে, প্রথমে নগ্য প্রযোগ দারা চৈত্তত উৎপাদন করিয়া, তৎপরে আক্ষেপকরোগের ন্যায় ঔষধ প্রয়োগ করিবে। ২া০ সপ্তাহ অতীত হইলে এবং অরপধ্য সহ হইলে, যোগরাজ গুগুগুলু, আমবাতারি- গুগ গুলু, ত্রৈলোক্য চিন্তামণি এবং স্বেদ-প্রদান প্রভৃতি যে সমন্ত ঔষধ পূর্ব্বে উক্ত হইয়াছে, তাহাই প্রয়োগ করিবে। এই রোগে শ্লেমাধিক ব্যক্তিকে অবস্থাবিশেষে রসোনপিগুও প্রয়োগ করা যায়। দণ্ডকবার্তব্যাধি রোগে বায়নাশক ঔষধ অর্থাৎ ত্রৈলোক্যচিন্তামণি বা চিন্তামণি, কোষ্ঠগুদ্ধিকারক বাতারিগুগুগুলু এবং পুরাতন অবস্থায়, তৈলমর্দন ও হৃত সেবন দ্বারা যদিও উপকার হয়, তথাপি দেশ কাল পাত্র অন্থসারে সাধারণতঃ আক্ষেপক চিকিৎ- সার নিয়মান্থসারে ভিন্ন ভিন্ন বটিকা কাধ বা গুগুগুলুসেবন এবং তৈলমর্দন রোগীর অবস্থান্সসারে আবশ্যক হইতে পারে, স্নতরাং দোষের বলাবল বিবে- চনা করিয়া সেই সমস্ত ব্যবস্থা করিবে।</p>
+<p>ধহুস্তন্তরোগেও অন্তরায়ামের ফ্রায় বিবিধ লক্ষণ প্রকাশ</p>
+<p>ধহুস্তন্ত। পায়। এই রোগ অন্তরায়াম অপেক্ষা কণ্টসাধ্য। ধন্মস্তন্তরোগে অনেক স্থলে জ্ঞানলোপ হইতে দেখা যায়। অজ্ঞান হইলে জ্ঞানসঞ্চারার্থ মহেন্দ্রস্থ্যবস বা মরিচাদি নস্য প্রয়োগ দ্বারা রোগীর জ্ঞান উৎপাদন করিয়া অভ্যান্ত ঔষধ প্রয়োগ করিবে। ধহুস্তম্ভরোগে অনেক স্থলে ঔষধ ও নস্যাদি দ্বারাও জ্ঞান- সঞ্চার হয় না এবং ঐ সকল রোগীকে কোন ক্রমেই উষধ সেবন করান যায় না, এরপ দেখা গিয়াছে; এমতাবস্থায় ঐ সকল রোগীর মৃত্যু অবগুন্তাবী। মরিচাদিনস্য বা মহেন্দ্রহারস প্রভৃতি প্রয়োগ এবং প্রলেপাদি দ্বারা জ্ঞান- শঞ্চার হইলে, আক্ষেপকরোগের চিকিৎসার তায় বাতকুলাস্তক, চতুভূ জরস বা শ্বৰ্ণকন্তু বী প্ৰভৃতি প্ৰয়োগ করিবে। ত্রৈলোক্যচিন্তামণি এই অবস্থায় দিনে ২।&gt; বার মাত্র সেবন ও পুনঃ পুনঃ স্বেদপ্রদান করা অতি আবগ্রক। এই দ্বপি সপ্তাহ বা ২ সপ্তাহ অতীত এবং অজ্ঞানতা ক্রমণঃ দ্রাস হইলে.</p>
+<p>আয়র্কেন-শিক্ষা। रवात्रीरक शृष्टिकत थांच ७ जन्नभेषा धानान कता कर्छता । खेळकन मीठन कित्रिया দ্বান ও পান করিতে দিবে। অগ্নাহার করিতে আরম্ভ করিলে প্রত্যহ বাহাতে ২০ বার দান্ত পরিষার হয়, এরণ কোঁষ্ঠত্ত্বিকারক ঔষধ প্রদান করা আৰগ্ৰক: এই অবস্থায় ত্ৰৈলোক্যচিন্তামণি, চিন্তামণি বা যোগেন্দ্ৰৱস প্রভৃতি উষঁধ অবস্থাস্থসারে সেবন ও কুজপ্রসারিণীতেল বা ত্রিশতীপ্রসারিণী- তৈল সর্বালে মালিশ করিতে দিলে বিশেষ উপকার হয়। রোগ পুরাতন হইলে, অতি ৰুশ ও ছৰ্বল রোগীকে ছাগলাদ্যন্বত বা বৃহৎছাগলাদ্যন্নত প্রভ্যাহ সেবন করিতে দিবে, স্বতসেবনকালে বিরেচনার্থ যোগরাজগুগ গুলু বা বাতারিগুগ গুলু প্রভৃতি সেবন করাইবে না; যেহেতু খ্বতসেবনদারাই কোর্চ- তদ্বি ও বাফু অন্থলোম হয়। এই বহুতত্তরোগ কণ্টসাধ্য। এই রোগে ৰখাবিধি লান, আছার ও ঔষধসেবন এবং তৈলমর্জন নিতাস্ত আবশ্রুক। ষেহেতু এই রোগ একটু হাস হইয়া পুনরায় প্রবল হইতে দেখা যায়। ধহুস্তম্ভবোগী উৎকট শারীরিক ও যানসিক পরিশ্রমের কার্য্য একেবারে পরি- ত্যাগ করিবে।</p>
+<p>কুব্ৰুত।। কুৰুতা নামক বাতব্যাধিতে বহিরায়ামের ক্রায় বিবিধ লকণ প্রকাশ পায়। বহিরায়ামে যে সমস্ত ঔষধ পূর্ব্বে ব্যবস্থা কর্রা হইয়াছে, এই রোগেও সেই সমস্ত ঔষধ ও স্বেদ উপযুক্ত সময় প্রদান করিবে এবং কজবিনোদরস, সিংহনাদ ঋগ ঋলু, বা ত্রয়োদশাল ঋগ ঋলু ব্যবস্থা করিবে। ঐ সকল ঔষধে কোষ্ঠগুদ্ধি না হইলে রহৎসিংহনাদগুগুগুলু ২ দিন অস্তর প্রাতে সেবন করাইবে ও কুরুপ্রসারিণীতৈল, রুহৎ সৈদ্ধবাদিতৈল বা ত্রিশতীপ্রসারিণীতৈল রোগীর পৃষ্ঠদেশে মালিশ করিতে দিবে। রোগীর জন্নাহার সন্থ হইলে উষণ্ডল শীতল করিয়া তাহা দারা লান এবং উষণ্ডল পান ব্যবস্থা করিবে।</p>
+<p>অপতন্ত্রক। অগতত্রক বাতব্যাধি ধহুগুন্তের তায় কষ্টপ্রদ। এই রোগে আক্রান্ত হইলে, রোগীর জ্ঞানলোপ এবং অতিকণ্ঠে খাস্ক্রিয়াসম্পন্ন ছইয়া ধাকে ও রোগী অব্যক্ত শব্দ উচ্চারণ করে। অপতন্ত্রক রোগের ক্রায় ধহুন্তন্তে তাদুশ অব্যক্ত শব্দ উচ্চারিত হয় না। এই রোগে খাস প্রখাস-</p>
+<p>649 ৰাহিনী ধননী বাতলেলা ৰাৱা আৱত হইলে উহার কাৰ্য্য কল্প হয়, স্থতরাং রোগী অচেতন হইয়া হন্তপদাদি কেপণ করে; অতএব প্রথমতঃ জ্ঞান-সঞ্চার ৰস্ত মরিচাদিনস্ত বা মহেন্দ্রস্থ্যরস প্রভৃতি তীক্ষনস্ত প্রদান করা একান্ত কর্তব্য। জ্ঞান-সঞ্চার হইলে বায়ু ও প্লেরজনিত বিকারনাশক চতুভু জরস বা বাতকুলান্তক প্ৰদান থ্যা নিতান্ত প্ৰয়োজন। আবগুক হইলে, স্বৰ্ধকন্ত, বী ৰা হুহৎ কন্তরীভৈরব প্রভৃতি ঔষধও প্রয়োগ করা যাইতে পারে। ৰায়ুর আধিক্য থাকিলে, ত্রৈলোক্যচিস্তামণি দিনে ২া&gt; বার ও রাত্রে &gt; বার সেবন করাইবে। এইরপ চিকিৎসা দারা রোগীর আক্ষেপ এবং মোহ মন্দীভত হইলে, রোগীকে স্বেদপ্রদান ও আক্ষেপক চিকিৎসোক্ত অস্তাস্ত কাধ, বট্টকা ও রসোনপিও সেবন করিতে দিবে। ১০ ৷ ১২ দিন অতীত হুইলে, অন্নপথ্য প্রদান করিয়া কোষ্ঠশোধক যোগরাজগুগুগুবা বাতারিগুগুগুৰু ব্যবস্থা করিবে। রোগ পুরাতন হইলে, রোগীকে ত্রিশতীপ্রসারণীতৈল বা কুজ্ত- প্রদারণী ভৈল মালিশ এবং ত্রৈলোক্যচিষ্টামণি, চিন্তামণি বা যোগেল্লরস প্রভৃতি ঔষধ সেবন করাইবে। রোগীর মেহ বা অক্সান্ত উপদ্রব বিশ্বমান ধাকিলে, তাহার প্রতি লক্ষ্য রাখিয়া চিকিৎসা করা কর্ত্তব্য।</p>
+<p>অপতানক। অপতানক বাতব্যাধিতে অপতন্ত্রকের ন্তায় বিবিধ লক্ষণ প্রকাশ পায়। এই রোগ উৎপন্ন হইলে, তীক্ষনস্থ প্রদানদ্বারা জ্ঞান- সঞ্চার এবং পূর্বাবৎ ঔষধ প্রদান করিবে। দোষের হ্রাস হইলে রোগীকে মাংস মুধ সহ আর পণ্য প্রদান ও উষ্ণজলে রানের ব্যবস্থা করিবে। পুরাতন অবস্থীয় পূর্ববৎ তৈলমর্দন ও মৃতদেবন আবগুক। এই রোগ দীর্ঘকাল স্থায়ী হইলে প্রায়শঃ আরোগ্য হইতে দেখা যায় না; স্থতরাং প্রধমাবস্থায় অতি যত্নসহকারে চিকিৎসা করা কর্ত্তব্য। গর্ভপাত, শোণিত- স্রাব বা অভিঘাতজন্য অপতানক বাতব্যাধি অসাধ্য হইলেও যত্নপূর্বক তাহ্বার চিকিৎসা করা কর্ত্তবা।</p>
+<p>পক্ষান্থাত। প্রমেহ, বহুমূত্র, স্থতিকা, উদরাময়, শোণিতস্রাব বা শোণিত বিরুতি প্রভৃতি নানাকারণে কালক্রমে পক্ষাযাত প্রকাশ পাইতে দেখা ষার। পক্ষাঘাত রোগে বায়ু অত্যন্ত প্রকুপিত হইলে সহসা বাতজনিত</p>
+<p>আয়র্কেন-শিকা। বিকার উপস্থিত হয়. এইরণ বিকার লক্ষিত ও রোগীর জ্ঞানরহিত হইলে রোগীকে পূর্ববৎ মহেল্রহুর্য্যরস বা তুরঙ্গাদিনক্ত প্রভৃতি প্রদান করিবে এবং জ্ঞানসঞ্চার হইলে চতুভূজিরস, বাতকুলান্তক, স্বর্ণকন্তুরী বা বাতগলান্তুশ প্রভৃতি ঔষধ পূর্ব্ববৎ প্রদান করিবে। এই অবস্থায় সর্ব্বশরীরে শাৰনস্বেদ প্রয়োগ ও মাধৰলাদিকাথ প্রাতে সেবন ব্যবস্থা করিলে ভাল হয়। জ্ঞান- শশ্যার হইলে রোগীর যাহাতে পুনরার জ্ঞানলোপ না হয়, তাদুশ চিকিৎসা প্রথমত: কর্ত্তব্য। আনপথ্য সহু না হওয়া পর্য্যন্ত এইভাবে চিকিৎসা করিবে। অনস্তর অন্নপথ্য সন্থ হইলে, রোগীকে রহৎবাতগজাঙ্গুশ বা বাতনিস্থদনরস প্রস্তৃতি ঔষৰ সেবন করিতে দিবে। পক্ষাম্বাতরোগ বেদনা রহিত হইলে একেবারে অসাধ্য হয়। পূর্ব্বোক্ত ঔষধ যথানিয়মে প্রয়োগকালে রোগীকে দিনে অল্লাহার ও রাত্রিতে রুটী পধ্য দিবে। রোগীর জ্বর, অন্তত্ত হইলে, বাতনিহদনরস, বাতগজান্তুশ এবং মহাপিপ্লল্যান্ত কাথ প্রয়োগ করিবে ও তৎসঙ্গে স্থানবন্ধ রাখিবে। কোষ্ঠবন্ধ থাকিলে, বিরেচনযোগ্য ব্যক্তিকে সপ্তাহে ২। &gt; বার রহৎ সিংহনাদগুগুগুলু এবং প্রত্যহ প্রাতে রগোনপিও ও বৈকালে ব্বহৎবাতগজান্থুশ সেবন করাইবে। ব্রহৎসৈন্ধবান্ধতৈল বা কুজ- প্রসারণীতৈল প্রতিদিন মালিশ করাইয়া উষ্ণজল দ্বারা শরীর ধোত করাইবে। এইরপ চিকিৎসা দ্বারা অনেক স্থানে উপকার পাওয়া যায়। কিস্তু প্রমেহ, বহুমুত্র, উদরাময় বা হুতিকারোগ প্রভৃতি কারণে অর্জাঙ্গবাত প্রকাশ পাইলে, পূর্ব্বোক্ত সমস্ত ঔষধ সেবন না করাইয়া বৃহৎবাতগঙ্গাঙ্গুশ, বাতনিস্থদনরস ৰা বাতগলেন্দ্ৰসিংহ সেবন করিতে দিবে। প্রমেহদোষ বিষ্তমান থাকিলে তক্ষর যোগেন্দ্রেরস, বৃহৎ বঙ্গেখর দিনে &gt; বার মাত্র প্রয়োগ করা আবগুক। ষাতের জন্ম সৈদ্ধবাছতেল বা কুজপ্রসারণীতৈল, পূর্ব্ববৎ রোগীর গাত্তে মালিশ করিতে দিবে; কোষ্ঠবদ্ধ ধাকিলে প্রাতে যোগরাজগুগুগু ব্যবস্থা করিবে ।</p>
+<p>পক্ষাম্বাত ২। ৩ মাস গত হইলে এবং অবস্থান্তর পরিলক্ষিত না হইলে, রোগীকে রসোনাষ্টক, বাতারিগুগুগু, হৃহৎবাতগজান্থশ প্রভৃতি ঔষধ সেখন করিতে দিবে, জর বিভয়ান না থাকিলে প্রাতে বৃহৎ বাতারিতৈল ৰা ত্রিশতীপ্রদারণীতেল ২ । ও ঘণ্টা মালিশ করাইয়া স্নান করাইবে এবং</p>
+<p>663 বৈকালে হংগাদিশ্বত ২ । &gt; ঘণ্টা মৰ্দন করিতে দিবে । প্রমেহদেশে বা শুক্র- ক্ষু বশতঃ শরীর চুর্বল হইলে, চুর্বলতানাশক ঔষধ প্ররোগ করা একার আবশ্বক ; বেহেতু প্রযেহদোষ ও তজ্জনিত হুর্বলতা হ্রাস না হইলে, কোনও ঔষধে তালৃশ উপকার হয় না। 🐾</p>
+<p>পক্ষাঘাতরোগ ৬। ৭ মাস বা ২ বৎসর স্মতীত হইলে অবচ অবস্থার পরিবর্তন না হইলে, রোগীর বাহ ও আত্যন্তরিক অবস্থার উপর দৃষ্টিপ্রদান করা কর্ত্তব্য। রোগের এইরপ পুরাতন অবস্থায় শরীরের হ্রাস রুদ্ধি, জ্বর, মেহ, রক্তরুষ্টি, মৃত্রকৃচ্ছ, শরীরে স্পর্শক্ষানাভাব, রাত্রিতে নিদ্রার অভাব ও কোষ্ঠবদ্ধতা প্রস্তৃতি অবস্থার উপর লক্ষ্যরাধা আবশ্তক অর্ধাৎ ঐ সমস্ত লক্ষণ বিশেষরূপে অবগত হইয়া তাহার সংশোধনের চেষ্টা করিবে। শরীরে পূর্ব্ববৎ মেদোভাব বা শরীরের স্থলতা অস্বভূত হইলে, রসোনকল্ব ক্রমশঃ মাত্রাহৃদ্ধি করিয়া সেবন করিতে দিবে, অনস্তর দোষের হ্রাস হইলে রদোনাষ্টক সেবন করাইবে, কিন্তু মেহদোষে প্রস্রাবে জ্বালা বা জ্বতাক্ত উপসর্গ থাকিলে অথবা রোগীর শরীর বাতপিতপ্রধান হইলে, এই ঔষধ প্রায়াগ করিবে না। এই অবস্থায় অক্তান্ত ঔষধ-সেবন ও গাত্রে তৈল বা হুত মূদনের ব্যবস্থা করিবে। যাহাদের শরীর বাতপিতাধিক ও রুশ তাহাদের শুক্রস্রাব ও প্রস্রাবে জ্বালা প্রভৃতি বিদ্যমান ধাকিলে অথবা স্ত্রীলোকের হুতিকাদোষ বশতঃ পক্ষাম্বাত প্রকাশ পাইলে, অতি বিবেচনা পূর্ব্বক ঔষধপ্রয়োগ করা কর্ত্তব্য, নচেৎ কোনও উপকার হয় না। প্রমেহ ও শুক্রক্ষ্যাক্রান্ত অথবা বায়পিতপ্রধান. রুণ অথচ বয়ঃস্থ ব্যক্তির পক্ষাম্বাত প্রকাশ পাইলে এবং পুরাতন অবস্তায় অক্সান্ত ঔষধে বিশেষ উপকার না হইলে, মাধবলাদিতৈল বা মহামাষ্ঠতল- মালিশ এবং বৃহৎছাগলাভ্বন্থত বা অশ্বগন্ধান্থত, চতুমুর্ধিরস বা যোগেল্লরস সেবন করিতে দিবে।</p>
+<p>হুতিকান্ধনিত পক্ষাঘাতরোগে শরীর অত্যস্ত রুশ হুইলে, রোগের পুরাতন অবস্থায় মহাকুকুটান্সতৈল বা মাধবলাদিতৈল গাত্রে মর্দন করিতে দিবে। অনেকস্থলে রোগ পুরাতন হইলে, ব্রহৎদৈরবাদিতৈল, কুজপ্রসারণী তৈল বা হংসাদি ন্মত মালিশবারাও উপকার পাওয়া যায়, কিন্তু বায়ুপিন্তাধিক</p>
+<p>আয়র্কেন-শিক্ষা শরীরে বিশেষতঃ হর্মন ব্যক্তির পক্ষে তৈলপ্ররোগই প্রশন্ত। ভুতিকালোব- জনিত পক্ষামাতরোগ অসাধ্য হইলেও হুতিকারোগে জরাদি দোষ হইতে ' যে পন্ধাযাত হয়, তাহা অসাধ্য নহে। প্ৰসৰান্তে অত্যধিক ব্লুভঃ স্ৰাবাদ্ধি দোৰে বায়ুৱ প্ৰকোপ বশত: পকাঘাত হইলে, সেই পকাৰাতই অসাধ্য। শোণিতস্রাৰ বা গর্ভপাত জনিত পক্ষাঘাতে আক্রান্তা রোগিণীর শরীর স্বল হুইলে, অনেকছলে তাহার রোগ সাধ্য হয়। রদ্ধব্যক্তির পক্ষামাত কোনমভেই একেবারে বিনষ্ট হয় না, ঐ পক্ষাঘাতই উহাদের প্রাণনাশক হয়। পুরুষের যাট বৎসর অতীত হইলে এবং স্ত্রীলোকের ৪০ বৎসর লভীত হইলে, পক্ষাঘাতরোগ প্রায়শং আরোগ্য হয় না; কিন্তু শরীর সবল হইলে আবোর কখন কখন আরোগ্য হইতেও দেখা যায়, পক্ষামাত- রোগে শরীরের উর্নভাগ বা নিয়ভাগ আক্রাস্ত হইলে, রোগ অত্যস্ত কষ্ঠসাধ্য হয়।</p>
+<p>সর্ববাঙ্গবাত। সর্বাঙ্গবাতে সন্ধিতে বেদনাও ভঙ্গবৎপীড়া অন্তুভূত হয় এবং রোগী ক্রমশঃ কার্য্যাক্ষম হয়। সর্ব্বাঙ্গর প্রথমাবস্থায় বিশেষ উপদ্রব না থাকিলে, শাবনেমেদ বা শঙ্করম্বেদ প্রদান করিবে, কিন্তু সন্ধিস্তানে বেদনা অধিক হইলে বাতাধিক, রুশ ও বৃদ্ধব্যক্তির পক্ষে উহা প্রষোজ্য নহে। প্রথমাবস্থায় স্বেদপ্রয়োগ যেরপ আবশ্রক, বাতনাশক বাতগজান্থুল, রসো- নাষ্টক, রহৎ সিংহনাদগুগ্গুলু, আমবাতারিবটিকা, রালাদশমূল বা মহা- রাল্লাদিৰাধ প্রয়োগও সেইরপ আবশ্রক। জ্বর ধাকিলে তজ্জন্স বাতনিস্থদন- রস ও মহাপিগল্যান্ত কাথ রোগীকে সেবন করিতে দিবে। প্রথমাবস্তায় মধ্যাহে অক্লাহার বন্ধ করিয়া রুটী, মাংসযুধ বা মুদগযুধ ও রাত্রিতে খবমণ্ড ( বার্লি ) সেবন করিতে দিবে। অনন্তর এইরপ চিকিৎসাদ্বারা বেদনা হ্রাস চটরা আসিলে রোগীকে দিনে অরাহার ও রাত্রিতে রুটীসেবন ব্যবস্থা করিবে। এই সময়ে রসোনাষ্টক, বাতগজাছুশ বা আমবাতারি বটিকা প্রভৃতি ঔষধদেবন এবং পূর্ব্ববৎ খেদপ্রদান করা আবগুক। কারণ এই দকল ওবধে প্রত্যহ ২।১ বার কোষ্ঠভদ্ধি হইলে বেদনা আপনিই হ্রাস হইতে ধাকে।</p>
+<p>অনস্তর বেদনাহ্রাস হইলে, রোগীর সর্ব্বশরীরে রুহৎসৈদ্ধবাদিতৈল বা শ্বৱপ্রবারণীতেল মালিশ করিতে দিবে এবং রসোমপিশু বা বোগরালখগ শুলু</p>
+<p>643 প্রস্তৃতি ঔষধ অবস্থাত্রসারে সেবন করাইবে। বাতাধিক্য অবস্থার রহৎ বাত- গজান্থশ বা বাতনিহুদন রস প্রভৃতি ঔষধ প্রশ্লোগ করা যাইতে পারে। কোর্চ- ৰাষ্ঠিন্স বৰ্ত্তমান থাকিলে ও রোগী তীক্ষবিরেচনযোগ্য বিৰেচিত হুইলে সিংহ- নাদ গুগ গুলু সপ্তাহে ২০০ বার সেবন এবং পূর্বনিয়মে প্রত্যহ অন্তাক ওবৰ সেবন করাইবে। প্রতিদিন উঞ্চল শীতল করিয়া সেই জলে স্নান করিতে দিবে। রোগ পুরাতন হইলে পূর্বোক্ত উষধ অধবা রৃহৎ চিস্তামণি, বা বৈলোক্য চিন্তামণি প্ৰভৃতি বাতপিন্তাধিক্যে সেবন ও বৃহৎবাতাৱিতৈৰ বা কুব্দুপ্রসারিণীতৈল রোগীর সর্ব্বাঙ্গে মালিশ করিতে দিবে। রোগীর প্রমেহ, বহুমুত্র বা অন্ত কোন রোগ বিশ্বমান থাকিলে, তজ্জন্ত ঔষধ প্রদান করা একাস্ত কর্ত্তব্য; এরপভাবে দীর্ঘকাল চিকিৎসা করিলে রোগী মুক্তিলাজ করিতে পারে। পুরাতন অবস্থায় রোগীর শরীরে যে দোষ প্রবল থাকে, তদম্হসারে ঔষধ প্রয়োগ করিবে।</p>
+<p>হন্থগ্রহরোগে রোগী অতিকপ্তে চর্ব্বণ করিতে ও কথাবলিতে</p>
+<p>হন্তগ্রহ। পারে। কোন দ্রব্য চর্বণ করিবার সময় এই রোগ সহস। উৎপন্ন হইতে দেখা যায়। রোগী পূর্ব্বে ইহার কারণ কিছুই অন্থতন করিতে পারে না: এমন কি হাসিতে হাসিতে এই উৎকোট রোগ প্রকাশ পাইয়া থাকে এবং রোগীর দন্ত-কপাট বন্ধ হয়। প্রথম অবস্থায় অর্থাৎ রোগ উৎপন্ন হইবায়াত্র নস্ত প্রয়োগ করিলে অনেক স্থলে উপকার হয়, তৎপরে নারদীয়মহালল্মী- বিলাস বা ত্রৈলোক্যচিস্তামণি প্রস্থৃতি রোগীকে সেবন করিতে লিবে অথবা রোগীর উর্দ্ধ এবং অধোহস্থতে প্রসারিণীতৈল, কুজপ্রসারিণীতৈল, ত্রিশতী- প্রসারিণীতৈল বাঁরহৎমাযতৈল মালিশ করিয়া স্বেদপ্রদান করিবে ও উদ্ধ হন্তকে উদ্ধদিকে এবং অধোহহুকে নিয়দিকে বিস্তৃত করিবে। তৎপব্ধ পিপল ও আদা সমভাগে বাটিয়া উষ্ণজলসহ সেবন করাইয়া বমন করাইবে: ইহা ছারা দোষের লাখব হইলে স্বল্পশ্রবিলাস, নারদীয়মহালক্ষীবিলাস বা রসো- নাষ্ট্রক প্রয়োগ করিবে অথবা এরণ্ডতৈল প্রক্ষেপ দিয়া দশমুলকাথ সেবন করিতে দিবে। এই নিয়মে ঔষধ সেবন করাইলে দোষ অনেকাংশে হ্রাস হয়। প্রথমাবস্থায় অর্থাৎ দোষের হ্রাস না হওয়া পর্যন্ত রোগীকে অন্নাহার না করাইয়া লখুপথ্য সেবন করিতে দিবে ও প্রত্যহ কোষ্ঠভূদ্ধির ব্যবস্থা 662 করিবে। ৩।৪ সপ্তাহ অতীত হইলে বাতপিতাধিক রোগীর মন্তকে ও হত- দেশে প্রদারিণীতৈল বা ত্রিশতীপ্রদারিণীতৈল মালিশ করিতে দিবে। অবস্থা- বিশেষে ষড়বিন্দুতৈলম্বারা নস্য প্রদান করা যায়। কিন্তু নস্ত প্রয়োগ সমস্ত অবস্থায় কর্ত্তব্য নহে। রোগ পুরাতন হইলে পুষ্পরাজপ্রসারিণী তৈল মর্দন ও চিন্তামণি বা ত্রৈলোক্যচিন্তামণি অবস্থাভেদে সেবন করিতে দিলে বিশেষ উপকার হয়। রাত্রিতে স্থনিদ্রা না হইলে মধ্যমনারায়ণতৈল মাথায় মালিশের ব্যবস্থা করিবে। অপরাহ্নে ছাগলাগ্বয়ত বা রহৎছাগলাগ্বয়ত সেবন করিতে</p>
+<p>এই স্থত সেবনে কোষ্ঠগুদ্ধি হইলে, বিরেচনার্ধ আরু কোন ঔষধ দিবে। প্রযোগ করিবার আবশ্রকতা হয় না।</p>
+<p>মুকত্ব, মিন্মিনত্ব ও গদগদতা। মুকত্ব, মিন্মিনত্ব ও গদগদ্তা- রোগে কুপিতবায়ু শব্দবাহিনী শিরাসকলকে আচ্ছাদিত করিয়া ঐ সকল রোগ উৎপাদন করে। রোগের প্রথম অবস্থায় মরিচাদিনস্ত বা সৈন্ধবাদিনস্ত প্রয়োগ করিবে, যেহেতু নস্তদারা শব্দবাহিনী শিরাসকল সংশোধিত হয়, ইহা অনেক স্থলে পরীক্ষা করিয়া দেখা হ'ইয়াছে। তদনস্তর নস্তপ্রয়োগ দ্বারা অবস্থা পরিবর্ত্তিত হ'ইলে, রহৎ মহালক্ষীবিলাস বা মহালক্ষীবিলাস (মতাস্তরে) সেবন করিতে দিবে। রোগীকে স্নিশ্ব জিব্যাদি সেবন ও মাথায় তৈলমর্দন করিতে দিবে না। দোষ প্রশমন না হওয়া পর্যান্ত যাহাতে কোষ্ঠ- শুদ্ধি থাকে, এরপ লঘুপথ্য অর্থাৎ হগ্ধসহযোগে যবমণ্ড (বালি) বা সাগু সেবন করিতে দিবে। দেশ, কাল, বয়স ও রোগীর অবস্থান্স্পারে বায়ুর আধিক্য লক্ষিত হইলে, প্রথমাবস্থায় উষ্ণজল শীতল করিয়া তাঁহা দ্বারা মাধা ধৌত করান উচিত এবং ২াত দিন পরে দোষের লঘুতা বিবেচনা করিয়া মাথায় ত্রিশতীপ্রসারিণীতৈল বা মধ্যমনারায়ণ তৈল মর্দন করিতে দেওয়া কর্ত্তব্য ; কিন্তু প্রথমাবস্থায় বায়ুর অত্যন্ত রুক্ষতা ভিন্ন এরপ ব্যবস্থা কুত্রাপি সমীচীন নহে। সাধারণতঃ রোগের পুরাতন অবস্থায়ই এইরপ ঔষধ প্রদান করা যুক্তি মুক্ত। নুতন অবস্থায় বাতলেরা প্রবল হইলে, পূর্ব্বোক্ত ঔষধ সেবন এবং কল্যাণ লেহ বা রসোনপিণ্ড সেবন করিতে দিবে। এই সমস্ত ঔষধ দারা বাক্যের জড়তার লাগব হয় এবং শারীরিক বল রুদ্ধি পাইতে</p>
+<p>রোগ পুরাতন হইলে মহালক্ষীবিলাস ( মতান্তরে ) এবং স্বল্প থাকে।</p>
+<p>বাতব্যাধি-চিকিৎসা।</p>
+<p>620 ছাগলান্ত মৃত, সারস্বতন্থত বা নকুলাত ন্বত রোগীকে সেবন করিতে দিবে। বায়ু ও পিন্তাধিক শরীরে নকুলাত্ত ত্বত বা ছাগলাত্ত ত্বত এবং বাতশ্লেপ্রথবল অবস্থায় সারস্বত হতে বা স্বল্প ছাগলান্স হাত ব্যবস্থা করিরে। ত্রিশতীপ্রসারিণী তৈল বা পুষ্পরাজপ্রসারিণী তৈল অবস্থাভেদে স্নানের পূর্ব্বে মর্দন করিতে দেওয়া কর্ত্তব্য। প্রত্যহ উষণ্ডল শীতল করিয়া সেই জলে রোগীকে স্নান করান আবশ্রক। যে পর্য্যস্ত বাক্যের জড়তা দূরীভূত না হয়, তাবৎ এই নিয়মে ঔষধ ও পথ্য প্রয়োগ করিবে।</p>
+<p>অর্দ্দিতরোগ অতি কঠিন। এই রোগের প্রথমাবস্থায়</p>
+<p>অক্তিত। বিশেষ বিবেচনার সন্থিত চিকিৎসা করা কর্ত্তব্য। রোগারন্তে দোষের বলা- বল নিরুপণ করিয়া মরিচাদিনস্থ বা তুরঙ্গাদিনস্থ প্রয়োগ করা যাইতে পারে। নস্তপ্রয়োগকালে বমন হইলেও তাহাতে রোগের অনেক লাঘব হয়। প্রথমা- বস্থায় কেবলমাত্র নস্তপ্রয়োগ দ্বারা দোষের লাঘৰ হয় মাত্র, কিন্তু রোগ একবারে দুরীভূত হয় না, স্থতরাং ঐ অবস্থায় সেবনের জন্স বৃহৎ নারদীয় লক্ষীবিলাস, মহালক্ষীবিলাস (মতাস্তরে) বা মাধবলাদিকাথ প্রয়োগ করা একান্ত কর্ত্তব্য। পিতাধিক ব্যক্তির শেষা হ্রাস হইলেই দশমূলান্ত ঘ্নত ছাগলাত হতে, রহৎ ছাগলাত য়ত অথবা নকুলাত য়ত সেবন করিতে দিবে। গাতশেমাধিক ব্যক্তিকে পূর্ব্বোক্ত বটিকা ও কাথ প্রয়োগ করিবে। অধিকন্ত তৎসহযোগে রসোনপিও বা মহারসোনপিও অবস্থাহুসারে ব্যবস্থা করা আবগুক। কোষ্ঠকাঠিত ধাকিলে যোগরাজ গুগুগুলু অথবা এরণ্ড তৈল প্রক্ষেপে রান্নাদশ্রমূল কাথ সেবন করিতে দিলে বিশেষ উপকার হয়। এরপ জ্বস্থায় রোগীকে মধ্যাহ্নে অল্ল এবং রাত্রিতে ঠুগ্ধসহ রুটী ব্যবস্থা করিবে। রোগী চর্ব্বণ করিতে অক্ষম হইলে, ভূষ্ণসহযোগে যবমণ্ড বা সাগু দেওয়া ষাইতে পারে। শেল্পার হাস না হওয়া পর্য্যস্ত তৈলমর্দন বা শীতল জলে ন্ধান করিতে দিবে না। অনস্তর পূর্ব্বোক্ত নিয়মে ঔষধ সেবন দ্বারা খ্রেত্মার হ্রাস হাইলে, মন্তকে পুষ্পরাজপ্রসারিণীতৈল, ত্রিশতীপ্রসারিণী তৈল বা বৃহৎ- মাষতৈল অবস্থা বিশেষে মৰ্দন ও ত্ৰৈলোক্যচিন্তামণি বা যোগেন্দ্ৰৱস প্রভৃতি ঔষধ সেবন করিতে দিবে। রোগ পুরাতন হইলে, পুরোক্ত তৈল এবং ছাগলাভ মৃত, রুহৎ ছাগলাভ দ্বত বা দশমুল মৃত রোগীকে</p>
+<p>আন্তর্বেদ-শিক্ষা। 448 দেবন করাইবে এবং ৰাতলেমাধিক ব্যক্তিকে বড়বিন্তেলের নস্ত প্রয়োগ করিবে ।</p>
+<p>মন্যান্তন্ত। মন্সান্তন্তের প্রথমাবস্থায় গ্রীবাদেশে প্রবল বেদনা ধাকিলে. শঙ্করস্বেদ প্রদান করা কর্ত্তব্য। কুরু টের ডিম্বের দ্রবাংশ লবণ ও পুরাতন ত্বতের সহিত মিশ্রিত করিয়া উষ্ণকরত মর্দন করিতে দিবে অথবা পুরাতন হত মর্দন পূর্বক আকন্দ পাতা বা এরণ্ডপত্র তচ্পরি স্থাপিত করিয়। স্বেদ প্রদান করিবে। এই অবস্থায় সেবনের জন্স বাতগলান্দ্রশ বা মহাবাত- গজাছুন প্রভৃতি ব্যবস্থা করা আবশ্রক। স্বেদ-প্রদান এবং ঔষধসেবনহারা গ্রীবাদেশস্থিত বেদনা অনেকাংশে দুরীভূত হয়। রোগীর জ্বরভাব লক্ষিত হইলে, বাতগন্ধাৰুশ অতি উৎকৃষ্ট ঔষধ, উহাদারা জন্ন ও বাত উভন্নই হ্রাস হয়। আমবাতারিবটিকা বা যোগরাজ গুগু প্রভৃতি ঔষধ কোষ্ঠ জির জন্ত এই অবস্থায় প্রয়োগ করা আবশ্রুক। ঐ সকল ঔষধ দারা দোষের হাস এবং কোষ্ঠশুদ্ধি হইলে রোগ সহবে দুরীভূত হয়। রোগের প্রবল অবস্থায় পুর্ব্বোক্ত বটিকা এবং ভেদক ঔষধ অর্থাৎ আমবাতারি বটিকা ও যোগরাজ গুগুগুলু উভয়ই সেবন করিতে দিবে। মন্তাস্তম্ভ রোগে অবস্থাবিশেষে রসোনাষ্টক বা রসোনপিণ্ড প্রভৃতি ঔষধ প্রয়োগ করা যাইতে পারে। রোগ পরাতন হইলে রসোনপিগু বা মহারসোনপিগু রোগীকে সেবন করাইলে এবং গ্রীবায় রুহৎদৈশ্ধবান্ঠতৈল, স্বল্পপ্রারিণীতৈল বা কুজপ্রসারিণীতৈল মৰ্দ্দন করিতে দিলে বিশেষ উপকার সাধিত হয়। প্লেগ্নাধিক ব্যক্তির পক্ষে · রসোনপিণ্ড বা মহারসোনপিণ্ড প্রভৃতি দেবন ও ঐ সমস্ত তৈলমর্দন উতয়ই প্রযোজ্য। রোগের প্রথমাবন্থায় শীতল জলে লান ও মাধায় তৈলমর্দন নিষিদ্ধ। জ্বরভাব লক্ষিত হ'ইলে বা বেদনার আধিক্য ধার্কিলে, অন্নাহার বন্ধ করিয়া রুটী বা যবমণ্ড অর্থাৎ বালি সেবন করিতে দিবে। বেদনা না ধাকিলে ও শ্লেমার হাস হইলে মধ্যাহে আর ও রাত্তে রুটী খাইতে দিবে। পুরাতন অবস্থায় বাতপিত প্রবল হইলে রোগীকে হুই বেলাই অন্ন-পথ্য দেওয়া যাইতে পারে। সহু হইলে মাধায় তৈল মর্দন পুর্ব্বক উষ্ণজল শীতল করিয়া তাহা ছারা ন্নান করাইবে।</p>
+<p>বাহুশোষ। বাহশোৰ বাতব্যাধিতে ক্ষমদেশস্থ বায়ু স্বক্ষের বন্ধনকে</p>
+<p>বার্তব্যাধি-চিকিৎসা i</p>
+<p>020 শোষণ করে, এবং অংশবন্ধনীর শুষ্কতাহেতু বাহুশোষরোগ প্রকাশ পায়। ঐ রোগে বেদনা থাকে এবং ঐ বেদনা সময় সময় প্রবল হয় ও সময় সময় হ্রান হয়, আবার অবস্থাবিশেষে একবারে লোপ হয়। বেদনা লোপ হইলে, বাহুর স্পর্শশক্তি পূর্ব্বাপেক্ষা অনেকাংশে হ্রাস হইতে থাকে। রোগের প্রথমাবস্থায় বেদনা থাকিলে, বাতগজাঙ্কুশ বা মহাবাতগজাঙ্কুশ প্রস্তৃতি ভবৰ ও ব্যাধিস্থানে শঙ্করবেদ প্রদান করিবে। ধুতুরাপাতা বা আকন্দপাতা হস্তে বেষ্টন করিয়া স্বেদ প্রয়োগ ও পূর্ব্বোক্ত ঔষধ সেবন করাইলেও বিশেষ উপকার হয়। রোগীর জ্বরভাব ধাকিলে, বাতগজান্ডুশ, বাতগজকেশরী বা বাতনিস্থলন ও মহাপিপ্লল্যান্থ কাথ এবং অবস্থাবিশেষে রাস্নাসপ্তক বা মহারাস্নাদিকাথ প্রাতে রোগীকে দেবন করিতে দিবে। কোষ্ঠগুদ্ধি না থাকিলে, রাঙ্গা দশ- মুলকাথে এরগুতৈল প্রব্ধেপ দিয়া সেবন করাইবে এবং অন্নাহার বন্ধ করিয়া রুটী, যবমণ্ড প্রভৃতি সেবন করিতে দিবে। এইরপ চিকিৎসায় বেদনা অপেক্ষাক্বত হ্রাস হইলে, মধ্যান্ডে অন্ন ও রাত্রিতে আটার রুটী খাইতে দিবে। এই অবহায় হন্তে রহৎদৈরবান্ততৈল, স্বল্প প্রসারণীতৈল বা কুজপ্রসারণীতৈল মালিশ এবং ৱহৎ বাতগজান্ধুশ, রসোনপিণ্ড বা বাতারিগ গুলু প্রভৃতি অবস্থা- ভেদে সেবন করাইবে। ফলতঃ যাহাতে প্রত্যহ ২। ৩ বার কোষ্ঠ পরিষ্কার হয়, এরপ ঔষধের ব্যবস্থাকরা একাস্ত কর্ত্তব্য। উল্লিখিত ঔষধে দাস্ত না হইলে যোগরাজগুগ গুলু বা আমবাতারিবটিকা প্রত্যহ সেবন করিতে দিবে। বাতা- াধক ও বৃদ্ধব্যক্তিকে বৃহৎমাধতৈল মৰ্দ্দন করিতে দিবে । স্কীণ ও বৃদ্ধব্যক্তিকে আবশ্রক হইলে, ছাগলাগ্রত্ব বা রুহৎ ছাগলাগ্র্য্ত সেবন করান যাইতে পারে, কিন্তু বায়ুর প্রকোপ বশতঃ হাত শুরু হইলে পূর্ব্বাহ্নে পূর্ব্বোক্ত তৈল ও অপরাক্ত হংসাদিত্বত বাহুতে মর্দ্দন করিতে দিবে, ইহাম্বারা বিশেষ উপকার হয়। এই সময় অখগন্ধান্নত সেবন করাইলে আরও উপকার পাওরা যায়। এই অবস্থায় রোগীর মাথায় তৈল-মর্দন করিয়া উষ্ণজ্জল শীতল করত সেই ৰলে রোগীকে স্নান করাইবে ও পুষ্টিকারক দ্রব্য সেবন করিতে দিবে।<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">2</a></sup> করা বিধের। বাতলেমা প্রবদ হইলে বাতগলাছুশ, বাতারিগুণ গুলু বা রদোনাষ্টক প্রভৃতি ঔষধ সেবন করিতে দিবে। মাধবলাদি কাথ অবস্থাবিশেষে প্রাতে একবার মাত্র প্রয়োগ করা বাইতে পারে। কোষ্ঠতন্দির জন্ত প্রত্যহ, আমবাতারিগুগ গুলু বা যোগরাজগুগু প্রেবন করাইলে ২। ৩ বার দান্ত হইয়া বিশেষ উপকার হয়। এইরপ ভাবে চিকিৎসা করিয়া উপকার লক্ষিত হইলে ২। ৩ সপ্তাহ পরে রসোনপিও, বাতনিস্থদনরস বা রহৎবাতগজাত্মশ প্রভৃতি ব্যবস্থা করিবে। বাতপিন্তাধিক ব্যক্তিকে যোগরাজগুগু তু, ত্রয়ো- দশাঙ্গগুঙলু বা পথ্যাদিগুগুঙল এবং বাতগৰুকেশরী প্রভৃতি ঔষধ সেবন করাইবে। বাতশ্লেমানিক ব্যক্তির শ্লেমার হ্রাদ হইলে, প্রাতে কুজ্ঞপ্রসারণী- তৈল, বৃহৎবাৰ্ভারিতৈল বা বৃহৎসৈন্ধবাদিতৈল ও অপরাফে হংসাদিয়ত মৰ্দন করিতে দিবে। বাতপিতাধিক ব্যক্তিকে মাধতৈল, মহামাধতৈল বা মাধ- বলাদি তৈল মৰ্দন করিতে দিবে। শরীর অত্যস্ত হুর্বন বা রুশ হুইলে অখ- গন্ধা দ্বত স্বেন করান কর্ত্তব্য। স্বল্পছাগলান্ত দ্বত প্রয়োগ ঘারাও উপকার হয়। রোগের পুরাতন অবস্থায় বাতপিভাঁধিক ব্যক্তিকে চতুশ্বূর্থ বা চিস্তামণি অপরাহে সেবন করিতে দেওয়া আবশ্রক এবং পূর্ব্বোক্ত তৈল অবস্থাবিশেষে প্রয়োগ করা উচিত। নৃতনাবস্থায় শীতল জলে সান ও গাত্রে, তৈলমর্দন নিষিদ্ধ। তথ্য অল্প পরিমাণে পান করিতে দেওয়া যাইতে পারে।</p>
+<p>বিশ্বচী। বিশ্বচীরোগ উৎপন্ন হইলে, বাহর আরুঞ্চন ও প্রসারণাদি ক্ৰিয়া এৰুবারে লোপ হয়। এইবোগ কাহারও একবাততে, কাহারও বা হই বাছতেও প্রকাশ পাইতে দেখা যায়। এইরোগে অববাহুকরোগের তায় কাথ এবং প্রদ্বোজন হইলে বেদ-প্রয়োগ করিবে। সর্ব্বাবস্থায় বেদপ্রয়োগের আব- শ্বকতা হয় না। রাসাদশমূলকাথ বা রাসাসপ্তককাথে এরণ্ডতৈল প্রক্ষেপ দিয়া সেবন করাইলে বিশেষ ফল দর্শে। বাতপ্রেশ্বাধিক্য শরীরে বাতগজান্ত্রশ, মহা- বাতগৰ্জান্থুশ, স্বর রসোনপিও বা রসোনাষ্টক প্রয়োগ করা আবশ্রক। জ্বর ও গাত্র-বেদনার হ্লাস না হইলে, বৃহৎবাতগলান্দ্রশ বা বাতনিহুদন প্রভৃতি ঔষধ সেবন করাইবে এবং গান ও তৈলমর্দন বন্ধ করিবে। বিজ্ঞরাবস্থায় রোগস্থানে পুরাতন এরগুতৈল যর্দন করাইয়া উষ্ণজলম্বারা এক্সান ধৌত করাইবে। এই নিয়মে ভষধ-প্রয়োগে রোগ অনেকাংশে ব্রাস পাইলে, রোগীকে রহৎ</p>
+<p>639 দৈছবাদিতৈল বা কুৰুপ্ৰসাৱণীতৈল মালিশ এবং বিরেচনার্ধ যোগরাজ- গুগুগুৰা ত্রয়োদশাঙ্গ গুগুগুলু সেবন করিতে দিবে। হন্তে বেদনা বা তার বোধ হইলে, রৃৎবোতগলাছশ, বাতারিগুগ গুলু, বাতগলকেশরী বা রসোন- পিশু প্রভৃতি ঔষধ বাতপিত্তাদি দোষের হ্রাস রদ্ধি বিবেচনা করিয়া প্রয়োগ করিবে। রোগের পুরাতন অবস্থার প্রাতে রৃহৎবাতারিতৈল, মহামাবতৈল, মাৰবলাদিতৈল প্ৰভৃতির মধ্যে যে কোনও একটী এবং বৈকালে হংসাদি ঘুত রোগীকে মর্দন করিতে দিবে। রোগীর শরীর বায়ু বা পিন্তাধিক হইলে অশ্বগন্ধান্নত বা স্বল্পছাগলাদ্যন্মত সেবন করিতে দিবে, উহা সেবনে কোঠগুদ্ধি হইলে সমধিক উপকার হয়। রোগের প্রথমাবস্থায় বাতলেন্না প্রবন্ধ থাকিন্দে অল্লাহার বন্ধ করিয়া আটা বা স্থুজির রুটী এবং পুরাতন অরন্থায় মধ্যাক্তে মন্ন ও রাত্রিতে হন্দ ও রুটী খাইতে দিবে। বাতপিত্তাধিক ব্যক্তিকেও ঐরপ পথা প্রদান করা কর্ত্রবা।</p>
+<p>গুধ্রসী। গৃধগীরোগে কুপিতবায় প্রথমতঃ নিতম্বদেশকে আশ্রয় করে, পরে রোগ রন্ধিপ্রাপ্ত হইলে ক্রমশঃ উরু, কটি, পৃষ্ঠ, জাহু, জজ্যাও পদ্বয়কে আশ্রম করিয়া থাকে। প্রথমাবস্থায় নিতম্বস্থানে বেদনা ও স্তর্জা প্রতীয়মান হয়, স্তরাং রোগীকে কোষ্ঠগুদ্ধিকারক অথচ অগ্নিদীপক ঔষধ অর্থাৎ রাস্নাসপ্তক বা রাস্নাদশমূল কাথে এরঙতৈল প্রক্ষেপ দিয়া উপযুৰ্গপরি সপ্তাহকাল দেবন করিতে দিবে এবং বাতগলাঙ্গুশ, মহাবাতগজাঙ্গুশ, ত্রয়ো- দশাঙ্গগুগুলু বা বৃহৎসিংহনাদগুগুগুলু প্রভৃতি ঔষধ সেবন করাইবে। গুধসীরোগে বায়ু এবং অবস্থাভেদে শ্লেমসংযুক্ত বায়ু প্রকুপিত হয়। কেবলমাত্র বায় প্রকৃপিত হইলে, পথ্যাদিগুগ গুলু বা ত্রয়োদশাঙ্গ গুলু সেবন করাইলে উপকার পাওয়া যায়, কিন্তু শ্লেমাশ্রিত বায়ু প্রকুপিত হইলে, আভাদ্যচুর্ণ, পুনর্ণবাদিচুর্ণ, অজমোদাদিবটক, বাতগজাস্থুশ, মহাবাতগজাস্থুশ, ত্রয়োদশাঙ্গ- গুগুগুলু বা আবস্থাবিশেষে রসোনাষ্টক অথবা রসোনপিও প্রভূতি ঔষধ প্রয়োগ করা আবশ্বক। বেদনা অত্যস্ত প্রবল হইলে, বৈকালে রদোনপিও, রসোনাষ্টক বা আমবাতারিবটিকা প্রভৃতি ঔষধ সেবন এবং কোষ্ঠকাঠিত্ব ধাকিলে, প্রত্যহ প্রাতে পথ্যাদি গুগুগুলু, রহৎসিংহনাদগুগুগুলু বা বাতারি- গুগ গুলু প্রভূতি শুষধ সেরন করিতে দিবে। প্রত্যেক অবস্থায় কোঠগুদ্ধি</p>
+<p>আয়ুর্বেবদ-শিক্ষা। 6.92 থাকা নিতাত আবগুক। রোগ পুরাতন হইলে এবং বেদনা পুর্বাপেক্ষা গ্রান হইলে, রহৎদৈদ্ধবান্ততৈল,</p>
+<p>স্বরপ্রবারণীতৈন, কুজপ্রবারণীতেন বা নকুলান্ততৈল মৰ্দন এবং পূৰ্ব্বোলিখিত কোষ্ঠগুদ্ধিকায়ক ঔষধ ও র্হৎবাতগজাভুশ, বাতনিহদনরস অথবা বাতগভকেশরী পূর্ববৎ রোগীকে ্দাৰভেদে ব্যবস্থা করিবে। এই সমন্ত ঔষধ ও তৈল অবস্থাতেদে প্রয়োগ হরিলে, প্রায়শঃ অন্তকোনও ঔষধের প্রয়োজন হয় না। বায়প্রধান বা ক্ষীণ ন্তুক্তির অনেকদিন হইতে এই রোগ প্রকাশ পাইলে, যাহাতে প্রত্যহ কোষ্ঠ- -দ্ধি হয়, এরপ ঔষধের ব্যবস্থা করিবে এবং প্রাতে মহামাৰ বা রহৎ মাৰ- তল ও বৈকালে হংশাদিয়ত মৰ্দন এবং অপরাহে অখগন্ধায়ত বা হৃহ ্রাললাভ হুত উষণ্ডগ্ধনহ সেবন করাইবে। ঐ দ্বতধারা কোষ্ঠগুদ্ধি হইলে কাইগুদ্ধির জন্ত অন্ত কোন ঔষধ সেবনের আবশ্যকতা হয় না।</p>
+<p>থঞ্জতা ও পঙ্গতা। কটিদেশস্থ বায়ু কুপিত হইলে, একটা উরুর নহালায়সমূহের আক্ষেপ উপস্থিত হয় এবং তাহাতে রোগী থোঁড়া হইয়া ধাকে, ইহাকে ধঞ্জ কহে। ছইটী উরুর মহাস্নায়ুসমূহের আক্ষেপ হইলে রোগী একেবারে চলৎশক্তিহান হয়, ইহাকে পঙ্গু কহে। এই ছইটা একই জাতীয় রোগ, সুতরাং একই ঔষধে আরোগ্য হইতে পারে। ধর এবং পঙ্গুরোগের প্রথমাবস্থায় শঙ্করম্বেদ প্রয়োগ করিবে এবং হালাদপ্তক বা রান্নাদশমূল কাথে এরঙতৈল প্রকেপ দিয়া সেবন করিতে দিবে। এই অবস্থায় কোঠগুদ্ধি না হইলে, যোগরাজগুগুগুল, ত্রয়োদশাঙ্গগুগুলু, সিংহনাদগুগ্ খলু, রহৎসিংহনাদগুগ গুলু বা বাতারিগুগ গুলু প্রভৃতি রেচক গ্রবধ প্রত্যহ সেবন করিতে দিবে। ফলতঃ রোগীর যাহাতে প্রত্যহ কোষ্ঠ- শুদ্ধি হয়, এইরপ ব্যবস্থা করা নিতান্ত আবশ্যক। বাতগঙ্গাঙ্গুশ বা মহা- বাতগল্লাছশ প্রভৃতি ঔষধ অবস্থাতেদে প্রয়োগ করা যার। কোঠগুদ্ধি হইলে এবং বাতলেম্বার প্রবন্ধতা থাকিলে আমবাতারিবটিকা, রসোনাষ্টক, রসোন- পিশু বা যোগরাৰ গুগুগুলু প্রভৃতি মৃত্রিরেচক ঔষধ প্রত্যহ সেবন করাইবে। এইরপভাবে স্বেদ এবং ঔষধ প্রয়োগ দ্বারা রোগ পূর্ব্বাপেক্ষা হ্রাস হইলে, ব্রহৎবৈদ্ধবাষ্ঠতেল, কুৰুপ্রসারণী তৈল, বৃহৎবাতারিতৈল বা নকুলান্ঠতৈল মর্দন করিতে দিবে এবং পূর্ব্বোক্ত বটিকা ও গুগ গুলু সংযুক্ত ঔষধ পূর্ববৎ সেবন</p>
+<p>৫৬৯ করাইবে। রোগ কঠিন হইলে, অপরাহ্নে হংগাদিন্বত মর্দন করা আবশ্রক। রোগের পুরাতন অবস্থায় বাতাধিক চর্বন ব্যক্তিকে অখগন্ধা ত্বত বা স্বল্প- ছাগলান্ত স্বত প্ৰত্যহ উষ্ণ হন্ধসহ সেবন এবং মহামাৰ তৈল, বৃহৎ মাৰ তৈল বা মাৰবলাদি তৈল মালিশ করিতে দিবে। অনেক স্থানে রোগ পুরাতন হইলেও নৃতনাবস্থার লকণ প্রকাশ পায়, স্নতরাং বিবেচনাপূর্ব্বক ঐ সমন্ত তৈল প্রয়োগ করিবে। উপদংশদোষে অনেকস্থলে রক্ত নিন্তেজ হওয়ায় ধঞ্জতা বা পন্ধতা প্রভৃতি প্রকাশ পাইয়া থাকে ; ঐ অবস্থায় অন্ত কোনও উষধ সেবন না করাইয়া প্রথমতঃ শারিবান্তবলেহ ও অমৃতান্ত ন্বত বা অনন্তান্তন্বত ক্রমশ: ২।৩ মাস উপযুৰ্গপরি সেবন করাইবে। উহা সেবনে কোষ্ঠগুদ্ধি হইলে বিশেষ উপকার পাওয়া যায়। ঐ ঔষধ সেবনান্তে পূর্ব্বোক্ত তৈত্ব অবস্থাভেদে মালিশ করিতে দিবে। উপদংশব্দনিত বাতরোগ পুরাতন হইলে দীর্ঘকাল াৰ্য্যস্ত রক্তশোধক ঔষধ সেবন এবং ঋতুবিশেৰে গাত্রে তৈগ মৰ্দ্দন করা একাস্ত কর্ত্তব্য। রোগের প্রথমাবস্থায় বাতশ্লেমাধিক ব্যক্তিকে অন্নাহার বন্ধ করিয়া আটা, ময়দা বা স্থজীর রুটী ভক্ষণ করিতে দিবে। বাতাধিক রশ ব্যক্তিকে মধ্যাহ্নে পুরাতন তণ্ডুলের অন্ন এবং রাত্রিতে রুটী ব্যবস্থা করিবে। রোগীর জ্বর থাকিলে, অরাহার একবারে বন্ধ করিবে। পুরাতন অবস্থায় স্নান ও অনাহার ব্যবস্থা করিবে, অনস্তর সহু হইলে রাত্রিন্তে হুগ্ধ ও কুটী ধাইতে দিবে।</p>
+<p>কলায়খঞ্জ। কলায়ধঞ্জরোগীর গমনকালে শরীর কম্পিত হয়। এই রোগেরও পূর্ব্বোল্লিখিত থঞ্জরোগের নিয়মাহুসারে চিকিৎসা করিবে, বিশেষতঃ এই রোগ একটু পুরাতন হইলে, রোগীকে অর্থগন্ধা ত্বত, ছাগলান্ত ত্বত বা হুহৎ ছাগলাভ হুত সেবন করিতে দিবে এবং খঞ্চরোগের ভায় পথ্যপ্রদান, ন্নান ও তৈলমর্দন ব্যবস্থা করিবে। উপদংশ হইতে এই রোগ প্রকাশ পাইলে, পূর্ব্ববৎ শ্বত সেবন ও তৈল মালিশ করিতে দিবে। এই রোগের পুরাতন অবস্থায় মন্ডকে মধ্যমনারায়ণ, ত্রিশতীপ্রসারণী বা পুষ্পরাজপ্রসারণী তৈল মৰ্দ্দন করিতে দিবে।</p>
+<p>ক্রোফ্ট কশীর্ষ। ক্রোষ্ট কশীর্ষরোগে জাহুরমধ্য শোধে পরিপূর্ণ হয় এবং 090 এ ছান শৃগালের মাথার ভায় দৃষ্ট হয়. এইজভাই উহাকে ক্রোষ্ট কলীর্ষ.বা শিরামুও করে। রোগের প্রবলাবস্থায় আছের নিয় ও উর্নভাগ ক্রমশঃ সরু ছাইতে থাকে। বাহু বারা এ স্থানের রক্তের কিয়া রু ও কোঠবছ হইয়া বাকে, এই মতাই রোগের প্রথমাবছার বিরেচক উবধ প্রয়োগ করা একাছ কর্ত্তবা। পরীর সবল ধাকিলে ও তীক্ত বিরেচক ঔষধ সহ হইলে, রোগীকে ব্রহৎ সিংহনাদগুগ গুলু সপ্তাহে ২ । ৩ দিন সেবন করিতে দিবে । উহাবারা বিল্লেচন ছইলে আনেক উপকার হয়। অবস্থাতেদে শোধ প্রবল হইলে, ব্বলৌকা দারা বা যন্ত্র প্রদোগ করিয়া সেই স্থানের রক্তমোকণ করিবে। রক্ত- ৰোঙ্গণ মাহাতে শিৱাজ্ঞেদ না হয়, তদ্বিয়ে সাবধান হওয়া কৰ্ত্তব্য। অনস্বর রোগীকে প্রতিদিন পথ্যাদিওগ ওলু, নিবা ওগ ওলু বা বহুৎ যোগরাকওগ ওলু, পুনর্পবাগুগ গুলু বা অনৃতাগুগ গুলু অবস্থারুসারে সেবন করিতে দিবে। এই সমন্ত ঔষধ প্রয়োগে প্রত্যহ কোষ্ঠগুদ্ধি হইলে বিশেষ উপকার সাধিত হয়। জাহুর শোধ অর্থাৎ ফুলা হ্রাস হইলে, অলম্বান্তচুর্ণ, আতান্তচুর্ণ, পুনর্ণবান্তচর্ব, অভযোদাদিবটক প্রভৃতি ঔষধ এবং প্রাতে আভান্তচর্ণ বা অলমুৰান্তচূর্ণ সহযোগে রাঙ্গাদশমূলকাথ অথবা মহারাঙ্গাদিকাথ সেবন করিতে দিবে। এ ছইটী কাথের সহিত আভাগ্রচর্ণ বা অলমুষাগ্রচূর্ণ ব্যবস্থা করিলে পৃথক্রপে এ সকল চুর্ণ সেবন করাইবার প্রয়োজন হয় না। এই নিয়মে চিকিৎসাদ্বারা শোথ হাস পাইলে, রহৎ সৈদ্ধবাছতৈল বা মহাপিণ্ড- তৈল হাটতে মৰ্দন করিতে দিবে। যে পর্যান্ত জামুস্থিত শোধ ও বেদনা একেবারে হ্রাস না হয়, তাবৎ তৈলমর্দন করা কর্ত্তব্য। রোগ পুরাতন হইলে. বাতরাজ তৈল বা বাসারুদ্র তৈল মর্দন ও প্রত্যহ প্রাতে বৃহৎ যোগ- রাজগুগুলু বা শিবাগুগুলু সেবন করিতে দিবে। প্রথমাবস্থায় প্রাতে আহাহার ও রাত্রে গযের করী বা স্বজির কর্টী সেবন করিতে দিবে। থাকিলে অরাহার বন্ধ করিয়া রুটী পথ্য দিবে। জর অধিক থাকিলে বার্লি বা সাগু পথ্য দেওয়া কর্ত্তব্য। প্রথমাবন্ধায় চন্ধ প্রদান করিবে না। রোগ পুরাতন ছইলে, নির্জ্জল হুল্প অলমাত্রায় দেওরা যাইতে পারে। রোগী অত্যন্ত হুর্বল হটলে মাংসমুৰ প্রদান করা একান্ত কর্ত্তব্য।</p>
+<p>अली। अन्नी ( था देन) छे९ भन इटेल, भाम, जम्मा अन्ति झातन</p>
+<p>693 শিরার মোচড় উপস্থিত হইয়া থাকে। এই রোগ অনেক স্থানে রস, রক্তাদি ধাতুর আববশতঃ প্রকাশ পাইতে দেখা যায় ; এইজন্স বিস্চিকারোগে এবং প্রস্তির বায়ের আধিক্য বদতঃ কোন কোন ছলে এই খাইলধরা প্রকাশ পায়। এই রোগ উৎপন্ন হইলে প্রথমতঃ দার্বাদিমন্দন বা কুঠাভম্বন প্রয়োগ করিবে অথবা কুষ্ঠান্ততৈল বা দার্ব্বাদিতৈল মর্দন করিতে দিবে। কোই- বদ্ধ ধাকিলে, ত্রোদশাঙ্গগু গুলু বা যোগরাজ গুগ গুলু এবং বৃহৎ বাত- গজান্থশ বা বাতনিন্দদনরস প্রভৃতি ঔষধ অবস্থাভেদে সেবন করিতে দিবে। এইরপ চিকিৎসাদ্বারা শাইলধরা হ্রাস পাইয়া থাকে। স্থতিকান্দ্রিত বা রক রক্তাদি ক্ষয়বশতঃ ধন্ধীরোপের প্রথম অবস্থায় কুষ্ঠান্ততৈগ বা দার্বাদিতৈগ মালিশ করিতে দিলে বিশেষ উপকার হয়। রোগ পুরাতন হইলে, বলাশৈরেয়- তৈল, বলাতৈল, হংসাদিয়ত, মহাকুরুটমাংসতৈল, ত্রিশতী-প্রসারণীতৈল বা মহামাধতৈল মালিশ এবং শরীর অতি ভূর্বল হইলে, অশ্বগন্ধান্বত অথবা ব্বহৎছাগলাগ্বন্থত সেবন করিতে দিবে। স্থতিকাদোষে এইবোগ উৎপন্ন হাইলে. স্থতিকারোগের চিকিৎসাম্রসারে তৈলপ্রয়োগন্বারাও অনেক উপকার হয়।</p>
+<p>বাতকণ্টক। বাতকণ্টকরোগে গুলুফ অর্ধাৎ গোড়ালিতে বেদনা অধিক হয়। এই রোগ উৎপন্ন হইলে, রোগী অতিকণ্ঠে গমনাগমন করে। প্রথমাবস্থায় রোগীর বেদনাস্থানে স্নেদ প্রদান করা কর্ত্তব্য। কোষ্ঠবদ্ধ বা দান্ত স্বাভাবিক পরিষ্কার থাকিলে, রসোনপিও বা মহা রসোনপিও প্রভৃতি ৰষধ সেবন করিতে দিবে। রোগ পুরাতন হইলে গোড়ালিতে রহৎসৈদ্ধবাদি- তৈল বা বিজয়তৈরব তৈল মালিশ করিতে দিবে। কিন্তু রোগীর উদরাময় ধাকিলে রসোনপিগু না দিয়া রামবাণরস, রাজবল্লভরস বা বাতগজেন্দ্রসিংহ প্রভৃতি উষধ প্রদান করা কন্তব্য। উদরাময়াক্রান্ত রোগীকে ঐ সমস্ত উষধের নৰে অলমুৰাঅচৰ্ণ বা আতাগ্ৰচণ প্ৰভৃতি সেবন করাইলৈ আরও ভাল ার। উহাবারা উবরাময় ও বেদনা উভয় নিরন্ত হয়। উদরাময় নিরন্ত ংইলে, পূর্ব্বোক্ত রগোনপিও সেবন করান যাইতে পারে। রহৎ সৈত্কবাত- তল বা মহাবিজ্বনৈতেরব তৈল প্রয়োগে সকল অবস্থায়ই উপকার সাধিত হয়। াগ পুরাতন এবং শিরা সঙ্কচিত হইলে, যখন গোড়ালির বেদনা হাস</p>
+<p>আয়ুৰ্বেৰদ-শিক্ষা। 692 হট্য়া আইসে, তখন কেবলমাত্র রসোনতৈল, -ম্লকান্ঠতৈল, ব্রহৎ সৈম্ববাদি ভৈল, মহাবিল্যুভৈরৰ বা বাতরাজতৈল মালিশ করা যাইতে পারে। রছব্যক্তির পুরাতনরোগে মহামাবতৈল বা সপ্তপ্রস্থাবতৈল প্রয়োগ করিলে উপকার পাওয়া যায়। প্রধমাবস্থায় রোগীকে মধ্যাহ্নে অন্নাহার ও রাত্রিতে গমের রুটী ভক্ষণ এবং উষ্ণজন শীতন করিয়া সেই জলে স্নান করিতে দিবে। কোমও শীতল দ্রব্য সেবন করাইবে না। হগ্ন, দধি, অমদ্রব্য সেবন একবারে মিৰিদ্ধ। পুৱাতন অবস্থায় সহু হইলে অবস্থাভেদে রাত্রিতে অগ্ন বা লুচি ধাইতে দিবে।</p>
+<p>পাদদাহ। বায়ুও পিত রক্তের সহিত সংযুক্ত হইলে, পাদদেশে দাহ জন্মাইয়া এই রোগ উৎপাদন করে। এই রোগের প্রথমাবস্থায় নাগকেশরের কাঁটা পেষণপূর্বক শতধৌত ন্থতের সহিত মিশ্রিত করিয়া পাদদেশে লেপন এবং দশমূলকাধখারা পাদদেশ ধৌত করিবে অথবা মহুরডাইল পেষণ পূৰ্ব্বক জলে সিন্ধ করিয়া শীতল হইলে পদে লেপন করিবে অথবা কেবলমাত্র ননী বা মাখন পায়ে লেপন করিয়া অগ্নির উত্তাপ প্রদান করিবে। এই সমস্ত প্রক্রিয়া ছারা পায়ের দাহ অনেকাংশে দুরীভূত হয়। অনস্তর রোগীকে গুড়- চ্যাদিলোহ বা অমৃতাদি গুগ্গুৰু প্ৰভৃতি দেবন করিতে দিবে। রোগ পুরাতন হইলে, গুড়চ্যাদিন্বত দেবন এবং গুড়চ্যাদিতৈল বা বৃহৎ গুড়চ্যাদিতৈল পাদদেশে মালিশ করিতে দিবে। এই রোগে দুরস্থানে গমনাগমন ও পিত্তবর্দ্ধক দ্রবা সেবন করা উচিত নহে।</p>
+<p>পাদহর্ষ। এই রোগ উৎপর হইলে, পাদদেশের স্পর্শশক্তির হ্রাস হয় ও পা ঝিন্ ঝিন্ করিতে থাকে। রোগের প্রথমাবস্থায় রুহৎ বাতগজাভুশ, বাতারিগুগুগুলু বা রসোনপিও প্রভৃতি ঔষধ সেবন করান কর্ত্ব্য। পুরাতন হইলে অথবা বাতপিন্তাধিক ব্যক্তির পক্ষে বৃহৎসৈন্ধবাদিতৈল, কুজপ্রসারণীতৈল অথবা হংগাদিত্বত মন্ধন অতি উপকারী। ব্রহৎমাষতৈল বা মহামাৰ তৈল প্ৰয়োগেও অনেক স্থলে উপকার পাওয়া যায়। কিন্তু তৈল ও ম্বত প্রয়োগ করিলেও বাতনাশক আন্ত্যন্তরিক ঔষধসমূহ অবস্থাবিশেষে সেবন করান কর্ত্তব্য। প্রমেহ বা অক্সান্ত রোগে শরীর অত্যধিক দুর্বল</p>
+<p>690 হইলে ছাগলান্ত খ্বত বা বৃহৎছাগলান্তন্থত প্রভৃতি ঔষধ অবগ্র সেবন করিতে দিবে ৷</p>
+<p>তৃণী। এই রোগে পঞ্চাশয় বা মৃত্রাশয় হইতে বেদনা উত্থিত হইয়া অধোদেশে গমনপূর্বক মলবারে বা জননেন্দ্রিয়ে রোগ প্রকাশ পাইয়া থাকে। রোগের প্রথমাবস্থায় রোগীকে অগ্নিবর্দ্ধক অধচ কোষ্ঠশুদ্ধিকারক অন্ধমোদাদি- বটক, বৈশ্বানরচুর্ণ বা পিগ্লল্যাদিকাণ প্রভৃতি সেবন করিতে দিবে এবং শ্বল্প প্রসারিণীতৈল দারা অন্থবাসন বস্তি প্রয়োগ করিবে। এইরপ চিকিৎ- সায় কোষ্ঠশুদ্ধি হইলে তুণীরোগ অনেকাংশে হ্রাস হয়। অনস্তর রোগ পুরাতন হইলে চিন্তামণি বা চতুর্শ্ব থরস এবং ছাগলাভ ন্বত সেবন করিতে দিবে। ন্নত সেবনে কোষ্ঠগুদ্ধি হইলে রোগের অনেক লাঘব হয়। এই রোগ অনেক স্থলে কিছুদিন নিরন্ত হইয়া পুনরায় বৃদ্ধিপ্রাপ্ত হইতে ধাকে; স্নতরাং যে পর্যাস্ত রোগ সমূলে বিনষ্ট না হয়, তাবৎ পূর্ব্বোক্ত ঔষধ সেবন করিতে দিবে। প্রথমাবস্থায় অগ্রিদীপক পথ্য প্রদান করিবে। দধি, অম ও শীতন দ্রব্য কখনও প্রদান করিবে না।</p>
+<p>এই রোগে মলম্বার হইতে বেদনা প্রতিলোম ভাবে</p>
+<p>প্রতিত্বণী। উদ্ধি পকাশীয়াভিমুথে গমন করিয়া থাকে। প্রতিত্ণী রোগের প্রথমাবস্থায় রোগীকে জননিকারোক্ত পিপ্লল্যাদিচুর্ণ, অজমোদাদিবটক বা হিঙ্গাগুচুর্ণ প্রভৃতি ঔষধ সেবন করিতে দিবে। যাহাতে কোষ্ঠশুদ্ধি হয় এবং অগ্নিরদ্ধি পায়. এরপ ঔষধ ও ত্রিশতীপ্রসারিণীতৈল, স্বল্প প্রসারিণী তৈল বা অন্তাত্ত তৈলম্বারা পিচকারী প্রয়োগ করিবে। রোগ পুরাতন হইলে ছাগলান্যত্বত ব। ব্বহৎ ছাগলাস্বন্থত প্রভৃতি ঔষধ উষ্ণহন্ধসহ সেবন করিতে দিবে। চিন্তামণি বা চতুর্ম্মধরস পুরাতন অবস্থায় সেবনে উপকার গাওয়া যায়। তুণী ও প্রতিতুণীরোগে একরণ পণ্য প্রদান করিবে।</p>
+<p>ত্রিকশুল। এই রোগে ত্রিকস্থানে প্রবল বেদনা হয়। প্রথমাবস্থায় বেদনা হইলে, বালুকা গরম করিয়া অথবা বনখুটিয়ার অগ্বিতে কাপড়ের পুটলী গরম করিয়া খেদপ্রদান করা কর্ত্তব্য। তৎসঙ্গে ত্রয়োদশাকগুগ গুলু, যোগরাজগুল গুলু, অজমোদাদিবটক অথবা বৈখানরচুর্ণ প্রভৃতি ঔষধ</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 698 অবস্থাস্থসারে প্রায়াগ করিবে। কিন্তু রোগ পুরাতন হইলে সৈন্ধবাদিতৈল, রহৎ সৈদ্ধবাদিতৈল বা মহাবিজয়ভৈরবতৈল মালিশ করিয়া স্বেদ প্রদান কবা উচিত ।</p>
+<p>বাতাষ্ঠীলা। এই রোগে নাভির অধোভাগে গোলপাধাণখণ্ডবৎ গ্রন্থি উৎপন্ন হইয়া মল ও মৃত্ররোধ করিয়া থাকে। ইহাতে প্রথমতঃ হিঙ্গান্চচ্র, ষ্বশ্বিমুখচূর্ণ বা বচাদিচূর্ণ ( মতাস্তরে ) প্রভৃতি ঔষধ প্রয়োগ করিবে। সকল ঔষধ সেবনে কোষ্ঠগুদ্ধি হইলে, বেদনা হ্রাস পাইতে থাকে। রোগ কঠিন হইলে রোগীর উদরে তারপিনতৈল বা অন্তান্স বাতম তৈল মাধাইয়া উষ্ণজনপূর্ণপাত্রে রোগীকে বসাইবে এবং অবস্থাভেদে পিচ্কারী প্রয়োগ করিবে। বেষনা নির্ত না হওয়া পর্যাস্ত ঐ সমস্ত চুর্ণ প্রয়োগ করা উচিত। বাতাষ্ঠীলারোগ অত্যস্ত কষ্টদায়ক। এই রোগ কিছুকাল নিরন্ত থাকিয়া আহারের অনিয়মে পুনরায় প্রবল হইয়া থাকে, স্নতরাং বিশেষ সাবধান হওয়া কর্ত্তব্য। গুল্মরোগোক্ত এবং আনাহরোগোক্ত কাঙ্কায়নগুড়িকা, হিঙ্গান্ত চুর্ণ প্রন্থতি ঔষধ সেবনে বাতাগ্রীলা অনেকাংশে হ্রান হইয়া থাকে। এই রোগে দান্তবন্ধ হইলে হিঙ্গান্থাবর্ত্তি বা ত্রিকটুকাতা বর্ত্তি প্রয়োগ করা একান্ত কর্ত্তব্য। রোগ পুরাতন হইলে দ্বত সেবন ও তৈল মালিশ দ্বারা অনেক উপকার হয়। ইহাতে রোগীকে সর্ব্বদা লঘুপাক অন্ন প্রদান করা কর্ত্তবা।</p>
+<p>প্রত্যন্তিলা। বাতাগ্রীলা যন্থপি বেদনাযুক্ত হইয়া তির্যাগ ভাবে উথিত হয় এবং রোগীর অধোবায়, মল ও মুত্র অবরুদ্ধ হয়, তবে তাঁহাকে প্রত্যষ্ঠীলা কছে। এই রোগের চিকিৎসাবিধি বাতাষ্ঠীলার ন্যায়। ইহাতে অতি কষ্ট- দায়ক বেদনা হয়। হিল্/াগ্রচূর্ণ, অগ্নিমুখচূর্ণ বা বচাদিচুর্ণ প্রস্তৃতি ঊষধ সেবনে আনেকাংশে ঐ বেদনার লাখব হইয়া থাকে। এই রোগে মলও ৰুত্ত অবকল্ধ হয়, সুতরাং ৰোগীর কোষ্ঠগুদ্ধি এবং প্রস্রাব না হওয়া পর্য্যস্ত এ বেম্বনা কোনমতে হাস হয় না। এমতাবন্থায় মলপ্রবর্ত্তক হিল্যাতার্ত্তি বা ত্রিকটুকাভাবর্ত্তি এবং যুত্রকারক বটপত্রীপ্রেলেপ বা বিম্বিকান্তপ্রলেপ প্ৰভূতি প্ৰয়োগ করা একান্ত কর্তব্য। রোগের প্রবলাবহুায় ৰর্ত্তি ও প্রলেপ</p>
+<p>বাতব্যাধি-চিকিৎসা।</p>
+<p>2.23 প্রদ্বোগ করিয়া ঐ সমস্ত ঔষধ প্রয়োগ করিলে বিশেষ উপকার হয়। রোগ পুরাতন হইলে তৈল ও খ্বত প্রয়োগ দারা সমূলে বিনষ্ট হইতে পারে। এই বোশে লঘ পথা প্রদান করা একার কর্ত্বন।</p>
+<p>উদ্ধিবৃত। এই রোগে নাভিস্থিত সমান বায়ুর অধোগমন ক্রিয়া রুদ্ধ হওয়ায় উদ্গার উত্থিত হইয়া থাকে এবং এই উদ্গারই হিরুার ক্সায় পুনংপুনঃ প্রকাশ পায়। রোগের প্রথমাবস্থায় অগ্রিদীপক অথচ মৃত্ বিরেচক হিঙ্গান্ত- চুর্ণ বা শুষ্ঠ্যাদিচুর্ণ প্রভূতি ঔষধ রোগীকে সেবন করিতে দিবে। এই বিরেচক ঔষধ সেবনেই রোগী আশু উপকার বোধ করে, এই সঙ্গে বায়ুর অহুলোমক চতুৰ্গ্ৰ বা চিন্তামণিরস প্রভৃতি ঔষণ অবস্থাডেদে সেবন করান কর্ত্তব্য। রোগীর অত্যস্ত রুশতা ও বায়ুর আধিক্য প্রকাশ পাইলে, পুষ্টিকারক এবং বাতন্ন পথ্য ও টষধ প্রদান করিবে। এইরপ অবস্থায় ছাগলান্তন্নত বা রহৎছাগলান্স গ্নত অতি উপকারী। যে সকল দ্রব্যে কোষ্ঠবদ্ধ হইতে পারে. এরপ দ্রব্য সেবন করা নিতান্ত গহিত। রোগীর উদরে বিষ্ণুতৈল বা মধ্যম- বিষ্ণুতৈল মৰ্দন করিলে উপকার হয়। এই রোগ সামাজ ঔষধ প্রয়োগ দারা একবার নিরন্ত হইয়া পুনরায় প্রকাশিত হইতে দেখা যায়, স্থতরাং যত্ন- পূর্বক চিকিৎসা করা আবগুক।</p>
+<p>আগ্রান পর্কাশয়গত বায়ুর কার্য্য। আগ্রানের সঙ্গে</p>
+<p>আধ্যান। অন্তান্ত উপদ্ৰবও প্ৰকাশ পাইয়া থাকে। বিহুচিকা, অলসক, বিলম্বিকা, ত্রিদোষ জ্বর ও বিষ্টরাজীর্ণ প্রভৃতি রোগে সচরাচর আগ্রান প্রকাশ পাইতে দেখাযায়। আগ্রান উপস্থিত হইলে মল ও মৃত্ররোধ হয়। রোগ প্রকাশ পাইলে, অগ্নিদীপক ঔষধ এবং উদরে তারপিণতৈল মর্দন করিয়া উষণজল বারা স্বেদ প্রদান করিবে। রোগ প্রবল হইলে মলম্বারে ত্রিকটান্সাবর্ত্তি প্রয়োগ করা কর্ত্রব্য। কোনস্থলে উদরে দারুষ্টুক প্রলেপ বা যবপ্রলেপ, কোনও স্থলে অবস্থা-বিশেষে উভয়বিধ প্রলেপ ও বন্ধিপ্রয়োগ, আবার কোন স্থলে চতুশ্ব ধ বা চিন্তামণি প্রস্তৃতি ঔষধ ও সবল শবীরে মৃহরেচক বা ভীক্ষ বিরেচক নারাচ চুর্ণ বা মহান্দারাচচুর্গ, আগ্রানে প্রয়োগ করা যায়। সাধারণত: লায়ানে অগ্নিমুখচুৰ্ণ বা হিল ইকচুৰ্ণ প্ৰভূতি জগিদীপক ঔষধই প্ৰয়োগ করা</p>
+<p>আয়র্কোদ-শিক্ষা। 295 কর্ত্তব্য। যখন বায়ুর প্রবলতা বশতः আগ্রান প্রবল হয় এবং জরাদি বিশ্বমান ধাকে, তখন উহা বাতব্যাধি নামেই অভিহিত হয়, এইরপ অবস্থায়ও দারুষ্টক প্রলেপ বা যবপ্রলেপ প্রভৃতি প্রয়োগ এবং উদরে তারপিণ তৈল বা অন্ত বাতন্ন তৈল মৰ্দন করিয়া উষ্ণজল বারা স্বেদ প্রদান ৰুগ্নিবে। রোগ কঠিন হইলে অবস্থান্থসারে বর্ত্তি প্রয়োগ করিবে। কোষ্ঠবদ্ধ থাকিলে নারাচচর্ণ বা মহানারাচ চুর্ণ প্রস্তৃতি বিরেচনার্থ সেবন করিতে দিবে। ঔষধ দ্বারা দাস্ত হইলে, রোগীকে লঘুপাক পথ্য প্রদান এবং প্রত্যহ হিঙ্গান্তচুর্ণ, চতুন্মুর্থ বা চিন্তামণি প্রস্কৃতি অবস্থাভেদে সেবন করিতে দিবে। বাতশ্লেমার প্রবলা- বস্থায় অগ্নিপ্রদীপনার্ধ হিঙ্গান্তচুর্ণ হিঙ্গু ইকচুর্ণ বা অগ্নিমুখচুর্ণ এবং কেবলমাত্র বায়ু বা বাতপিতের প্রকোপ থাকিলে, চতুন্মু ধরস বা চিন্তামণি প্রভৃতি ওষণ রোগীকে সেবন করিতে দেওয়া কর্ত্তব্য। রোগের প্রথমাবস্থায় যাবৎ ক্ষুণা- বোধ না হয়, তাবৎ লঙ্খন প্রদান করিবে। অনস্তর ক্ষুধাবোধ হইলে, সাগু বা মুগযুষ প্রভৃতি সেবন করিতে দিবে। আগ্মান একবারে হ্রাস হইলে এবং অগ্নি উদ্দীপিত হইলে, পুরাতন তণ্ডুলের অরপথ্য প্রদান করিবে। অরপথ্য প্রদান করিলে রোগ বৃদ্ধি পাইতে পারে; স্থতরাং সাবধানে অন্নপথ্য প্রদান করা কর্ত্তব্য।</p>
+<p>প্রত্যাধ্যান। আমাশয়গত বায়ু কফদ্বারা প্রকুপিত হইয়া প্রত্যা- গ্রানরোগ জন্মায়। প্রত্যাগ্রানে আন্দাশয় ক্ষীত হয় এবং পার্শ্ব ও হৃদয় তিন্ন অন্তান্ত স্থানে আগ্রানের অন্তান্ত লক্ষণসকল প্রকাশ পাইতে দেখাযায়। এই প্রত্যাগ্মানরোগেরও আগ্মানের তায় চিকিৎসা করিবে। প্রথমত: तमन करारिया अधिमीशक अषध धवः छेक्षकलित जिम अमान करा कर्छता। প্রত্যাশ্বানে রোগীর প্রধানতঃ প্রবল আগ্বান ও খাসক্রিয়া বলবতী হয়। স্থুতরাং প্রবল আগ্নান নিরন্ত না হইলে যতই শ্বাসনাশক ঔষধ প্রয়োগ করা হউক কিছুতেই উপকার হয় না। প্রত্যাগ্রান প্রবল হইলে, দারুষ্টক প্রলেপ বা যবপ্রলেপ ষণানিয়মে প্রস্তুত করিয়া উদরে প্রয়োগ করিলে অনেক স্থলেই বিশেষ উপকার হয়, কিন্তু প্রত্যাগ্নানে আগ্লান অত্যন্ত প্রবল হইলে, মৃত্রসংজননার্থ বিষিকাদ্য প্রলেপ বা অস্তাক্ত প্রবেপ বন্তিদেশে প্রয়োগ এবং লিঙ্গে বা যোনিতে উত্তর বন্তি প্রয়োগ</p>
+<p>্বাতব্যাধি-চিকিৎসা</p>
+<p>699 করিবে। এই অবস্থায় দান্তবদ্ধ হইতে পারে; স্থতরাং বর্ত্তিপ্ররোগ করা একান্ত কর্ত্তব্য। প্রত্যান্নান ও আন্নান যুগপৎ প্রকাশ পাইলে, রোগ অতি প্রবল হয়। এই উত্য একসঙ্গে প্রকাশ পাইলে, উদরে তারপিণতৈন বা বাতহুতৈৰ মাৰিশ ক্রিয়া উঞ্চলব্যারা স্বেনপ্রদান করিবে অথবা উঞ্চ- জলপুর্ণ পাত্রে রোগীকে বসাইবে। এই অবস্থায় খেদ, প্রলেগ ও বর্তি প্রদান একান্ত কর্ত্ব্য। রোগের প্রথমাবস্থায় বাহ তবধপ্রয়োগ বেরপ আবগ্রক; চিরামণি বা চতুর্শ্ব প্রভৃতি বাতাহলোমক আত্যস্তরিক ঔষধ দেবন করানও অবস্থাবিশেবে সেইরপ কর্ত্তব্য ৷ রোগীর প্রস্রাব এবং কোষ্ঠ- শুদ্ধি হুইলে, রোগের রাস হুইয়াছে বুঝিতে হুইবে। এইরপ অবস্থায় রোগীকে হিঙ্গান্তচূর্ণ, অগ্নিমুখচূর্ণ বা হিঙ্গুটক প্রভৃতি অগ্নিদীপক ঔষধ প্রদান করা কর্তব্য। যে পর্যাস্ত রোগীর আগ্মানহাস অথবা অগ্নিসবল না হয়, তাবৎ রোগীকে লঙ্খন প্রদান করিবে। রোগীর ক্ষুধা হইলে, সাগু পথ্য দিবে। অনস্তর ক্ষুধারদ্বির সহিত ক্রমশঃ পুরাতন তণ্ডুলের অল ও ব্যঞ্চন পথ্য প্রদান করিবে।</p>
+<p>আমাশয়গত বাত। নাভি ও, স্তনের মধ্যবর্তী স্থানকে আমাশর কহে। আমাশগন্থ বায় প্রকৃপিত হইলে ঝদন্ন, পার্খ, উদর, ও নাভিদেশে বেদনা, পিপাসা, উদ্যার, বিহুচিকা, ভেদ, বমন, কাস ও খাস, প্রভৃতি লক্ষণ প্রকাশ পাইয়া থাকে। আমাশয়োথিত প্রত্যান্মানরোগে বায় প্রকুপিত হইলে, যে সমস্ত লক্ষণ প্রকাশ পায়, আমাশয়ন্থিত বাতরোগে তাহা হইতে অনেক ভিন্ন লক্ষণ প্রকাশ পায় ; কিন্তু তাহা হইলেও প্রত্যাশ্বানের চিকিৎসার সহিত আমাশয়গত বাঁতের চিকিৎসার সামঞ্জস্ত আছে। প্রত্যাগ্নানরোগে ৰায়ুৱই প্ৰকোপ অধিক পরিলক্ষিত হয়, কিন্তু আমাশয়ন্থ বাতে কফ ও বায়ু উভন্নই প্রকুপিত হয় ও তজ্জ্ঞ বিস্চিকারোগের বহুবিধ লক্ষণ প্রকাশ পাইয়া থাকে। আমাশয়গত বাতে বাতদেয়ার আধিক্য থাকিলে হৃদয়, পার্থ, প্রভৃতি হ্বানে বেদানা, কাস ও খাস অধিক হয় ; কিন্তু বায়ুৱ আধিক্য থাকিলে, আগ্রান প্রবল হইয়া থাকে। যাহা হউক, এই রোগের প্রথমাবস্থায় বিহুচিকা- রোগের ভায় সাধারণ অগ্নিদীপক ও পাচক ঔষণ প্ররোগ করা কর্ত্তব্য, এবং রোগ্যিকে সন্ধন প্রদান সর্বাগ্রে আবর্ত্তন । সন্দ্রনাড়ে ব্রহৎ অগ্রিযুধ-</p>
+<p>আয়র্কেন-শিকা। চুৰ্ণ বা ভান্ধরলবণ প্রভৃতি অগ্নিবর্দ্ধক ঔষধ রোণীকে সেবন করিতে দিবে । এই রোগে অবস্থাবিশেৰে আমাশয়ে উষ্ণবেদ প্রদান এবং বমনকারক বা তীক্ষবিরেচক ঔষধ সেবন করান যায়। আয়াশয়গন্ত বায়ু প্রকুপিত হওয়ায় খাসাদি প্রবল হইলে এবং প্রত্যাগ্নাদের লক্ষণ প্রকাশ পাইলে, প্রাণ্ডক প্রত্যাগ্বানের নিয়মান্থলারে চিকিৎসা করিবে ও মুত্রসংজননার্থ বিশ্বিকান্ত- প্রবেপ বা অক্সান্ত উষৎ প্রয়োগ করিবে। দান্তবন্ধ হইলে, হিল্বান্তাবর্ত্তি বা ত্রিকট্রান্ডাবর্ত্তি প্রয়োগ করা কণ্ডব্য। এই রোগে চিত্রকালিচুর্ণ, অভি উৎরুষ্ট ঔষধ। রেম্বার আধিক্য থাকিলে, অগ্রিদীপক হিঙ্গান্তচূর্ণ বা বন্ধ অগ্নিম্ৰচুৰ্ণ প্ৰভৃতি ঔষধ প্ৰদান করিবে এবং তদ্দারা অগ্নি প্রদীপ্ত হইলে, বমনকারক ঔষধ বিবেচনার সহিত সেবন করাইয়া বমন করাইবে। অনস্তর বিশ্বান্তকাথ বা বচান্তকাথ রোগীকে ব্যবস্থা করিবে।</p>
+<p>এই বোগে প্রধন্মতঃ লঙ্খন তৎপরে অগ্নিদীপক ঔষধন্বারা আমাশয়</p>
+<p>সংশোধিত হইলে রোগীকে পুরাতন তণ্ডুলের অর পধ্য দিবে। কফপ্রবলরোগীর এই ঔষধ প্রয়োগে অগ্নিরদ্ধি না হইলে বমনকারক ঔষধ প্রয়োগ করিবে। বাতা- ধিক ব্যক্তিকে কোঠগুদ্ধির জন্ত বিরেচক ঔষধ প্রয়োগ করা আবশ্রক। কিন্তু ধে সকল ব্যক্তির বভাবতঃ দান্ত হইবার সন্তাবনা, তাহাদিগকে বিরেচক ঔষধ কখনও প্রয়োগ করিবে না, যেহেতু এই আমাশয়গত বাতরোগে প্রভাবতঃ দান্ত হইতে পারে। রোগীর অগ্নি সবল হইলে, অন্নভোজনের উপ- যুক্ত সময়। তখন রোগীকে পুরাতন শালি তণ্ডুলের অল্ল ও মুলগযুষ প্রভৃতি शथा क्रिट्य।</p>
+<p>পকাশয়গত বাত। আমাশয়ের নিয়ে এবং মৃত্রাশয়ের উর্নভাগে পকাশয় অবস্থিত। এই পকাশয়গত বায়ু কুপিত হইলে আগ্নান, উদরে ওড গুড় শব্দ, উদরে বেদনা, বায়ুর তুরুতা, মৃত্রকুল্পতা এবং মল ও মৃত্রের রুদ্ধতা প্রভৃতি প্রকাশ পাইয়া ধাকে। স্থতরাং এই রোগে লক্ষণান্দ্রসারে পৃথক পৃথক ঔষধ সেবন এবং বাত তৈল মৰ্দন করাইরা বেদপ্রদান করা কর্ত্তব্য। মূত্ররোধ হইলে, বিম্বিকান্থপ্রলেপ বা বটপত্রীপ্রলেপপ্ররোগ এবং মৃত্র- রুদ্ধতা প্রকাশ পাইলে, বন্তিগতবাতের ভার মৃত্রকারক ঔষধ্বারা চিকিৎসা করিবে। মৃত্ররোধ হইলে, নারাচচুর্ণ, ত্রিরতাদি বটিকা এবং হিল্বান্ডাবছি</p>
+<p>বাতবাবি-চিকিৎসা।</p>
+<p>693 বা ফলবর্ত্তি প্রায়াগ করা বাইতে পারে। উদরে আগ্নান থাকিলে, যব- প্রবেপ বা দারুষ্টুক প্রবেপ প্রদান এবং চিন্তামণি বা চতুর্দ্ধ প্রভৃতি উবধ वावहा कतिरता छेमदा रामना ७ छेमत वार्म्भ अक्रुछ इहेल, ब्रह्म हः উঞ্চলবে বেদ-প্রদান এবং হিঙ্গান্তচর্ণ বা বৈশ্বানরচূর্ণ প্রভৃতি ঔষধ প্রয়োগ করিবে। বিবিধরোগেও পর্কাশন্নগত বায়ু আরুবঙ্গিক প্রকুপিত হইয়া থাকে। অর, অজীর্ণ, বিহুচিকা প্রভৃতি রোগে পর্কাশযুগত বায়ু প্রকুপিত হয়। আবার অনেকরোগে পন্ধাশয়গত বায়ুর প্রকোপের সহিত আমাশয়গত বায়ুও প্রকু- পিত হইয়া থাকে, স্থতরাং পর্কাশয়গত বায়ুর প্রকোপ দূরীকরণার্থ সর্ব্বারো যত্নবান হওয়া কর্ত্তব্য। বিহুচিকারোগে স্থানগত বায়ুই প্রকুপিত হয়। পকাশয়গত বায়ু প্রকুপিত হইলে, অনেক স্থলে বস্তি অর্থাৎ মৃত্রাশয়গত বায়ু</p>
+<p>যে স্থলে অন্স†ন্স লকণ ক্রমণ: কুপিত হয়।</p>
+<p>প্ৰকাশ না পায়, সেই স্থলে এরগুতৈলদ্বারা পিচকারী দিবে। রোগ পুরাতন হুইলে, বায়- প্রবল ব্যক্তিকে স্নিগ্নবিবেচক মহামাধতৈল, বৃহৎমাধতৈল বা ছাগলান্ত- ন্নত সেবন করাইবে। জলবায়ুদোষ, রুক্ষ বা তীক্ষদ্রব্যতোজন ও ধাতুক্ষয় প্রভৃতি বছবিধ কারণে এই রোগ উৎপন্ন হয়, স্থতরাং এ সমস্ত কারণ যাহাতে দুরীক্ত হয়, তুদ্রপ নিয়মপ্রতিপালন এবং চিন্তামণি, চতুর্য্ব বা যোগেল্লরস ব্যবস্থা করা কর্ত্তব্য। যে পর্য্যস্ত বায়ুর হ্রাস না হয়, তাবৎ বায়ুর অকুলোমক অথবা কোঠশুদ্ধিকারক উইঁধ ও পথ্য রোগীকে সেবন করিতে দিবে ৷</p>
+<p>বল্তিগত বাত। বস্তি অর্থাৎ মূত্রাশয়গত বায়ু কুপিত হইলে, মৃত্র- রোধ বা পুনঃ পুনঃ মৃত্রত্যাগ হইয়া থাকে। অত্যন্ত কারণে মৃত্রকুদ্ধরোগ উৎপন্ন হইলে বন্তিগত বায়ু প্রকুপিত হয়। এই অবস্থায় বন্তিলোধনার্থ নিরহবন্তি প্রশ্নোগ করিয়া সাতদিন পরে আবার অন্থবাসন বস্তি প্রয়োগ করিলে বিশেষ উপকার হয়। পুনঃ পুনঃ মুত্রবন্ধ ছইলে বলাগ্রচুর্ণ হল্পসহ বা পথ্যাদিচর্ণ মধুর সহিত সেবন করিতে দিবে। রোগীর একেবারে মৃত্রবন্ধ হইলে, খবক্ষারচর্ণ ইক্ষুচিনির পহিত সেবন করিতে দিবে এবং কুমড়ার বীদ বা শশার বীজ পেষণ করিয়া মুত্রাশয়ের উপরিভাগে লেপ প্রদান করিবে, কিমা আমলা পেষণ করিয়া মৃত্রাশয়ের উপর প্রবেশদিলেও বিশেষ উপকার 200</p>
+<p>আইক্রেন-শিকা। সাধিত হয়। বিশ্বিকাদ্যপ্রালপ বা বটপত্রীপ্রলেপ মারাও জনেকরলে উপকার পাওরা যায়। বিশেষ আবগুক ছইলে পুরুষের লিন্স বা ত্রীলোকের যোনির মধ্যে উত্তরবন্তি প্রদান করিবে। উত্তর বন্তি প্রয়োগের পূর্ব্বে নিরহবন্তি প্রদান আবগুক। এই সমস্ত ক্রিয়াছারা যুত্র সরলভাবে নির্গত হইলে, রোগীর বন্তিছানে বিষ্ণুতেল বা মধ্যমবিষ্ণুতেল প্রভৃতি মন্দন করিতে দিবে। মুত্রা- শব্নে বেদনা থাকিলে ত্রিফলালোহ হন্মসহ রোগীকে সেবন করিতে দিবে। বন্তিগতবাতে বাতাকুলোমক বিবিধ শীতল দ্রব্য সেবনে রোগীর উপকার হয়। চিন্তামণি বা চতুর্শ্ব প্রস্তৃতি ঔষধ নৃতন ও পুরাতন সর্বপ্রকার বন্তিগত বায়ুরোগেই উপকারী।</p>
+<p>গুহুগত বৃতি। গুহুগতবাতরোগে মল ও মুত্ররোধ, উদরে বেদনা, আগ্মান, অশ্মরী ও শর্করা প্রভৃতির লক্ষণ প্রকাশ পায় এবং জন্সা, উরু, ত্রিক, পার্শ্ব, স্বন্ধ ও পৃষ্ঠদেশে বেদনা অন্থমিত হয়। পূর্ব্বোক্ত পর্কাশয়গত বাতের নিয়মারসারে এই রোগের চিকিৎসা করিবে। বন্তিগত বাতে যে সমস্ত ঔষধ পূর্ব্বে উক্ত হইয়াছে, তাহাও অবস্থান্মসারে প্রয়োগকরা যাইতে পারে। গুহুগত বাতের উদাবর্তরোগের নিয়মান্সসারে চিকিৎসা করিলেও উপকার হয়। উদাবর্ত্ত রোগের বাতনাশক ঔষধহারা পর্কাশহগত বাতরোগের চিকিৎসা পুর্ব্বে যেরপ এর্ণিত হইয়াছে, গুহুগত বাতেও সেই সকল ওষণ প্রযোগ করিবে ।</p>
+<p>হাদগত বাত। হৃদয়গতবাতরোগে মরিচচুর্ণসংযুক্ষ পদ্মগুড়ু চী অথবা অশ্বগন্ধাদিচূর্ণ বা দেবদার্ব্বাদিচূর্ণ যথানিয়মে প্রস্তুত করিয়া উষ্ণজ্জসহ রোগীকে প্রাতঃকালে সেবন করিতে দিবে।</p>
+<p>শ্রোত্রগত বাত। বায় কর্ণগত হইলে, কর্ণাষ্ঠ্যস্তরে বিবিধ শশ্রুফটা- দির শব্দ শ্রুত হয় এবং তৎসহ প্লেয়া প্রবন্দ হইলে কর্ণের অভ্যন্তরে বেদনা ও ষাধাতার প্রতৃতি নানাবিধ উপদ্রব প্রকাশ পায়, অতএব বাতলেয়ার লক্ষণ প্রকাশ পাইলে, মহালল্মীবিলাসরস সেবন ও রহৎদশমূলতৈল মাধায় মর্দন করা একার কর্ত্তব্য, কিন্তু কেবলমাত্র বায়ুর প্রকোপ পরিলক্ষিত হইলে,</p>
+<p>ৰাতব্যাধি-চিকিৎসা । 👘</p>
+<p>643 চিত্তাৰণিৱস ও বৃহৎছাগলাদ্য হত সেবন এবং ৰখ্যমনাবায়ণতৈত মৰ্দ্দনে সমৰিক উপকার পাওয়া যায়। কর্ণাভ্যস্তরে জলাদি প্রবেশ বা অরদ্যোবে ৰধিরতা প্রকাশ পাইলে, স্বল্পন্নীবিলাস বা মহালন্মীবিলাসরস প্রভৃতি ঔষধ শত্যন্ত উপকারী। কর্ণরোগে সেই সকল চিকিৎসা বিস্তুতরপে বর্ণিত হুইবে। কর্ণসত বাতরোগে মন্তকে তৈলমর্দন, শীতলঙ্গলে সান এবং বায়নাশক আয় ও পানীয় অতি উপকাবী।</p>
+<p>শিরাগত বাত। শিরাগতবাতরোগ বাহ্যায়াম, অন্তরায়াম, খন্ধী ও কুজ্ঞতা প্রভৃতি বাতরোগের অন্তর্গত, অর্ধাৎ শিরাসমূহ আশ্রয় করিয়াই ঐ সমন্ত বাতরোগ উৎপন্ন হইয়া থাকে। এ সকল রোগের চিকিৎসা 🔹 পূর্ব্বেই বর্ণিত হইয়াছে।</p>
+<p>স্নায়ুগত বাত। কুপিত বায়ু সায়ুসমূহকে আগ্রন্থ করিলে শূল, আক্ষেপ, কম্প বা দেহের স্তন্ধতা প্রভৃতি উপদ্রব প্রকাশ পাইয়া ধাকে। বিবিধবাত রোগে স্নায়গতবায়ুর প্রকোপবশতই শূল, আক্ষেপ ও কম্প প্রভৃতি লক্ষণ প্রকাশ পায়। পক্ষাথাত ও সর্বাঙ্গগত বাতরোগে দেহের ত্তরতা প্রায়শ: প্রবল হয়, স্মৃতরাং বুঝিতে হইবে, ঐ সমস্ত বাতরোগে কুপিত বায়ু স্নায়কে আভায় করিয়া থাকে। এজন্ম ঐ সমন্ত রোগের চিকিৎসাই স্নায়গত বায়ুর চিকিৎসামাত্র। সাধারণতঃ স্নায়গত বাতরোগে শূলাধিক্য প্রকাশ পাইলে.</p>
+<p>রহৎবাতগজাছুশ, বাতশৈলেন্দ্রেস, রহৎসৈদ্ধবাদিতৈল বাতগজান্ত্ৰ, অন্তান্ত উপকাব্রী। স্নায়গত বাতরোগে কম্পপ্রাবল হাইলে, দ্বিগুণাখ্যবস, বাতারিরস, নকুলাদ্যতৈল প্রভৃতি ঔষধ অত্যন্ত উপকারী। এই প্রকার নায়গতবাতে হস্ত পদাদি অঙ্গের আক্ষেপ প্রবল হইলে, বাতকুলাস্তক, ও চতুভূর্জরস, এবং পুরাতন অবস্থায় বলাতৈল, বলাবৈরেয়তৈল বা মহামাৰতৈল প্ৰয়োগ করা একান্ত কর্ত্তব্য। স্নায়ুগতবাতে দেহের স্তরতা হইলে, শাৰনস্বেদ, শঙ্করস্বেদ, মাধবলাদিকাথ, রসোনাষ্টক, রসোনপিও প্রভৃতি ঔষধ অত্যস্ত উপকারী। সায়্গত বায়ুর প্রকোপবশত: আক্ষেপ, কম্প বা শুলানি কোনও রোগের লক্ষণ প্রকাশ পাইলে, এসকল রোগের কোন একটা ঔষধ প্রয়োগে নায়গত অন্তাক্ত উপসংগ্রিও উপকার হয়। এই</p>
+<p>আয়র্ক্বেন-শিক্ষা। 462 সকল বাতের নৃতন অবস্থায় বিবিধ কাথ, বটিকা, স্বেদ-প্রয়োগ ও পুরাতন শরন্থার খতসের্বন এবং সর্ব্বাঙ্গে তৈল বা দ্বতাদিযর্দন একাস্ত প্রয়োজনীয়।</p>
+<p>সন্ধিগত বাত। কুপিত বায়ু সন্ধিকে আশ্রয় করিলে সন্ধির বন্ধন সমস্ত শিধিল এবং সন্ধিন্থানে শূল ও সন্ধিন্থান ক্ষীত হয়। প্রমেহান্রিত আমবাত ও ক্রোষ্ট কশীর্ষ প্রন্থতি রোগে এইরপ বেদনা ও শোধ অধিক প্রকাশ পাইয়া ধাকে। যাহা হউক সন্ধিস্থানে শোধ ও শূল প্রভৃতি প্রবল হইলে, বিবিধ প্রলেপ, ইন্দ্রবাঙ্গণিকালিযোগ, আমবাতারি বটিকা, রসোনাষ্টক, রসোনপিও, বা যোগরাজগুগুগুলু প্রভৃতি ঔষধদ্বারা সমধিক উপকার পাওয়া যায়। রোগের পুরাতন অবস্থায়, মহাবিজয়তৈরবতৈল বা রহৎ দৈল্পবাদিতৈল অতি উপকারী।</p>
+<p>রসগত বাত। কুপিতবায়ু রসাশ্রিত হইলে, সর্বাব্দে হচীবিদ্ধবৎ বেদনা এবং শরীরে বর্ণের বিভিন্নতা পরিলক্ষিত হইয়া থাকে। রসাশ্রিত বাতে যেসমস্ত লক্ষণ পরিলক্ষিত হয়, আমবাতেও সেই সমস্ত লক্ষণ দৃষ্ট হইয়া থাকে। রসা- শ্রিত বাতরোগে শঙ্করস্বেদ বা বালুকা স্বেদ, প্রভৃতি প্রদান এবং বাতগজান্তুন, মহাবাতগজান্থূন বা রামবাণ প্রভৃতি ঔষধ সেবন করান কর্ত্তব্য। পুরাতন অবস্থায় বিজয়তৈরবতৈল, মহাবিজয়তৈরবতৈল বা বৃহৎদৈম্ববান্ততেল প্রভৃতি গাত্রে মর্দ্মন করিতে দিবে।</p>
+<p>রক্তগত বাত। কুপিত বায়ু রক্তগত হইলে, শরীরে অত্যন্তবেদনা, মন্তাপ, দেহের বিবর্ণতা, অরুচি, শরীরে ত্রণোৎপত্তি এবং ভোজন করিলে শরীরের স্তরতা প্রভৃতি যে সমস্ত লক্ষণ প্রকাশ পায়, বাতরক্তাদিরোগেও সেই সমস্ত লক্ষণ অনেকাংশে পরিলক্ষিত হয়। কিন্তু উভয়রোগের মধ্যে প্রভেদ আছে। বায়ু রক্তগত হইলে, গাত্রে শীতললেপ প্রদান এবং যে স্থানে ব্রণ উৎপন্ন হয়, সেই স্থান হইতে রক্তমোকণ করা কর্ত্তব্য। সিংহনাদগুগুগুলু প্রভৃতি বিরেচক ঔষধ এবং অমৃতাষ্ঠগ্রগু ও অখগন্ধাতৈল এই রোগে অতি উপকারী।</p>
+<p>মাংসগত বাত। মাংসগত বাতরোগে দেহের ওরতা, ভরতা ও মুষ্ট্যামাতবং প্রত্যস্ত বেঙ্গন। এবং বেঙ্গনাযুক্ত স্থানের নিম্চলতা প্রকাশ</p>
+<p>ৰাতব্যাধি-চিকিৎসা।</p>
+<p>050 পার। এই রোগে সিংহনাদগুগুগুলু বা অক্সাক্ত বিরেচক উষধ প্রত্যহ রোগীকে সেবন করিতে দিবে। রোগ পুরাতন হইলে, বিরেচনার্ধ মাৰতৈল, মহামাৰতৈল বা মধ্যমনারায়ণতৈল, উষ্ণ চগ্মসহ পান করিছে দিলে অসাধাৰণ উপকাৰ হয়।</p>
+<p>মেদোগত বাত। মেদোগত বাতরোগে মাংসাশ্রিত ৰাতের স্থায় পক্ষণ প্রকাশ পাইয়া থাকে এবং এই রোগে শরীরের স্থানে স্থানে গ্রন্থি, ত্রণ এবং মল্প বেদনা প্রকাশ পায়। এই অবস্থায় শোণিতশোধক অথচ তীক্ষবিরেচক ঔষধ প্রদান করা কর্ত্তব্য। বিরেচন ভিন্ন এই বাত কোনও মতে প্রশমিত হর না। বিরেচক ঔষধ প্রদান করিলে শরীরের গ্রন্থিসকল নরম হয় এবং ব্রণষ্ঠানের বেদনা অনেকাংশে হ্রাস পাইতে থাকে।</p>
+<p>অন্দ্রিগত বাত। আছি ও মজ্জাগত বাতরোগে আছি ও পর্বসমূহে বেদনা, মাংসক্ষয় ও বল হ্রাস পায়। এই রোগ অতি কঠিন। এই রোগে ত্রিশতীপ্রদারণীতৈল বলাতৈল বা অধগন্ধাতৈল প্রভৃতি অবস্থাহুসারে গাত্রে মৰ্দন এবং অশ্বগন্ধান্থত বা ছাগলাগ্ৰন্থত প্ৰভৃতি রোগীকে অবস্থামুসারে শেবন করিতে দিবে।</p>
+<p>মজ্জাগত বাত। অন্ধিগত ৰাতরোগের আয় মজ্জাগত বাতরোগের চিকিৎসা করিবে। রোগ পুরাতন হইলে ত্রিশতীপ্রসারণীতৈল, সপ্তশতিক- প্রসারণীতৈল, একাদশ শতিকপ্রসারণীতৈল, বলাতৈল বা অশ্বগদ্ধাতৈল এবং হংসাদিত্বত প্রভৃতি বাতাদি দোবভেদে রোগীর গাত্রে মালিশ করিতে দিবে। এই রোগে অধগন্ধায়ত, ছাগলাগ্বন্থত বা রহৎছাগলাদ্যায়ত প্রভৃতি সেবনে বিশেষ উপকার সাধিত হয়।</p>
+<p>শুক্রগত বাত। গুরুগত বাতে রোগীর গাত্রে কেতকান্যতৈন মালিশ এবং বহুৎ অশ্বগন্ধান্নত, অনুতপ্রশিশ্বত বা বৃহৎছাগলান্তন্ত্বত সেবন করান কর্ত্তব্য। যোগেন্দ্রেরস, চিস্তামণি বা চতুমুর্থ প্রভৃতি ওঁবধ অন্থপান-বিশেৰে দেৰন করাইলেও উপকার পাওয়া যায়। শুক্রগতবাতরোগে রোগীকে হুগ্ন, ছাগমাংসমুৰ প্ৰভৃতি শুক্লবৰ্দ্ধক পথ্য প্ৰদান করা একাম্ব কণ্ঠব্য। যে সমস্ত দ্ৰব্য তৃপ্তিসম্পাদক, তাহাও অবস্থাতেদে রোগ্রীকে সেবন করিতে দিবে।</p>
+<p>আয়র্বেন-শিক্ষা। 02-8</p>
+<p>িশিরোগ্রেহ। শিরোগ্রহরোগে শিরোধারক শিরাসমূহের রক্ষতা এবং তাহাতে বেদনা ও রক্ষাতা প্রকাশ পাইয়া ধাকে। এইরোগ কট্রনাধ্য। রোগের প্রথমাবছায় লন্দ্রীবিলাস, নারদীয়লন্দ্রীবিলাস, রহৎ নারদীয়লন্দ্রী- বিলাদরস বা মহালন্মীবিলাস প্রভৃতি ঔষধ প্রয়োগ করিবে। কোঠবছ ধাকিলে, দশমলকাৰে এরগুতৈল মিশ্রিত করিয়া রোগীকে সেবন করাইবে। বেছেতু কোঠগুদ্ধি না হইলে শিরোগ্রহ ক্রনশঃ প্রবল হইয়া থাকে। কোর্চ- তদ্বি লগ প্রাতে যোগরালগুগুলু সেবন করাইলে, আরও উপকার হয়। রোগ পুরাতন হইলে বৃহৎদশমূলতৈল বা ত্রিশতীপ্রসারণীতৈল মন্তকে মালিশ করিতে দিবে, কিন্তু বায়ুর আধিক্য থাকিলে, উহার পরিবর্ত্তে পদ্ধপ্রসারণীতেল বা পুষ্ণরাজপ্রসারণীতৈল মালিশ করান কর্ত্তব্য। বড়বিন্দু তৈলের নশ্ব প্রাগধারা অনেক স্থলে মহান্ উপকার হয়। রহৎ ছাগলাক্ত ন্থত বা ময়ুরাত্বন্থত এই রোগে সমধিক উপকারী। শিরোগ্রহের বিশেষ চিকিৎসা শিরোরোগে উপ্রয়।</p>
+<p>জ্ন্তা। বায়্ বারা পুনঃ পুনঃ জ্ন্তা অর্ধাৎ হাই উথিত হইয়া থাকে। এইরোগৈ শুষ্ঠ্যাদিচুর্ণ দেবন করিতে দিবে এবং স্থকোষল শব্যায় রোগীকে শায়িত করাইবে। রোগীর গাত্রে কটুতৈল মর্দন বা তাহাকে মধুরন্ত্রব্য ভোলন করাইলেও সমধিক উপকার হয়। অনেকস্থলে ইচ্ছামুরপ তামুল ভক্ষণদারাও জন্তা নিয়ন্তি হইতে দেখা যায়।</p>
+<p>রসাজ্ঞান। রসাজান অর্থাৎ ডিজ, অন্ন প্রভৃতি রসজানের অতাব। এই রোগ হইলে রোগীর জিন্ধায় সৈন্ধবাদ্যচূর্ণ মর্দন করিতে দিবে। এরপ ভাবে মর্দন করাইবে, যেন জিহ্বার ময়লা সম্যক্ প্রকারে স্থ্রীভূত হয়। রসা- জ্ঞানরোগে পিতাধিক ব্যক্তির জিহ্বায় কিরাতানিচুর্ণ ঘর্ষণ এবং প্লেমাধিক ব্যক্তির জিন্ধায় আদাররস ধর্ষণ করিলে রোগীর কটুতিক্তাদিরস বোধ হয়।</p>
+<p>স্থপ্রবাত। সুপ্তবাত অর্ধাৎ দ্বকৃশ্রতা। স্পর্শজ্ঞানশূরুতার যে স্থানে ন্দর্শবন্দির অভাব পরিদক্ষিত হইবে, সেই স্থানের রক্তমোক্ষণ করিবে এবং তৎপন্ন তৈল ও সৈমবলবণ একর করিয়া অলারায়িতে প্রদান করিলে, তাহা ছইতে যে ধ্য উথিত হইবে, সেইথ্য রোগীর ব্যাধিহানে লাগাইবে।</p>
+<p>624 কিন্তু পক্ষাঘাতাদিরোগে এরপ স্পর্শজ্ঞানের অভাব হইলে, অন্তকোন ঔষধ প্রযোগ না করিয়া সেই রোগের নিয়মান্দ্রপারে চিকিৎসা করিবে এবং ঝিন ঝিন প্রভৃতি বার্তরোগেও স্পর্শজ্ঞানাভাব হইলে, সেই রোগের নিয়মান্দ্রসারে চিকিৎসা করিবে।</p>
+<p>পিতাশ্রিত প্রাণবায়্বারা বমন, দাহ প্রভৃতি যে সমস্ত রোগ উৎপন্ন হর, সেই সমন্ত রোগে বাতপিন্তনাশক ক্রিয়া করিবে অর্ধাৎ কোঠগুছিকারক অথচ পিন্তনাশক ঔষধ সেবন করিতে দিবে। উদানবায়ু পিন্তকে আশ্রয় করিলেও দাহ, মৃচ্ছা, ত্রম প্রভৃতি উৎপন্ন হয় ; স্থতরাং এইরোগেও পুর্ব্বৰ বায়ু ও পিত্তনাশক চিকিৎসা করিবে। উদ্যানবায়ু কফাশ্রিত হ'ইলে রোগীর মন্দ্রান্ডাব, বিষণ্ণতা, অগ্নিমান্দ্য ও শীত প্রভৃতি লক্ষণ প্রকাশ গ্লায়, এই রোগে বাতলেমনাশক ঔষধ দেবন করিতে দিবে। এইরপ পিত্ত বাতাশ্রিত অথবা বায়ু পিত্তাশ্রিত হইলে, বাতপিত্তনাশক ঔষধ প্রয়োগ করিবে। বায়ু শ্লেত্মা- শ্রিত অথবা শ্লেমা বাতাশ্রিত হইলে, বাতশ্লেমনিবর্ত্তক চিকিৎসা করিবে। এই প্রকার বমন, দাহ, বিষঃতা, ভ্রম, অগ্নিমান্দ্য প্রভৃতি উপদর্গ যে রোগের সঙ্গে প্রকাশ পায়; সেই রোগের সহিত তাহারও চিকিৎসা করিবে। বমনে কোমস্থলে মৃত্রবিরেচক ঔষধ প্রয়োগ কর্ত্তব্য, আবার যেস্থলে দান্ত প্রবল থাকে, সেন্তলে পিত্তনাশক অথচ ধারক ঔষধ প্রয়োগ করা আবশ্রক। দাহ- রোগে কোনস্থলে পিন্তনাশক মৃত্রবিরেচক ঔষধ প্রয়োগ করা হয়; আবার অতীসারাদিরোগে পিতনাশক ধারক ঔষধ প্রয়োগের আবশ্রকতা হয়। সাধারণতঃ বাত্রোগের নৃতনাবস্থায় স্বেদপ্রয়োগ, বটিকা. অবলেহ, কাথ প্রভৃতি ঔষধ দ্বারা চিকিৎসা করিবে। জ্বর, কাস প্রভৃতি রোগের পুরাতন অবস্তায় ষেরপ তৈল, মত প্রযোগ করিতে হয়, বাতরোগেরও পুরাতন অবস্থায় সেই- দ্ধপ তৈল হাতাদি প্রয়োগ করা কর্ত্তব্য। কিন্তু রন্ধ বা পরিশ্রমাসক্ত ব্যক্তির শরীরে বায়ুর রুক্ষতাবিনাশের জন্স সচরাচর তৈলাদি প্রয়োগ করা হইয়া ধাকে, তাহাদের বটিকা, কাথ প্রভৃতি অনেক সময় আবশ্যক হয় না। ছাগলাগ্রন্ত, ব্বহৎ ছাগলাগ্রন্থত, অমৃতপ্রাশয়ত বা অশ্বগন্ধায়ত প্রভৃতি কতক- গুলি ঔষধ প্রমেহান্বিত, ক্ষীণধাতু, রুশ ও তুর্ব্বলব্যক্তির প্রভাবতঃ বাতাধিক্য অবস্থায় প্রযুক্ত হইয়া থাকে, যেহেতু সেহদ্রব্য ভিন্ন অক্সাক্ত দ্রব্যধারা তাহাদের 660</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। অভাব পূরণ করা যায় না। অনেকস্থলে বায়ু ভিন্নরোগ ছারা প্রকুপিত হইয়া থাকে। প্রমেহ, মৃত্রকল্ড, মৃত্রাখাত ও অধ্যরী প্রভৃতি রোগে অত্যধিক রন, রক্তাদি ধাতুর ক্ষয়বশতঃ শরীরে বায়ুর আধিক্য পরিলক্ষিত হয়। ঐ সমন্ত রোগে মূলরোগনাশক ঔষধদ্বারা বায়ু প্রশমিত হয় না; তজ্জন্ত পৃথক ৰায়ুনাশক ঔষধ সেবন করাইতে হয়। প্রমেহ হইতে ধাতুক্ষয়বশত: বায়ু প্রকৃপিত সইলে, রহৎ ছাগলাগ্রন্থত বা অনৃতপ্রাশন্বত অতি উপকারী। মৃত্রকল্প বা মৃত্রাদাতরোগে বায়ু প্রকৃপিত হইলে, চতুমুখি বা যোগেল্রবস প্রভৃতি ঔষধ সেবন করান কর্ত্তব্য।</p>
+<p>সোমরোগে মত্রাধিক্যবশতঃ শরীর বাতাধিক হইলে, বায়ুপ্রশমক তৈল ন্থত ও বটিকা প্রোগ করিবে। এইরপ ভিন্ন ভিন্ন রোগে বায়ুর প্রকোপ হইলে বায়ুর শান্তিকারক তির তির ওিধ প্রয়োগ করা যায়। আবার অনেক রোগের ঔষধ মূলীভূতরোগ নষ্ট করিয়া বায়ুর শমতা উৎপাদন করে। যধা---জ্বর, কাস, রক্তপিত প্রভৃতি রোগের পুরাতন অবস্থায় তৈল, ঘৃত প্রভৃতি উষণ জ্বর ও কাস প্রভৃতি দুরীভূত করিয়া শরীরস্থ বায়ুর শমতা জন্মায়। কোন কোন রোগে উপদর্গীভূত ৰায়ু এতদূর প্রবল হয় যে বায়ু প্রশমিত না হইলে, সেই মূলরোগ একবারে দুরীভূত হয় না। বাতজ অর্শঃ, বিষ্টনাজীৰ্ণ ও অধোগত অমপিত প্ৰভৃতি রোগে কোষ্ঠস্থ বায়ু হাস না হইলে কোনমতে এ রোগ প্রশমিত হয় না। অতএব বায়ু যে রোগের সঙ্গে যেরপ- ভাবে অবস্থান করে, সেইরপভাবে তাহার প্রশমনার্থ ঔষধ প্রদান করা কর্ত্তব্য। শ্লেমাশ্রিত বায়ুরোগে যে সমন্ত ঔষধ প্রযুক্ত হয়, পিতাশ্রিত বায়ুর ঔষধ তাহা হইতে ভিন্ন, আবার রসাশ্রিত বায়ুর যে ঔষধ, রক্তাশ্রিভ বায়ুর ঔষধ তাহা অপেক্ষা ভিন্ন, রক্তাশ্রিত বায়ুর যে ঔষধ, শুক্রাশ্রিত বায়ুর ঔষধ তাহা হইতে অন্তরণ, এইরপ শিরোগত বায়ুর যে ঔষধ বক্ষোগত বায়ুর শ্ৰষণ তাহা অপেক্ষা অন্তপ্ৰকার এবং বক্ষোগত বায়ুর ঔষণ হইতে আমাশয়গত বায়র, আমালয়গত বায়ুর ঔষধ হইতে পর্কালয়গত বায়ুর, পর্কালয়গত বায়ুর ঔষধ হইতে বন্তিগত বায়ুর ঔষধ অনেকাংশে স্বতন্ত্র। এইরপ শিরা, সায়ু প্রভৃতিগত বাছুর পৃথক পৃথক ঔষধ নিরপণ করিয়া চিকিৎসা কার্য্যে প্রবৃত্ত হওরাই বুদ্ধিমন্তার প'রচয়।</p>
+<p>629</p>
+<p>দশমূলকাথ। আক্ষেপক, অন্তরায়াম, বহিরায়াম, সর্বাঙ্গবাত. হহুল্বন্থ, মৃকত্ব, মিন্মিনত্ব, মতাস্তম্ভ ও শিরোগ্রহ প্রভৃতি বাতরোগের প্রথম অবস্থায় বোগীর ইন্দ্রিয়ের বিকলতা দৃষ্ট হইলে এবং কোষ্ঠকাঠিত ধাকিলে, এই কাথে এরগুতৈল প্রক্ষেপ দিয়া রোগীকে সেবন করিতে দিবে। কোঠগুদ্ধি ধাকিলে এবগুঁতের অরপরিমাণে প্রক্ষেপ দিবে।</p>
+<p>দশমূলকাথ। প্রস্তুতবিধি १৫ পৃষ্ঠায় জন্টব্য।</p>
+<p>রাস্নাসপ্তক। একাঙ্গবাত, সর্বাঙ্গবাত,বাহশোষ, অববাছক, বিশ্বচী, গুঙ্জসী, খঞ্জতা, পঙ্গুতা, কলায়খঞ্জতা এবং শিরা ও স্নায়গতবাতের প্রথমাবস্থায় রোগীর হস্ত. পদ বা অত্যাত্য অঙ্গে বেদনা, ডারবোধ বা তংসঙ্গে জ্বরভাব থাকিলে. এই ঔষধ রোগীকে প্রতিদিন প্রাতে সিদ্ধ করিয়া সেখন করিতে দিবে। কোষ্ঠকাঠির থাকিলে এরগুতৈল প্রক্ষেপ দিবে। রাম্নাসপ্তক। রাম্না, গুলঞ্চ, সোন্দাল, দেবদারু, গোক্ষুর, এরগুমূল ও পুনর্শবা ; এই সমস্ত দ্রব্য সমডাগে মিলিত ২ তোলা, জল ৬২ তোলা,শেষ ৮ তোলা। প্রকেপ--- গুঁঠচুর্ণ। জালা।</p>
+<p>রাম্রাদশমূল। একাঙ্গবাত, সর্বাঙ্গবাত, বাহুশোষ, অববাহক. ক্রোষ্ট কণীর্য, বিশ্বচী, গৃওসী, থঞ্জতা, পঙ্গুতা, কলায়ধঞ্জতা, কুক্ততা এবং শিরা ও স্নায়গত বাতরোগের প্রথম অবস্থায় হস্ত, পদাদি ইন্দ্রিয়ের ক্রিয়া হ্রান অথবা া বেদনা বা ভারবোধ হইলে, এই কাথ রোগীকে প্রতিদিন প্রাতে সিদ্ধ করিয়া সেবন করিতে দিবে। কোষ্ঠকাঠিত থাকিলে ঐ কাথের সহিত এরওতৈল মিশ্রিত করিয়া লইবে। রাস্নাদশমঙ্গ। বিষয়াল, শোণাছাল, গান্তারীছাল, পারুল, গণিয়ারী, শালপাণী, চাকলে, বৃহতী, কণ্টকারী, গোকুর, গুলঞ্চ, এরওমুল, রামা, উঠ এবং দেবদারু : এই সকল দ্রব মিলিড ২ শ্রোলা, জল ৬২ তোলা। শেষ ৮ ভোলা।</p>
+<p>· স্বল্পরাম্রাদি কাথ। অদিত, শিরঃশূল ও মন্তান্তম প্রভৃতি বাত- রোগের প্রথমাবস্থায় এই কাথ রোগীকে প্রতিদিন প্রাতে সিদ্ধ করিয়া দেবন করিতে দিৰে।</p>
+<p>আয়ুর্কেন-শিক্ষা। 6000</p>
+<p>মন্নরাম্নাদি কাথ। রামা, ওঁ ঠ, বিড়ঙ্গ, এরওমূল, হরীতকী, আমলকী, বহেড়া, বিষ্মাল, শোণাছাল, গান্তারীছাল, পারুলছাল, গণিয়ারী, শালপাণী, চাকুলে, বৃহতী, কণ্টকারী ও গোক্ষর : এই সকল দ্রব্য সমভাগে মিলিত ২ তোলা, জল ৩২ তোলা, শেষ ৮ ভোলা।</p>
+<p>মহারাস্নাদি কাথ। একাঙ্গবাত, সর্বাঙ্গগতবাত, বাহুশোষ, বিশ্বচী. অববাহক, গৃধসী, ধঞ্জতা, পঙ্গুতা, কলায়ধঞ্জতা, কুন্জতা, গাত্তকম্প, অদ্দিত, হুহুস্তম্ভ, এবং ক্রোষ্ট কলীর্ষ প্রভৃতি বাতরোগের প্রথম ও মধ্যাবস্থায় ইন্দ্রিয়ের বিকলতা, শরীর ভার বা অসাড়বোধ অথবা বেদনা প্রভৃতি থাকিলে, এই কাথের সহিত শুক্সচর্প, বক্ষ্যমাণ আভাগ্রচূর্ণ বা অলম্ব্যাগ্রচূর্ণ মিশ্রিত করিয়া বোগীকে সেবন করিতে দিবে। মহারামাদি কাথ। রামা, এরওমল, বাসকছাল, তরালভা, শঠী, দেবদারু, বেডেলা, মুখা, ওঁঠ, আতইৰ, হরীতকী, গোক্ষর, সোন্দাল, মৌরী, খনে, পুনর্ণবা, অধ্যক্ষা, গুলঞ্চ, পিপুল, বিস্তারকবীজ, শতমলী, ৰচ. ঝিণ্টী, চই, বুহতী ও কণ্টকারী; এই সকল দ্রব্য সম- ডাগ রামা ২ ডাগ, এই ২৮ ডাগ দ্রব্য মিলিত ২ তোলা পরিমাণে লইয়া ২২ তোলা জলে পাক করিবে, ৪ ডাগের ১ ভাগ অর্থাৎ ৮ তোলা থাকিতে রাগ গ্রহণ করিবে।</p>
+<p>মামাদি কাথ। পক্ষাঘাত অথবা সর্বাঙ্গগতবাতরোগের প্রথমাবস্থায় এই ৰাথ রোগীকে সেবন করিতে দিবে; বায়ু এবং শ্লেমার প্রবলাবস্তায় যাবৎ শরীরে বেদনা বিশ্বমান থাকে, তাবৎ এই কাথ সেবন করাইবে। মাধাদি কাথ। মাধকলাই, শৃকশিশ্বীজ, এরওমল ও েডেলা ; এই সকল দ্রব্য সমভাগে ২ তোলা, জন ৬২ তোলা, শেষ ৮ তোলা। প্রক্ষেপ হিং ৮০ জানা ও সৈন্ধবলবণ ৮০ আনা।</p>
+<p>মাধবলাদি কাথ। একাঙ্গবাত, সৰ্বাঙ্গবাত, মন্থান্তত ও অৰ্দিত প্রভৃতি বাতরোগের প্রথমাবস্থায় রোগীর ইন্দ্রিয়বিকল এবং শরীরের জড়তা লক্ষিত হইলে, এই কাথ রোগীকে সেবন করিতে দিবে। মাধবলাদি ৰুগথ। মাধকলায়, বেড়েলামূল, শুকশিখীবীজ, গদ্ধতৃণ, রাআ, অখগন্ধামূল, ও এরওমূল; এই সমন্ত দ্রব্য সমভাগে মিলিত ২ তোলা, জল ৩২ তোলা, শেষ ৮ তোলা। প্রকেপ--- হিং ২ রতি এবং সৈন্ধব লব। । আনা।</p>
+<p>তগরাদি ক্রাথ এলাপরোগে রোগী নিরর্থক ৰাক্য উচ্চারণ করিলে তাহাকে এই কাথ সেবন করিতে দিবে।</p>
+<p>ভণরালি কাথ। তগরপাছকা, কেৎপাপড়া, সেঁাদাল, মুথা, কটুকী, বেণারবুল, অধগলা,</p>
+<p>01-2 बान्ती, साम्मा, उल्हन्मन, मध्यभुष्मी; विषडांत. (मांगांडांत, गांडांत्रीडांत, मांकन, गणियांत्रो, শালপাণী, চাকুলে, বৃহতী, কণ্টকারী ও গোক্ষর, এই সকল স্ত্রব্য সমভাগে লিলিত ২ তোলা, জল ০২ তোলা, শেষ ৮ ভোলা।</p>
+<p>ভুতিকান্তকাথ। আমাশয়গতবাতে রোগীর হৃদয় ও পার্শদেশ প্রভৃতি স্থানে বেদনা এবং তজ্জ্ঞ বমন, উদ্গার প্রভৃতি প্রকাশ পাইলে, এই কাথ তাহাকে সেবন করিতে দিবে। ভৃতিকাত্য কাথ। গন্ধতণ, হরীতকী, শঠী, ও কুড়; এই সকল দ্রব্য সমভাগে মিলিত ২ তোসা, জল ৩২ তোলা ; শেষ ৮ তোকা।</p>
+<p>বিল্লাচ্যক্লাথ। আমাশয়গতবাত প্রবল হইলে এবং তজ্জন্স রোগীর দাস্ত, বমন, অগ্নিমান্দ্য প্রভৃতি প্রকাশ পাইলে, এই কাথ তাহাকে সেবন কবিতে দিবে। বিষাচ কাথ। বেলওঁঠ, গুলঞ্চ, দেবদার ও ওঁঠ; এই সকল দ্রা সমভাগে মিলিত ২ তোলা, জল ৩২ তোলা, শেষ ৮ তোলা।</p>
+<p>বচাদিকাথ। আমাশয়গত বায় প্রকুপিত হইয়া হৃদয়, পার্থদেশ ও উদর প্রভৃতি স্থানে বেদনা এবং অম্রোদ্যার উৎপাদন করিলে, এই কাধ রোগীকে সেবন করিতে দিবে। বচাদি কাথ। ৰচ, আতইন, পিগলী ও বিট লবণ : এই সমন্ত দ্রব্য সম্বভাগে ২ তোলা. অল ৩২ তোলা, শেষ ৮ তোলা।</p>
+<p>ইন্দ্রবারুণিকাযোগ। সন্ধিস্থিত বায়ুর প্রকোপহেতু রোগীর সন্ধি- স্তলে বেদনা এবং সন্ধিক্ষীত হইলে, এই ঔষধ উষণ্ডলসহ সেবন করাইবে। ইন্দ্রবারুণিকা যোগ। রাখালশসার মূল, পিপুল ও পুরাতন গুড়; সমভাগে লইয়া মৰ্দন করিবে। মাত্রা। আনা বা॥ তোলা।</p>
+<p>রসোনকল্প। পক্ষাযাত ও সর্বাঙ্গগতবাত প্রভৃতি রোগে বাত ও শেষা প্রবল হইলে. এই ঔষধ প্রত্যহ রোগীকে সেবন করাইবে। ইহা আন্চর্য্য ফলপ্রদ। অমুপান- চগ্ধ বা তিলতৈল। রসোনকক্ষ। শোধিত রহুন শিলায় পেষণ করিয়া প্রথম দিন। আনা. ২য় দিন ॥ তোলা, এইরাপে প্রতিদিন বুদ্ধি করত: 1 দিন পর্যান্ত সেবন কণ্ণাইবে।</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 420</p>
+<p>শাল্পনস্থেদ। আক্ষেপক, একাৰবাত (পঞ্চাঘাত), সৰ্বাৰ্গত, বাহুশোষ, অববাহুক ও ধরুস্তম্ভ প্রভৃতি বাতরোগে আক্ষেপ, স্পর্শশক্তির অভাব, হন্ত, পদাদি ইন্দ্রিয়ের শক্তিহ্রাস প্রভৃতি প্রকাশ পাইলে, এই স্বেদ রোগীর গাত্রে পুনঃ পুনঃ প্রদান করিবে। রোগের আরম্ভকাল হইতে যে পর্যান্ত ঐরপ অবস্থার পরিবর্ত্তন না হয়, তাবৎ স্বেদপ্রদান করা আবশ্যক। পক্ষান্বাতরোগে এই স্বেদ অতি উপকারী।</p>
+<p>भोधनत्यन। कारकानी, कोतकारकानी, खनक, वःगलाइन, गुगागी, भाषांगी, अध्यत्रका, অনন্তমূল, পুঙরিয়াকার্চ, কাকড়াশলা, পল্লকার্চ, বেডেনা, গোরক্ষচাকুলে, কিস্মিস, জীবস্তী. যটিমধু, দেবদারু, হরিদ্রা, খেতঅপরাজিতার মূল, আকন্দমূল, গোল্কর, তগরপাতকা, মুথা, দাক্লচিনি, রেড়ীর মুল, রক্ত কাঞ্চনের ছাল, কয়েৎবেল, বাবলার ছাল, গণিয়ারী, কাশের: মূল, পাথরচুণারপাতা, সাঁচিশাক, হুড় হুড়ে, পুনর্ণবা, কুড়, কাপাসবীজ, শুকশিষীবীজ, শত- मूली, वकछाल, (उ छे ड़ीमूल, गठी, याँगि मूल, (बाउ विराहणांत्रमल, यवधान, कूल, कूलधकलाहे, (रनहाल, मांगहाल, शाखातीहाल, गाक्रनहाल, मानगांगी, हाकूल, बुइजी, कण्ठकाती; धरे সকল দ্রুৰা একত্র কটিত করিয়া লইবে। এই সকল দ্রুবোর সমান বরাহ মাংস, অভোবে কচ্ছপের মাংস বা তদভাবে ছাগমাংস লইবে, অনস্তর সমস্ত একতা করিয়া সমস্তের আটগুণ জল এবং পাতিলেবু, কাগজীলেবু, গোড়ালেবু, ছোলঙ্গলেবু, কমনালেবু, অমৰেডস, কুল, দাড়িম ও ভেঁতুল, ইহাদের প্রত্যেকে ৬ তোলা, সৈদ্ধব, বিট লবণ ইহাদের প্রত্যেকে ১৮ তোলা, মৃত /৷ পোয়া, তিলতৈল /৷ পোয়া, এরগুতৈল /৷ পোয়া কাঁজি /২ সের, দধির মান্ড /২ দের, এই সমস্ত দ্রেবা একত্র করিয়া অগ্রিতে সিদ্ধ করিবে, মাংস আদ্ধসিদ্ধ ২ইলে পাত্র ২ইতে ঐ সমস্ত দ্রবোর কিয়দংশ লইয়া ভেরেণ্ডা বা রেডীপাতায় বেষ্টন করিয়া ষথাসভব, উঞ্চ থাকিতে স্বেদ দিতে থাকিবে। সর্বাঙ্গণত বাতরোগে ২০ জনে এক সময় রোগীকে স্বেদপ্রদান করিবে। স্বেদদ্রব্য শীতল হইলে উহা পাঁজে নিক্ষেপ করিয়া পুনরায় গরম ৩ পাডায় ৰেইন পূর্ববক স্বেদ দিবে। স্বেদ প্রস্তুত সম্বন্ধে ডির ডিক্ল মত দষ্ট হয়। অধ্যকে মাংস্পিদ্ধ করিয়া তাহার সহিত অন্যান্য এব্য মিশাইয়া পুনর্বার সিদ্ধ করিয়া ভদ্ধারা দ্বেদ প্রদান করেন। যাহা হউক মাংস এবং ঐ কাকোলাাদিন্দ্রব্য একস্ত সিদ্ধ করিয়া খেদ দিলেও তাহাতে গুণের ভ্রাসবৃদ্ধি হয় না!</p>
+<p>শক্ষরস্ত্রেদ। কুজতা, মন্তান্তন্ত, বিশ্বচী, গুএসী, ক্রোষ্ট কশীর্ষ, ত্রিকশ্ল ও সন্ধিগত প্রভৃতি বাতরোগে স্থান-বিশেষে প্রবল বেদনা এবং বাতলেয়া अवन इहेल, धेरे खार अमान कतिरत ; किंड रामना कत्र शांकिल धार आर्भ- হীনতা লক্ষিত হইলে স্বেদপ্রদান করিবে না। বাতাধিক বারুক্ষ ব্যক্তির</p>
+<p>বাতব্যাধি-চিকিৎসা।</p>
+<p>623 পকে এই খেদ প্রযোজ্য নহে। হন্ত, পদ, অঙ্গুলি, গুল্ফ, হুদ্ধ ও কটি প্রভৃতি স্থানে বেদনা প্রবল হইলে এবং আমরদের প্রবলতা অভুভূত হইলে, এই খেদ অতি উপকারী। রোগীর যাবৎ বেদনা হ্রাস না হয়, তাবৎ প্রতিদিম স্বেদ প্রদান করিবে। আমরসযুক্ত বাত অর্থাৎ আমবাতেই এই স্বেদ প্রশন্ত, তথাপি দেশ, কাল অন্মসারে বা অবস্থাবিশেষে বাতেও প্রয়োগ করা যাইতে পারে। শঙ্করস্বেদ। কার্পাসবীজ, কুলথকলাই, ভিল, যবধান, লালভেরেণ্ডার মূল, মসিনা, পুমৰ্ণৰা, শণৰীজ এবং শজিনাবীজ, এই সমন্ত দ্ৰব্যের মধ্যে মতগুলি দ্রব্য পাওয়া যায়, তাহা সমভাগে একত্র কুট্টিত ও কাঁজিতে সিক্ত করিয়া দুইটী পুটুলী প্রস্তুত ব রিবে। অনস্তর একটা হাড়ীতে কাঁজিপূৰ্ণ করিয়া তাহার মুখে বছচ্ছিদ্র বিশিষ্ট একখানা• শরা বসাইয়া সন্ধিছানে লেপ দিবে এবং ঐ শরার উপর হুইটী পুটলী ছাপন করিবে। তৎপর কাঁজি উষ্ণ হইয়া যখন উহার তাপে পুটুলী উষ্ণ হইবে, তথন এক একটী পুটুলী দ্বারা ক্রমান্বয় স্বেদ- প্রদান করিবে। একটা পুটুলী শীতল হইলে, উহা শরায় রাবিয়া অব্য পুটুলী দারা স্বেদ कित्न ।</p>
+<p>শুঠ্যাদিচুর্ণ। বায়্বারা পুনং পুনং জ্তা প্রকাশ পাইলে, এই চুর্ণ রোগীকে জলসুহ সেবন করিতে দিবে। শুঠ্যাদি চুর্ণ। শুঠী, পিপুল, মরিচ, গমানী ও সৈক্ষবলবণ ; ইহাদের চুর্ণ সমজাগে লইয়া মিঞ্জিত করিবে। মাত্রা ১০ আলা।</p>
+<p>বলান্ডচুর্ণ। বস্তিগতবাতরোগে রোগীর বস্তিদেশ আক্রাস্ত হইলে এবং তজ্জন্ত পুনঃ পুনঃ অল্প অল্প প্রস্রাব, প্রস্রাবে যন্ত্রণ। বা প্রস্রাব সহসা বন্ধ হওয়া ইত্যাদি লক্ষণ প্রকাশ পাইলে, এই ঔষধ রোগীকে চুগ্ধসহ সেবন \:রিতে দিবে। ইহা মৃত্রকল্ফ, মৃত্রাঘাত এবং অগ্ররীরোগেও অনেকস্থলে াতি উপকারী। ৰলাত চুর্ণ। বেড়েলা, বোড়াচক্র ও দারুচিনি ইহাদের চুর্ণ সমভাগ এবং সর্বনমান র্ষটিনি মিশ্রিত করিবে। মাত্রা চারি আনা।</p>
+<p>পথ্যাদিচুর্ণ। বস্তিগত বাতরোগে রোগীর বস্তিদেশে বেদনা, পুন: নঃ প্রস্তাব প্রস্তান সহসা প্রস্তাব বন্ধ হওয়া, এই সকল লক্ষণ প্রকাশ</p>
+<p>আয়ুর্ক্ষেদ-শিক্ষা। 1022 পাইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। মৃত্ররুছ, মৃত্রামাত, কশারীরোগেও এই ঔষধ সেবনে উপকার হয়। অন্থপান----মধু। পথ্যাদি চুর্ণ। হরীতকী, আমলা, বংহড়া ও লোহত গ, এই সকল চুর্ণ সমভাগে লইয়া মিত্রিত করিবে। মাত্রা /• লানা।</p>
+<p>হিঙ্গাভচূর্ণ। বাতাফীলা, প্রত্যন্তীলা, আমাশয়গতবাত, পরাশয়গত বাত, উদ্ধৰাত, তুনী, প্ৰতিতুনী এবং আগ্মান প্ৰভৃতি বাতরোগে রোগীর উদর ফাঁপা বা কোষ্ঠবদ্ধতা প্রকাশ পাইলে, রোগীকে এই ঔষধ উষ্ণজলসহ সেবন করিতে দিবে। ইহা অগ্নিবর্দ্ধক এবং কোষ্ঠশুদ্ধিকারক। হিঙ্গাদ্য চুর্ণ। হিং &gt; ভাগ, বচ ২ ভাগ, বিটলবণ ০ ভাগ, গুঁঠ ৪ ভাগ, জীরা ৫ ভাগ, হরীতকী ৬ ভাগ ও পুষ্করমূল ( অভাবে কুড়) ৭ ভাগ; এই সকল চুর্ণ একত্র করিয়া লইবে। মাত্রা / আনা।</p>
+<p>নারাচচুর্ণ। আগানরোগে এবং পর্কাশয়গতবাতে রোগীর উদর ফাপা ও কোঁষবদ্ধতা প্রকাশ পাইলে, এই চুণ রোগীকে সেবন করিতে দিবে। আগানে বিরেऽনার্থ এই ঔষধ প্রদান করা যায়। কিন্তু বিষ্টনতা জন্ত আধানরোগে প্রয়োগ করা কন্তব্য নহে। তোজনের পূর্ব্বে মধুসহ সেব্য। নারাচচুর্ণ। প্রস্তুতবিধি ৪৪৮ পৃষ্ঠায় জ্ঞইব্য।</p>
+<p>মহানারাচচুর্ণ। আগ্রাননামক বাতরোগে রে:গীর কোষ্ঠবন্ধতা ধাকিলে, বিরেচনার্থ এই ঔষধ রোগীকে শীতলঙ্গলসহ সেবন করিতে দিবে। ইহা অত্যস্ত বিরেচক, স্থত্রাং বিষ্টবরুদ্ধনিত আগ্রানরোগে প্রয়োজ্য নহে। মহানারাচচুর্ণ। হরীতকী, সোঁদাল, আমলকী, দন্তী, কট কী, সিজ; তেউড়ীমূল ও মৃথা ইহাদের প্রত্যেকে ৮ তোগা, জল ১৬ সের, পাকশেষ /২ সের, ছাকিয়া ঐ কাথে থোসা অবং মধ্যপাত রহিত নৃতন জৈপালবীল ৮ তোনা বরথণ্ডে বন্ধন করিয়া মৃত্ত আয়িতে পাক করিবে, যখন গাঢ় ছইবে, তখন ঐ জৈপাল গ্রহণ করিবে, এরপে বিশুদ্ধ লৈগাল ৮ তোলা, লগী ০ ডোলা, মরিচ ২ ডোলা, রস ২ ডোলা ও গন্ধক ২ ডোলা (কক্ষলী ৪ ডোলা) লইয়া যথানিয়মে অলে মর্দন করিবে। বটী ১ রতি।</p>
+<p>हिन छेकरून। आधानत्रारा कानग्र, भार्थ ७ भकामात्र भाषा द दानना, উদ্দর বায়ুপূর্ণবোধ এবং প্রত্যাগ্নানরোগে অমি অত্যস্ত চুর্বল, আমাশয়ে</p>
+<p>বাতবাধি-চিকিৎসা।</p>
+<p>129 বেদনা ও আগ্নানতাব লক্ষিত হইলে বা আমাশরগতবাতে এই চুর্ণ রোগীকে উষ্ণজনসহ সেবন করিতে দিবে। হিল্টক চুর্ণ। প্রস্তৃতবিধি ১০ পৃষ্ঠায় ত্রষ্টব্য।</p>
+<p>স্বল্প অগ্নিমুখচুর্ণ। আগ্রানরোগে, উদর বাহুছারা পরিপূর্ণ, জনর ও পার্শ্ব প্রভৃতি স্থানে বেদনা এবং প্রত্যাগ্যানরোগে বায়ু ও শেষার প্রকোপ- বশতঃ আমানয়ে বিবিধ কষ্টবোধ হইলে বা আমানয়গত বাতরোগে এই ঔষধ বোগীকে উষ্ণজলসহ সেবন করিতে দিবে। শ্বর আহিমুখ চুর্ণ। প্রাক্ততবিধি ১৫ পৃষ্ঠায় স্রষ্টব্য।</p>
+<p>বচাগ্রচুর্ণ। বাডাঞ্চলারোগে উদরে বেদনা, মল ও মৃত্ররোধ এবং প্ৰত্যগ্ৰীলারোগের যাবতীয় লক্ষণ প্রকাশ পাইলে, এই ঔষধ উষ্ণ জলগছ সেৰন কবাইকে। বচাদ্যচর্ণ। বচ, হগ্রীতকী, হিং, সৈদ্ধবলবণ, অন্নবেতস, যথঞ্চার ও যমানী ; এই সকলের চূর্ণ সমভাগে গ্রহণ করিয়া মিশ্রিত করিবে। মাত্রা 🖉 আলা।</p>
+<p>বচাত্তচূর্ণ ( মতান্তরে )। বাতাঙ্গীলারোগে নাভির অধোদেশে বেদনা এবং প্রত্যষ্ঠীলারোগে ঐ বেদনা উর্দ্ধদিকে গমন করিলে বা অস্তাস্ত লক্ষণ প্রকাশ পাইলে, এই ঔষধ রোগীকে উষ্ণজ্লসহ সেবন করিতে দিবে। আমাশয়গত বাতে ও আগ্নানে এই ঔষধ প্রয়োগ করা যাইতে পারে। ইহা বাতরোগে স্বল্ন অগ্নিযুৰচূর্ণাপেক্ষা অধিক উপকারী, বিশেষতঃ গুল্বশূলনাশক ও কোষ্ঠগুদ্ধিকাত্রক। ৰচাদ্যচুৰ্ণ (মতাপ্তরে)। বচ ২ ভাগ, হিং ১ ভাগ, বিট্লবণ ৩ ভাগ, গুঁঠ ৪ ভাগ, যমানী ৫ ভাগ, হরীতকী ৬ ভাগ, রক্ত চি তা ৭ ভাগ ও কুড় ৮ ভাগ, এই সমস্ত চুর্ণ একর মিশ্রিত করিবে। মাজা 🖌 মানা বা।• আনা।</p>
+<p>বৈশ্বানরচূর্ণ। ভূণীরোগে পর্কাশয় হইতে মৃত্রাশর পর্য্যর বেদনা, মলমার ও লিঙ্গ বা যোনিমূলে বেছনা এবং প্রতিত্থীরোগে মলমার বা জননে- লিয় হইতে উৰ্জালকে পৰাশয় বা মূআশয় পৰ্য্যস্ত বেলনা প্ৰকাৰ পাইলে এবং পৰাশন্নগত বাতরোগে, গুহুগতবাতে ও ত্রিকশূলে এই ঔষধ উচ্চজলসহ দেবন করিতে দিবে। ইহা মৃহ্বিরেচক অথচ বাতাহুলোমক। 236 .বৈশ্বাৰর চুর্ণ। এছেতবিধি ৪৫০ পৃষ্ঠায় জটব্য।</p>
+<p>ভাস্করলবণ। আমাশরগতবাতের যাবতীয় লব্দণ অর্ধাৎ উদ্ধর. নাতি ও হাল্য প্রভৃতি স্থানে বেদনা প্রকাশ পাইলে, এই ঔষধ রোগীকে উষ জলসহ সেবন করিতে দিবে।</p>
+<p>फाकत्रनवग । अञ्चछविधि ००७ गुर्छा स स्टेवा ।</p>
+<p>পিপ্লল্যাদিচর্ণ। ত্ণীরোগে পর্কাশয় হইতে মুত্রাশয় পর্য্যন্ত তীব- বেদনা এবং মলমার ও লিঙ্গমূলে বেদনা অথবা প্রতিতৃণীরোগে মলমার বা জননেন্দ্রিয় হইতে উর্দ্বভাগে পর্কাশয় বা মুত্রাশয় পর্য্যস্ত বেদনা উথিত হইলে এই ঔষধ রোগীকে ঈষ্চুফ জলসহ সেবন করিতে দিবে। ইহা অগ্নিদীপক ও আমপাচক।</p>
+<p>পিश्रवाानिहुन । পिथूल, णिथूलमूल, टेह, ठिडा, खँ ठ, यविह, ट्हाहे अलाइेह, ययांगी, हेक्सघर, आकनामि, द्रशूका, खोबा, वागनहाठी, व्याफानियित कल, हिः, कठ को, व्याछनर्षत्र. বিড়ঙ্গ, আভেইৰ ও স্চীমুখী; এই সকল দ্রবোব চুর্ণ সমভাগে লইয়া মিজিত করিবে। মাত্রা ১০ আনা।</p>
+<p>अश्वर्गका मिठूनी वन्द्र गठवाठ इन्द्र त्वन। अतर विविध यञ्चना छेल দ্বিত হ'ইলে, এই ঔষধ উষ্ণদলসহ রোগীকে সেবন করিতে দিবে। অধগন্ধাদিচর্ণ। অধগন্ধাচুর্ণ, বহেড়াচুর্ণ এবং পুবাতন ইক্ষ্ণুড়; এই সকল দ্রব্য সম- ডাগে মিশ্ৰিত করিবে। মাত্রা /• জানা।</p>
+<p>দেবদার্ব্বাদিচুর্ণ। সদয়স্থিতবাতে হৃদয়বেদনা এবং অন্তাক্ত যন্ত্রণা হইলে, এই ঔষধ রোগীকে উষ্ণজলসহ সেবন করিতে দিবে। দেবদার্ব্বাদি চুর্ণ। দেবদাক এবং ষ্ঠ এই উভয ত্রব্যের চুর্ণ সমভাগে মিপ্রিত করিবে। মাত্রা /• আনা।</p>
+<p>চিত্রকাদিচর্ণ। আমাশযগতবাতে পার্ষ, উদর, হৃদয় ও নাভিযুদে বেদনা প্রভৃতি লক্ষণ বিদ্যমান থাকিলে, এই উষধ রোগীকে উষণ্ডলসহ স্বেবন করিতে দিবে। চিত্রকাদি চুর্ণ। রক্তচিতা, আকনাদি, কট কী, আতইব ও হর্নাঙকী, ইহাদের প্রভ্যে- কের চুর্ণ সমভাগে লইয়া মিব্রিত করিবে। মাত্রা। আনা।</p>
+<p>বার্তবান্ধি-চিকিৎসা।</p>
+<p>450</p>
+<p>রুহ্ আগ্নিমুথচুর্ণ। আমাশয়গতবাতে,পার্খ, নাতিমূল ও রদর প্রভৃতি স্থানে বেদনা ও যন্ত্রণা বিভমান থাকিলে, এই ওঁষৰ প্রব্যোষ্য। এই রোগ ব্লম্বি- প্রাপ্ত হইলে, যখন রোগীর অক্সারু উপদর্গ অর্থাৎ দান্ত, বমন, পিপাসা প্রভৃতি উপস্থিত হয়, তখনও ইহা সেবন করান যাইতে পারে। অর্পান--উঞ্চলে। বৃহৎ অগ্নিমুখচ্ৰ। একভতবিধি ৩৭৪ পৃষ্ঠায এন্টব্য।</p>
+<p>সৈন্ধবাদিচর্ণ। বাতিক রসাজ্ঞানরোগে বিহ্বায় কোন পদার্থের স্বাদ অন্মভূত না হইলে, এই চুর্ণ জিহ্বায় ঘর্ষণ করিতে দিবে।</p>
+<p>रिमकार्वानिहर्ग। रिमकारलवन, उँठे, निभूल, यतिष्ठ अवर अग्रादछन, अरे जवल खवा जय- ভাগে লইয়া যিশ্রিত করিবে। যাত্রা--- চই আনা।</p>
+<p>কিরাতাদিচুর্ণ। পৈন্তিক রসাজ্ঞানের প্রবলাবস্থায় জিহ্বায় পদা- র্ধের স্বাদ অন্যুভূত না হইলে, এই চুর্ণ জিহ্বায় প্রদান পূর্বাক পুনঃ পুনঃ ঘর্ষণ কবিবে। कितांछामिहर्ग। हित्रछा, कटे की, हेक्सर, न5, आत्री, शनाम्तीज, वाक्किकाकात, कृष्ठ- জীরা, পিপুল, পিপুলমুল, রক্তচিতা, উঠ এবং মরিচ, এই সকল দ্রেয়ে চুর্ণ সমভাগে শিশ্ৰিত করিবে। মাত্রা--- চুই আনা।</p>
+<p>অলম্বুষাত্যচূর্ণ। ক্রেষ্ট্রেকণার্ধরোগের প্রথমাবস্থায় জাহুদেশস্থ গ্ৰন্থিক্ষাত এবং তাহাতে অসন্থ বেদানা হইলে, এই চুর্ণ রোগীকে উষ্ণজলসহ সেবন করিতে দিবে। ইহা বাতকণ্টকরোগেও প্রয়োজ্য।</p>
+<p>অলম্বনাদ্য জুন। প্রস্তাতবিধি ৪৪৯ পৃষ্ঠার জেইব্য।</p>
+<p>আভান্যচূর্ণ। জাহুস্থিত গ্রন্থি ক্ষীত এবং বেদনাযুক্ত হইলে ক্রোষ্টুক- শীর্ষরোগের প্রথমাবস্থায় এই চুর্ণ রোগীকে উষ্ণজলসহ সেবন করিতে দিবে। ইহা গুধ্রসী, মন্তান্তন্ত, হত্মস্তন্ত ও বাতকণ্টকরোগের প্রথমাবস্থায় অতি উপ- কারী। আভাল্যচুর্ণ। বাবলামূলের ছাল, রামা, গুলঞ্চ, শতমূলী, গুঁঠ, গুল্ফা, অধগন্ধা, ধনে, শোধিত বিস্তারকবীজ, যবানী ও বনষমানী; ইহাদের প্রত্যেকের চুর্ণ সমন্তাগে মিন্সিত করিবে। মাত্রা--- চুই আনা ছইতে চারি আনা।</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 629</p>
+<p>পুনর্ণবাদিচুর্ণ। ক্রেষ্ট্ কনীর্ষরোগের প্রথমাবস্থায় জান্থর মধ্য ফীত এবং তাহাতে অত্যস্ত বেদানা হইলে, এই ওষধ উষ্ণ ৰুলসহ রোগীকে সেবন করিতে দিবে। গুধনীরোগেও ইহা অতি উপকারী।</p>
+<p>भूमर्गवाहि हर्ग। भूमर्गवा, खलरकत भारता, खेठ, खल का, भौबिज उक्कमात्रकवील, भौठी এবং মৃতিরী; এই সকলের চুর্ণ সমভাগে লইয়া মিল্রিত করিবে। মাত্রা। আনা।</p>
+<p>অজমোদাদিচুর্ণ ও বটক। ক্রোষ্টু কণীর্ষরোগে জাত্মমধ্যে তীত্রবেদনা uar जूनी, अण्जिजूनी, गुंधनी, कॉर्टनन, शृंहगुन, वांजकण्ठेक, नम्निङ्गितां, इस्राग ও বন্তিগত বেদনা প্রভৃতি রোগের প্রথম এবং মধ্যাবস্থায় রোগীকে এই ঔষধ সেবন করিতে দিবে। ইহা দ্বারা সন্ধিগত ও অন্তিগত তীব্রবাত বিনষ্ট হয়। আমবাতরোগেও এই ঔষধ অতি উপকারী। শরীরের কোন স্থানে আধাত লাগিলে বা কোনস্থান তথ্ন হওয়ায় দীৰ্ঘকালপৰ্য্যস্ত বেদনা স্থায়ী হইলে. এই ঔষধে তাহাও বিনষ্ট হয়। বাতলেমপ্রধান ব্যক্তির পক্ষে ইহা ষতি উপকারী। অরুপান---উঞ্চল।</p>
+<p>অভযোদাদিচুর্ণ ও বটক। যমানী, মরিচ, পিপুল, বিড়ঙ্গ, দেবদারু, রক্তচিতা, গুল্ফা, সৈম্বৰ ও পিপ্ললীমূল, এই সকল দ্রব্যের প্রত্যেকের চুর্ণ ৮ তোলা, গুঁঠচুর্ণ ৮০ তোলা, শোধিত, বিন্তারকবীজ ৮০ তোলা ও হরীতকী ৪০ তোলা, এই সমুদয় চুর্ণ মিপ্রিত করিয়া লইবে। মাত্রা--- চুই আনা বা চারি আনা, ইহাকে অন্তমোদাদিচর্ণ কহে। অজমোদাদি বটকে সমন্ত চুর্ণের সমান পুরাতন ইক্ষুগুড় লইবে। প্রথমত: পুরাতন গুড়ে কিঞ্চিৎ উষ্ণজল প্রদান পূর্বক অগ্নিতে জ্বীভূত করত নামাইয়া তাহার সহিত সমস্ত চুর্ণ মিশ্রিত করিয়া ৰটক প্ৰস্তুত করিবে।</p>
+<p>বাতারিগুগ গুলু। ধঞ্চতা, পঙ্গুতা, গৃওদী, বিশ্বচী, অবহাতক,কলায়- খন্ধ ও পাদহর্ষ প্রভৃতি রোগের প্রথম বা মধ্যাবস্থায় এই উষধ রোগীকে সেবন করিতে দিবে। পক্ষামাত, সর্বাঙ্গবাত ও ধনুস্তন্ত প্রভৃতি বাতরোগেও মধ্য বা ততীয়াবস্থায় ইহা প্রয়োগ করা যাইতে পারে। এই ঔষধ মুছবিরেচক স্থতরাং বাতিক, পৈত্তিক,বাতপৈত্তিক অথবা বাতস্নৈত্মিক শরীরে প্রয়োগ করা ষাইতে পারে। আমবাতেও ইহা প্রয়োগ করা যায়। অনুপান--উষ্ণঙ্গল। ৰাভারিওগ ওলু। শোষিত গৰক, গুগ গুলু, হরীতকী, আমলা ও বহেড়া, এই সকল দ্রব্যের চুর্ণ সমভাগে লইয়া এরওতৈল দারা মর্দন করিবে। বটী ৫ রতি।</p>
+<p>বাতব্যাধি-চিকিৎসা।</p>
+<p>129</p>
+<p>যোগরাজগুগুগুলু। অববাছক, বাতকণ্টক, ক্রোষ্টুকনীর্ষ, একাঙ্গ- वांठ, गर्सानवांठ, विश्वठी, गुधनी, धन्नी, जिकगूंल, अर्फिठ, अक्षठा, शत्रूठा, মন্তান্তন্ত, আক্ষেপক, অন্তরায়াম, বহিরায়াম, ধহুতন্ত, কুজতা, অপতন্ত্রক ও সন্ধিগতবাত প্রভৃতি রোগে, এই উষধ অস্তের ভায় উপকারী। ঐ সমস্ত রোগের প্রথম, মধ্য এবং অবস্থাভেদে তৃতীয়াবস্থায় রোগীর কোষ্ঠগুদ্ধি না হইলে, এই ঔষধ তাহাকে প্রাতে ও সায়াহ্নে বা অবস্থাভেদে একবার সেবন করিতে দিবে। সন্ধিগত, মজ্জাগত এবং কোষ্ঠগতপ্রভৃতি বাত রোগে এই শ্ভবধ সেবন করান যায়। হস্ত, পদ, পৃষ্ঠ, কটিদেশ ও গ্রীবা প্রভৃতি স্থানের বেদনা ইহাতে শীদ্রই বিনষ্ট হয়। এই ঔষধে বাতাশ্রিত পুরাতন জীর্ণ- জ্বরেও উপকার হয়। ইহা বাতপ্লেমা, বাতপিত্ত বা বাতপ্রবদ শরীরে তুল্য গুণকারী এবং বাতাহুলোমক, বলকারক, অগ্নিবর্দ্ধক ও ষুছবিরেচক। অনুপান-উষ্ণজন। যোগরাজগুগু খুলু। প্রস্তুতবিধি ৪৫০ পৃষ্ঠান দ্রন্টব্য।</p>
+<p>হ্হৎ যোগরাজগুগুগুলু। জোষ্টু কণীর্ষ, সন্ধিবাত, একাঙ্গবাত, সর্বাঙ্গবাত, গুধসী, ত্রিকশূল, বিশ্বচী, বাতকণ্টক, কুজতা, সন্ধিবাত ও অব- বাহুক প্রভৃতি রোগের প্রথম ও মধ্যাবস্থায় রোগীর কোষ্ঠবদ্ধতা থাকিলে, এই ঔষধ সেবন করিতে দিবে। অবস্থাভেদে ঐসকল রোগের ততীয়াবস্থায় এই ঔষধ সেবনে বিশেষ উপকার হয়। এসকল রোগ দীর্ঘকাল পর্যস্ত স্থায়ী হইলে এবং রোগীর কোষ্ঠবদ্ধতা থাকিলে, এই ঔষধ অক্সান্স ঔষধের সহিত প্রত্যহ প্রাতে একবারমাত্র সেবন করান কর্ত্তব্য। আনেকস্তলে ইহা যথারীতি সেবনে বিশেষ উপকার পাওয়া যায় এবং শরীর-পুষ্টি ও বলবর্দ্ধিত হয়। অৰুপান---উষ্ণজল।<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">3</a></sup></p>
+<p>আয়ুর্কেন-শিকা। ゆうし সকল দ্রব্যের চুর্ণ সমভাগে লইয়া মিশ্রিত করিবে, অনন্তর সর্ব্বচুর্ণ সমান শোষিত নৃতন গুগৃগুলু মৃত দারা বর্দন করিয়া উহার সহিত সবস্ত মিপ্রিত চুর্ণ অক্স আরু পরিমাণে যিশা- ইবে এবং স্থত হারা পেষণ করিবে ও স্থতভাণ্ডে রাধিবে। মাত্রা 🕫 তোলা।</p>
+<p>সিংহনাদগুগৃগুলু। কুৰতা, একালবাত, সৰ্বালবাত, ধঞ্চতা, পল্তা, ক্ৰোষ্ট কণীৰ্ষ, সন্ধিগতবাত ও ৰাংসগতবাত প্ৰভৃতি রোগে কোষ্ঠবন্ধতা থাকিলে, এই ঔষধ রোগের প্রথম বা মধ্যাবস্থায় রোগীকে সেবন করিতে দিবে। অনুপান-উষ্ণজন। সিংহনাদ গুগ গুলু। হরীতকী, আমলা, বহেড়া, ইহাদের প্রত্যেকের কাথ ২৪ তোলা, শোষিত গৰুক ৮ তোলা, শোষিত গুগুগুলু ৮ তোলা ও এরগুতৈল ৬৪ তোলা, এই সকল একত্র করিয়া একটি লৌহপাত্রে পাক করিবে এবং গাঢ় ছইলে, ঔষধ অবতরণ করিবে। মাত্রা 🛛 তোলা ।</p>
+<p>বৃহৎ সিংহনাদগুগৃগুলু। কুজতা, একালবাত, সর্বালবাত, ধঞ্জতা, পঙ্গুতা, ক্রোষ্ট কশীর্ষ, সন্ধিগতবাত ও কটিস্থিতবাত প্রভৃতি রোগে কোষ্ঠবদ্ধতা ধাকিলে, রোগীকে এই ঔষধ ব্যাধির প্রধমাবস্থায় উষ্ণজলসহ সেবন করিতে দিবে। রোগীর কোষ্ঠবদ্ধ এবং শরীর সবল থাকিলেই এই ঔষধ প্রয়োগকরিবে. কারণ, ইহা তীব্রবিরেচক। প্রত্যহ সহু না হইলে, সপ্তাহে ২ দিন সেবন করাইবে। ইহা আমবাত, উরুন্তন্ত ও কোষ্ঠবদ্ধতা প্রভৃতি রোগে অত্যস্ত উপ- কারী। বাভরোগে কোষ্ঠবদ্ধ থাকিলে, এই উষধ প্রয়োগ একাস্ত কর্ত্তব্য। অক্সান্ত গুগু সেবনে উপকার না হইলে, ইহা ব্যবহারে দান্ত পরিষ্কার হয় এবং বায়ু অন্থলোম হইয়া থাকে। ইহা বিবেচনাপূর্বক সেবন করাইবে।<sup id="fnref:p129-1"><a class="footnote-ref" href="#fn:p129-1">4</a></sup></p>
+<p>422 লক্ষণ প্রকাশ পাইলে, এই ঔষধ রোগীকে দেবন করিতে দিবে। অন্নপিত, বাতরক্ত, কুষ্ঠ ও প্রমেহ প্রভৃতি রোগে ইহা প্ররোগ করা যায়। রক্তগত ৰায়ুৱ মধ্য বা পুৱাতন অবস্থায় অৰ্থাৎ বায়ু কুক্ষতা প্ৰাপ্ত হাইলে, এই ঔষধ প্রশ্নোগ করা কর্ত্বন্য। বায় বিবিধকারণে শুন্তিত হইলে, ইহা প্রষোজ্য নহে। জন্মপান-উষ্ণজল।</p>
+<p>অমৃতাগুগু গুলু। গুলঞ্চ /৬ সের, পরিষার গুগু গুলু, হরীতকী, আমলা, বহেড়া ও পুন- র্বা ইহাদের প্রত্যেকে /২ সের, জল ৬৪সের, পাক শেষ ১৬ সের। এই কাথ ছাকিয়া পুনরায় অগ্নিতে পাক করিতে থাকিবে, গাঢ় ছইলে পাত্র অবতরণ করিয়া উষ্ণবস্থায় দন্তীমূল, রক্ত- চিতা, পিপুল, ভঁঠ, হরীতকী, আমলা, বহেড়া, গুলঞ্চের পালো, দারুচিনি, এবং বিড়ঙ্গশাস, এই সকল দ্রব্যের প্রত্যেকের চর্ণ &amp; তোলা ও তেউডীমূলচর্ণ ২ তোলা উহাতে প্রদান পর্ব্বক আলোডন করিবে। মাত্রা॥• তোলা।</p>
+<p>ত্রয়োদশাঙ্গগুগুলু। অববাহুক, গৃঙ্ধসী, খঞ্চতা, পঙ্গুতা, ত্রিকশূল, সন্ধিগতবাত, অস্থিগতবাত, মজ্জাগতবাত, সায়গতবাত ও কটিশূল প্রভৃতি রোগে বাতশ্লেম্বার প্রবলাবস্থার রোগীকে ইহা সেবন করিতে দিবে।</p>
+<p>বাত- রোগের প্রথম বা মধ্যাবস্থায় বিশেষতঃ যাহাদের কোষ্ঠবদ্ধতা বিদ্যমান, তাহাদিগের পক্ষে এই ঔষধ অত্যস্ত উপকারী। ইহা কোষ্ঠগুদ্ধিকারক. বাতনাশক ও বঁলকারক। অন্থপান-উষ্ণজল। ত্রয়োদশাকগুগুগুলু। আহা (বণিক দ্রব্য বিশেষ) অধগন্ধা, হবুব (অভাবে ধনে), গুলঞ্চের পালো, শতমুলী, গোক্ষর, শোধিত বিস্তারকবীজ, রাস্না, গুল ফা, শঠী, বমানী এবং গুঁঠ; এই সকল দ্রব্যের চর্ণ সমভাগ। সর্ববস্থান শোধিত নৃতন গুগ গুলু এবং গুগ গুলের জরিংশ গব্য মৃত। প্রথমৈ মৃত হারা গুগুগুলু পেষণ পূর্বক পরে তাহার সহিত অক্সান্য চুর্ণ মিশ্রিত করিয়া মর্দন করিবে। মাত্রা ॥• তোলা।</p>
+<p>পথ্যাদিগুগগুলু। জোষু কশীর্ষ ও গৃধনী প্রভৃতি বাতরোগের মধ্যা- বস্থায় ও ধন্ধরোগের নৃতনাবস্থায় এই ঔষধ অত্যন্ত উপকারী। ইহা সেবনে কোষ্ঠ গুদি হটলে, রোগীর বিশেষ উপকার হয়। এই ঔষধ বলকারক। বাতের নৃতনাবস্থায় আমলোব বিগুমানে সর্বাত্র সমান উপকার হয় না। কিন্তু মধ্যাবস্থায় অত্যস্ত উপকারী। অহুপান-- উষ্ণজন।</p>
+<p>পৃথ্যাদিগুগুগুলু। হ্রীত্কী ২০০ শত, ৰহেড়া ২০০ শত, আমলকী ৪০০, প্রিছত</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। 600 গুগুগুগু ২ সের, একত্র ৬৪ সের জলে পাক করিয়া বজিশ সের অবশিষ্ট থাকিতে ছাকিয়া লইবে, অনস্তর লোহপাত্রে এ কাথ পাক করিবে ও খন হইলে পাত্র নামাইয়া উহাতে বিড়ঙ্গ, দক্তীমূল, আমলকী, হরীতকী, বহেড়া, গুলঞ্চের পালো, পিপুল, তেউড়ীমূল, গুঁঠ ও মরিচ, ইহাদের প্রত্যেকের চুর্ণ ৪ তোলা প্রদান করিবে। নাত্রা। আনা বা॥ তোলা।</p>
+<p>শিবাগুগ্গুলু। ক্রোষ্ঠুকনীর্বরোগে জাহুদেশ ক্ষীত ও বেদনাযুক্ত হইলে এবং কটিশূল ও গৃঙ্ধনী প্রস্তৃতি রোগের প্রথম বা মধ্যাবস্থায় এই ঔষধ রোগীকে সেবন করিতে দিৰে। ইহা সেবনে রোগীর দান্ত হইলেই বিশেষ উপকার হয়। অক্তান্ত ঔষধ সেবনে কোষ্ঠগুদ্ধি হইলেও এই ঔষধ সেবন করাইলে অধিক উপকার পাওয়া যায়। ইহা আম্বাতরোগেও মহান্ উপ- কারী। শহুপান-উষ্ণজ্ব। শিবাগুগু গুলু। হরীতকী, আমলা, বহেড়া, ইহাদের প্রত্যেকে ৩২ তোলা, জল ১৬সের, পাকশেষ ৪ সের। এই রূথি ছাকিয়া তাহাতে এরওতৈল ১৬ তোলা এবং শোধিত গন্ধক- চুর্ণ ৬ তোলা প্রদান করিয়া পাক করিবে। পাকাবসানে চুর্ণাক্ষত শোধিত গুগুগুলু ১৬ তোলা ও রামা, বিড়ঙ্গ, মরিচ,পিপুল, দন্তী, জটামাংসী গুঁঠ ও দেবদারু; ইহাদের প্রভ্যেকের চুর্ণ ১ তোলা প্রদান পূর্ব্বক আলোড়ন করিয়া নামাইবে। মাত্রা ॥॰ তোলা।</p>
+<p>রসে।নাঠিক। অদিত, অপতন্ত্রক, অপতানক, একাঙ্গবাত (পক্ষা- ষাত ), সর্বাঙ্গবাত, গৃধনী, অববাহক, ও বিখচী, প্রভৃতি বাতরোগের প্রথমা- বস্থার বাতলেরা প্রবল ধাকিলে এবং কটিশূল ও পৃষ্ঠশূলরোগে এই ঔষধ জ্বতি উপকারী। ইহা ক্রমশঃ এক মাদ পর্য্যস্ত প্রতিদিন দেবন করাইলে, ঐ সমস্ত রোগে সমধিক উপকার হয়। ইহা উষ্ণবীর্য্য, স্নতরাং সকলদেশে সকল ঋতুতে সমান কাৰ্য্যকারী নহে। হেমস্ত এবং শীত ঋতুতে এই ঔষধ প্রয়োগে সমধিক উপকার হয়, বর্ষাকালে এবং বসস্ত ঋতৃতে প্রয়োগে মধ্যবিধ উপকার পাওয়া যায়, কিন্তু শরৎ এবং গ্রীল্পকালে অথবা রক্তবিক্বতি বা উপদংশজনিত বাত- রোগে প্রয়োগ করা কর্ত্তব্য নহে। ঔপসর্গিক প্রমেহরোগেও এই ঔষধ অপ্রযোজ্য। অনুপান—ভেরেণ্ডারম্লের কাথ বা ঊষ্ণজল।</p>
+<p>রসোনাইক। শোধিত রগুন ১২ তোলা এবং হিং, জীরা, সৈদ্ধবলবণ, সচললবণ, ষ্ঠঠ, পিপুল ও মরিচ ইহাদের প্রত্যেকের চুর্ণ ৮০ জানা মিশ্রিত করিবে।</p>
+<p>রসোনপিণ্ড। অর্দিত, অপতন্ত্রক, অপতানক, একাঙ্গবাত্ত অর্ধাৎ</p>
+<p>505 পক্ষাথাত, সর্বাঙ্গবাত, গুএসী, উরুস্তম্ভ, অববাহত, বিশ্বচী, মন্তান্তম্ভ, পাদহর্য, বাহুশোষ, বাতকণ্টক, কুজতা, ক্রোষ্ট কণীর্ষ, শিরাগত বাত, সন্ধিগত বাত, পৃষ্ঠগত বাত ও কটিশূল প্ৰভৃতি রোগের প্রথম বা মধ্যাবস্থায় বায়ু বা সেমা প্ৰবল ধাকিলে অথবা হন্তপদাদি অঙ্গ ভঙ্গ হুইলে, ব্লোগীকে এই ঔষধ প্রাতে উষ্ণজলসহ সেবন করিতে দিবে। ইহা উষ্ণ বীর্য্য, স্নতরাং লেমা ধারা বায়র স্তরতা প্রতীয়মান হইলে অতি উপকারী। বাতব্যাধিরোগে বায়ু ক্লক্ষ- ভাবাপন্ন বলিয়া ইহামারা তাদৃশ উপকার হয় না। শীত এবং হেমন্ত ঋতুতে ইহা ব্যবহারে সমধিক উপকার পাওয়া যায়, বর্ষাও বসস্তকালে প্রয়োগে মধ্যবিধ উপকার হয়, শরৎ ও গ্রীল্পকাল স্বভাবতঃ উষ্ণ, স্থতরাং ঐ সময় উহা ব্যবহারে তাদৃশ উপকার হয় না, তবে আম্বাতরোগে সকল সময়ই প্রযোগ করা যায়; কিন্তু উপকারের হ্রাসব্বদি দৃষ্ট হয়। রশুন আমরস- পাচক, স্থতরাং আমবাতে সর্ব্বঋতুতেই উপকারী। দূষিত অর্ধাৎ ঔপসর্গিক প্রমেহ বা উপদংশাশ্রিত বাতরোগে ইহা প্রযোজ্য নহে।</p>
+<p>রসোনপিও। শোধিতরস্থন ১২॥• সের খোসারহিত পেষিত তিল ৩২ তোলা এবং হিং, ওঁঠ, পিপুল, মরিচ, খৰক্ষার, সাজিমাটী, বিটুলবণ, সৈন্ধবলবণ, সৌষচ্চললবণ, সান্তারলবণ, করকচলৰণ, প্রজ্ঞা; কুড়, পিপুলমূল, রক্তচিতা, বনবমানী, যমানী ও খনে ইহাদের প্রত্যেকের চর্ণ ৮ তোলা, এই সমুদয় মিথ্রিত করিয়া একটী ঘুতভাণ্ডে রাখিয়া তাহাতে তিলতৈল &gt; সের ও কাঁজি /২ সের প্রদান করিবে এবং ঐ পাত্র বোলদিন ধান্যরাশির মধ্যে স্থাপন পূৰ্ব্বক ঔষধ ৰাছির করিবে। কোন কোন চিকিৎসক বলেন কাঁজি, ভৈল ও সমস্ত ঔষধ মিন্সিত করিয়া এরও পত্রে বেষ্টনপূর্ব্বক ধান্যরাশির মধ্যে ধোলদিন রাখিয়া পরে মৃতপাত্রে রাখিবে। মাত্রা॥০ তোলা।</p>
+<p>মহারদোনপিণ্ড। অপতন্ত্রক, অর্দিত, একাঙ্গবাত বা পক্ষাঘাত, সর্বাঙ্গবাত, গুঙ্গদী, অববাছক, বিশ্বচী, বাতকণ্টক, বাহুশোষ, গুঙ্গসী, কুজতা, মন্তান্তম্ভ ও অপতানক প্রভৃতি বাচরোগের মধ্য বা পুরাতন অবস্থায় বাতলেম্বার প্রবলতা লক্ষিত হইলে, এই ঔষধ রোগীকে সেবন করাইবে। এতন্তির ইহা কটিশূল, পৃষ্ঠশূল, শিরংশূল, স্বায়ুগতবাত ও গ্রন্থিবাত প্রভূতি রোগের মধ্য বা পুরাতন অবস্থায় বাতলেমা বা লেমার প্রবন্ধতা থাকিলে, সেবন করান যায়। বায়বারা দেহ রক্ষ হইলেও দেশ এবং কালভেদে এই</p>
+<p>আয়ুর্ক্বেদ-শিক্ষা। 602 ঔষধ ব্যবহার করা যাইতে পারে। বাতরোগের পুরাতন অবস্থায় প্লেমা এবং অপহরদের পরিপাক না হইলে, এই উষধ অত্যন্ত উপকারী। এতন্তির মেহদোষ থাকিলেও এই ঔষধ সেবনে উপকার হয়, কিন্তু এ সমন্ত বাত, রক্তদোষ বা দূষিত মেহ হইতে উৎপন্ন হইলে অথবা বাতের সহিত মৃত্রক্ষুতা ধাকিলে, ইহা প্রয়োগ করিবে না। পিত্তপ্রধান দেহেও এই ঔষধ তত উপকারী নহে, আমবাতরোগে এই ঔষধ অতি উৎকুষ্ট। ইহা বল, পুষ্টি ও চক্ষুর জ্যোতিবর্দ্ধক। মহারসোন পিও। শোধিত রহন ৮০০ তোলা ( ১২॥০ সের), খোসারহিত পেষিত তিল ৪০০ তোলা ( ৬০ সের ), গব্যতক ১৬ সের, গুঁঠ, পিপুল, মরিচ, ধনে, চই, রজচিতা, গল- পিপুল, बनयमानी, माक्रकिनि, এलाइँठ ও পिপুলम्ल, ইशामंत्र প্রত্যেকের চুর্ণ ৮ তোলা, ইক্ষু- চিনি ৬৪ ভোলা, মরিচ চুর্ণ ৮ ভোলা, কুড়চুর্ণ ৩২ তোলা, কুঞ্চলীরা চুর্ণ ৩২ ভোলা, মধু ৩২ তোলা, শিলাপেষিত আদা ২২ তোলা, হুত ৬৪ তোলা, তিলতৈল ৬৪ তোলা, শুক্ত (কাঁজি ৰিশেষ ) ১৬- তোলা, শেতসৰ্যণ ৩২ তোলা, রাইসর্গণ ৩২ তোলা, ও হিং ২ তোলা এবং বিট লবণ, সৈন্ধবলৰণ, সৌৰ্ক্তললৰণ, সান্তারলৰণ ও করকচলবণ ; ইহাদের প্রত্যেকে ২ তোলা। রন্থনের সহিত সমস্ত চুর্ণদ্রব্য, শিষ্ট তিল, কাঁজি, ঘৃত ও মধু প্রভৃতি মিশ্রিত করিয়া একটী দুতপাত্রে রাখিবে, অনস্তর ধাস্তরাশির মধ্যে ১২ বার দিন রাখিয়া ঔষধ উদ্ধ ত করিবে। মাত্রা ৪০ বা ৫০ আবে।</p>
+<p>বাতগজাক্ষণ। একাঙ্গবাত অর্ধাৎ পক্ষাঘাত, সর্বাঙ্গবাত, বিশ্বচী, গৃঙ্ধনী, ক্লোষ্ট কশীৰ্ষ, অববাহুক, মন্তাস্তস্ত, হহুন্তস্ত ও স্বায়ুশূল প্ৰভৃতি বাত- রোগের প্রথমাবস্থায় শরীরের স্তরতা ও শরীরের কোনস্থানে বেদনা প্রভৃতি ধাকিলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। লৈমাধারা বায়ুর ন্তরতা অধবা বাতরোগে অর, গাত্রবেদনা প্রভৃতি উপদ্রব প্রকাশ পাইলে, এই ঔষধে বিশেষ উপকার হয়। বাতরোগের মধ্য বা পুরাতন অবস্থায় ইহাতে তাদৃশ উপকার হয় না। অত্বপান – এরওমূলের রস ও সৈদ্ধবলবণ অধবা আদাররস ও মধু।</p>
+<p>ৰাতগৰাত্মণ। এন্ততৰিধি ২০ পৃষ্ঠায় জইব্য।</p>
+<p>মহাবাতগজাকুল। একাৰণাত মৰ্বাৎ পক্ষাগাত, সন্ধান্ধৰাত, কলায়- ৰঞ্চতা, খন্নতা, গদুতা, গৃওসী, বিশ্বচী, ক্ৰোই কণীৰ্য, মৰান্তস্ত, হতুস্তস্ত,</p>
+<p>বাঁতবাঁধি-চিকিৎসা।</p>
+<p>600 অববাহক এবং অন্তান্ত বাতরোগে বাতলেন্নার প্রবন্তা প্রকাশ পাইলে অধবা বাতলেন্না দারা শরীরের গ্রন্ধতা দৃষ্ট হেইলে- এই ঔষধ সেবন করাইবে । বাত- রোগে সর্বনরীরের জড়তা প্রকাশ পাইলে, ইহাতে বিশেষ উপকার হয়। অন্থপান-এরগুমুলের কাথ ও সৈন্ধবলবণ।</p>
+<p>মহাবাতগজাকুশ। অত্র, তাক্সলোহ, তাম, রগ, গন্ধক, হরিতাল, বামনহাটী, গুঠী, বেড়েলা, ধনে, কট্ফল, হরীতকী ও বিষ, এই সকল দ্রব্যের চুর্ণ সমন্তাগে লইয়া পিপুলের কাথে মৰ্দন করিবে। বটী ২ রতি।</p>
+<p>র্হৎ বাতগজাঙ্কুশ। একাঙ্গবাত অর্থাৎ পক্ষাঘাত, সর্বাঙ্গবাত, গৃওদী, বিশ্বচী, ক্রোষ্ট কশীর্ষ, মত্যান্তন্ত, হত্মস্তন্ত, অববাহুক, থঞ্জতা, পঙ্গুতা ও সায়ুশূল প্রভৃতি বাতরোগের মধ্য বা পুরাতন অবস্থায় বাতলেলার প্রকোপ দৃষ্ট হইলে, এই ঔষধ রোগীকে দেবন করিতে দিবে। অস্থপান-এরওমূলের রস এবং সৈন্ধবলবণ। বৃহৎবাতগন্ধান্থশ। রস, গন্ধক, অভ, তীক্ষলোহ ( মতান্তরে রোগ্য), কান্তলোহ, ভাত্র, হরিতাল, স্বর্ণ, শুঁ ঠ, বেড়েলা, ধনে, কটুফল, বিষ, কাকড়াশৃঙ্গী, পিপুল, মরিচ, ও সোহা- গারখৈ এই সমন্ত রুব্যের চূর্ণ ১ ভাগ ও হরিতকীচূর্ণ ২ ভাগ। সমন্ত রুব্য মিলিত করিয়া, মুণ্ডিরী এবং নিশিন্দাপাতার রসে যধাক্রমে মর্দন করিবে। বটী ২ রতি।</p>
+<p>বাতগজেনদ্র সিংহ। কুজতা, সন্ধিবাত, কটিশূল, পৃষ্ঠশূল, বাহুশূল, অববাহুক ও মক্সাস্তম্ভ প্রভৃতি বাতরোগের প্রথম বা মধ্যাবস্থায় বাতশ্লেমাধিক অথবা বাতাধিক ব্যক্তিকে এই ওঁষধ দেবন করিতে দিবে। বাতে ইহা অতি উপকারী। অহপোন-এরওম্লের রস ও সৈন্ধবলবণ। বাতগলেন্দ্রসিংহ। এবস্তুত বিষি ০৫০ পৃষ্ঠায় স্রষ্টব্য।</p>
+<p>বাতারিরস। আক্ষেপক, অপতন্ত্রক ও পক্ষাথাত প্রভৃতি বাতরোগের দিতীয়াবস্থায় এবং সর্বাঙ্গবাত, অববাহক, বিশ্বচী ও কুজতা প্রভৃতি বাত- রোগের প্রথম ও মধ্যাবস্থায় রোগীর হস্তপদাদি অঙ্গের স্তরতা, অসাড়ভাব, ম্পৰ্শহীনতা ও বেদনা প্ৰভৃতি ধাকিলে, এই ঔষধ তাহাকে সেবন করিতে দিবে। কটিশূল ও পৃষ্ঠশূল প্রভৃতি রোগে অথবা যে সকল ব্যক্তির বাতের প্রকোপবশত: হাত, পা ওঙ্কতা প্রাপ্ত হইয়াছে এবং রোগী উঠিতে, বসিতে</p>
+<p>আয়র্কেন-শিক্ষা। 10.8 জক্ষ্য, তাহাদিগের গক্ষে ইহা অতি উপকারী। এই ঔষধ সেবন করাইরা রোগীর প্রচলেশে এরগুতৈল মালিশ করিয়া স্বেদ প্রদান করিবে। রোগীর দান্দ্র হাইলে. স্লিয় অধচ উষ্ণদ্রব্য ভোজন করিতে দিবে। অন্থপান-- 🕫 ঠ- চর্ণ এবং এরগুমূলের কাথ।</p>
+<p>বাতারিরস। রস ১ তোলা, গন্ধক ২ তৈালা, ত্রিফলা ৩ তোলা, রন্ড চিতা ৪ তোলা ও শোধিত গুগুগুলু ৫ তোলা। গুগুগুলু এরওতৈলে মর্দন পূর্বক অন্যান্য চুর্ণ তাহার সহিত মিশ্রিত করিয়া পুনরায় এরও তৈলে মর্দন করিবে। বটী ১০ রতি।</p>
+<p>আমবাতারি বটিকা। একাঙ্গবাত অর্থাৎ পক্ষাঘাত, সর্বাঙ্গবাত, অববাহুক, গুঙ্ধসী, বিশ্বচা, ক্রোষ্টুকশীর্ষ, পাদহর্য. বাতকণ্টক, বাহু শোষ, মক্তান্তন্ত, ধঞ্জতা, পদুতা, কুজতা, ত্রিকশূল, পৃষ্ঠশূল ও সন্ধিগতবাত প্রভৃতি বোগের প্রথম বা মধ্যাবস্থায় এই ঔষধ রোগীকে উষ্ণজলসহ সেবন করিতে দিবে। ইহা সেবনে কোষ্ঠগুদ্ধি হয়। এ সমস্ত বাতরোগে যাহাদের কোষ্ঠ- শুদ্ধি হয় না এবং হন্ত, পদাদি ইন্দ্রিয়ের শিধিলতা বিদ্যমান, তাহাদিগকে এই ঔষধ সেবন করাইবে। বাতের আল্প আক্রমণবশতঃ কোষ্ঠবদ্ধতা থাকিলে এবং রোগী হাটিতে, বদিতে কণ্টবোধ করিলে, ইহা দ্বারা বিশেষ উপকার হয়। যক্ত বা প্লীহা বৃদ্ধিপ্ৰাপ্ত হওয়ায় কোষ্ঠবদ্ধতা এবং তজ্জনিত পাণ্ডু অথবা কামলা প্রকাশ পাইলে, এই ঔষণ দেবনে দাস্ত পরিষ্কার হয় এবং শ্লীহা, যরুৎ ও পাও বা কামলা হ্রাস পাইতে থাকে। গুল্ম এবং শূলাদিরোগেও ইহা অতি উপকারী। আমৰাতারি বটীকা। রস, গৰুক, লোহ, অভ, তুতেভন্ম, সোহাগারখৈ ও সৈত্ববলবণ; এই সকল ক্রব্য সমভাগ। মিলিত সকল ক্রব্যের দ্বিগুণ শোধিত গুগুগুলুও গুগুগুলুর বিকিন্ডাপ তেউড়িমুল এবং রক্তচিতাচুর্ণ। মৃতহারা গুগুগুলু মর্দন পূর্ববক অন্যান্য চুর্ণ মিশ্রিত করিয়া পুনর্বার ভূতদ্বারা পেষণ ক রিবে। বটী ১০ দশরতি।</p>
+<p>বায়ু অপৰুরস্যহ মিলিত হইলে, সর্বনরীরে</p>
+<p>রামবাণরস। বেষনা, আরভাব এবং শরীরভার হইয়া থাকে। সাধারণতঃ রসগত বায়ুর বে লক্ষণ পূর্ব্বে উক্ত হইয়াছে, তাহা আমরসগত বায়ুর লক্ষণ নহে। আমরসগত বায়ুর লকণ প্রকাশ পাইলে, এই ঔষধ অতি উপকারী। অনুপান-আদা ও বেলপাতার রস। bot</p>
+<p>ন্নামৰাণরস। প্রস্তুতৰি বি ২০ পৃষ্ঠায় স্রষ্টব্য।</p>
+<p>সন্ত্র লক্ষ্মীবিলাসরস। শিরোগ্রহ, অর্দিত, ও কর্ণগতবাতরোগের প্রথমাবস্থায় মাধার ভার, শরীর ভারবোধ ও মনের অরসরতা প্রভৃতি লক্ষণ প্রকাশ পাইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। বায়র রুক্ষা- বস্থায় বা রোগ পুরাতন হুইলে, ইহাদারা বিশেষ কোন উপকার হয় না। অন্থপান ----নিশিন্দাপাতা এবং আদার রস ও মধ।</p>
+<p>স্বলক্ষীবিলাসরস। প্রস্তৃতবিধি ২৫ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>মহালক্ষীবিলাস। শিরোগ্রহ, মুকত্ব, মিন্মিনত্ব, অর্দিত, কর্ণগত বাত ও হহস্তম্ভ প্রভৃতি বাতরোগের প্রথমাবস্থায় মাধার ভার, ব্যক্যের অস্প- ষ্টতা ও শরীরের জড়তা প্রভৃতি উপদর্গ প্রকাশ পাইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। শ্লেগ্নাশ্রিত বায়রোগেই ইহা সমধিক উপকারী, কিন্তু কেবলমাত্র বায়ুর প্রবন্গতা থাকিলে অর্থাৎ পুরাতন অবস্থায় ইহামারা বিশেষ উপকার পাওয়াযায় না। অন্ধূপান—নিশিন্দাপাতাররস এবং আদার রস ও মধু। বায়ুর আধিক্য ধাকিলে, এই ঔষধে স্বর্ণ ॥০ আর্দ্ধ তোলার পরিবর্ত্তে &gt; তোলা প্রয়োগ করিবে। মহালক্ষীবিলাস। প্রস্তুতবিধি ৪৪ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>অর্দ্দিত, অপতন্ত্রক, অপতানক.</p>
+<p>বহৎ নারদীয়লক্ষীবিলাস। হহুস্তম্ভ, মৃকত্ব, মিন্মিনত্ব ও শিরোগ্রহ প্রভৃতি বাতরোগের প্রথমাবস্থায় বায়ু শেমাপ্রিত হইলে, মাধার ভার, বাক্যের জড়তা, প্রবণশক্তির হ্রাস, গ্রীবাদেশে বেদনা এবং ভারবোধ ইত্যাদি লক্ষণ প্রকাশ পাইয়া থাকে, যাবৎ ঐ সমস্ত উপদ্রব হ্রাস না হয়, তাবৎ এই ঔষধ সেবন করাইবে। বাতব্যাধিরোগে ইহা উৎকৃষ্ট ঔষধ। অনুপান-আদাররস ও মধু। त्ररू मांत्रमीय्वन्त्रीविनाम । तम, गंकक, बायेजी, काठीकन, कर्ण त, वर्ग, रहीठान, দত্তা, সীসা, তামা, কন্ত, বী, মুক্তা, প্রবাল, ভূমিকুলাও, ধুভুরাবীজ ও বিভারকবীজ ; ইহাদের প্রত্যেকে ১ ডাগ এবং অত্র হাগ, এই সমুদয় একত্র, করিয়া পাশের রসে ধর্দদ করিবে। ৰটী ২ রতি।</p>
+<p>লক্ষ্মীবিলাসরস। শিরোগ্রহ, মুকম্ব, মিন্মিনম্ব, অর্দিত, আপতন্ত্রক,</p>
+<p>আয়ুর্বেন-শিকা। 400 অপতানক, কর্ণগতবাত ও হৈহস্তস্ত প্রভৃতি বাতরোগের মধ্যাবস্থায় যাথার ভার, বাক্যের বড়তা, শরীরের শুরুতা, অম্পষ্টবাক্য উচ্চারণ এবং গ্রীবার সঙ্কাচ প্রভৃতি লক্ষণ প্রকাশ পাইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। ইহা উর্দগত বায়ু এবং শেলার উৎকণ্ঠ ঔষধ। কঞ্চাশ্রিত'বায়ু রোগেও এই ঔষধ অতি উপকারী। অপুপান-পানের রস ও মধু বা নিশিন্দাপাতার রস ও মধু।</p>
+<p>লক্ষীবিৰাসরস। অভ্র ৮ ভোলা, রস, গন্ধক, বেড়েলা, গোরকচাকুলে, শতমূলী, ভূমি কুমাঙ, কৃষ্ণপুতুরাবীজ, হিজলবীজ, গোকুর, বৃদ্ধদারকবীজ, সিদ্ধিৰীজ,জাতীফল, জয়িত্রী এবং কপুর, ইহাদের প্রভ্যেকে ২ তোলা, স্বর্ণ চারি জানা ( মভাস্তরে ১ তোলা) সমস্তর্ণ একত্র করিয়া পানের রসে মর্দন করিবে। বটী ২ রতি।</p>
+<p>মহালক্ষীবিলাস ( নারদোক্ত )। অর্দিত, অপতন্ত্রক, দণ্ডাপ- তানক, আক্ষেপক, মুকত্ব ও মিন্মিনত্ব প্রভৃতি বাতরোগের মধ্য বা পুরাতন অবস্থায় রোগীর বায়ুর রুক্ষতা অথবা শেল্পাশ্রিত বায়ুর লক্ষণ সকল প্রকাশ পাইলে, এই ঔষধ প্রয়োগ করিবে। শুদ্ধবাত অথবা শেল্পাশ্রিত বাত এই উভন্ন বাতরোগেই ইহা প্রয়োগ করা যাইতে পারে। অপস্থার ও মুর্চ্ছা প্রভৃতি রোগেও ইহা প্রয়োগে উপকার পাওয়া যায়। অর্দিত, অপতন্ত্রক ও অপতানক প্রভৃতি বাতরোগীর প্রমেহ ও গুক্রকরণ ইত্যাদি দোষ ধাকিলে, এই ঔষধ প্রয়োগে উপকার হয়। অহুপান-পানেররস ও মধু। মহালক্ষীবিন্দাস ( নারদোক্ত )। অত্র ৮ তোনা, রস ৪ তোলা, গৰক ৪ তোনা, বস- 8 ডোলা, হ্রিডাল ২ ডোলা, তাম ২ তোলা, কপূর্ণর ৪ ডোলা, জাতীফল ৪ ডোলা, জয়িত্রী- ৪ তোলা, খর্ণ ৪ তোলা, ধুস্তরবীজ ২ তোলা, দিন্ধিবীজ ২ তোলা, খর্ণমাক্ষিক ২ তোলা, প্রবাল ২ তোলা, মুন্ডা ২ তোলা, দন্তা ২ তোলা, রাজপট্ট ২ তোলা, সীসা ২ তোলা, রূপা- ২ ডোলা, লোহ ৪ তোলা, রসসিন্দুর ৪ ডোলা, ও মর্ণসিন্দুর ৮ তোলা এই সমুদয় একত্র করিয়া, পানের রসে মর্দন করিবে। ২টা ৩ রভি।</p>
+<p>কুজবিনোদরস। কুজতা, পার্খন্ল, কটিশ্ল ও পৃষ্ঠশ্ল প্রভৃতি রোগের নুতনাবস্থায় রোগীর কোষ্ঠবছতা, গাত্রে বেদনা বা ভারবোধ ও অগ্নিমান্দ্য প্রভৃতি লক্ষণ প্রকাশ পাইলে, এই উবধ রোগীকে দেবন করিতে मित् । अप्रभाग-मन)</p>
+<p>বাতব্যাধি-চিকিৎসা।</p>
+<p>600 ৰুজৰিনোদরস। রস, গন্ধক, হরীতকী, হরিতাল, বিষ, কটকী, গুঁঠ, পিপুল, মরিচ, গৰুবোল ও শোধিত জৈপালবীজ, এই সকল দ্ৰব্য সমভাগে লইয়া ভুঙ্গৱাৰুৱসে, মনসাসিজের রসে ও আংকলমলের রসে যথাক্রমে মর্দন করিবে। বটী ২ রতি।</p>
+<p>লঘু।নন্দরস। পিতাশ্রিত বায়ুরোগে রোগীর ভ্রম, দাহ, গাত্রের উষ্ণতা, ক্লান্তি ও মৃচ্ছা প্ৰভৃতি লক্ষণ প্ৰকাশ পাইলে, এই ঔষধ রোগীকে সেৰন করিতে দিবে। ইহা বায়ুর তুদ্ধ বা অন্তরাবস্থায় দেশ ও কালভেদে প্রয়োগ করা যাইতে পারে। অন্থপান—ভঙ্গরাজেররস ও মধ। লয্ নিন্দরস। রস, গদ্ধক, লোহ, অভ্র ও বিষ, এই সকল দ্রব্য প্রত্যেকে ১ তোলা, মরিচ ৮ ভোলা ও সোহাগারণৈ ৪ ভোলা, এই সমন্ত দ্রবোর চুর্ণ একত্র করিয়া মর্দন করিবে, পরে ভুক্তরাজরসে ৫ বার ও দাড়িমের রসে ৫ বার ভাবনা দিবে। বটী ২ রশ্তি।</p>
+<p>গগণাদি বটী। পিতাশ্রিত বায়ুরোগে দাহ, মৃচ্ছা, ত্রম ও গাত্রের উষ্ণতা প্রভৃতি লক্ষণ প্রকাশ পাইলে, এই ঔষধ খেতচন্দন এবং কপুরের জলের সহিত সেবন করিতে দিবে। গগণাদিবটা। অত্র, রস, গন্ধক, তাম ( অসহত্বে রপা ), মুগুলোহ, তীক্ষলোহ ও স্বর্ণ- মাক্ষিক ; এই সকল দ্রব্য সমভাগে লইয়া মিশ্রিত করত যষ্টিমধুর কাথে মর্দন করিবে. অনন্তর বাসক্লের রস ও কিস্মিসের কাথ ঘারা মর্দন পূর্ববক রৌন্দ্রে গুষ্ক করত ভমি- কুত্মাণ্ডের রসে &gt; দিন মর্দন করিয়া শুক করিবে এবং ঘৃত ও মধু সহযোগে বটী করিবে। মাত্রা ১০ রতি।</p>
+<p>দ্বিগুণাখরেস। কম্পবাতরোগে রোগীর সর্বাঙ্গ বিনাকারণে কম্পিত হইলে, রোগীকে এই ঔষধ সেবন করিতে দিবে এবং তাহার গাত্র যাহাতে বায় ম্পর্শ না করে, এরপভাবে নির্ব্বাতস্থানে রাখিবে ; কারণ সাধারণত: বাতম্পর্শে কম্পবাত প্রবন্ধ হয়। এই ঔষধ সেবনকালে ছগ্ণ, খত এবং ইক্ষু- চিনিসহ পুরাতন তণ্ডলের অন্ন ভোজন করিতে দিবে। অন্ধূপান--আলারবস বা পানেররস ও মধু। ষিগুণাখ্যরস। শোধিত গন্ধক ২ তোলা এবং শোধিত রস ৪ তোলা একত্র কল্ফলী<sup id="fnref:p138-1"><a class="footnote-ref" href="#fn:p138-1">5</a></sup></p>
+<p>আয়ুর্কেদ-শিক্ষা। Gob</p>
+<p>মহারাজেশ্বরুদ। রজাশ্রিত বাতরোগের নৃতনাবন্থায় শরীরের বেদনা, তাপ, আহারে অরুচি এবং ভোবনান্তে শরীরের স্তরতা প্রভৃতি শস্থমিত হইলে. এই ঔষধ রোগীকে সেবন করিতে দিবে। অন্থপান--- বেড়েলাররস ও মধু। মহারালেখর রস। রসসিম্ফুর, লোহ, অত্র, ফর্ণসিম্ফুর, ফর্ণ, প্রবাল, রগা, কাঁসা ও হরিতাল, এই সকল স্ত্রব্য প্রত্যেকে সমভাগে গ্রহণ পূর্ব্বক আদাররসে ৩ দিন ভাবনা দিয়া 8 প্রহর গজপুটে পাক করিবে, অনস্তর বেড়েলার রসে মর্দন করিয়া পুনর্ববার ৪ প্রহর পুটপাক করিবে। বটী ৩ রতি।</p>
+<p>তালকেশ্বররস। অম্পর্শাধ্য বাতরোগে রোগীর ম্পর্শশক্তির হীনতা হাইলে. এই ঔষধ রোগীকে সেবন করিতে দিবে। ইহা সেবন করিয়া ছায়ায় উপবেশন করা উচিত। অফুপান---জল। তালকেশ্বর রস। রসসিন্দুর ১ ভাগ, হরিতাল ১ ভাগ, শোধিত সিদ্ধিপত্র চুর্ণ ৮ ভাগ এবং পুরাতনগুড় সমন্ত দ্রব্যের দিগুণ লইয়া চুই আনা পরিমাণ গুড়িকা প্রস্তুত করিবে।</p>
+<p>চতুম্ম খরস। আক্ষেপক, অস্তরায়াম, বহিরায়াম, অপতন্ত্রক, অপ- তানক, দণ্ডক, দণ্ডাপতানক, ধহুস্তন্ত, পক্ষাথাত, বাহশোষ, অববাহুক, তুণী, প্রতিতুণী, উদ্ধবাত, আগ্রান, প্রত্যাগ্রান, পর্কাশয়গত বাত, বস্তিগত বাত ও গুহুগত বাত প্রভৃতি রোগের মধ্য বা পুরাতন অবস্থায় এই ঔষধ রোগীকে হরীতকী, আমলা ও বহেড়াতিজান জল ও মধুসহ অপরাহে সেবন করিতে দিবে। এই ঔষধ বায়ুর রুক্ষাবস্থায় প্রয়োজ্য, কিন্তু শ্লেমাশ্রিত বাতে প্রয়োগ কর্ত্তব্য নহে। ইহা সেবনে বায়ু অঞ্লোম হয় এবং কোষ্ঠ জি হইয়া থাকে। উর্দ্ধবাত, আগ্নান, প্রত্যাগ্নান, পকাশয়গতবাত, ৰস্তিগতবাত ও গুহুগত বাতের নৃতনাবস্থায় প্রাতে বা মধ্যাহ্নেও এই ঔষধ সেবন করান যায়। চতুমুখিরস। প্রস্তাবধি ৫৯ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>চিন্তামণিরস। আকেপক, অন্তরায়াম, বহিরায়াম, অপতন্ত্রক, অপ- তানক, দণ্ডক, ধহুত্তন্ত, আগ্মান, প্রত্যাগ্মান, পর্কাশয়গত বাত, বস্তিগত বাত, গুছগত বাত, তুণী, প্রতিতুণী, উদ্ধবাত ও কর্ণগতবাত প্রভৃতি বাতরোগের মধ্য বা পুরাতন অবস্থায় এই ঔষধ রোগীকে অপরাহে হরীতকী, আমলা ও</p>
+<p>500 বহেডাতিজ্ঞান জলসহ সেবন করিতে দিবে। ইহা সেন্নাশ্রিত ব্যতেও প্রয়োগ করা যাইতে পারে। বায় রুক্ষতাপ্রাপ্ত হইলে, এই ঔষধ সেবনে সমধিক উপকার হয়। আগ্রান, প্রত্যাগ্রান, পর্কাশযুগতবাত, বন্তিবাত, তুনী ও প্রতিতুণী প্রভৃতি বাতরোগের নৃতনাবস্থায় প্রাতে বা মধ্যাহেও সেবন কবান যাইতে পারে।</p>
+<p>চিন্তামণিরস। প্রন্ততবিধি ৬৬ পৃষ্ঠায় জ্রষ্টব্য।</p>
+<p>যোগেনদুরস। পক্ষাৰাত, সর্বাঙ্গ বাত, ধরুস্তম্ভ ও বন্তিগত বাত প্রভৃতি রোগের পুরাতন অবস্থায় বায়ু ও পিত্ত প্রবল হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। পক্ষাঘাতাদি বাতরোগে প্রমেহদোষ থাকিলে. তাহাও ইহাতে বিনষ্ট হয়। এই ঔষধ রসাদি ধাতুবর্দ্ধক, স্থতরাং বল ও পুষ্টিকারক। উন্মাদ, মুর্চ্ছা ও অপস্থার প্রভৃতি রোগেও ইহা প্রয়োগ করা যাইতে পারে। অন্থপান---হরীতকী, আমলা এবং বহেড়া ভিজানজল ও ইক্ষুচিনি।</p>
+<p>যোগেল্ররস। অর্ণসিন্দূর ১ তোলা এবং কর্ণ, লোহ, অভ, মুজা ও বঙ্গ; ইহাদের প্রত্যেকে ॥• তোলা, এই সকল একত্র করিয়া মৃতকুমারীর রসে মর্দনপূর্বক এরওপত্র বেষ্টন করিয়া ধান্যরাশির মধ্যে ৩ দিন রাথিয়া উদ্ধৃত করিবে। বটী ২ রতি।</p>
+<p>চিন্তামণিচতুর্শ্বখ। পক্ষাথাত, ধহুস্তন্ত, আকেপ, অপতানক, দণ্ডাপতানক, অন্তরায়াম, বহিরায়াম ও আগ্রান প্রভৃতি বাতরোগে বায়ু এবং পিত্তের আধিক্য থাকিলে, অপরাহ্নে এই ঔষধ সেবন করিতে দিবে। ইহা বায়ুর ন্তরাবস্থায় সেবন করাইবে না। অরুপান---হরীতকী, আমলা এবং বহেডাভিজান ৰল।</p>
+<p>চিন্তামণিচতুর্গ্ব । স্বর্ণসিন্দুর ২ তোলা, আজ ১ তোলা, লোহ ১ তোলা ও স্বর্ণ॥• তোলা; একত্র করিয়া মৃতকুমারীর রদে মর্দনপূর্ব্বক এরওপত্রে বেটন করিয়া ধান্সরাশির মধ্যে ৩ দিন রাখিবে। বটী ২ রতি।</p>
+<p>বৃহৎ বাতচিন্তামণি। পকাগাত, দঙক, দঙাপতানক, অপতানক, অপতন্ত্রক ও অর্দিত প্রস্তৃতি বাতরোগের পুরাতন অবস্থায় বায়ু অভ্যস্ত রুক্ষ এবং পিত প্রবল হইলে, এই ঔষধ রোগীকে সেবন করিছে দিবে। পিড়ান্রিত 530 বাতরোগেও এই ঔষধ অতি উপকারী। অহপোন-হরীতকী, আমলা ও া বহেডাতিজান জল এবং মধ।</p>
+<p>বৃহৎ ৰাতচিন্তামণি। প্রস্তৃতবিধি ৪১২ পৃষ্ঠায় স্রষ্টব্য।</p>
+<p>মহাবাতচিন্তামণি। পক্ষাঘাত, দণ্ডক, দণ্ডাপতানক, অপতন্ত্রক, অপ- ূঁতানক, বাহুশোষ, অববাহুক, কলায়ধঞ্জ ও কম্পবাত প্রভৃতি বাতরোগ পুরা- ঁতন এবং ৰায় ও পিন্ত প্ৰবল হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। ইহা পিন্তাশ্রিত বায়রোগে অত্যন্ত উপকারী। অক্সাক্স ঔষধে উপকার দা হইলে, ইহাতে মহান উপকার হয়। এই ঔষধ অত্যস্ত বল ও বীৰ্য্যবৰ্দ্ধক। শহুপান-হেরীতকী, আমলা এবং বহেড়াভিজানজল ও মধু।</p>
+<p>মহাবাতচিস্তামণি। রূপা &gt; তোলা, মর্ণমাক্ষিক ২ তোলা, পিত্তল ০ তোলা, কাঁসা ,ঃ তোলা, সীসা ৫ তোলা, প্ৰৰাল ৬ তোলা, স্বৰ্ণসিন্দুর ৭ তোলা, জল্র ৮ তোলা, লোহ » তোলা, বঙ্গ &gt;• তোলা, ভীক্নলোহ &gt;&gt; তোলা, স্বর্ণ &gt;২ তোলা ও মুক্তা &gt;০ তোলা ; এই সকল একত্ত করিয়া দুতকুমারীর রসে মর্দন করিবে। বটী ২ রতি।</p>
+<p>রসরাজরস। পশ্বাঘাত, অর্দিত, অপতন্ত্রক, অপতানক, ধনুষ্টজার, হুদুস্তস্ত, বাধিৰ্য্য ও ভ্ৰম প্ৰস্তৃতি বাতরোগে রোগীর শরীর অত্যস্ত চুর্বল হইলে, এই ঔষধ গব্যহন্ধ ও চিনিসহ সেবন করিতে দিবে। উদরাময়াদিরোগে শারীরিক চুর্বলতা হইতে বাতরোগ উৎপন্ন হইলে, ইহা উৎকৃষ্ট।</p>
+<p>রসরাজরস। রসসিন্দুর ৮ ডোলা, অভ্র ২ ডোলাও মর্ণ ১ তোলা, এই সমুদর একত্ত করিয়া ঘতকুমারীর রসে মর্দনপর্ববক তাহার সহিত লোহ, রপা, বঙ্গ, অগগন্ধা, লবজ, জয়িত্তী, এবং ক্ষীরকাকোলী : ইহাদের প্রত্যেকের অর্দ্ধ ভোলা মিশ্রিত করিয়া কাক্ষমাচীর রসে মর্দন করিবে। বটী ৫ রতি।</p>
+<p>অশ্বগন্ধান্মত। পক্ষাথাত, বাহশোষ, অববাহক, ধঞ্চতা, পঙ্গতা ও মাংসগত বাত প্রভৃতি বাতরোগের তৃতীয়াবস্থার রোগীর শরীর অভ্যস্ত রুশ এবং বায় ও পিন্ত প্রবল হইলে, এই ঔষধ সেবন করাইবে। ইহা শারীরিক<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">6</a></sup></p>
+<p>635 অশ্বগন্ধা /৮ সের, ৬৪ জন সের, শেষ ১৬ সের। গব্যদ্রর ১৬ সের। করুত্রব্য--- অশ্বগন্ধা /১ সের। পাকাবসানে ছাকিয়া লইবে। যাত্রা।• আনা, ॥• তোলা বা ১ তোলা। -</p>
+<p>দশমূলাগ্রিয়ত। অর্দিত, আক্ষেপ, অপতানক, মূকত্ব, মিন্মিনত্ব, বাহশোষ প্রভৃতি বাতরোগের পুরাতন অবস্থায় স্নান ও আহার ষধারীতি সহা এবং পিন্তের প্রবলতা লক্ষিত হইলে, এই ঔষধ উষ্ণদ্বশ্বসহ অপরাক্ষে সেবন করাইবে। দশমূলাদা ছত। গব্যস্ত /৪ সের। যথানিয়মে মূচ্চ্চাপাক করিবে। কাথ্যস্তব্য---ৰিশ্ব-- ছাল, শোণাছাল, গান্তারীছাল, পারুলছাল, গণিয়ারীছাল, শালপাণী, চাকুলে, বৃহতী, কণ্ট- কারী এবং গোক্ষর : এই সকল দ্রব্য সমভাগে মিলিত /৬সের, জল ৪৮সের, শেষ ১২ সের। গৰ্যদ্রশ্ধ /৪ সের। কল্কদ্রেব্য-জীবক (অভাবে ওলঞ্চ), খযভক (অভাবে বল্পলোচন), সেদ ( अर्ভार अर्थगका ), बशायम ( अर्ভार अन्छपून ), कार्काली, कीत्रकार्कानी, औरही, रहि- মধ, ঋদ্ধ ( अভाবে গোরক্ষচাকুলে ), বুদ্ধি ( অভাবে বেড়েলা ) ; এই সকল দ্রব্য প্রত্যেক ৮ তোলা গ্রহণপূর্ব্বক স্থতপাক করিয়া ছাকিয়া লইবে। মাত্রা—অর্দ্ধ তোলা।</p>
+<p>ছাগলাগ্রায়ত। অপতন্ত্রক, অপতানক, কর্ণগত বাত, খঞ্জতা, কলায় ধঞ্জতা, গুধসী, কুক্ততা, মুকত্ব, মিন্মিনত্ব, কর্ণশূল, পক্ষাণাত ও অবদ্ধান্তক প্রভৃতি বাতরোগের পুরাতন অবস্থায় সান, আহার সহু হইলে, এই ঘুত রোগীকে সেবন করিতে দিবে। বাতশ্লেম প্রধান ব্যক্তির বায়ম্বারা শ্লেম রুক্ষতাপ্রাপ্ত হইলে বা বাতপিত্তপ্রধান রোগীর পক্ষে এই ঔষধ অত্যস্ত উপ- কারী। যাহাদের স্মৃতিশক্তির অল্পতা এবং শরীর অতি চর্বন, তাহাদের পকে ক্ষয়কাস, যন্দ্র ও উন্মাদ প্রভৃতি রোগেও এই ন্বত অতি উপকারী। কিত্ত অগ্নিমান্দ্য বা অঞ্চীর্ণ থাকিলে কখনও প্রয়োগ করিবে না। অনুপান---<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">7</a></sup></p>
+<p>আয়ুর্বেন-শিকা। ও যটমধু; এই সকল সমভাগে মিলিত /&gt; সের। বথানিয়মে মৃতপাক করিয়া ছাকিয়া লইবে। যাত্রা--চারি জানা হইতে জন্ধ তোলা বা এক তোলা।</p>
+<p>বুহৎ ছাগলাগ্রন্থত। পক্ষাথাত, সর্বাঙ্গ বাত, আক্ষেপক, অন্ত- রারাম, বহিরায়াম, দণ্ডক, দণ্ডাপতানক, ধহুস্তস্ত, অপতন্ত্রক, অপতানক, বাধিৰ্য্য, খঞ্চতা, কুৰুতা, পদৃতা, কলায়খঞ্চতা, ক্ৰোষ্ট কণীৰ্ষ, খন্ধী, হুহুস্তন্ত, গুঙ্জনী, অববাছক, বাহুশোষ, শিরোরোগ, দ্বৎশূল, পার্খ শূল, বাতাশ্রিত চক্ষু- রোগ, বাতকণ্টক, আঢ্যবাত, হস্তকম্প, শিরংকম্প ও জিহ্বান্তন্ত প্রভৃতি যাব- তীয় বাতরোগের পুরাতন অবস্থায় এই ঔষধ অমৃতের ক্রায় উপকারী। বায়ুর রুক্ষতাপ্রযুক্ত রোগীর যখন শরীর অত্যন্ত চর্বব ও রুশ হয় এবং কোষ্ঠবদ্ধ থাকে বা প্রমেহ, জীর্ণজর প্রভৃতি বাতাস্রিত হইয়া শরীর একেবারে শ্রম- বিষয়ধ হয়, সেই অবস্থায় এই ন্বত প্রয়োগ করা যায়। পক্ষাঘাতাদি বাত- রোগে মধন বায়ু রুক হয় এবং বিবিধকারণে শ্লেমা রুকতা প্রাপ্ত হয়, তখন এই ঔষধ অত্যস্ত উপকারী। এতন্তির পিন্তাশ্রিত বাতরোগেও এই ঘ্নত সেবনে মহান্ উপকার সাধিত হয়। বায়ুর প্রকোপবশতঃ মন্তক, চক্ষু, কর্ণ ও জিহ্বা প্রভৃতি ইন্দ্রিরে কার্য্য নষ্ট হইলে, এই ঔষধ প্রয়োগে ফলদর্শে। প্রমেহ- রোগে ন্তক্রকয়বশতঃ বায়ু কুপিত হইলে, এই ন্থত প্ররোগ করা যাইতে পারে। হস্ত, পদাদি কোনক্রমে ভগ্ন ও বায়ুর প্রকোপবশতঃ সেই সকল স্থানের ক্রিয়া হাস পাইলে, ইহা প্রয়োগ করা যায়। জঙ্জা, পার্শ ও মন্তক আশ্রিত বাত- রোগের পুরাতন অবস্থায় এই উষধ উপকারী।</p>
+<p>বৃহৎ ছাগলাদ্যন্থত। গৰ্যন্থত ১৬ দের। যথানিয়মে ৰুচ্ছে পাক করিবে। কাথ্যন্তব্য---। শৃঙ্গ, নথ ও চর্দ্বাদিবিহীন নপুংসক ছাগের মাংস ১২॥০ সের, জল ৬৪ সের, শেষ ১৬ সের। বিষ্মহাল, শোণাহাল, গান্তারীহাল, পারুল, গণিয়ারী, শালপাণী, চাকুলে, বৃহতী, কণ্টকারী ও গোছুৰ, ইহাদের প্রত্যেকে ৮০ ভোলা, জল ৬৪ দের, শেষ ১৬ সের। নৃতন সরস অধগন্ধা ১২॥• সের, জল ৬৪ সের, শেষ ১৬ সের। বেড়েলা ১২॥• সের, জল ৬৪ সের, শেষ ১৬ সের। গব্যছন্ধ ১৬ সের। শতৰুলীর রস ১৬ সের। কল্বজব্য-জীবন্তী, যটিমধু, ত্রাক্ষা, কাকোলী, ক্ষীরকাকোলী, স্ন্নিপুষ্প, খুথা, রক্তচন্দন, রাস্না, খুগাণী, খাবাণী, ভাযালডা, অনন্তমূল, বেদ, মহামেদ, কুড়, জীৰক, খৰডক, শচী, দারুহরিন্দা, প্রিয়ক্তু, হরীতকী, আমলা, বহেড়া, তগর- পাছকা, তালীশপর, গলকাঠ, এলাইচ, তেজপাতা, শতম্নী, নাগেখন, জাতীপুল, ধনে,</p>
+<p>650 म सिर्छा, नाडियाथांगा, रनवनाक, रत्रपुरु, এनवानूरु, विड्न ७ जोता ; ইरुान्त अछारकत চারি তোলা। যথানিয়মে মৃতপাক করিয়া ছাকিয়া লইবে এবং শীতল হইলে ইক্ষচিনি /২ সের মিন্রিত করিবে। ইক্ষুচিনি এক সময় সমন্ত না মিশাইয়া অংশান্ধসারে আবশ্রুক- মত মিশাইয়া লইলে মত হীনবীৰ্য্য হয় না। নচেৎ অল দিনেই হীন ৰীৰ্য্য হইয়া যায়। যাত্রা—অর্দ্ধ তোলা।</p>
+<p>নকুলাত্যন্নত। অর্দিত, পক্ষাণাত, মৃকত্ব, মিন্মিনত্ব ও বাধিষ্য প্রভৃতি বাতরোগের পুরাতন অবস্থায় এবং অক্সাক্স উর্দ্ধজ্জনগত বাতরোগে এই ন্নত রোগীকে সেবন করিতে দিবে। হস্তকম্প, শিরঃকম্প প্রভৃতি রোগেও ইহা উপকারী। অপশাররোগে ইহা ব্যবহারে বিশেষ উপকার হয়।</p>
+<p>নকুলাভান্বত । পৰ্যন্থত /৪ সের। বর্থানিয়মে মুচ্ছ পিকি করিবে। কাধ্যন্তর্য--নকুল মাংস া /২ সের, জল ১৬ সের, শেষ /৪ সের। বিবছাল, শোণাছাল, গান্তারীছাল, পারুলছাল, গণি- যারীছাল, শালগাণী, চাকুলে, বৃহতী, কণ্টকারী ও গোক্ষুর , এই সকল স্ত্রব্য সমভাগে মিলিত /২ সের, জল ১৬ সের. শেষ /৪ সের। মাৰকলায়/২ সের, জল ১৬ সের, শেষ /৪সের। শত- মূলীর রস /৪ সের। হুন্ধ /৪ সের। কক্ষদ্রব্য-জীবক, ঋষভক, কাকোলী, ক্ষীরকাকোলী. খন্ধি, ব্রন্ধি, যেদ, মহামেদ, কাকোলী, ক্ষীরকাকোলী, জীবন্তা, খাষ্টমধু, এলাইচ, দারুচিনি. তেজপাতা, গুঁঠ, পিপুল, মরিচ, হরীতকী, আমলা, বহেড়া, মুথা ও অনস্তমুল; ইহাদের প্রত্যেকে ২ তোলা। যথানিয়মে মৃতপাক করিয়া ছাকিয়া লইবে। মাত্রা--- আর্দ্ধ তোলা।</p>
+<p>একাঙ্গবাত অৰ্থাৎ পক্ষাঘাত, সৰ্ব্বাঙ্গবাত, অববাহুক,</p>
+<p>হংসাদিঘ্নত। বাহশোষ, মন্তাস্তম্ভ, কুজতা, সন্ধিবাত, হস্ত পদাদিগতবাত ও ঝিনুঝিনেবাত, প্রভৃতি রোগে এই ন্বত রোগীকে মর্দন করিতে দিবে। ঐ সমস্ত বাতরোগে ইহা মহোষণ। হস্ত পদাদি অঙ্গ অসাড় বা সন্ধুচিত হইলে, এই গ্নত সেই স্থানে প্রত্যহ মর্দন করিতে দিবে। হংসাদিন্থত। পুরাতন গব্যন্থত চারি সের। যথানিয়মে ৰুচ্ছাপাক করিবে। চারিটা হালের মাংস, জল ৬৪সের, শেষ ১৬সের। করত্রব্য-এরও মূল, বৃহতী, সৈত্তব, গুল ফা, জাতী- ফল, লবল, জয়িত্রী, আফিং, ধুতুরামূল, বেড়েলা, সমুদ্রফেণা, ওঁঠ. পিপুল, মরিচ, জাপর- কাঠ, মুখা, কৃষ্ণজীৱা, জীৱা, বচ, তালীশপত্র ও কুড় ইহাদের প্রত্যেকে ২ তোলা। পাক সম্পন্ন হইলে, অল জল আকিতে ছাকিয়া এরগুতৈল ৩২ তোলা, কেছুযার ক্লার ৩২ ডোলা ও সৈম্বলৰণ ২ তোলা প্ৰদান করিৰে ও পুনঃ ছাকিয়া লইবে।</p>
+<p>চতুঃস্নেহ। আক্ষেপক, পক্ষাৰাত, সৰ্বাঙ্গবাত, অন্ধিগতবাত, যজ্জা- 638 গতবাত ও কম্পবাত প্রভৃতি বাতরোগের পুরাতন অবস্থায় শরীরের শিধিলতা লক্ষিত হইলে, অক্সান্স স্নেহ মালিশ করিবার পূর্ব্বে এই স্নেহ মর্দন করিতে দিবে। ইহা প্রয়োগে সমধিক উপকার পাওয়া যায়।</p>
+<p>চতুঃল্লেছ। তিলভৈল চারি সের। গব্যস্থত চারি সের। বরাহ, কচ্ছপ প্রভৃতি প্রাণীর চর্বি, চারি দের। বরাহ, কচ্ছপাদি আণীর হাড কুট্টিত করত জলে সিদ্ধ করিয়া তাহার মধ্যস্থ মৰ্জা /8 সের : এই সমস্ত এক এ করিয়া লইবে। রুথ্যেরব্য-- হরীতকী, আমলা ও বহেড়া; ইহাদের প্রত্যেকে /২ সের, কুলথকলাই /১ সের, শব্দিনামুলের ছাল ৪০ তোলা, বিভৃত্ব ৪০ তোলা, রাম্না ১৬ তোলা, রক্তচিতা ১৬তোলা, বিষ্ণহাল, শোণাছাল, গান্তারীছাল, পাঁকল- ছাল, গণিয়ারী, শালপাণী, চাকুলে, বৃহতী, কণ্টকারা, ও পোক্ষর, ইহাদের প্রত্যেকে ৮ (डॉना, अन ७४ भार, भार ३७ भार । प्रदा, कांकि, अब्रम्थि, भोरीत, अवर छारामक : हेश- দের প্রত্যেকে চারি সের। কুল্ও ঠ /২ দের, জল ১৬ সের, শেব /৪ সের। দাডিমরস /৪, মহাদার রস /৪ সের। কক্ষেব্য---জীৰক, ঋষভক, মেদ, মহামেদ, কাকোলা, ক্ষীরকাকোলা, ক্ষি, বুদ্ধি, জীবস্তী ও যষ্টিমধু; এই ১০টী সমভাগে মিলিত ৪৮ তোলা গ্রহণপূর্বক যথানিয়মে স্কেছপাক করিয়া চাকিয়া লইবে।</p>
+<p>রদোনাদ্রতৈল। এছিবাত, পৃষ্ঠবাত, রস্বাত অর্ধাৎ হস্ত বা পদের কোন স্থানে রসবদ্ধ হইলে তজ্জনিত বেদনা এবং কোনস্থান ভগ্ন ও সেই স্থানের বেদনা দীর্ঘকালস্থায়ী হইলে, এই তৈল অতি উপকারী । ইহা পান এবং মালিশ উভন্ন প্রকারেই ব্যবস্থা করা যায়। রসদোবে কোনস্থান ক্ষীত হইলে ইহামারা উপকার হয়। রসোনাচ ডৈল। তিলতৈল চারি সের। যথানিয়মে মুচ্ছাপাক করিবে। রসোনের শ্বরস ১৬ দের। কল্বজেব্য---রসোন /১ দের। ধ্বধানিয়মে তৈলে পাক করিয়া ছাকিয়া লটবে।</p>
+<p>মলকান্তাতৈল। উৎকটগ্রন্থিবাত, সন্ধিগতবাত ও রসবাত প্রভৃতি রোগের পুরাতন অবস্থায় এই তৈল রোগীকে মর্দন ও পান করিতে দিবে।</p>
+<p>মলকাড তৈল। তিলতৈল /৪ সের। যথানিয়মে মুচ্ছ গিক করিবে। মুলার স্বরস /৪<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">8</a></sup></p>
+<p>বাতব্যাধি-চিকিৎসা।</p>
+<p>530</p>
+<p>কুব্দ্তপ্রশারিণীতৈল। অন্তরায়াম, বহিরায়াম, কুজতা, অপতন্ত্রক, স্কালবাত, পদুতা, গুধনী, পদিত, গ্রন্থিবাত, হতুত্তত, মন্তান্তত, বাহশোব, অববাতক, বিখচী, ধঞ্চতা,পাদহৰ্য, কলায়ৰঞ্জ ও শিরোগ্রহ প্রস্তৃতি ৰাতরোগের, পুরাতন অবস্থায় এই তৈল ২াও ঘণ্টা মন্দন করিয়া উষণ্ডলবারা সেই স্থান ধৌত করিবে। বাতব্যাধিরোগের পুরাতন অবস্থার যখন বায় রুক্ষতা প্রাপ্ত হয় এবং শ্লেমা হ্রাস পাইতে থাকে, সেই সময় এই তৈল মালিশ করা কর্ত্তব্য। এই তৈন সাধারণতঃ সর্ববিধবাতরোগেই উপকারী।</p>
+<p>কভপ্রসারিণীতৈল। তিলতৈল ১৬ সের। যথানিয়মে মুচ্ছাপাক করিবে। কাথ্যজব্য--- গদ্ধভান্তলে ১২॥• সের, জল৬২ সের, শেষ ১৬ সের। দধির মাত ১৬ সের। কাঁজি ১৬ সের. গোছন্ধ ৩২ দের। কলক দ্রব্য-রক্ত চিতা, পিপুলমুল, বষ্টিমধু, সৈন্ধব, বচ, গুঁল ফা, দেবদারু. রাম্মা, গঙ্গপিপুল, গম্বভাছলে, জটামাংসী ও রক্তচন্দন ; ইহাদের প্রত্যেকে ২ তোলা। যথা- নিয়মে তৈলপাক করিয়া ছাকিয়া লইবে।</p>
+<p>স্বল্পপ্রশারিণীতৈল। কুৰুতা, পক্ষাঘাত, সর্বাঙ্গবাত, মন্তান্তন্ত, ৰান্তশোষ, অববাহক, বিশ্বচী, গৃধসী, বাতকণ্টক, খন্বী, পাদহৰ্ষ, ত্ৰিকশুল. শ্বায়গতবাত ও দন্ধিবাত প্রভৃতি বাতরোগের পুরাতন, অবস্থায় বিবিধকারণে শ্লেমার স্তর্কতা থাকিলে অর্থাৎ বায়ুবারা শরীর রুক্ষ হইবার পূর্ব্বে এই তৈল রোগীর গাত্তে মালিশ করিতে দিবে। বায়ু রুক্ষতাপ্রাপ্ত হইলে, নৃতনা- বস্তায়ও এই তৈলপ্রয়োগে উপকার হয়। এই তৈল দারা তুণী, প্রতিতুণী প্ৰভুতি বাতরোগে পিচ কারী প্রয়োগ করিবে। ইহা দশমূলীকাধ বা রালাদি কাপের সহিত বিরেচনার্থ প্রয়োগ করা যায়।</p>
+<p>ম্বরপ্রদারিণীতৈল। এরগুতৈল /৪ সের। যথানিয়মে মুচ্ছাপাক করিবে। কাথান্তবা- গন্ধভাদ্রলে /৮ পের, জলে ৬৪ সের। শেষ ১৬ সের। যথানিয়মে ভৈল পাক করিয়া ছাকিয়া লইবে ৷</p>
+<p>রহৎ সৈন্ধবান্ঠাতেল। ৰহিরায়াম, অন্তরায়াম, কটিশূল, পৃষ্ঠশূল, লংশন, সন্ধিগতবাত, অর্দিত, কুজতা, পক্ষাঘাত, মন্তান্তন্ত, বাহশোষ, অবৰাছক, বিশ্বচী, গৃধসী, ধঞ্চতা, পঙ্গুতা, কলায়ধঞ্জ, বাতকণ্টক, পাদহৰ্য. ও ত্রিকশূল প্রভৃতি বাড়রোগের পুরাতন অবস্থায় মোমার ভূকতা দৃষ্ট হইলে</p>
+<p>আন্তর্বেদ-শিক্ষা। 636 খৰবা বায়ু রুক্তাপ্রাপ্ত না হইলে, এই তৈল মর্দন করিতে দিবে। আনেক ন্থলে, ইহা দারা অসাধারণ উপকার হয়। যাহাদের শরীর শ্লেমাধিক ও বায়ু তাদৃশ রুক্ষতাপ্রাপ্ত হয় নাই, তাদৃশ ব্যক্তির এই তৈল প্রয়োগে মহোপকার দর্শে। বাতাধিক ব্যক্তিরও রোগ নৃতন হইলে, এই তৈল প্রয়োগ করা যাইতে পারে। ইহা আমরস পাচক, স্নতরাং ঐ সমন্ত বাতরোগে অক্তাত তৈল প্রয়োগের পূর্ব্বে অর্ধাৎ শরীর সম্পূর্ণ রুক্ষ না হইতে এই তৈল প্রয়োগে সমধিক উপকার হয়। শরীরের সন্ধিস্থানে বা হন্ত পদাদিতে বেদনা ধাকিলে, এই তৈল মালিশ করিয়া খেদ প্রদান করিলে, ঐ বেদনা অত্যল্প- কালের মধ্যেই দুরীভূত হইয়া থাকে।</p>
+<p>বৃহৎ সৈন্ধৰাদ্যতৈল। এরগুতৈল /৪ দের। যথানিয়মে মৃচ্ছ পোক করিৰে। কাথা- দ্রব্য----গুল কা /২ সের, জল ১৬ সের, শেষ ৪ সের। কাঁজি /৮ সের। দধির মাত /৮ সের। কল্পত্রব্য--সৈন্ধব, গলপিগলী, রাস্না, গুলফা, যমানী, সালিমাটী, মরিচ, কুড, ওঁঠ, সৌবচ্চল- लवन, विष्ठे लवन, वठ, वनगमानी, गंकछांइटल, कुड, गष्टिमधु. अवर लिझली : अठे मकल स्वा প্রত্যেকে ৪ তোলা। যথানিয়মে তৈল পাক করিয়া ছাকিয়া লইবে।</p>
+<p>বলাতৈল। আকেপক.অন্তরায়াম, বহিরায়াম, স্তিকাশ্রিত পক্ষা- খাত, প্রমেহ বা শুক্রক্ষয়জনিত পক্ষাঘাত, অপতানক, দণ্ডাপতানক ও সায়- গতশল প্রভৃতি বান্তরোগের পুরার্জন অবস্থায় রোগীর শরীর বায়ু ও পিত প্রবল হইলে. এই তৈল মালিশ করিতে দিবে। স্ত্রীলোকের স্থতিকাদোষ হইতে আক্লেপকাদি বায়রোগ বা অপস্থার, মৃদ্ধ্র্যি প্রভৃতি উৎপন্ন হইলে, এই তৈলে মহোপকার দর্শে। স্তনহন্দ শুর হইলে, প্রস্তিকে এই তৈল সর্বাঙ্গে মালিশ করিতে দিবে। ব্রদ্ধ এবং সুখী বা বাতপিত্তাধিক রুশব্যক্তির পক্ষেও ম্লাতৈল। তিলভৈল /ঃ সের। কাথাজব্য--বেড়েলামূল ১৬ সের, জল ১২৮ সের, শেষ ৩২ দেৱ । বিষহাল, শোণাছাল, গান্ধারীহাল, শারুলহাল, গণিয়ারীহাল, শালপাণী, চাকুলে, বহুতী, কণ্টকারী ও গোক্ষর এই সকল দ্রব্য সমভাগে মিলিত ১৬ সের, জল ১২৮ সের, শেষ<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">9</a></sup></p>
+<p>629 গুল্ফা, পুনর্ণবা, কাকোলী, ক্রীরকাকোলী, জীবক, খবজক, মুগাণী, মাবাণী, মেদ, बहाराम, खनक, कांकफानुजी, तरनाताहन, श्रेयुकाई, गुर्खतियांकाई, कवि, दुवि, लाका, जीवछी ও যটি মধু: এই সকল দ্রব্য সমভাগে মিলিত /১ সের। বথানিয়মে তৈল পাক করিয়া ছাকিয়া একটা মাটীর কলসীর মধ্যে রাধিবে।</p>
+<p>পুষ্পরাজপ্রসারিণীতৈল। ধঞ্চতা, পঙ্গু, শিরোগতবাত, আর্দ্ধিত, হুদুন্তন্ত, কর্ণগতবাত ও বাহশোষ প্রভৃতি বাতরোগের পুরাতন অবস্থায় এই তৈল প্রয়োগ করা কর্ত্তব্য। শিরোগতবাত, অর্দিত, হহুস্তম্ভ ও কর্ণগতবাত প্রভৃতি রোগে এই তৈলের নস্তগ্রহণ এবং বাতাধিক ব্যক্তির মন্তকে এই তৈল মালিশ করিলে সমধিক উপকার হয়। পক্ষাখাত ও রক্তগত বাত- রোগেও এই তৈল উপকারী। এই তৈল মালিশ এবং নস্থ উভরী প্রকারেই প্রযোগ করা যায়। পুষ্পরাজপ্রসারণীতৈল। তিলতৈল /৪ সের। যথানিয়মে মুচ্ছপিাক করিবে। ক্লাথ্য- দ্রব্য---গন্ধতাভুলে ১২॥ - সের, জল ৬৪ সের, শেষ ১৬ সের। অখগন্ধার মূল ১২॥ - সাডেবার শের, জল ৬৪ সের, শেষ ১৬ সের। গণ্য বা মাহিষ্ড্র ১৬ সের। জলপল্লের রস /৪ সের। শতমুলীর রস ৪ সের। কল্পদ্রব্য-শণ্ডলফা, পিপুল, এলাইচ, কুড়, কণ্টকারী, ওঁঠ, যষ্টিমধু, দেবদারু, শালপাণী, পুনর্ণবা, মঞ্চিষ্ঠা, তেজপত্র, রাম্না, বচ, কুড়, যমানী, গন্ধতৃণ, জটামাংসী, নিসিন্দা, বেড়েলা, রক্তচিতা, গোক্ষুর, মৃণাল ও শতমূলী, ইহাদের প্রত্যেকে ২ তোলা। মধা- নিয়মে তৈল পাক করিবে।</p>
+<p>বায়ুচ্ছায়ান্থরেন্দ্রতৈল। আক্ষপক, কম্পবাত, অন্তরায়াম, বহি- রায়াম, স্তিকাশ্রিত্রবাত, পক্ষাম্বাত, প্রমেহরোগে গুক্রকয়াদিজনিত পক্ষাম্বাত, অপতানক, দণ্ডাপতানক স্নায়শূল ও বাহুশোষ প্রভৃতি বাতরোগের পুরাতন অবস্থায় বাতপিত্ত প্রবল থাকিলে, এই তৈল রোগীর গাত্রে মর্দন করিতে দিবে। অপেশ্বার ও মুরুর্যি প্রভৃতি রোগে এই তৈল রোগীর মন্তকে মালিশ 236 वठ, कारकाली, भन्नकार्ठ, कांकछानुझी, छगतभाइका, खनक, मुगानी, मार्गानी, मठम्ली, अमछ- মূল, শ্রামালতা, গুলফা ও পুনর্ণবা, ইহাদের প্রত্যেকে ২ তোলা। বথানিয়মে তৈল পাক করিয়া ছাকিয়া লইবে ।</p>
+<p>भाषरेजल। अर्फात्र ( अक्रांपांठ ), नर्दात्रवाठ, अभठानक. आछा- বাত, আক্ষেপক, বাহুশোষ, অববাহুক, বিশ্বচী, গুঙ্গসী, পল্বী, বাতকতক ও পাদহর্ষ প্রভৃতি বাতরোগে এই তৈল মর্দন করিতে দিবে। বাতদ্বারা কোন স্থান সৃষ্কৃতিত বা হস্ত, পদাদি অসাড়বোধ হইলে, এই তৈল প্রয়োগে সমধিক উপকার হয়। বায়ুর রুক্ষতাবশতঃ শরীর শিথিলবোধ হইলে, এই তৈল মালিশে বিশেষ উপকার দর্শে। মাধতৈল। তিলতৈল চারি সের। যথানিয়মে মৃচ্ছাপাক করিবে। কাথ্যন্তবা---মাধ- কলাই, যবধান, মসিনা, ঝিন্টা, শুকশিধীৰীজ, গোক্ষুর, শোণাছাল ও কণ্টকারী, ইহাদের প্রতোকে /৸৵ চৌদ্দৃষ্টাক, জল ৫৬ সের, শেষ &gt;৪ সের। কার্পাসবীজ, বদরীবীজ, শণ- বীজ ও কৃষণকলায়, ইহাদের প্রত্যেকে/১০০ পৌনে চুই সের, জল ৫৬ সের, শেষ ১৪ সের। নপংসক ছাগমাংস /২ সের, জল ১৬ সের, শেষ /৪ সের ৷ কক্ষরা-পল্লগুড়, চাঁ, কুড়, रमकरलदन, तामा, भूनर्गा, এরগুমূল, शिश्रेली, उल्फा, तिएला, शकाजाइल, कहाभाश्मी अ কটুকী, ইহাদের প্রত্যেকে ২ তোলা। থথানিয়মে তৈল পাক করিয়া ছাকিয়া লইবে।</p>
+<p>মহামাষ্ট্রেল বিশ্বচী, গুঙ্গদী, পক্ষাথাত, কুক্ততা, সর্বাঙ্গবাত, বাহুশোষ, ধঞ্জ, কলায়ধঞ্জ, অন্দিত, অববাহুক ও কর্ণগত প্রভৃতি বাতরোগ পুরাতন হইলে এবং হস্ত, পদাদির অসাড্স্ঞান, শরীরের সঙ্কোচ বা বাতদোষে কোনস্থান ভষ্কতাপ্রাপ্ত হইলে, এই তৈল রোগীর ঐ সমস্ত স্থানে মালিশ করিতে দিবে। বায়ু এবং পিত্তের প্রকোপ অবস্থায় বয়স্ক বা বন্ধব্যক্তির খখন অক্সান্স উষধে বিশেষ উপকার হয় না. তখন এই তৈল মালিশ বারা আশেষ উপকার হইতে দেখা গিয়াছে। এই তৈল, মুকত্ব, মিন্মিনত্ব ও শিরঃ- শল প্রভৃতি রোগে নশ্বরূপে ও পর্কাশরাদিগত বাতে পিচকারীরূপে প্রয়োগ করিবে এবং কোষ্ঠশুদ্ধির জন্স উষ্ণরগ্ধসহ পান করিতে দিবে।</p>
+<p>মহামাযতৈল। তিলতৈল /৪ সের। যথানিয়নে মুচ্ছাপাক করিবে। রাধ্যদ্রবা---</p>
+<p>660 মপুংসক ছাগমাংস /৬৬০ পৌনে চারি সের, জল ৬৪ সের, শেষ ১৬ সের। গব্যচ্থ ১৬ সের ৷ কক্ষরেব্য-শৃকশিশ্বী, এরওমূল, গুল্ফা, বিট্লবণ, সৈক্ষবলবণ, উদ্ভিদলবণ, জীবক, ঋষভক, মেদ, মহামেদ, কাকোলী, ক্ষীরকাকোলী, জীবস্তী, ষষ্টিমধ, ঋদ্ধি, বৃদ্ধি, মঞ্জিষ্ঠা, চৈ, চিঙা, কট্ফল, গুঁঠ, পিপুল, মরিচ, পিপ্পলীমূল, রাস্না, ষষ্টিমধু, সৈত্মবলবণ, দেবদারু, গুলঞ্চ, কুড়, অশ্বগন্ধা, বচ ও শঠী, এই সকল দ্রব্য প্রত্যেকে ২ তোলা প্রদানপূর্বক যথানিয়মে তৈল পাক করিয়া ছাকিয়া লইবে।</p>
+<p>রৃহৎ মাধতৈল। বিশ্বচী, গৃঙ্ধসী, পক্ষাঘাত, সর্বাঙ্গবাত, খঞ্জ, কলায়খঞ্জ, অন্দিত, কুক্ততা, অপতানক, অন্তরায়াম ও বহিরায়াম প্রভৃতি বাত- রোগের পুরাতন অবস্থায় বায়ু রুকতাপ্রাপ্ত হইলে এবং হন্ত, পদাদি শুষ্ক হইতে আরম্ভ করিলে, এই তৈলদ্বারা মহানু উপকার সাধিত হয়। কোন- স্থান অসাড় হ'ইলে, এই তৈল সেই স্থানে মালিশ করিতে দিবে। হুরুস্তন্ত, অর্দিত, অন্তরান্নাম, বহিরান্নাম, মুকত্ব, মিন্মিনত্ব ও শিরোগ্রহ প্রভৃতি বাত- রোগের পুরাতন অবস্থায় এই তৈলের নস্ত প্রয়োগ করা যাইতে পারে। পরাশরগত বাত, তৃণী, প্রতিতৃণী, কুজতা ও পৃষ্ঠবাত প্রভৃতি রোগে এই তৈলেরদ্বারা পি5কারী প্রয়োগ করিবে এবং বিরেচনার্ধ উহা হয়সহ সেবন করাইবে। পক্ষাঘাতাদিরোগে ইহা সর্ব্বাঙ্গে মর্দন করিতে দিবে এবং অবস্থাবিশেষে উষ্ণহগ্ধসহ সেবন করাইবে। বাতব্যাধিরোগে এই তৈল অতি উপকারী। বহুৎ মাধু তৈল। তিল তৈল /৪ সে। যথানিয়মে মুচ্ছাণাক করিবে। কাথ্যন্দ্রব্য---মাধ- কলাই /২ সের, জল ১৬ সের, শেষ /৪ সের। বেড়েলা /২সের, बল ১৬ সের, শেষ /৪ সের, রাআ/২ সের, জল ১৬ সের, শেষ /৪ সের। বেলছাল. শোণাছাল, গান্তারীছাল, পারুলছাল, গণিয়ারীছাল, শালপাণী, চাকুলে, বৃহতী, কণ্টকারী ও গোক্ষুর; এই সকল দ্রব্য সমভাগে মিলিত /২ (সর, জল ১৬ (সর, শেষ /৪ সের। ববধান, গুরুবদরী ও কুলখক লায়, এই তিনটি সমন্তাগে মিলিত /২ দের, জল ১৬ দের, শেষ /৪ সের। নশুংসক ছাগমাংস /২ সের. ৰল ১৬ সের, শেষ /৪ সের। গণ্য হগ্ধ ১৬ সের। কক্ষর্য--রাম্না, আলকুশীৰীজ, সৈন্ধাব- লবণ, গুলফা, এরগুমূল, মুথা, জীবক, ঋষভক, মেদ, মহামেদ, কাকোলী, জীরকাকোলী, জীবতী, ষষ্টিমধু, ঋষি বৃষ্ণি, বেড়েলা, ওঁঠ, পিপুল ও মরিচ ; এই সকল জব্য প্রত্যেকে ২ তোলা। যথাবিধানে তৈল পাক করিয়া ছাকিয়া লইবে।</p>
+<p>নকলতৈল। কটিশ্ল, পৃষ্ঠশ্ল, ক্রোষ্ট কণীর্ষ, গ্রন্থিবাত, একালবাত, বাহশোৰ, অববাহুক, বিশ্বচী, গুএসী, ধঞ্চতা, পঙ্গুতা ও কলায়ধঞ্জ প্রভৃতি বাতরোগের পুরাতন অবস্থায় বাতলেরা প্রবল হইলে, রোগীর গাত্রে এই তৈল মালিশ করিতে দিবে। অন্তরায়াম, বহিরায়াম, অর্দিত, মুকত্ব, মিন্- মিনম্ব প্রভৃতি উদ্ধগত বাতরোগের পুরাতন অবস্থায় এই তৈল নস্তরপে ও · মর্দনে প্রয়োগ করিবে। তুণী, প্রতিতুণী এবং পর্কাশয়গতবাত প্রভৃতি রোগে, এই তৈলঘারা পিচকারী দিবে। বায়প্রবন্ধ অবস্থায় শিরঃকম্প বা গাত্রকম্প ধাকিলে, এই তৈল মন্তকে ও সর্ব্বাঙ্গে মালিশ করিতে দিবে। আমবাত- রোগেও ইহা প্রয়োগ করা যাইতে পারে।</p>
+<p>নকুলভৈল। এরণ্ডভৈল /৪ সের। যথানিয়মে মুচ্ছ পাক করিবে। ক্লাথ্যন্দ্রব্য--- মকুল- মাংস /২ সের, এল ১৬ সের, শেষ /৪ সের। দ্বিৰছাল, শোণাছাল, গাস্থারীছাল, পারুলছাল, গণিয়ারীছাল, শালপাণী, চাকুলে, বুহুতী, কণ্টকারী ও গোক্ষুর, ইহারা সমভাগে মিলিত /২ সের, জল ১৬ সের, শেষ /৪ সের কাঁজি /৪ সের। লখির মাত /৪ সের। কজ্জব্য---বষ্টিমধু, জীরা, রামা, সৈজৰলবণ, গুলুফা, যমানী, মরিচ, কুড়, বিড়ঙ্গ, মরিচ, গজপিঞ্ললী, সচললবণ, বন্যযানী, বেড়েলা, বচ, পিপুলমূল, শৈলজ ও জটা- মাংসী; ইহাদের প্রত্যেকে ৪ তোলা, এই সমস্ত গ্রহণ পূর্ব্বক যথানিরমে তৈলপাক করিয়া ছাকিয়া লইবে।</p>
+<p>Gerolarianitanitor । गरुखरु, जरुतायांग, रहितायांग, चर्मिठ, মুকত্ব, মিন্মিনত্ব ও উর্দ্ধগত বাতরোগের পুরাতন অবস্থায় এই তৈলের সস্ত প্রদান করিবে এবং ইহা মন্তকে মালিশ করিতে দিবে। পক্ষাথাত, সর্বাঙ্গ- বাত, বাহুশোষ, অববাহুক, বিশ্বচী, গুঙ্জসী, কলায়খঞ্জ, খল্পী, মাংসগতবাত, অস্থিগতবাত এবং মক্ষাগতবাত প্রভৃতি রোগের পুরাতন অবস্থায় এই তৈল মালিশ করাইয়া রোগীকে লান করিতে দিবে। রোগের পুরাতন অবস্থায় বায় এবং লেমার অন্থবদ্ধ থাকিলে, এই তৈল সমধিক উপকালী। উন্মাদ, অপন্ধার, প্রভৃতি রোগেও ইহা মালিশ করা যাইতে পারে। দৈবাৎ হন্ত, পলাদি ভগ হইলে এবং সেই স্থানের বেদনা ও ফুলা হ্রাস হইয়া যদি পূর্ববৎ ক্ষমতা না হয়, তাহা হইলে এই ভৈল মালিশে বিশেষ উপকার</p>
+<p>ত্রিশভিপ্রসারিণীতৈন। তিলতৈন ১৬ সের। যথানিয়মে মুর্চ্ছাপাক করিবে। কাথ্য-</p>
+<p>বাতব্যাধি-চিকিৎসা।</p>
+<p>623 দ্রব্য-মূল, পত্র ও শাধা সহিত নৃতন সরস গন্ধভাগ্নলে ১২॥ সাড়েবারসের, জল ৬৪ দের, শেষ ১৯ সের। বিষহাল, শোণাহাল, গান্তারীছাল, পারুল, গণিয়ারী, শালপাণী, চাকুলে, বৃহতী, কণ্টকারী ও গোছুর; ইহাদের প্রত্যেকে /১। সোয়াদের, জল ৬৪ সের, শেষ ১৬ সের। দধির- ষাত ৬৪ সের। অস্ন কাঁজি ৭২ সের। কছন্দ্রব্য-জীবক, ঋষভক, মেদ, মহামেদ, কাকোলী, ক্ষীরকাকোলী, জীবন্তী, বষ্টিমধু, ঋদ্ধি ও বুদ্ধি, ইহাদের প্রত্যেকে ৮ তোলা, আদা ৪০ তোলা, শোধিত ভেলার ষ্টি ৩ টা ( অসহত্বে রক্তচন্দ্র) পিপুলমূল, রক্তচিতা, যবক্বার, সৈন্ধব- লবণ, সৌবর্চনলবণ, মঞ্জিষ্ঠা, গদ্ধভাছলে ও যষ্টমধু, ইহাদের প্রত্যেকে ১৬ তোলা। ধর্ণ- নিয়মে তৈল পাক করিবে।</p>
+<p>মাষবলাদিতৈল। অববাহুক, বাহশোষ, পক্ষাঘাত, হহুস্তম্ভ, ধঞ্জতা ও মন্তাস্তম্ভ প্রভৃতি বাতরোগ পুরাতন হইলে বিশেষতঃ বায়ু ও পিত্তের প্রবলতা লক্ষিত হইলে, এই তৈল রোগীর সর্ব্বাক্ষে মালিশ করিতে দিবেঁ। পুরাতন প্রমেহান্রিত বিবিধ বাতরোগে এই তৈল উপকারী। যাহাদের শরীর ম্বভা- বতঃ রুশ এবং ছর্বল বা যাহারা বিবিধ রোগে দীর্ঘকাল পীড়িত থাকিয়া আবোগ্য হইয়াছে অথচ বাতাধিক্যবশতঃ শরীর রুশ, হর্কল কিম্বা কম্পিত হয়, তাহাদের পক্ষে এই তৈল প্রশস্ত। মাৰবলাদি তৈল। তিল তৈল /৪ সের। যথানিয়মে মুচ্ছ পাক করিবে। মাৰকলাই, /২ সের, জল ১৬ সের, শেষ /৪ সের। বেডেলা/২ সের, জল ১৬ সের শেষ /৪ সের। রাহ্মা /২ সের, জল ১৬ সের, শেষ /৪ সের। বিবছাল, শোণাছাল, গান্তারীছাল, পারুলছাল, গণিয়ারী, শালপাণী, চাকুলে, বুহতী, কণ্টকারী ও গোক্ষর, এই সকল দ্রব্য সমভাগে মিলিত /২ সের, জল ১৬ সের, শেষ /৪ সের। গন্ধভাতুলে /২ সের, জল ১৬ সের, শেষ /৪ সের। গুলুফা /২ সের, জল ১৬ সের, শেষ /৪ সের। দধির মাত /৪ সের। গোছল্ক চারি সের। লাক্ষা /২ ছই সের, জল ১৬ সের শেষ /৪ চারি সের। কাঁজী /৪ চারি সের। শতশুলীর রস ছই সের। ভূমি- কুমাণ্ডেররস ছই সের। কল্প স্রব্য--- গুল্ফা, মৌরী, মেথী, রাস্না, গঙ্গপিপ্ললী, মুথা, অখগন্ধা, বেণারমূল, যষ্টমধু, শালপাণী, চাকুলে, বেডেলা ও ভূঁই আমলা; ইহাদের প্রত্যেকে ১৬ তোলা। যথানিয়মে তৈল পাক করিয়া ছাকিয়া লইবে।</p>
+<p>ব্বহৎ বাতারিতৈল। একাঙ্গবাত ( পক্ষাষাত), সর্বাঙ্গবাত, কুজতা, বাহুশোষ, অবৰাত্তক, ধঞ্চতা, পদুতা, কলায়ধঞ্জ, পাদহৰ্ষ, ঝিন্ঝিন্বাত, সন্ধি- গতবাত এবং ত্রিকশূল প্রভৃতি বাতরোগের পুরাতন অবস্থায় এই তৈল মর্দদ করিতে দিবে, যাহাদের শরীরে শেল্পদোৰ বর্ত্তমান অথবা সেন্দ্র ধারা বাতাদির</p>
+<p>আয়ুর্কেন-শিক্ষা। 623 তদ্ধতা বিভ্তমান, তাহাদের পক্ষে এই তৈল অতি উপকারী। শরীরের কোন স্থান ঝিনুঝিন বেদনাযুক্ত বা একেবারে অসাড় হইলে অথবা গ্রন্থিবাত বা পৃঙবাতাদি রোগে ইহা প্রয়োগ করা যাইতে পারে।</p>
+<p>রুহৎ বাতারিতৈল। তিলতৈল ১৬ সের। যথানিয়মে মুচ্ছাপাক করিবে। ক্লাথ্য- দ্রা---সরস গর্ভাছলে ১২॥ • সের জল ৬৪ সের, শেষ ১৬ সের। কবৃতরমাংস /২ সের, জল ১৬ সের, শেষ /৪ সের। রাজহাঁসের মাংস /২ সের, জল ১৬ সের, শেষ /৪। মাধ কলাই /২ সের, জল ১৬ সের, শেষ /৪ সের। আদার রস /৪ সের। কাঁজি ৩২ সের। কক্ষর্ব্য-বেড়েলা, গোরকচাকুলে, পুনর্ণবা, বেলছাল, তালমুন্টী, টাপাছাল, কলারমূল, শিষলছাল, আমছাল, ভেরেগ্রামল, বচ, কেতকীমল, আমরুল, নীলোৎপলমল, বনআদা, ভঙ্গরাজ ও ডেছরাছাল; ইহাদের প্রত্যেকে ৮ তোলা লইয়া যথাবিধি তৈল পাক করিবে।</p>
+<p>অশ্বগন্ধাতিল। রক্তগত বাতরোগে শরীরের রুশতা এবং রুঞ্চাতা ও অক্সান্স লক্ষণ লক্ষিত হইলে, এই তৈল প্রয়োগে বিশেষ উপকার হয়। পক্ষা- খাত ও সর্বাঙ্গগত বাতরোগের অতি পুরাতন অবস্থায় প্রমেহ বা রক্তদোষ প্রভৃতি উপদ্রব বিশ্বমান থাকিলে, এই তৈল প্রয়োগ করা যাইতে পারে। এতদ্বিন্ন বাতাধিক ব্যক্তির রূণতা বা শুক্রক্ল্যাদিদোষ থাকিলে এই তৈল রোগীর গাত্রে মালিশ করিতে দিবে। স্ত্রীলোকের প্রদর বা যোনিগত রোগাদি এবং পুরুষের রক্তপিন্তাদি রোগে এই তৈল মালিশ করিলে বিশেষ উপকার হয়। ইহা বাতন্ন অথচ বলকারক ও পুষ্টিজনক।</p>
+<p>আমগন্ধাতৈল। তিলতৈল / ৪ সের। যথাবিধি মুচ্ছাপাক করিলে। কাধ্যদ্রব্য--- অধগন্ধা ১২॥• সাড়েবারসের, জল ৬৪ সের, শেষ ১৬ সের। গব্যহুর ১৬ সের। কক্ষেব্য-স্থল- মৃণাল, শালুক, সুক্ষমৃণাল, পলুরাজকোম, মাগতীপুষ্প, বালা, যষ্টিমধু, অনন্তমুল, পলের কেশর, অধগকা, পুনর্ণবা, আকা, মল্লিগা, বৃহতী, কণ্টকারী, এলাইচ, এলবালুক, হরীতকা, আমলা, বহেড়া, মুথা, রক্তচন্দন ও পল্লকাঠ, এই সকল দ্রব্য সমভাগে মিলিত /&gt; সের লটয়া যথানিয়মে তৈল পাক করিবে।</p>
+<p>হিমসাগরতৈল। শিন্তাশ্রিতবাতে রোগীর অত্যস্তদাহ, শরীরের হুৰতা এবং সমধিক হুৰ্বলতা বিভ্ৰমান থাকিলে, এই তৈল মৰ্দন করিতে দিবে। পিন্তাধিক ও ক্ষীণশুক্রব্যক্তির পক্ষেও এই তৈল অত্যন্ত উপকারী। এতন্তিয় যে সকল বাতপিতাৰিক ব্যক্তির একাঙ্গ ওন্ধ হইয়াছে অথবা যে সকল ব্যক্তি হতুন্তন্ত, মন্তান্তন্ত, মুকত্ব, পঙ্গু বা ক্ষররোগাক্রান্ত, তাহাদের পক্ষেও এই তৈল অতি উপকারী। রেম্মাধিক বা বাতশ্লেমাধিক ব্যক্তিকে এই তৈল কখনও প্রয়োগ করিবে না। ইহা অত্যস্ত শৈত্যগুণবিশিষ্ট ; বাতশেল্লাধিক বাক্ষির মাধায় মর্দন করিলে সহসা জর এবং গাত্র-বেদনা প্রভৃতি হইবার একান্ত সন্তাবনা। ছিমসাগরতৈল। তিজাতৈল /৪ সের। যথানিয়মে মুচ্ছাপাক করিবে। শতমূলীর রস /s সের। ভূমিকুমাওরস /৪ সের অভাবে রূাথ /৪সের। কুমাণ্ডের রস/৪সের। আমলকীররস /৪ সের। শিম্লমুলের রস /৪ সের, গোক্ষুর /২ সের, জল ১৬ সের, শেষ /৪ সের। কদলী- भलের রস /8 সের। ভাব নারিকেলের জল /8 সের। গোঁছন্ধ ১৬ সের। কক্ষমবা---রজচন্দন, তগরপাত্রকা, কুড়, মঞ্জিষ্ঠা, সরলকাষ্ঠ, অগুরু, জটামাংসী, মুরামাংসী, বালা, শৈৎজ, যটি- মণ্ড, দেবদারু, নগী, বচ, খট্টাশী, পিড়িংশাকের ফুল, ডেজপাতা, কুম্ফুরুংখাটী, লালুকা শতমূলী, লোধ, মুথা, দাকচিনি, এলাইচ, তেজপাতা, নাগেখন, লবক, জয়িতী, মৌরী, শঠা, রক্ত চুন্দন, গেঠেলা ও কপুর; ইহাদের প্রত্যেকে ২ তোলা। যথানিয়মে তৈল পাক করিবে।</p>
+<p>মধ্যমনারায়ণতৈল। পক্ষাণাত, কুব্রতা, বিশ্বচী, গৃওসী, শঞ্জতা পঙ্গুতা ও কলায়খঞ্জ প্রভৃতি বাতরোগের পুরাতন অবস্থায় রোগীর বায়ুপ্রবল হইলে এবং তজ্জনিত নিদ্রার অভাব ও কোষ্ঠবদ্ধতা প্রভৃতি লক্ষিত হইলে, এই তৈল তাহার মাথায় এবং সর্বাঙ্গে মর্দন করিতে দিবে। অবস্থা- বিশেষে এই তৈল ৩০৷৪০ ফোঁটা মাত্রায় উষ্ণহগ্ধসহ সেবন করাও যাইতে পারে। হহন্ডন্ত, মঁক্রান্তন্ত, অর্জিত, অন্তরায়াম ও বহিরায়াম প্রভৃতি বাত- রোগের পুরাতন অবস্থায় এই তৈলের নস্ত প্রদান করা যায়। পকাশয়গত- বাত, তুণী ও প্ৰতীতুণী প্ৰভৃতি রোগে কোষ্ঠবদ্ধতা থাকিলে, এই তৈল দারা পিচকারী দেওরা যাইতে পারে। সর্ববিধ বাতরোগেই এই তৈল প্ররোগ করা যায়।</p>
+<p>মধ্যমনারায়ণতৈল। তিলতৈল ১৬ সের। যথানিয়মে মুচ্ছ পোক করিবে। কাথ্যদ্রব্য----------------------------------- ■খগন্ধা, বেড়েলা, বিষমূলছাল, পারুলছাল, বৃহতী, কণ্টকারী, গোক্বর, গোরকচাকুলে, নিমছাল, শোণাছাল, পুনর্ণবা, গন্ধভাছলে ও গণিয়ারী; ইহাদের প্রভোক /১৷ সোয়া সের,</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 850 জঙ্গ ৬/১৬ ছয়মণ যোলসের, পাকশেব ১/৪ একমণ চক্ষিশসের। শতমূলীর ব্রস ১৬ সের গোছন্দ &gt;।।ঃ সের। কক্ষরব্য---বচ, রক্তচন্দন, কুড়, এলাইচ, জটামাংসী, শিলাজত, সৈষ্ণবলবণ, অখগন্ধা, বেড়েলামূল, রাম্রা, গুলফা, দেবদারু, মুগাণী, মাধাণী, শালপাণী, চাছলেও তগরপাছকা, ইহাদের প্রত্যেকে ৮ তোলা। যথানিয়মে তৈলপাক করিয়া ছাকিয়া লটবে।</p>
+<p>মধ্যমবিষ্ণুতৈল পক্ষাণাত, কুজতা, বিখচী, গৃওসী, খঞ্চতা ও কলায়খঞ্জ প্রভৃতি বাতরেগের পুরাতন অবস্থায়, নিদ্রার অভাব, শরীরের ক্ষীণতা, কোষ্ঠ- বদ্ধতা ও হস্তাদি অঙ্গে শক্তির অভাব প্রভৃতি লক্ষণ বিষ্ণমান থাকিলে, এই তৈল বোগীর মাথায় ও গাত্রে মালিশ করিতে দিবে। আগ্রান, পকাশয়গত- যান্ত, বন্তিগতবাত, তৃণী ও প্রতিতৃণী প্রভৃতি বাতরোগে এই তৈল উদরে মালিশ করিতে দিবে। পুরাতন অবস্থায় অবস্থাবিশেষে ইহাদারা পিচ কারী দেওয়া যাইতে পারে। কোষ্ঠবদ্ধতা ও পর্কাশয়গত বাতাদি রোগে এই তৈল উষণ্ডবন্ধ সহ ৩০।৪০ কোঁটা মাত্রায় পান করিতে দিবে। প্রমেহ, বাতরক্ত এবং পাঞ্জ, প্রভূতি রোগেও এই তৈল প্রয়োগ করা যাইতে পারে।</p>
+<p>মধ্যম বিষ্ণুতৈল। তিলতৈল /৪ সের। যথানিয়মে মুচ্ছ পিক করিবে। কাথ্যজব্য--- শতমূলী, শালপাণী, চাকুলে, শটী, বেড়েনা, এরগুমূল, বৃহতীমূল, কণ্টকারীমূল, নাটাকরঞ্জ- ষল, গোরক্ষচাকুলের মূল ও ঝাঁটিমূল, ইহালের প্রত্যেকে /&gt;৷ সোয়াসের অর্থাৎ ৮০ তোলা, পাকার্থ জল ৬৪ সের, শেষ ১৬ সের। গব্যহন্ধ /৮ সের। ছাগছন্ধ /৮ সের। শতমুলীর রস /। সের। কল্পন্তব্য--পুনর্ণবা, বচ, দেবদারু, গুল্ফা, রক্তচন্দন, অগুরু, শৈলজ, তগরপাচকা, কৃত, এলাইচ, জটামাংসী, শালগাণী, বেড়েলা, অধগন্ধা, সৈন্ধৰ ও রামা ; ইহাদের প্রত্যেক ৪ তোলা। এথানিয়মে তৈলপাক করিয়া ছাকিয়া লইবে।</p>
+<p>বাতরোগে—জ্বর-চিকিৎসা।</p>
+<p>ব্লহৎ পিপ্লল্যাদি কাথ। পক্ষাণাত, সৰ্বাঙ্গবাত, কুজ্ঞভা ও মন্তান্তত প্রভৃতি বাতরোগে জ্বর প্রবল হইলে, এই কাধ রোগীকে প্রতিদিন প্রাতে দেবন করিতে দিবে। রোগীর বাতশ্লেমা প্রবল হইলে, এই কাধ অতি উপকারী। बुह्द भिश्रमाांति कार्थ। अख्छविथि १९ शृष्ठांत्र खड्रेवा।</p>
+<p>520</p>
+<p>স্বর্ণকস্তৃ রী। পক্ষাঘাত, সর্বাঙ্গবাত, মন্তাস্তন্ত, আক্ষেপক, অপতা- নক ও কুজতা প্রস্তৃতি বাতরোগে জর এবং বাতজনিত বিবিধ উপদ্রব্য লক্ষিত হুইলে, এই ঔষধ সেবন করিতে দিবে। ইহা বাতাশ্রিত জ্বর এবং উপদ্লব- নাশক। অনুপান-আদাররস ও মধ।</p>
+<p>স্বর্ণকন্ত,রী। এল্পতবিধি ৪২ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>বাতনিসূদনরস। পক্ষাথাত, সর্বাঙ্গগতবাত, কুজতা ও ধহুত্তস্ত প্রভৃতি বাতরোগে রোগীর জ্বর প্রকাশ পাইলে, এই ঔষধ প্রত্যহ রোগীকে সেবন করিতে দিবে। ইহা সেবনে বাতাশ্রিত মধ্যবিধ বা অল্পজ্ঞার দুরীভূত বাতনিস্থদনরম। খর্ণ, রৌপ্য. অত্র, লোহ, রদসিন্দুর, কন্ত,রী, খর্ণমাক্ষিক, কাংস্ত, সীসা, হরিতাল, বঙ্গ, হরীতকী, কাকড়াশৃঙ্গী, বচ, ধনে, কট্ ফল. বিষ, কপূ র, গু ঠ, পিপুল, মরিচ, জাতীফল, জয়িত্রী, লবঙ্গ, প্রবাল, মুক্তা ও সৈন্ধৰ; ইহাদের প্রত্যেকে ১ ভাগ, স্বর্ণসিন্দুর ঃ ভাগ, এই সমস্ত একত্র করিয়া বামনহাটীর রসে মর্দন করিবে। বটী ৪ রতি।</p>
+<p>বাতগজকেশরী। পক্ষাথাত, সর্বাঙ্গবাত, ধহুস্তস্ত, গ্রন্থি-বাত ও সন্ধি- বাত প্রভৃতি রোগে জর বিগ্রমান থাকিলে এবং সেই জ্বর জনেকদিন পর্য্যস্ত প্রত্যহ অন্নবৈগে প্রকাশ পাইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। ঐসমন্ত বাতরোগের পুরাতন বা মধ্যাবস্থায় বাতপ্রেমা প্রবল থাকিলে এবং জন্নবিভ্তমান না থাকিলেও, ইহা সেবনে উপকার হয়। অন্থপান---নিসিন্দা- পাতার রস ও মধু।<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">10</a></sup><sup id="fnref:p156-2"><a class="footnote-ref" href="#fn:p156-2">11</a></sup></p>
+<p>আয়র্কেন-শিক্ষা। 526 এবং বন্তিগতবাত প্রভৃতি রোগে রোগীর উদরাশ্বান ও মলমুত্ররোধ হইলে, এই বর্ত্তি তাহার গুহুদেশে প্রয়োগ করিবে। আগ্রান ভিন্ন কেবলমাত্র মন ও মৃত্ররোধ হইলেও, এই বর্ত্তি প্রয়োগ করা যায়। ইহামারা কুপিত মল নিৰ্গত হয় । ত্রিকটুকান্যাবর্তি। প্রস্তুতবিধি ৬০ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>ফলবর্চ্চি। আগ্রান, প্রত্যাগ্রান, বস্তিবাত এবং পর্কাশয়গতবাত প্রভৃতি রোগে উদরাগ্নান এবং মল ও মৃত্ররোধ হইলে, এই বর্ত্তি গুহুদেশে প্রয়োগ করিবে। যেসমন্ত বাতরোগীর উদরাগ্যানভিন্নও মঙ্গ ও মূত্ররোধ হয়, তাহাদিগকেও এই বর্ত্তি প্রদান করা যায়। ইহাদারা কোষ্ঠগুদ্ধি হইলে, বিশেষ উপকার সাধিত হয়। ফলবর্তি। প্রস্তুতবিধি ৩৯০ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>হিঙ্গ আগবর্ত্তি। আগ্রান, প্রত্যাগ্রান, বস্তিবাত, পর্কাশয়গতবাত ও গুহুগত ৰাত প্ৰভৃতি রোগে উদরাগ্মান এবং মল ও মৃত্ররোধ হইলে, এই বর্ত্তি প্রয়োগ করিবে। আগ্রানভিন্ন মল ও মৃত্ররোধ হইলেও, এই বর্ত্তি প্রয়োগে বিশেষ উপকাব হয়। হিন ছোবর্তি। প্রস্তুতবিধি ৬০ পুষ্ঠায় জ্লষ্টব্য।</p>
+<p>দারুষট কপ্রলেপ। আগ্রান, প্রত্যাগ্রান, পর্কাশয়গত বাত এবং আমাশয়গত বাত প্রভৃতি রোগের প্রবলাবস্থায় উদর ও হৃদয় প্রভৃতি স্থানে বেদনা এবং অন্তান্ত লক্ষণ প্রকাশ পাইলে, এই প্রলেপ রোগীর আমাশয়ে প্রযোগ করিবে ।</p>
+<p>দারুষট ক প্রলেপ। প্রস্তুতবিধি ১৫ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>যবপ্রলেপ। আগ্রান, প্রত্যাগ্রান, পর্কাশয়গত বাত ও আমাশয়গত- বাতরোগের প্রবলাবস্থায় উদর ও হৃদয় প্রভৃতি স্থানে বেদনা এবং অন্তান্ত লক্ষণ প্রকাশ পাইলে, এই প্রলেপ রোগীর উদরে প্রদান করিবে।</p>
+<p>যবপ্ৰলেপ। প্ৰস্তুতৰিণি ১৬ পৃষ্ঠায় দ্ৰষ্টব্য।</p>
+<p>বাঁতব্যাধি-চিকিৎসা।</p>
+<p>334</p>
+<p>বারিস্বেদ। প্রত্যাগ্রান, তুগী, প্রতিতুনী বা বস্তিগত বাতরোগের আক্রমণবশতঃ রোগীর মল ও মৃত্ররোধ হইলে, প্রত্যহ অর্দ্ধঘণ্টা বা এক ঘণ্টা পর্যন্ত এই স্বেদ প্রদান কর্ত্তব্য। ইহা দারা বন্তিগত বাত ক্রমশঃ হাস পাইতে থাকে।</p>
+<p>বারিস্বেদ। বাতরোগীর আমাশয়ে বা পর্ফাশয়ে ফ্রীতি বা বেদনা হইলে, একটা বৃহৎ পাত্র উষ্ণ জলে পূর্ণ করিয়া তাহাতে রোগীকে বসাইয়া রাখিবে এবং ক্ষীতি বা বেদনা নিবারিত হওয়ার পূর্ব্বে ঐ উঞ্জল শীতল হইয়া আসিলে শীতল জল অপনারিত করিয়া পুনরায় ঐ পাত্রে উঞ্চজল প্রদান করিবে।</p>
+<p>নিরহবস্তি। তৃণী, প্রতিতৃণী, পর্কাশয়গতবাত ও বস্তিগত বাত প্রভৃতি রোগে রোগীর কোষ্ঠবদ্ধ হইলে, তাহাকে নিরহবস্তি প্রয়োগ করিবে। এই নিরহবন্তি (পিচ্কারী), প্রয়োগ দারা ক্রমশঃ রোগীর কোষ্ঠগুদ্ধি করিবে। পক্ষাথাতাদিরোগেও নিরহবস্তি প্রয়োগ করা যাইতে পারে। নিরহবন্তি। আধসের উঞ্জলে এক চটাক বা অর্দ্ধ পোয়া এরগুতৈল মিপ্রিত করিবে এবং রোগীকে উত্তানভাবে শয়ন করাইয়া পিচকারী দ্বারা এ সমন্ত জল গুহুদেশে আন্তে আন্তে প্রবেশ করাইবে। এইরপে তৈলাক্ত জল নিংশেষিত হইলে পিচকারী বাহির করিয়া কিছুক্ষণ অর্থাৎ ২া০ মিরিট গুরুদেশ এরপ ভাবে সংবৃত করিয়া রাখিবে, যাহাতে তৈলাক্ত জল নির্গত হইতে না পারে, অনস্তর ছাডিয়া দিলে কোঠস্থ মল নির্গত হইয়া যাইবে। বায়ু-নাশক অথচ বিরেচক হিঙ্গাড়চুর্ণ প্রভৃতি ৪ তোলা মাত্রায় উঞ্চজলে গুলিয়া অবস্থাভেদে পিচকারী প্রয়োগ করা যায়। পক্ষাথাতাদি রোগে ১০ দশ দিন অন্তর মধ্যমনারায়ণ, কুজপ্রসারিণী, বৃহৎ মাৰ্যতৈল বা মহামাৰ্যতৈল ২০ তোলা ৰা ততোধিক মাত্ৰায় লইয়া পিচকারী দিবে। এই পিচ্কারী প্রত্যছ প্রয়োগ করিবে না, একবার পিচ্কারী প্রয়োগের পর রোগী সবল হইলে, পুনর্বার পিচ কারী প্রয়োগ করিবে।</p>
+<p>অনুবাসন বস্তি। কুন্তুতা, পক্ষাদাত ও সর্বাঙ্গত বাত প্রভৃতি রোগে রোগীকে তীক্ষবিরেচক ঔষণ অর্থাৎ সিংহনাদগুগুগুলু বা হৃহৎ সিংহ- মাদগুগ গুলু প্রভৃতি সেবন করাইয়া দাস্ত পরিষ্কার হইলে, সপ্তাহ পরে সন্ধ্যা- কালে অন্ধবাসনবন্তি প্রয়োগ করিবে। অন্তবাসন ৰস্তি। সন্ধ্যাকালে আহারান্তে রোগীকে উত্তাসভাবে রাখিয়া সৈন্ধৰাদি তৈল, ৰণ্যমনারায়ণ ডৈল, কুজপ্রসারণী ডৈল, বৃহৎ মাষতৈল বা মহামাষতৈল ৮ তোলা বা ১৬</p>
+<p>আয়র্কেন-শিকা। 456 ভোলা মাত্রায় লইয়া পিচুকারী বারা গুছদেশে প্রয়োগ করিবে এবং ভৈল পিচুকারী হইতে ৰন্তিমধ্যে প্ৰৰিষ্ট হইলে, পিচ কারী বাহির করিয়া ২া০ মিনিট গুহুদেশ সংবৃত করিয়া রাধিবে, যাহাতে ঐ তৈল বাহির না হয়, পরে গুছদেশ ছাড়িয়া দিলে যদি কোষ্ঠন্থ ক্রণিত মল নির্গত হয়, তাহা হইলে বস্তিক্রিয়া সম্পন্ন হইয়াছে বুঝিবে।</p>
+<p>বাতরোগে--- মৃচ্ছ্র্য ও জ্ঞানলোপ চিকিৎসা।</p>
+<p>মরিচাদিনস্য। অন্তরায়াম, বহিরায়াম, অর্দিত, অপতন্ত্রক, অপ- তানক, ধহুষ্টকার ও মুকত্ব প্রভৃতি বাতরোগে রোগীর বাক্যবন্ধ, জ্ঞানলোপ, এবং ঔষধ গ্রহণে অসমর্থতা প্রভৃতি অস্বাভাবিক অবস্থা সহসা পরিলক্ষিত হইলে, এই নস্ত তাহার নাসারন্ধে প্রদান করিবে। যখন কোন প্রকার ঔষধই রোগীন্দে প্রয়োগ করা যায় না. তখন ইহা প্রয়োগে জ্ঞানসঞ্চার 23 I মরিচাদিনকা। মরিচ, শজিনাধীজ, বিড়ঙ্গ ও ক্ষুদ্রপত্র তুলসী; এই সকল দ্রব্যের চুর্ণ সমভাগে লইয়া মিশ্রিত করিবে। এই চুর্ণ।• আনা মাত্রায় ২টী নলে পূর্ণ করিয়া নাসিকার উভয় রন্ধে ফুৎকার দ্বারা প্রবেশ করাইবে।</p>
+<p>বচাদিনস্ত। অর্দিত, অপতন্ত্রক, অপতানক, অন্তরায়াম, বহিরায়াম, ধহুষ্টম্বার ও মুকত্ব প্রস্তুতি বাতরোগে বাতশেল্পার প্রবলতা দৃষ্ট হইলে এবং রোগীর সহসা অবস্থার পরিবর্ত্তন হইয়া বাক্যবন্ধ, জ্ঞানলোপ ও ওষধ গ্রহণে অসমর্থতা প্রভৃতি পরিলক্ষিত হইলে, এই নস্য তাহার নাসারন্ধ মধ্যে ঢালিয়া দিবে এবং যাহাতে এ ঔষধ নাসারস্ক দারা উদরে প্রবেশ করে, তৎপ্রতি লক্ষ্য রাধিবে। সমস্ত উষধ উদরে প্রবিষ্ঠ না হইয়া কিছমাত্র প্রবিষ্ঠ হইলেও উপকার হয়। • ৰচাদিনতা। এক্ততবিধি ৫৬ পৃষ্ঠায় ক্ৰষ্টব্য।</p>
+<p>মহেন্দ্রসূর্য্যরস। অর্দিত, অপতত্ত্রক, অপতানক, অন্তরায়াম, বহি- শ্বায়াম, ধহুউজার, মুকত্ব, মিন্মিনত্ব প্রভৃতি বাতরোগে সহসা বাক্বন্ধ, জ্ঞান- লোপ এবং অবস্থার পরিবর্ত্তন অর্ধাৎ ঔষধ গ্রহণে অসমর্থতা প্রভৃতি লক্ষণ পরিলক্ষিত হইলে, রোগীর নাসারন্ধে এই ঔষধ ঝিহুকে গুলিয়া ঢালিয়া দিবে, এবং যাহাতে অভ্যন্তরে প্রবেশ করে, এইরপ ব্যবস্থা করিবে। ইহা</p>
+<p>680 ব্যবহারে রোগীর জ্ঞান জন্ম এবং প্রলাপাদি দুরীভূত হয়। এই ঔষধ রোগের প্রথমাবস্থায় প্রযোজ্য।</p>
+<p>মহেন্দ্রস্থ্যরস। প্রস্তুতবিধি ৫৫ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>সৈন্ধবাদিনস্ত। অন্তরায়াম, বহিরায়াম, আর্দিত, অপতন্ত্রক, ধহুষ্ট- ষ্কার ও অপতানক প্রভৃতি বাতরোগে রোগীর বাক্যবন্ধ, জ্ঞানলোপ, প্রভৃতি অস্বাভাবিক অবস্থা সহসা পরিলক্ষিত হইলে, এই নস্থ রোগীর নাসিকামধ্যে ফুৎকার দিয়া বা জলে গুলিয়া প্রবেশ করাইবে, যাহাতে উদরস্থ হয়, এরপ ভাবে প্রয়োগ করা বিধেয়।</p>
+<p>সৈম্বাদি নহা। প্রস্তুত্বিধি ৫৬ প্রচায় দ্রষ্টব্য।</p>
+<p>চতুভু জরস। অর্দিত, অপতন্ত্রক, অপতানক, অন্তরায়াম, বহিরায়াম, ধনুষ্টকার ও মুকত্ব প্রভৃতি বাতরোগে বাতশ্রেম্বার প্রকোপ বশতঃ রোগীর চৈতন্ত-লোপ, বাকবন্ধ ও হস্তপদাদির আক্ষেপ প্রভৃতি অবস্থার পরিবর্ত্তন সহসা পরিলক্ষিত হ'ইলে, নস্ত প্রয়োগ দ্বারা রোগ্যীর জ্ঞানসঞ্চার করিয়া এই ঔষধ তালের শাধার রস ও মধুসহ তাহাকে সেবন করিতে দিবে। পক্ষাঘাত ও সর্বাঙ্গবাত প্রভৃতি রোগের প্রথমাবস্থায় বাতশেষ্মার প্রকোপ বশতঃ অবস্থান্তর পরিলক্ষিত হইলে, ইহা সেবন করান কর্ত্তব্য। চতুভূ লি রস। প্রস্তাতবিধি ৪৪ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>বাতকুলান্তক। অন্দিত, অপতন্ত্রক অপতানক, অন্তরায়াম, বহি- রায়াম, ধহুষ্টকার, মুক্ত্র ও মিন্মিনত্র প্রভৃতি বাতরোগে বাক্বন্ধ ও সহসা চৈতন্সলোপ প্রভৃতি লক্ষিত হইলে নস্ত প্রয়োগ দ্বারা রোগীর জ্ঞানসঞ্চার করিয়া এই উষধ তালের শাধার রস ও মধুসহ বা আদার রস ও মধুসহ তাহাকে সেবন করিতে দিবে। অবস্থাভেদে বেড়েলার রস ও মধুসহ সেবন করা যায়। বাতকুলান্তক। প্রস্তুতবিধি ৫৮ পৃষ্ঠায় স্রষ্টব্য।</p>
+<p>ত্রৈলোক্যচিন্তামণি। অর্দ্ধিত, অপতন্ত্রক, অপতানক, অন্তরায়াম, বহিরায়াম, ধন্নইঙ্কার ও আক্ষেপক ইত্যাদি বাতরোগে রোগীর চৈতন্তলোপ, বাক্বন্ধ প্রভৃতি অবস্থার পরিবর্ত্তন সহসা পরিলক্ষিত হইলে, নস্ত প্রয়োগদ্বারা</p>
+<p>আয়ুক্ষেদ-শিক্ষা 300 রোগীর জ্ঞান সঞ্চার করিয়া এই ঔষধ তালের শাধাররস ও মধুসহ সেবন করিতে দিবে। পক্ষাথাত, বাহুশোষ ও অববাহুক প্রভৃত্তি রোগের পুরাতন অবস্থায় ইহা অন্ধূপান-বিশেষের সহিত প্রয়োগ করা যাইতে পারে।</p>
+<p>ব্ৰৈলোক্যচিন্তামণি। প্ৰস্তুতৰিধি ৫৯ পৃষ্ঠায় দ্ৰষ্টব্য।</p>
+<p>বাতরোগে-পথা।</p>
+<p>ষাতরোগে অবস্থাভেদে পথ্য নিরপণ করা কর্ত্তব্য। সমস্ত রোগেই কেবল মাত্র রোগের প্রতি লক্ষ্য না করিয়া ব্যক্তিভেদে ও দেশভেদে পথ্য নিরপণ করা উচিত। আক্ষেপক, অপতন্ত্রক, পক্ষাঘাত ও মন্সান্তন্ত প্রভতি কষ্টকর বাতরোগ সমূহের প্রথমাবস্থায় রোগীকে কথনও অন্নভোজন করিতে দিবে না। সন্ধিবাত, পৃষ্ঠগতবাত ও রসগতবাত প্রভূতি রোগে রোগী সম্যক- ক্লপে আক্রান্ত না হইলে, রোগের প্রথমাবস্থায়ও অন্নব্যবস্থা করা যাইতে পারে। কিন্তু এ সমন্তবাতরোগ প্রবল হইলে, অন্নভোজন বন্ধ করিতে হয়। বাতরোগের আক্রমণ কালে অর্থাৎ বায়ুর বিকার লক্ষিত হইলে, যবমণ্ড, সাগু, মূলায়ুৰ, বা অন্নমণ্ড প্ৰভৃতি পথ্য অবস্থাভেদে সেবন করিতে দিবে। বায়ুজনিত বিকার নিরন্ত হইলে, পুরাতন তণ্ডুলের অন্ন, কুলথকলায়ের যুষ, এবং ছাগ, কুরুট, মুগ ও তিত্তিরিপক্ষী প্রভৃতির মাংসযুব, রোহিত, মাণ্ডর, শিঙ্গি, বান, পাব দা, দিলিনা, কই, বেলে, খলিসা এবং অত্যাত ক্ষুদ্র মৎস্তের ঝোল, পটোল, শব্জিনা, বেগুণ, রদোন ও গন্ধতাহুলে প্রভৃতির তরকারী রোগীকে ভক্ষণ করিতে দিবে। পুষ্টিকারক দ্রব্য অর্থাৎ ঘৃত, গব্যহয়, আয়, পাকা তাল, খেরুর, কিস্মিস্, হুগ্ধ ও ম্বত প্রভূতি বলকারক পথ্য বাতরোগে সর্বদা প্রয়োগ করিবে; বিশেষতঃ প্রমেহ বা ধাতৃক্ষয়াদি জন্ত বাতরোগে রোগীকে বলকারক পথ্য প্রদান না করিলে, কোনও উপকার পাওয়া যায় না। হুতিকাশ্রিত বা উদরাময়াশ্রিত বাতে রোগীকে কেবলমাত্র ষলকর পথ্য প্রদান না করিয়া রোগীর অবস্থা বিবেচনা পূর্বক মূলীভূত্ত রোগ প্রশমক পথ্য প্রয়োগ করা আবশ্রক। উদ্বরাময়রোগে ধারক অথচ ধলকারক পথ্য প্রদান করিবে।</p>
+<p><em>Scan pages 68–161 of the <a href="https://archive.org/details/20260811_20260811_1940">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p78-1">
+<p>শরীরের হর্ববলতা, অবসন্নতা, তন্তা, ও মুখের বিরসতা প্রকাশ পায়।</p>
+<p>পিত্তাশ্রিত উদান বায়ুর লক্ষণ। উদানবায় পিততে আশ্রয করিলে, দাহ, মৃল্ফ্র্রি, ভ্রম ও ক্লান্তি প্রকাশ পায়।</p>
+<p>কফাল্রিত উদান বায়ুর লক্ষণ। উদানবায় কফাল্রিত হইলে, ষর্শ্মরোধ, বিষাদ, অগ্নিমান্য ও শীত প্রকাশ পায়।&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>অববাত্তক। অববাহুকবাতব্যাধির প্রথমাবস্থায় পুর্ব্ববৎ শঙ্করস্বেদ এবং অবস্থাবিশেষে অন্তান্স ন্নিদ্ধস্বেদ প্রদান করা কর্ত্তব্য। কিন্তু এই রোগে বালুকা প্রভৃতি দ্রব্যদ্বারা রুক্ষবেদপ্রদান কর্ত্তব্য নহে। সর্ব্যাবস্থায় সিশ্ধবেদ প্রয়োগ&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>রু হৎ যোগরাজগুগুগুরু। ওঁঠ, পিপুল, মবিচ, হরীতকী, আমলা বহেড়া, আকনাদি, শুল ফা, হরিলা, দারুহরিলা, বন্যমানী, বচ, হিং, খনে, গজপিপ্ললী, ছোটএলাইচ, শঠা, খনে, বিট্লবণ, সৌবর্চলবণ, সৈত্ধবলবণ, গিপুলমুল, দায়চিনি, এলাইচ, তেজপাতা, শাগেখর, কুত্রপত্র তুলসী, লোহ, ধুনা, গোক্ষুর, রাল্লা, আতইম, ওঁত, যবক্ষার, অল্লবেতস, রক্তচিতা, কুড়, চৈ, মহাদা, দাড়িম, এরঙমূল, অখগন্ধা, তেউড়ীমূল, কুলওঁঠ, দেবদারু, रुत्रिजा, कट की, मूर्का, बलाखुमूत, इत्रांलडा, विखन, मध्छन्न, यमांमी, वानकहाल ७ अल, धहे বৃহৎ সিংহনাদ গুগুগুলু। হরীতকী, আমলা, বহেড়া, ইহাদের প্রড্যেকে /২ সের, জল&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-1">
+<p>সের, শেষ ২ঃ সের। এই ক্রাথ ছাকিয়া লইয়া উহার সহিত শোধিত গুগুগুসু ৬৪ তোলা ও সর্যপতৈল /২সের প্রদান করিয়া যথানিয়মে পাক করিবে, পাকাবসালে ঊঁঠ, পিঞ্চলী- মরিচ, হরীতকী, আমলা, বহেড়া, মুথা, বিড়ঙ্গ, দেবদাক্ষ, গুলঞ্চের পালো, রক্তচিতা, তেউড়ী- মল, দন্তীমল, গজপিপুল, ওল, মানকচু, রস ও গন্ধক, ইহাদের প্রত্যেকের ৪ তোলো এবং শোধিত সহস্ৰ জৈপালবীজচুৰ্ণ উহাতে প্ৰদান করিবে। মাত্রা /০ জানা হইতে ৮০ জানা।</p>
+<p>অমৃতাগুগুজু। কুপিতবাঁ বন্তগত হ'লে এবং দেছের বিবর্ণতা, অত্যস্ত বেদনা, দেহের উত্তাপ, আলা ও স্থানে স্থানে ব্রণের উৎপত্তি প্রভৃতি&#160;<a class="footnote-backref" href="#fnref:p129-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p138-1">
+<p>করিয়া মুদ্র অগ্নিতে নাড়িবে এবং উষ্ণ হইলে নামাইয়া উহার সহিত হরীতকী চর্ণ ৬ তোলা মিজিত করিবে। মাত্র প্রথম দিন গ রতি দিবে, অনন্ধর প্রতিদিন &gt; রতি মাত্রায় বুদ্ধি করিয়া ২১ রতি পর্য্যস্ত প্রয়োগ করিবে।&#160;<a class="footnote-backref" href="#fnref:p138-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-1">
+<p>वन, भूषि ७ वीर्यावर्द्धक। अन्भगन- उक्रव्या।</p>
+<p>জখগজামৃত। গব্যমৃত /৪ দের। বর্থানির্যে মুদ্র্র্ণিক করিবে। কাধ্যদ্রব্য--নৃতন সমস উଷ୍ଣ । ছাগলাত্তঘুত। গব্যযুত /৪ সের। যথানিয়মে মুচ্ছাপাক করিবে। কাথ্যস্তব্য--চর্ম, गुंक ७ नथांकि विशीन नशूरतक हारगंत सारन ( (गोंडेलीवक ) /७। (मंत्र এवर विवहाल, लोगा- হাল, পান্তারীছাল, পারুলহাল, গণিয়ারী, শালপাণী, চাকুলে, বৃহতী, কণ্টকারী ও গোক্ষুর; এই সকল দ্রব্য প্রত্যেকে দশ ছটাক, একটা পাত্রে রাখিয়া ৬৪ সের জলে পাক করিবে এবং&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-1">
+<p>সের অবশিষ্ট থাকিতে ছাকিয়া লইবে। গব্যছন্ধ চারি সের। শতমুলীরস চারি সের। কল্প- त्रया-छोतक, अरछक, (यन, यशायन, कारकाली, कोतकारकालो, छोतछो, राष्ट्रिययू, अकि, दुक्ति&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>সের। হক্ষ /৪ সের। দখি /৪ সের। কক্ষরব্য-বেডেলা, রক্তচিতা, সৈকাব, পিপুল, আন্ত- ইষ, রাক্মা, চৈ, অগুরু, রন্ডচিতা, রন্ডচন্দন, বচ, কুড়, গোছুর, ওঁঠ, কুড়, শঠী, বেলছাল, ওল হা, তগরণাত্রকা ও দেবদারু; এই সকল ত্রব্য সমভাগে মিলিত /&gt; সের। থথানিয়থে তৈলগাক করিয়া ছাকিয়া লইবে।&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-1">
+<p>লের। কুলগুঁঠ ও কুলথকলায় সমভাগে খিলিত ১৬ লের, জল ১২৮ লের, শেষ ৩২ (मन्न । कब्छवा---- टेंग्वर, चशुक्र, (चण्ड्रमा, गतनकार्ठ, (मरनाक्र, मश्चिर्ठा, त्रक्राम्मन, कूड्, धना- ইচ, ভগরণাচুকা, এটামাংসী, শৈলল, ডেলপত, পিওজগরষ্ল, ভামালতা, ৰচ, শতম্লী, অধপত্ম, করা কর্ত্তবা। বায়ুচ্ছায়াসুরেন্দ্রতৈল। তিলতৈল /৪ সের। কাথ্যক্রব্য--বেড়েলা ১২॥• সের, জল ৬৪ (मत, त्यंव ১७ मत्र । विवहाल, त्यांगाहाल, गांछांत्रीहाल, पांक्रलंहाल, गणिव्रांत्रीहाल, यांलगांगी, চাকুলে, বৃহতী, কণ্টকারী ও গোক্ষুর, ইহাদের প্রত্যেকে /১া সের, জল ৬৪ সের, শেষ &gt;৬ সের। কক্ষরব্য-মঞ্জিষ্ঠা, রক্তচন্দন, কুড়, এলাইচ, দেবদাকু, শৈলজ, সৈক্ষবলবণ, মাৰকলাই /8 সের, বিৰছাল, শোণাছাল, গান্তারীছাল, পারুলছাল, গণিয়ারী, শালপাণী, চাহুলে, বৃহতী, कण्ठकांशी, ও গোকুর, ইহাদের প্রত্যেকে /IId+ দশছটাক এবং পুটলীবদ&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>বাতগঙ্গকেশরী। রস, গন্ধক, অভ্র, লোহ, রপা ও হরিতাল ; এই সকল দ্রব্য প্রভ্যেকে&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-2">
+<p>তোলা, বামনহাটী, গুঁঠ, বেড়েলা, খনে, কট্ফল, ও হরীতকী ; এই সকল জ্রব্য প্রত্যেকে- &gt; তোঙ্গা, মুক্তা, প্রবান, স্বর্ণসিন্দুর, বিষ, ইহাদের প্রত্যেকের ॥• তোলা গ্রহণপূর্বক একত্র মর্দন করিয়া পানের রসে গ বার, নিসিন্দাপাতার রসে গ বার এবং ভ্লারালের রসে গ বার ভাবনাদিবে। বটী ২ রতি।</p>
+<p>বাতরোগে—-আধান এবং তঙ্জনিত মল ও মূত্ররোধ-</p>
+<p>চিকিৎসা।</p>
+<p>ত্ৰিকটুকান্তাবৰ্ত্তি। আশ্বান, প্ৰত্যাশ্বান, উৰ্দ্ববাত, পৰ্কাশয়গতৰাত&#160;<a class="footnote-backref" href="#fnref:p156-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. হিক্না ও শ্বাস-চিকিৎসা।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. হিক্না ও শ্বাস-চিকিৎসা।
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. উন্মাদরোগ-চিকিৎসা।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. উন্মাদরোগ-চিকিৎসা।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

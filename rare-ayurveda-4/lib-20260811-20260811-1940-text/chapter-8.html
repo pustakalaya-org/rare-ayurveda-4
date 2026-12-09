@@ -1,0 +1,628 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-20260811-20260811-1940-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. উন্মাদরোগ-চিকিৎসা। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. উন্মাদরোগ-চিকিৎসা।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্বেদ শিক্ষা ৩য় খন্ড (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্ব্বেদ-শিক্ষা। তৃতীয় খণ্ড।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+সূচিপত্র।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+“আয়ুর্ব্বেদ-শিক্ষার” প্রশংসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্ব্বেদ-শিক্ষার পরিশিষ্ট।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্ক্বেদ-শিক্ষা। তৃতীয় খণ্ড।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. হিক্না ও শ্বাস-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. বাতব্যাধি-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. উন্মাদরোগ-চিকিৎসা।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. উন্মাদরোগ-চিকিৎসা।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 উন্মাদরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. অপস্মাররোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. মুচ্ছ বিরাগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. আমবাত-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বাতরক্ত-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. উরুন্তন্তরাগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. শূলরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. উদাবর্ত্ত ও আনাহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. হন্দোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বৃদ্ধি, অন্ত্রবৃদ্ধি ও ভ্রগ্নরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. শ্লীপদরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. কার্শ্য, স্থৌল্য ও মেনোরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. শীতপিত্ত, উদর্দ্ধ ও কোঠরোগ-চিকি ৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. উপদংশ ও ফিরঙ্গ-চিকিৎস।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. গলগশুদিরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ভগন্দর-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 উন্মাদরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-">Chapter 3: উন্মাদরোগ-চিকিৎসা।<a class="headerlink" href="#chapter-3-" title="Permanent link">&para;</a></h1>
+<h2 id="31-">3.1 উন্মাদরোগ-চিকিৎসা।<a class="headerlink" href="#31-" title="Permanent link">&para;</a></h2>
+<p>উন্মাদরোগ-চিকিৎসা।</p>
+<p>উন্মাদরোগের সাধারণ লক্ষণ। বুদ্ধিভংশ, মনের অস্থিরতা, ব্যাকু लिङनित्व पर्मन, अधीत्रठा, अम्बन वांका-अखाग ७ क्षमायत मुळठा, अहे म्मल উন্যাদরোগের সাধারণ লক্ষণ।</p>
+<p>বাতিক উন্মাদরোগের লক্ষণ। বাতিক উন্মাদ রোগী কখন কখন ঈষৎ হাস্থ, নৃত্য, গীত, অত্যধিক বাক্যালাপ, অঙ্গচালনাও ক্রন্সনাদি করে এবং তাহার শরীরের রশতা, কর্কশতা ও অরুণবর্ণতা লক্ষিত হয়। আহার জীর্ণ হইলে, এই রোগ রদ্ধিপ্রাপ্ত হয়। রুক্ষ, অয় ও শীতরুদ্রব্য সেবন এবং বিরেচন, ধাতুক্ষয় ও উপবাসাদিদ্বারা অত্যস্ত বায়ুরুদ্ধি হইয়া চিন্তাযুক্ত হৃদয়কে আশ্রমপূর্বক অবিলম্বে বুদ্ধি ও স্মৃতি বিনষ্ট করিয়া বাতিক উন্মাদ জনায়।</p>
+<p>পৈত্রিক উন্মাদরোগের লক্ষণ। পৈত্তিক উন্মাদরোগে রোগীর অসহিষ্ণৃতা, মৌখিক জাঁকজমক, উলঙ্গভাব ও শরীরের পীতাতা দৃষ্ট হয়। অন্তলোক দেখিলে রোগী ভয় পায় ও লুরুায়িত হয়। সর্বদা তাহার শরীর উষ্ণ, দাহান্বিত ও ক্রোধযুক্ত থাকে, ছায়াতে অবস্থান করিতে এবং শীতল। অর ও পানীয় সেবন করিতে অভিলাষ জন্মে। আহারের পচ্যমান অবস্থায় এই রোগ বৃদ্ধিপায়। কটু, অজীর্ণকারক, অমরসযুক্ত, পিতত্বর্দ্ধক ও উষ্ণ- গুণবিশিষ্ট দ্রব্য সেবনদ্বারা সঞ্চিত ও কুপিতপিত্ত হৃদয়কে আশ্রম্বপূর্বক পৈত্তিক উন্মাদ উৎপাদন করে।</p>
+<p>শ্রৈস্থিক উন্মাদরোগের লক্ষণ। গৈমিক উন্মাদরোগে রোগীর ম্বরবাক্যকথন, আহারে অরুচি, স্ত্রীতে আসন্তি, জনশৃত্তস্থানে থাকিতে ইচ্ছা, নিস্তাধিক্য, বমন, লালাস্রাব এবং শরীরের চর্ম্ম, মৃত্র, নেত্র ও নখাদির শুক্লতা পরিলক্ষিত হয়, পরস্তু আহার করিবামাত্র এই রোগ বৃদ্ধি হইয়া থাকে। স্বন্থ- শরীরে ব্যায়ামাদি পরিশ্রম না করিলে, অত্যধিক ভোজনদারা পিত্তের সহিত কফ হৃদয়কে আশ্রমপূর্বক ব্বন্ধি ও স্বৃতিকে বিনষ্ট এবং চিন্তকে যোহিত করে, ধিই জন্সই শ্লৈত্মিক উন্মাদ উৎপন্ন হয়।</p>
+<p>আয়র্কেন-শিক্ষা। ৬৩২</p>
+<p>সামিপাতিক উন্মাদরোগের লক্ষণ। ত্রিদোষাশ্রিত উন্মাদরোগে উপরিউক্ত বাতিক, পৈত্তিক ও গ্লৈন্মিক উন্মাদরোগের লক্ষণসকল মিলিত- ভাবে প্রকাশ পাইয়াথাকে। এই রোগ অসাধ্য। বাতিক, পৈত্তিক ও দৈষিক উন্মাদের কারণসমূহ মিলিত হইলে, সারিপাতিক উন্মাদ জন্ম।</p>
+<p>মানসিকচুঃথজনিত উন্মাদের লক্ষণ। মানসিকহুঃধজ্ঞ উন্মাদ- রোগে রোগী সময় সময় জ্ঞানশুক্ত হইয়া মনোগত গোপনীয় কথা প্রকাশ করে এবং গান. হাস্স বা রোদন করিতে থাকে।</p>
+<p>বিষজ্ঞনিত উন্মাদের লক্ষণ। বিষজ্ঞ উন্মাদে রোগীর চক্ষদর্য রক্তবর্ণ, মূধ রুষ্ণবর্ণ, বল, ইন্দ্রিয় ও কান্তি বিনষ্ট হয় এবং রোগী অত্যন্ত ক্লাস্তযুক্ত ও মৃত্যুমুখে পতিত হইয়া থাকে।</p>
+<p>দেবাদিকত উন্মাদের সামান্য লক্ষণ। দেবাদিরত উন্মাদরোগে রোগীর অমামুযিকবাক্য, পরাক্রম, তেজ; বল, বুদ্ধি, স্মৃতি ও শিল্পজান প্রকাশ পাইয়া থাকে এবং রোগের প্রকোপ ও প্রশমনকালের নিশ্চয়তা থাকে না।</p>
+<p>দেবাদিকত উন্মাদের বিশেষ লক্ষণ। দেবাবিষ্ট উন্মাদরোগে রোগী সভই, শুদ্ধচিত্ত, নিদ্রারহিত, তেজন্বী, অবিচলিত নয়নযুক্ত ও ব্রাহ্মণ পরায়ণ চয় এবং উৎকৃষ্ট সুগন্ধি দ্রব্য, মাল্য ধারণ ও বিশুদ্ধ সংস্কৃত ভাষা উচ্চারণ করে, পরস্ত কোন ব্যক্তি সমীপবর্তী হইলে তাহাকে বরপ্রদান করিয়া থাকে।</p>
+<p>रेक्ठांतिके छेन्नांत्र लक्ष्ण। देल्छांतिहे छेन्नांत्रांश वांक्र. গুরু ও দেবতার দোষবর্ণন, খর্ম্ম, চক্ষুর উজ্জলতা, ভয়শুরুতা, রোগীর ককার্য্যে- আসন্তি, চুষ্টশ্বভাব ও অন্নপানে অসন্তুষ্টি ইত্যাদি লক্ষণ প্রকাশ পায়।</p>
+<p>গন্ধব্বাবিষ্ট উদ্মাদের লক্ষণ। গন্ধর্কাবিষ্ট উন্মাদরোগে রোগীর অন্তঃকরণ সর্বনো প্রফুল থাকে। জলব্যাগু নদীর ডটে বা বনমধ্যে অবস্থান করিতে ইচ্ছা জন্মে। রোগী স্বীয় আচার প্রতিপালনে তৎপর এবং গীত, স্থগন্ধ দ্রব্য ও মাল্যাদিতে অস্থায়ত হয়, পরস্ত নৃত্য ও অস্থলৈঃম্বরে মধুর হান্স করিতে থাকে।</p>
+<p>500</p>
+<p>যক্ষগ্রহাবিষ্ট উন্মাদের লক্ষণ। যক্ষগ্রহজনিত উন্মাদে রোগীর চক্ষদ র তাদ্রবর্ণ হয় ও ঐ ব্যক্তি মনোরম হক্ষ বস্ত্রপরিধান করে এবং স্বভাবজ্ঞ গন্থীর প্রকৃতি, দ্রুতগমনশীল, অল্প বাক্য প্রয়োগকারী, ধৈর্য্যগুণ সম্পন্ন ও তেজন্বী হয়, পরস্তু কাহাকে কোন বস্তু দান করিব ইত্যাকার বাক্য প্রয়োগ করে।</p>
+<p>পিতৃগ্রহজন্য উন্মাদের লক্ষণ। পিতৃগ্রহন্ধনিত উন্মাদে রোগী প্রশান্তচিন্তে দক্ষিণস্বন্ধে উত্তরীয় গ্রহণ এবং কুশ বিস্তীর্ণ করিয়া তত্বপরিভাগে পিত উদ্দেশে জল ও পিণ্ড প্রদান এবং পিতৃলোকের উপর যথোচিত ভক্তি প্রকাশ করে, পরন্ত মাংস, তিল, গুড় ও পারস প্রভৃতি ভক্ষণেচ্ছ হয়।</p>
+<p>নাগাবিষ্ট উন্মাদের লক্ষণ। সর্পাবেশ জনিত উন্মাদে রোগী সর্পের ন্থায় বক্ষে তর দিয়া ভূমিতে বিচরণ করে, কখনও বা জিহ্বাদ্বারা ৬ষ্ঠ- প্রাস্ত পুনঃপুনঃ লেহন করিতে থাকে, পরন্ত সর্বদা ক্রোধযুক্ত এবং খ্নত, মধু, ত্বন্ধ ও পায়স ভোজন করিতে অভিলাধী হইয়া থাকে।</p>
+<p>রাক্ষসাবিষ্ট উন্মাদের লক্ষণ। রাক্ষসগ্রহজনিত উন্মাদে রোগী মাংস, রক্ত ওন্মদ ভক্ষণে অভিলাধী, নির্লজ্জ, অত্যস্ত নিষ্ঠুর, অতি বলবান্, ক্রোধান্নিত এবং অতি সাহসী ও শুদ্ধাচারে বিশ্বেষ ভাবাপন্ন হয়, পরস্তু রাত্রিতে বিচৰণ করিয়া থাকে।</p>
+<p>ব্রহ্মরাক্ষসাবিষ্ট উন্মাদের লক্ষণ। ব্রহ্মরাক্ষসগ্রহ জনিত উন্মাদে রোগী দেবতা, ব্রাহ্মণ এবং গুরুজনের প্রতি বিষ্বেষ্ট ভাবাপন্ন হয়, বেদ ও বেদাঙ্গের নিন্দাও আত্মণীড়াজনক কার্য্য করে অথচ অন্তের হিংসা করে</p>
+<p>পিশাচাবিষ্ট উন্মাদের লক্ষণ। পিশাচগ্রহ জনিত উন্মাদে রোগী উলঙ্গ ও রুশ হয়, পরষ অংখচ বিরুদ্ধ বাঁক্য প্রয়োগ করে, ছুর্গন্ধ ও অংশুচি- পরতন্ত্র হইয়া থাকে, সর্ব্বপ্রকার অন্নপানীয় ভোজনে লোলুপ হয়, বহুভোজনে সমর্থ এবং জনশৃত্ত স্থানে অথবা বনে অবস্থান করিতে ইচ্ছুক হয়, বিরুদ্ধকার্য্যে চেষ্টিত ও ভীত হইয়া রোদন করে।</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 508</p>
+<p>দেবাদিগ্রহাবেশ সময়। দেবগ্রহ পুর্বিগতে, অস্বরগ্রহ সন্ধ্যাকালে ও প্রাতঃকালে, গন্ধর্বগ্রহ অষ্টমীতে, যক্ষগ্রহ প্রতিপদতিথিতে, পিতগ্রহ অমা- বস্যায়, সর্পগ্রহ পঞ্চমীতে,রক্ষোগ্রহ রাত্রিতে এবং পিশাচগ্রহ চতুর্দশীতে মন্তব্য- শরীরে প্রবেশ করিয়া থাকে।</p>
+<p>উন্মাদরোগের অসাধ্য লক্ষণ। যে উন্মাদ ব্যক্তির দ্রুতবেগে গতি, চক্ষদ্ব বিস্তুত ও ফেণ সংযুক্ত ব্যন হয় এবং যে রোগী নিদ্রাপরবশ হইয়া কম্পিত কলেবরে ভূমিতে পতিত হয়,তাহার রোগ অসাধ্য। যে উন্মাদ- রোগী হন্তী, পর্বত বা বৃক্ষ হইতে সহসা বিচ্যুত হয়, তাহার মৃত্যু হয়। দেবাদি- গ্রহারিষ্ঠ উন্ম:দরোগ ত্রয়োদশ বর্ষ অতীত হইলে, অসাধ্য হইয়া থাকে।</p>
+<p>উন্মাদরোগ-চিকিৎসা-বিধি।</p>
+<p>উন্মাদরোগে বায়ু, পিত্ত ও শ্লেমা প্রকুপিত এবং বর্দ্ধিত হইয়া বুদ্ধির স্থান হাদয় ও মনোবহা ধমনীকে আশ্রম পূর্বক চিত্তের বৈকল্য উৎপাদন করিয়া থাকে, এই জন্সই ইহাকে উন্মাদরোগ কহে। উন্মাদরোগ মানসিক ব্যাধি, শারীরিক ব্যাধি নহে। অন্তান্যরোগে বায়, পিন্তাদি প্রকুপিত হইয়া রস, রক্তাদি ধাতু ও শারীরিক অন্যান্য যন্ত্রকে আশ্রয় করিয়া থাকে, কিন্তু উন্মাদ- রোগে বাতাদি দোষ মনোবহা ধমনীকে আশ্র করে, এই জন্যই চিন্তের অন্থিরতা প্রযুক্ত বুদ্ধিরুত্তি বিপধগামী হয়, অতএব অন্যাত্ত রোগের ত্যায় এই রোগেও প্রকুপিত বাতাদি দোষ প্রশমিত না হইলে মনোত্বতির স্থিরতা হয় না। দেবাদি গ্রহাবিষ্ট উন্মাদরোগে বাতাদি দোষের প্রকোপ সম্যক প্রকারে লক্ষিত হয় না, ঐ সমস্ত উন্মাদরোগ মাঙ্গলিক কার্য্য অর্থাৎ যজ্ঞ, হোম ইত্যাদির দ্বারাই প্রশমিত হইয়া থাকে।</p>
+<p>বাতাদি দোষ বিবিধ কারণে বর্দ্ধিত হইয়া রন্ধ ও তমোগুণ বহুল ব্যক্তির হুদয়ন্থিত ধমনী আশ্রয় পূর্ব্বক বুদ্ধিরন্তির বিপর্য্যয় ঘটায়। বহুবিধ কারণে এই রোগ জন্মে, কিন্তু অস্বাভাবিক উপায়ে বা দীর্ঘকাল গুক্রক্ষয়, অভিলবিত দ্রব্যের অভাব কিন্ধা অক্সান্ত যে সমস্ত কারণ উন্মাদরোগের উৎপাদক স্বরূপ পশ্চাৎ বর্ণিত হইবে,সেই সমস্ত কারণ অনেকস্থলে পরিলক্ষিত হইলেও সর্ব্বত্রই</p>
+<p>উন্মাদরোগ-চিকিৎসা।</p>
+<p>1504 উন্মাদরোগ উৎপন্ন হয়না। বিরুদ্ধ দ্রব্য (ক্ষীর মৎস্থাদি) বা বিষাক্ত অন্ন- ভোজন, সাধ্যাতিরিক্ত যানসিক পরিশ্রম, দেবতা, গুরু ও ব্রান্ধণ কর্তৃক অভি- শাপ এবং ভন্ন বা হর্ষজন্ত মনোবিত্রংশ ও মদ, গাঁজা, আফিং, ধুতুরা প্রভৃতি .সেবন, এই সকল কারণে বিভিন্ন প্রকার উন্মততা প্রকাশ পায়। মস্তিষ্কের বিবিধ যন্তের পীড়া ও বিৰিধরোগ হইতে পরিণামে মন্তিষ্কবিরুতি জন্মিতে পারে। স্ত্রীজ্ঞাতি পুরুষজাতি অপেক্ষা প্রায়শঃ এই রোগে আক্রান্ত হয়। বয়সের মধ্য সময় অর্থাৎ স্ত্রীলোকগণ ২০1২৫ ছইতে ৩৫/০৬ বৎসর এবং পুরুষ ২০।২৫ হুইতে ৪০।৫০ বৎসর পর্য্যন্ত এই রোগে আক্রান্ত হুইয়া থাকে। ঋতুসমূহের মধ্যে গ্রীগ্ন ও বসস্ত এই চুই ঋতুতে উন্মাদরোগের সমধিক প্রাচ্ন- র্ভাব দৃষ্ট হয়।</p>
+<p>শিক্ষার দোবে অনেক সময় মস্তিষ্কবিকার হইতে দেখা যায়। শিক্ষাদোষ নানাপ্রকার। বালকদিগকে অল্লবয়সে সর্বাদা মানসিক পরিশ্রমে নিযুক্ত করা অতি গহিত কাৰ্য্য, ইহা হইতে কিছুকাল পরে মন্তিদ্ধ অতি দুর্বাল হইয়া পড়ে এবং অনেকের মস্তিঙ্গবিরুতি জন্মে। আবার বাল্যকালে পিতা মাতা সন্তানকে কঠোর শাসনাধীনে রাখিলেও বালকের মানসিক রুতি এতদুর পরিবর্ত্তিত হয়, যে অনেকের আত্মহত্যা করিতে ইচ্ছা জন্ম বা অনেকে উন্মাদগ্রস্ত হইয়া থাকে। বালকেরা স্বভাবতই অফুকরণপ্রিয়, স্নতরাং পিতা মাতার কুপ্রবৃত্তি, মিথ্যাবাদিতা, স্বতাবের উগ্রতা ও প্রবঞ্চনা প্রভৃতি দোষ সহজেই অন্মকরণ করিয়া থাকেও বাল্যকাল হইতে চরিত্রদোষ- বশতঃ পরিণতাবস্থায় অনেকের ক্ষিগুতা দৃষ্ট হয়; এই অবস্থায় সৎশিক্ষা ম্বারা চরিত্র পরিমাজ্জিত করা কর্ত্তব্য। ফলতঃ কুশিক্ষা মস্তিষ্ক বিরুতির একটী প্রধান কারণ, ইহা সহজেই অরুমান করা যায়। সন্ত্যতার উৎকর্ষা- পকর্ষবিষয়ে চিন্তা করিলে দেখা যায়, যে অসভ্য জাতি অপেক্ষা সভ্য জাতি</p>
+<p>উন্মাদরোগগ্রস্ত হয়, তাহার কারণ এই যে, সভ্যজাতি প্রায়শঃ জীবনযাত্র। নির্বাহ করিবার জন্ম যে সমস্ত কার্য্য করিয়া থাকে, তন্মধ্য অনেক স্থলেই মন্তিষ্ক অধিক পরিচালিত হইয়া থাকে। সভ্য</p>
+<p>সমাজে অনেকেই শিল্প, বিজ্ঞান ও অঙ্গশাস্ত্র প্রভৃতির উন্নতি-লাভ আকাজ্ঞায় সাধ্যাতীত চিম্বা করিয়া ধাকেন, এই অতিরিক্ত চিন্তার ফলে এই রোগ উৎপন্ন হইয়া থাকে। পিতামাতার পানদোষে উৎপন্ন সন্তান উন্মাদরোগগ্রস্ত হয়, গর্ভোৎপাদন কালে পিতা বা মাতা অথবা উভয়ে স্থরাপানে উন্মন্ত থাকিলে সস্তানের উন্মততা বা অঙ্গ-বিরুতি ঘটিতে পারে। স্ত্রীলোকদিগের গর্ভাবস্তা- প্রসবকাল অথবা স্তন্যদান কালে বিবিধ মানসিক পীড়াবশতঃ সস্তানের ঐ রোগ প্রকাশ পাইয়া থাকে। পুরুষের জননেন্দ্রিয়ের শক্তিহ্রাস এবং স্ত্রীলোকের গর্ভসঞ্চার-ক্ষমতা লোপ হইলে, মানসিক বিকার উপস্থিত হয়। মৃদ্ধ্বি অপস্থার, প্রস্বান্তে হুতিকারোগ বা গর্ভপ্রাব, প্রবল শ্বেতপ্রদর, রজোধিক, জরায়ুর স্থানচ্যুতি ইত্যাদি কারণে মানসিক বিকার হইতে ক্রমশঃ এই রোগ জন্মিতে দেখা যায়। যন্ধ্রা, আমবাতরোগে হস্তপদাদি সন্ধিতে প্রবল বেদনা, অনশন বশতঃ শারীরিক পুষ্টির অভাব, পুরাতন ভুর্জলজর, শরীরে রক্তাভাব, জ্বরাস্তে দেহে রক্তের হীনতাও উপদংশ প্রভৃতি রোগ হুইতে মানসিক পীডা উৎপন্ন হুইতে পারে।</p>
+<p>এইরপ মন্তিক্ষের বিরুতি যদিও সচরাচর দুষ্ট হয়, তথাপি যাবৎ রোগী অলৌলিক কাৰ্য্য ও অসম্বন্ধ বাক্যালাপ না করে, তাবৎ উহাকে কেহ উন্মাদ- মধ্যে গণনাকরে না। কিন্তু প্রকৃত পক্ষে উহা উন্নাদের মধ্যেই পরিগণিত; যেহেতু মন্তিষ্ক বিক্লতি হইতেই ক্রমশঃ উন্মাদরোগ জন্ম। পিতৃ মাতৃদোষে শ্বভাবতঃ যে সমস্ত মানসিক বিকারের লক্ষণ পরিব্যক্ত হয়, তাহার মধ্যে রোগের মূলকারণ অন্তুসন্ধান করিয়া চিকিৎসায় প্রারত হওয়া কত্তব্য। জ্ঞনেক স্তলে মূলীভূত কারণ নষ্ট হইলে, মানসিক বিরুতির হ্রাস হয়, আবার অনেক স্থলে দেহের যথারীতি পোষণ হইলে, ওষধভিন্নও রোগ গ্রাস পাইতে থাকে, কিন্তু পিতামাতার দোষে অথবা বাল্য ও যৌবন সময়ে মানসিক ব্বন্তির যে বৈপরীত্যভাব দৃষ্ট হয়, তাহা আত্মসংযম বা অভিলযিত পদার্থ প্রদান দ্বারা দূরীভূত হইতে পারে। কামাসজি, বিষয়াসজি, পানাসজি বা তন্ত্রপ অন্য কোন কারণে মানসিকবিকারবশতঃ উন্নাদ হইলে, রোগের কারণ অন্তুসন্ধান না করিয়া কেবলমাত্র বায়ুপিতাদিনাশক ঔষধ প্রয়োগ দ্বারা বিশেষ কোন উপকার হয় না। কামাসক ব্যক্তির আত্মসংযম বা কামপ্রবৃত্তি চরি- তার্থ করা, বিষয়াসক্ত ব্যক্তির বিষয়চিন্তা দুরীকরণ, পাশাসক্ত ব্যক্তির মন্তাদি পানের মাত্রাজমশঃ হ্রাস করা, এই সকল নিয়ম প্রতিপালনদারা রোগ</p>
+<p>609 দুরীভূত হয়। অন্তান্ত কারণ বশতঃ উন্নাদরোগের পূর্ণ লক্ষণ প্রকাশ পাইলে বায়, পিত্ত ও শ্লেমার যাহাতে ক্রমশং শমতা হয়, এইরূপ চিকিৎসা করা কর্ত্তব্য। উন্মাদরোগে যদিও তিন দোষ প্রকুপিত হয়, তথাপি বায়ুর প্রবলতাই প্রায়শঃ লক্ষিত হয়। রোগের প্রথমাবস্থায় ত্রিবিধ লোবের মধ্যে যে দোষ প্রবল থাকিবে, তাহারই নিবারণার্থ ঔষধ প্রয়োগ করা কর্ত্তব্য। বায় ও শেষা প্রকৃপিত হইলে, শ্লেষনাশক অধচ বায়ুর শমতাকারক ঔষধ প্রদান করা উচিত। একদোষ কুপিত হইলে, সেই দোষনাশক ঔষধ প্রয়োগ করিবে। বাতিক উন্মাদে স্নেহপান, পৈত্তিক উন্মাদে বিরেচন এবং শ্লৈষিক উন্নাদে বমন প্রশস্ত। তৎপর ঐ সকল ক্রিয়াদ্বারা শরীর সংশোধিত হইলে, বাতিক উন্মাদে মেহবস্তি, পৈত্তিকে নিরহণ ও শ্বৈষ্মিকে শিরোবিরচক জীব্র নস্ত প্রয়োগ করিবে। এইরপ চিকিৎসা দ্বারা রোগের অনেকাংশে লাঘব হয়। সাধারণতঃ দেশ ও কালভেদে বাতিক ও পৈত্তিক উন্নাদরোগীকে বিরেচনার্থ ঔষধ প্রদান করা কর্ত্তবা। উন্মাদরোগীর কোষ্ঠবদ্ধ থাকিলে বিবেচনা করিয়া সিংহনাদগুগুগুলু, ব্বহৎ সিংহনাদগুগুগুলু অথবা দশমূল কাথে এরগুতৈল প্রক্ষেপ দিয়া সেবন করিতে দিবে। এই ঔষধন্বারা রোগীর কোষ্ঠ- গুদ্ধি হইলে, শ্লেমপ্রধান শরীরে চতুভূজি বা বাতকুলান্তকরস প্রভৃতি ঔষধ রোগের প্রথমাবস্থায় ব্যবস্থা করিবে। কিন্তু বাতাধিক্য দৃষ্ট হইলে ত্রৈলোক্য- চিন্তামণি বা চিন্তামণি প্রভৃতি ঔষধ অরুপানভেদে প্রয়োগ করা উচিত। এই অবস্থায় ২৷৩ দিন অস্তর বিরেচক উষধ সেবন করাইলে বিশেষ উপকার হয়। রোগ ক্রমশঃ পুরাতন এবং রোগী পূর্ব্বাপেক্ষা প্রকৃতিস্থ হইলে. ত্রিশতীপ্রসারিণীতেল, শিবাতৈল বা মধ্যমনারায়ণতৈল প্রভৃতি রোগীর মন্তকে মালিশ করিয়া উষ্ণজ্জল শীতল করতঃ তাহাকে ন্যান করাইবে। তৎপর বোগী অনেকাংশে প্রকৃতিস্থ হাইলে, চৈতসন্থত, মহাচৈতসন্থত বা শিবান্নত প্রভতি সেবন করিতে দিবে।</p>
+<p>ধৈতিক উদ্যাদরোগীকে ছই তিন দিন অন্তর বিরেচনার্ধ ঔষধ সেবন করাইয়া লখানন্দরস, বীরেশ্বরস বা বাতকুলাস্তকরস প্রভৃতি ঔষধ দেশ ও কালভৈদে শ্লেমার অহবন্ধ থাকিলে, রোগের নৃতনাবস্থায় সেবন করিতে দিবে। বাতাস্থবন্ধ থাকিলে উন্মাদভঞ্জনরস বা বৃহৎ চিন্তামণি প্রভৃতি ঔষধ</p>
+<p>জায়র্বেদ-শিক্ষা। 300 असाम कतिरत। अटे व्यवशाय तागीत मखरक मधाम विकृटिन वा मधाम. নারায়ণতৈল প্রভৃতি মর্দন করিতে দিবে। রোগের পুরাতন অবস্থায় রোগী অনেকাংশে প্রকৃতিস্থ হইলে, শিবাত্মত ও মহাচৈতসত্মত প্রস্তুতি অতি উপ- কারী। দ্রৈশ্বিক উন্মাদরোগীকে প্রথমাবস্থায় অন্ন ভোজন না করাইয়া হুগ্ধসহ সাগু, যবমণ্ড প্রভৃতি পথ্য দিবে। অনস্তর কোষ্ঠগুদ্ধির জন্ত মৃত্র বিরেচক ঔষধ এবং চতুভূ জরস, উন্মাদগত্রকেশরী, স্বরলক্ষীবিলাস বা মহালক্ষীবিলাস ও তালশাখার রস সহযোগে মকরঞ্বজ বা রদোনপিণ্ড প্রভৃতি ঔষধ সেবন করাইবে। শ্লৈমিক উন্মাদে বাতাহুবন্ধ থাকিলে রোগের নৃতনাবস্থায় চতু- ভূ পিরস বা অবস্থাভেদে ত্রৈলোক্যচিস্তামণি প্রভৃতি ঔষধ সেবনে সমধিক উপ- কার হয়। ওরোগের মধ্যাবস্থায় কোষ্ঠওদ্ধির জন্য ঔষধ প্রয়োগ করিয়া ধৃন্ত,রাষ্ঠ পায়স সেবন করিতে দিবে এবং মধ্যাক্তে আর ও রাত্রিতে হুগ্ধসহ সাগু বা যব- মণ্ড সেবন করাইবে। এইটি অতি উৎক্ষ্ট যোগ, ইহা দ্বারা শত শত উন্মাদ রোগী আরোগ্য হইয়াছে। বাতশৈষিক উদ্যাদরোগের প্রথমাবস্থায় যদি ঐ সমস্ত ঔষধ সেবনে রোগ নির্ত্ত না হয়, তাহা হইলে নদ্য প্রয়োগ ও তৎসঙ্গ পুর্ব্বোক্ত ঔষধ প্রয়োগ করা কর্ত্তব্য। নস্থ প্রয়োগে উন্মাদরোগে সমধিক উপকার পাওয়া যায়। বাতশ্বেত্মার প্রবলাবস্থায় এই নস্য প্রয়োগ করিবে এবং রোগের পুরাতন অবস্থায় রোগীর মন্তকে দশমূল বা হৃহৎ দশমূলতৈল প্রভৃতি মর্দন করিতে দিবে ও অখগন্ধারিষ্ট সেবন করাইবে। সান্নিপাতিক উন্মাদে যে দোষের আধিক্য দেখিবে, সেই দোষনাশক ঔষধ রোগীকে সেবন করিতে দিবে অর্থাৎ সান্নিপাতিক উন্মাদে বায়ুর প্রবলতা থাকিলে বাতিক- উন্মাদে যে সমস্ত ঔষধ উক্ত হইয়াছে, তাহা সেবন করাইবে এবং শ্লেমার প্রবলতা থাকিলে শ্নৈত্মিক উন্মাদের ঔষধ প্রদান করিবে। বায়ু ৬ শ্লেত্মার প্রবল্তা থাকিলে বাতশেহানাশক ঔষধ অর্থাৎ চতুভূ জিরস, উন্মাদগজকেশরী বা মহালন্দ্রীবিলাস সেবন করাইবে এবং নস্য প্রয়োগ করিবে। প্রত্যেক অবস্থায় কোঠগুদ্ধির জত বিরেচক ঔষধ প্রয়োগ করা কর্ত্তকা। মধ্যাবস্থায় রোগীকে ধুস্ত রাজপায়স সেবন করিতে দিবে। পিত ও শ্লেমা প্রবল হইলে, লঘু।নন্দরস, বাতকুলাস্তক, মহালশ্মীবিলাস বা বীরেশ্বরস প্রভৃতি ঔষধ এবং বাতপিত্ত প্রবল হইলে, ত্রৈলোক্যচিস্তামণি, চতুভূ জরস, লঘু ানন্দরস বা</p>
+<p>উন্যাদরোগ-চিকিৎসা।</p>
+<p>603 বীরেখররস প্রভৃতি ঔষধ প্রয়োগ করিবে। অনস্তর রোগের পুরাতন অবস্থায় শিবাতৈল, ত্রিশতীপ্রসারণীতৈল বা মধ্যমনারায়ণতৈল সর্বাঙ্গে মর্দ্ধন এবং শিবান্নত, চৈতসন্নত বা মহাকল্যাণন্নত প্রভূতি সেবন করিতে দিবে। এইরপে যে দোষের প্রাবন্য দণ্ড হইবে, সেই দোষনাশক ঊষধের ব্যবস্থা করিবে।</p>
+<p>কাম, শোক, ভয়, ক্রোধ, হর্ষ, ঈর্ষ্যা বা লোভহেতু উন্মাদরোগ উৎপন্ন হইলে, উহাদের বিরুদ্ধ কার্য্য দ্বারা রোগীকে সান্ত্রনা করিবে অর্থাৎ কামজ উন্মাদরোগে রোগীর যাহাতে শোক জন্মে, তাহার চেষ্টা করিবে। ভয়জন্স উন্মাদে এবং আত্মীয় বন্ধ বিয়োগ জন্ম শোকজ উন্মাদরোগে ক্রোধের উদ্রেক দ্বারা, রোগ দুরীকরণে চেষ্টিত হইবে। ভূতাবেশাদি জন্স উন্যাদরোগে চৈতসন্বত পান করিতে দিবে এবং তৎসঙ্গে ভূতগ্রহ সমূহের অর্চনা, বলি, উপহার, হোম, ইষ্টমন্ত্রাদি জপ, দান ও মঙ্গলাচরণ প্রভৃতি কর্ম করিবে। Gaircain गाखना, जब्दन, ভয়েৎপাদন, অভিলষিত দ্রব্য প্রদান, হর্ষোৎ- পাদন ও বিশ্বয়জনক কার্য্য করা একাস্ত কর্ত্তব্য, যেহেতু উন্মাদরোগী অনেক সময় যথেক্ত ব্যবহার অর্থাৎ ঔষধ সেবন, যথানিয়মে অন্ন ও পানীয় গ্রহণ, ন্নান প্রভৃতি কর্ত্তব্যপালনে পরাত্মণ হয়। এই উম্মাদরোগ বৃদ্ধ ব্যক্তির হইলে প্রান্নশঃ অসাধ্য হইয়া থাকে, থেহেতু বার্দ্ধক্যে বায়ু স্বভাবতঃ প্রবল হয়, অধিকন্তু রোগবশতঃ বায়ু আরও বলবান্ হইয়া থাকে, স্থতরাং ঔষধ প্রযোগম্বারা তাহাদের বায়ুর প্রবলাক্রমণ প্রায়শঃ হ্রাস হয় না। বাল্যকালে স্বভাবতঃ শ্লেন্না প্রবল থাকে, অতএব বালকদিগের এই রোগ উৎপন্ন হইবার সম্ভাবনা নাই, তথাপি ৰাল্যকালে ঐ রোগ হইলে, তাহাও কণ্টসাধ্য হইয়া ধাকে, আবার বয়ঃস্ত হইলে সুচিকিৎসাধারা অনেক স্থলে রোগ হ্রাস হইতেও দেখা যায়। অনেকস্তলে উন্মাদরোগ একবার নির্ত্ত হইয়া পুনঃপুনঃ প্রকাশ পায়। বসস্তুঋতুর শেষে আরম্ভ হইয়া গ্রীশ্ব অথবা বর্ষাকালে পুনংপুনং এ রোগ প্রকাশ পাইতে দেখা যায়। ইহা দ্বারা ম্পষ্টতঃ প্রতীয়মান হয় যে বসন্তকালে শ্লেমা এবং বর্ষাকালে বায়ুর প্রকোপ বশতঃ এরপ আক্রমণ হইয়া থাকে। এইরপ পুনঃপুনঃ আক্রমণ করিলে রোগীর শারীরিক দোষ ও দুষ্যের উপর বিশেষ দৃষ্টি প্রদান করা কর্ত্তব্য ; যাহাতে বাতাদিদোষ 380 যথাসময় প্রকুপিত না হয় এবং রস রক্তাদি ধাতু পরিপুষ্ঠ থাকে, তদ্ধপ ঔষধ প্রদান আবশ্যক। অনেকস্থলে স্ত্রীলোকের প্রদর, উদরাময় প্রভৃতি রোগে শরীর জীর্ণ হইলে পুন:পুন: এ রোগে আক্রমণ করে এবং পুরুষ প্রমেহদোগে অপবা অন্সান্স উৎকট ব্যাধি দ্বারা আক্রান্ত হইয়া উন্নাদরোগ গ্রন্থ হয়, এরপ স্থলে যাহাতে মূলীভূত রোগ নষ্ট হয়, তজ্জ্ঞা ঔষধ প্রদান একান্তু কর্ত্তব্য। কতকগুলি রোগ উন্মাদরোগ প্রকাশিত হইবার পর শ্বয়ং হাস হইয়া থাকে, তাহাদের অস্তিত্ব তথন অনুমিত হয় না; ঐ অবস্থায় রস রক্তাদি ধাতুর হ্রাস হইলে, সেই সকল বর্দ্ধক উষধ ও পথ্য প্রদান করিবে, অর্ধাৎ পূর্ববর্ত্তী রোগবশতঃ রস রক্তাদির অভাব দৃষ্ট হইলে, পুষ্টি ও বলকর খান্ত ও ঔষধ প্রয়োগ করিবে। বালকদিগের মধ্যে নিয়ত মান- দিক পরিশ্রম বশতঃ এই রোগ উৎপন্ন হইতে দেখা যায়, এমতাবস্থায় কেবল- মাত্র নিয়মিত ঔষধের উপর নির্ভয় না করিয়া তাহাদিগকে পুষ্টিকর খান্ত ও ন্মতিবৰ্দ্ধক ছাগলান্তন্মত বা বৃহৎ ছাগলান্তন্মত প্ৰভৃতি ঔষধ ব্যবস্থা করিবে। বাতাদিদোষের হ্রাসরদ্ধি বিবেচনা করিয়া মহা লক্ষীবিলাসরস বা ত্রৈলোক্য- চিন্তামণি প্রভৃতি ঔষধ অন্থণানভেদে তৎসহ সেবন করিতে দিলে আরও উপকার হয়। উহাদের পূর্ণ লক্ষণ প্রকাশ পাইলে রোগের নৃতন অবস্থায় যে সকল ঔষধ উক্ত হইয়াছে, পূর্ব্বোল্লিখিত নিয়মে তাহাও প্রয়োগ করা কর্ত্রব্য: তখন কেবলমাত্র পুষ্টিকর খাদ্য এবং ঔষধের দ্বারা রোগ দূরীভূত হয় না। বালকগণ যৌবনের প্রথমাবস্থায় ইন্দ্রিয়াসক্ত হইয়া অনেক সময় এই রোগগ্রন্ত হয়, স্মতরাং তাহাদিগকেও পুষ্টিকর উষধ ও পথ্য প্রয়োগ করিবে : কিন্তু উন্মাদরোগের সম্পূর্ণ লক্ষণ প্রকাশিত হুইলে নৃতন ও পুরাতন অবস্থাভেদে চিকিৎসা করিবে।</p>
+<p>উন্মাদরোগে--- ঔষধ।</p>
+<p>ব্রাক্মীযোগ। বাতিক উন্মাদরোগের প্রথম বা মধ্যাবস্থায় রোগীর শ্বতিশক্তির হ্রাস এবং কখনও নৃত্য, কখনও বা গীত ও হাস্য প্রভৃতি অস্বাতা- বিক ব্যাপার পরিদক্ষিত হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। পৈত্তিক এবং শ্লৈত্মিক উন্মাদরোগেও ইহা অতি উপকারী।</p>
+<p>683</p>
+<p>ব্ৰাক্ষীৰোগ। ব্ৰাক্ষীশাকের রস ৪ ডোলা, কুড়চুর্ণ।• জানা ও মধু &gt; ভোলা মিল্লিত করিয়া একবারে প্রাতে সেবন করিতে দিবে।</p>
+<p>কুল্মাগুযোগ। পৈতিক উন্মাদরোগে রোগীর পিপাসা, উলস্কাব ও কোৰ ইত্যাদি লক্ষণ প্ৰকাশ পাইলে, রোগের প্রথম বা মধ্যাবস্থায় রোগীকে এই ঔষধ সেবন করিতে দিবে। বাতাপ্রিত উন্মাদরোগে এই ঔষধৰারা উপকার হয়।</p>
+<p>কুমাওযোগ। কুমাওৰীজ চুর্ণ তোলা, কুড় চুর্ণ। জানা এবং মধু ১ তোলা একত্ত মিপ্রিত করিয়া সেবন করিতে দিবে।</p>
+<p>বচাদ্যযোগ। শ্লৈমিক উন্মাদরোগে রোগীর স্তন্তিত ভাব, নির্জন- প্রিয়তা, কার্য্যের ও কথার অল্পতা ইত্যাদি লক্ষণ প্রকাশ পাইলে, এই ওষধ রোগের প্রথম বা মধ্যাবস্থায় রোগীকে সেবন করিতে দিবে। ইহা বাতিক বা সান্নিপাতিক উন্মাদরোগেও উপকারী। বচাদ্যযোগ। বচচুর্ণ ১ তোলা, কুড়। আনাও মধু ১ তোলা; এই সকল জব্য একত করিয়া সেবন করিতে দিবে।</p>
+<p>শঙ্খপুষ্পীযোগ। সাল্লিপাতিক উন্মাদরোগে রোগীর বিবিধ লক্ষণ লক্ষিত হইলে, রোগের প্রথম বা মধ্যাবস্থায় এই ঔষধ রোগীকে সেবন করিতে দিবে। বাতিক বা শ্লৈন্ধিক উন্মাদরোগের প্রথম বা মধ্যাবস্থায় এই ঔষধ প্রয়োগ করা যাইতে পারে। শশ্বপুষ্পী যোগ। শশ্বপুষ্পীর রস ৮ তোলা, কুড় চূর্ণ। আনা ও মধু ১ তোলা এই সকল জব্য এক্তর করিয়া সেবন করিতে দিবে।</p>
+<p>সিন্দুরযোগ। দৈলিক উন্মাদ বা সালিপাতিক উন্মাদরোগের প্রথম বা মধ্যাবস্থায় এই ঔষধ সেবন করিতে দিবে। শিক্ষুরযোগ। স্বর্ণসিক্ষুর ২ রতি মধুসহ মাড়িয়া তালের শাধার রস সহ মিশ্রিত করিয়া প্রান্তে-সেবন করিতে দিবে।</p>
+<p>সিদ্ধার্থকাদিযোগ। বাতিক, পৈন্তিক অথবা লৈমিক উন্মানরোগের লকণ সকল প্রকাশ পাইলে, রোগের প্রথম বা মধ্যাবস্থায় এই চুর্ণ রোগীকে বেৰন করিতে দিবে। দৈলিক উন্মাদরোগে এই চুর্ণের নস্ত প্রয়োগ করিলে সমধিক উপকাব হয়।</p>
+<p>সিছার্থকাদিযোগ। খেতসর্যপ, হিং, ৰচ, ডহরকরপ্প, দেবদারু, মঞ্জি, হরীতকী, " আমলা, বহেড়া, খেত অপরাজিতা, লতাফটুকীরছাল, ওঁঠ, পিপুল, মরিচ, প্রিয়ঞ্জ, শিরীধ- ৰীজ, হরিদ্রা ও দারুহরিদ্রা: এই সকল দ্রব্য একত্র করিয়া ছাগীমৃত্রে মর্দন করিবে। মাতা /• আনা।</p>
+<p>মনঃশিলাচাঞ্জন। শ্রৈত্বিক বা সারিপাতিক উন্যাদরোগের প্রথমাবস্থায় রোগীর নেত্রে এই অঞ্চন প্রয়োগ করিবে।</p>
+<p>মন:শিলাগ্রগ্ধন। মন:শিলা, রসাঞ্চন এবং পায়রার বিষ্ঠা ; এই তিনটী দ্রব্য একত্র করিয়া উহাবারা রোগীর চক্ষতে অঞ্চন দিবে।</p>
+<p>কুষ্ণাত্রস্তন। লৈছিক বা সানিপাতিক উন্মাদরোগের প্রথমাবস্থায় রোগীর স্তম্ভিতভাব ও নির্জন প্রিয়তা এবং সান্নিপাতিক উন্মাদে সময় সময় নৃত্য, গীত বা অন্তান্ত লক্ষণ প্রকাশ পাইলে, এই অঞ্জন রোগীর চক্ষুতে প্রদান করিবে।</p>
+<p>রুঞ্চাতঞ্জন। পিপুল, মরিচ, সৈম্ববলবণ ও গোরোচনা; এই সকল দ্রব্য সমভাপে লইয়া মধুর সহিত মিশ্রিত করিবে।</p>
+<p>কোষণাতাব হি । উন্মাদরোগের প্রথমাবস্থায় বা দৈল্লিক উন্মাদে রোগীর স্তম্ভিতভাব, দেহের জড়তা, নির্জন প্রিয়তা এবং সালিপাতিক উন্নাদ- রোগের বিবিধ লক্ষণ প্রকাশ পাইলে, এই বর্ত্তির অঞ্জন রোগীর চক্ষুতে প্রদান করিবে। कारगाछवर्छि। 🤨 ठे, शिशून, भतिह, हिः, टेनबाव, तह, कड़ेको, निद्वीसवीज, छहत्रकत्रह- ৰীজ ও শেতসর্যণ : এই সকল দ্রব্য গোমত্রে পেষণ করিয়া বর্ত্তি প্রস্তুত করিবে।</p>
+<p>শিরীষাদ্যানস্থ। স্নৈত্মিক উন্মাদরোগে রোগীর স্তম্ভিতভাব, নির্জন- প্রিয়তা অথবা সান্নিপাতিক উন্নাদরোগের প্রথমাবস্থায় রোগীর কখনও হাস্ত, গীত ও নতা, কখনও স্তম্ভিততাব, কখনও বা রোদন প্রভৃতি বিভিন্ন লক্ষণ প্রকাশ পাইলে, এই নস্য জলসহ ওলিয়া রোগীর নাসারকে প্রয়োগ করিবে। ্ইহা রোগের বলাবল অন্থুসারে ৫।৭ দিন অস্তর প্রাতে প্রযোজ্য।</p>
+<p>৬৪৩</p>
+<p>শিরীযাত নতা। শিরীবপুষ্প, রগুন, উঁঠ, খেডসর্যপ, বচ, মলিচা, হরিলা ও পিপুল, এই সকল স্রব্যের চুর্ণ সমভাগে লইয়া ছাগমুত্রে মন্দন করিবে। বটা ৫ রতি।</p>
+<p>উন্যাদভঞ্জননস্থ। দৈখিক উন্মাদে রোগীর বিষর্গভাব, নির্জ্ঞনে উপ- বেশন ও শুস্তিতভাব প্রভৃতি লক্ষিত হইলে এবং সান্নিপাতিক উন্মাদরোগে বিবিধ লক্ষণ প্রকাশ পাইলে, এই বটী কাঁজির জলসহ গুলিয়া রোগীর নাসিকা মধ্যে এমতভাবে প্রদান করিবে, যেন উহা নিখাসপথে গৃহীত হয়। এই নস্য উন্মাদরোগে অতি উপকারী। ইহা রোগের প্রবলাবস্থায় ৭ দিন বা ১০ দিন অথবা ১৫ দিন অস্তর প্রাতে প্রয়োগ করিবে।</p>
+<p>উন্নাদভঞ্জন নতা। রসসিন্দুর, হিজলবীজ, গুঁঠ, পিপুল, মরিচ ও কপুরি; এই সকল দ্ৰব্য প্ৰত্যেকে 🕪 তোলা এবং ঝিঙ্গাৰীজ ও তিক্ত ধুঁ ধুলবীজ প্ৰত্যেকে ১ তেলা ; এই সকল চর্ণ একত্র জলম্বারা মর্দন করিবে। বটী ০ রতি।</p>
+<p>সারস্বতচুর্ণ। বাতিক, পৈত্তিক, শ্রৈমিক ও সান্নিপাতিক উন্মানরোগে শ্বতিশক্তিলোপ ও চিন্তের বিকলতা লক্ষিত হইলে, এই ঔষধ হাত ও মধসহ রোগীকে সেবন করিতে দিবে। যে কারণেই হউক স্মৃতিলোপ বা চিত্তবিকার ঘটিলে ইহা অতি উপকারী। এই ঔষধ স্মৃতিশক্তি বর্দ্ধক। সারস্বতচর্ণ। • কুড়, অখগন্ধা, সৈধবলবণ, যমানী, জীরা, কুফজীরা, ওঁঠ, পিপুল, মরিচ, আকনাদি ও শগ্ধপুষ্ণী; এই সকল জ্রব্যের চুর্ণ সমন্তাগ এবং সর্ববচুর্ণসমান বচচুর্ণ একত্ত মিশ্রিত করিয়া ত্রাহ্মীশাকের রসম্বারা ও বার ভাবনা দিয়া রৌল্রে গুদ্ধ করত চুর্ণ করিবে। মাত্রা ৮০ বা।০ আলা।</p>
+<p>কল্যাণচুর্ণ কিলিক উন্নাদ বা বাতিক উন্নাদরোগের প্রথমাবস্থার বিবিধ লক্ষণ প্রকাশ পাইলে, এই চুর্ণ উষ্ণজলসহ রোগীকে সেবন করিতে দিবে । ঁ কল্যাণচুৰ্ণ। পিপুলমূল, চই, রক্তচিতা, ওঁঠ, ২রিচ, হরীতকী, খামলা, ৰহেড়া, ৰিট- লবণ, দৈশ্ববদৰণ, ৰিড়ল, পৃতিকরঞ্জ, যমানী, ধনে ও জীরা ; ইহাদের প্রত্যেকের চু 🗘 ভাগ এবং পিপ্লচুর্ণ ২ ভাগ একত্র মিপ্রিত করিবে। মাত্রা ॥ - তোলা।</p>
+<p>রসোনপিগু। দৈখিক উন্সাদরোগের প্রথমাবস্থায় বা মধ্যাবস্থায় যে কোন লক্ষণ প্রকাশ পাইলে এবং বাতিক উন্নালরোগের প্রথমাবন্ধার সেলার</p>
+<p>আয়ুর্ক্বেদ-শিক্ষা। 488 ্ষরুবন্ধ দৃষ্ট হইলে, এই ঔষধ প্রত্যহ প্রাতে রোগীকে উচ্চজলসহ সেবন কবিতে দিবে। রসোনপিও। প্রস্তুতবিধি ৬০১ পূষ্ঠার স্রষ্টব্য।</p>
+<p>ধুস্তু রাত্তপায়স। শৈষিক উন্মাদরোগের প্রথমাবস্থায় অথবা বাতিক উন্মাদরোগে শ্লেমাহুবন্ধ থাকিলে, এই পায়স যথারীতি প্রস্তুত করিয়া রোগীকে সেবন করিতে দিবে, কিন্তু ধাতুক্ষয়াদি বশতঃ বায়ু সম্যক্রপে রুক্ষ হইলে, ইহা সেবনে তাদৃশ উপকার হয় না। এই ঔষধ সাবধানে রোগীকে প্রয়োগ করিবে, যেহেতু ইহা মাদক। সান্নিপাতিক উন্মাদরোগে বাতলেমার আধিক্য ধাকিলে, ইহা প্রয়োগ করা যাইতে পারে।</p>
+<p>ধুন্তরোদ্যপায়স। সাদাধুতুরাবুক্ষের মূল ১ তোলা, পুরাতন শালিতভুল ৪ তোলা, গোছন আই সের এবং ইকুগুড় ও গ্রাহুত পায়সের অহুরপ প্রদান করিয়া পাক করিবে। হুৰ্বল ব্যক্তিকে ধুতুরামূল এবং অন্তান্ত দ্রব্য উহা অপেক্ষা অল্পমাত্রায় প্রদান করিবে।</p>
+<p>র্হৎ সিংহনাদগুগৃগুলু। পৈত্তিক উন্মাদরোগের প্রথমাবস্থায় রোগীর কোষ্ঠবদ্ধতা থাকিলে, এই ঔষধ বিরেচনার্থ সেবন করিতে দিবে। বাতিক উন্মাদরোগেও মধ্য বা পুরাতন অবস্থায় কোষ্ঠকাঠিত থাকিলে পাঁচ দিন অন্তর রোগীকে ইহা সেবন করিতে দেওয়া যায়। উন্মাদ রোগীর যে কোনও অবস্থায় কোষ্ঠবদ্ধতা দৃষ্ট হইলে, এই ঔষধ প্রয়োগ করা যায়।</p>
+<p>ষুহৎ সিংহনাদগুগ গুলু। প্রস্তুতবিধি ৫৯৮ পৃষ্ঠায় জ্লষ্টব্য।</p>
+<p>স্বল্ললক্ষীবিলাস। দৈখিক উন্মাদরোগের প্রথম বা মধ্যাবস্থায় রোগীর শুন্তিতভাব ও নির্জনপ্রিয়তা প্রভৃতি লক্ষণ প্রকাশ পাইলে, এই ঔষধ তাহাকে সেবন করিতে দিবে। সান্নিপাতিক উন্মাদরোগেও শ্লেমার আধিক্য থাকিলে, ইহা প্রয়োগ করা যাইতে পারে। অন্থপান নিসিন্দাপাতার রস ও মধু।</p>
+<p>মল লক্ষীবিলাস। এছতবিধি ২০ পৃষ্ঠায় ত্রষ্টবা।</p>
+<p>সহালক্ষীবিলাস। দৈছিক উন্মাদরোগের প্রথম বা মধ্যাবস্থায় হিবিধ লক্ষণ প্রকাশ পাইলে, এই ঔরধ রোগীকে সেবন করিতে দিয়ে,</p>
+<p>উন্মাদরোগ-চিকিৎসা। সান্নিপাতিক উন্মাদরোগেও বাতশ্লেমার প্রবলতা থাকিলে, ইহা প্রয়োগ করা যাইতে পারে। অন্মপান নিসিন্দাপাতার রস ও মধু। মহালক্ষীবিলাস। এক্ততবিধি ৪৪ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>চত্ত জরস। দৈখিক উন্নাদের প্রথমাবস্থায় রোগীর অল্প বাক্যো- চ্চারণ, নির্জ্জনপ্রিয়তা এবং বাতিক উন্মাদে সময় সময় নৃত্য, গীত, হাস্ত প্রভৃতি লক্ষণ প্রকাশ পাইলে, এই ঔষধ প্রযোজ্য। পৈত্তিক অথবা সান্নি- পাতিক উন্মাদের যেকোন লক্ষণ প্রকাশ পাইলে, ইহা প্রয়োগ করা যায়। এই ঔষধ উন্মাদরোগের প্রথমাবস্থায় অতি উপকারী, কিন্তু মধ্য অবস্থায় তাদৃশ উপকারী নহে। অন্থপান-কচি তালের শাখার রস ২ তোলা ও মধু ছই তিন কোঁটা। চতুতু জিরস। প্রস্তুতবিধি ৪৪ পৃষ্ঠায় স্রষ্টব্য।</p>
+<p>বাতকলাস্তক। বান্তিক বা পৈত্তিক উন্মাদরোগের প্রথম বা মধ্য অবস্থায় পিত্তের অহুবন্ধ দৃষ্ট হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। সান্নিপাতিক উন্মাদরোগে পিত্ত বা বায়ুর আধিক্য দৃষ্ট হইলেও ইহা প্রয়োগ করা যাইতে পারে। অহুপান-আদার রস ও মধু। ষাতকুলান্তক। প্রস্তুতবিধি ৫৮ পুষ্ঠায় দ্রষ্টব্য।</p>
+<p>ত্রৈলোক চিন্তামণি। বাতিক উন্মাদরোগে শেমার অমুবন্ধ থাকিলে বা দান্নিপাতিক উন্মাদরোগে বায়ুর আধিক্য থাকিলে, প্রথম বা মধ্যাবস্থায় এই ঔষধ রোগীকে সেবন করিতে দিবে। বাতিক উন্মাদরোগে বায়ুর ৰুক্ষতানা থাকিলে, পুৱাতন অবস্থায়ও এই ঔষধ সেবন করান যাইতে পারে। অমুপান-তালের শাখার রস ও মধু, পুরাতন উন্মাদে হরীতকী, আমলা ও বহেড়াভিজান জল মধু; প্রমেহাদিরোগ বিশ্বমান ধাকিলে গব্যহন। खिलाकाहिन्दांगनि। अस्त्रा विवि ৫&gt; शृष्ठांग्र सहेरा।</p>
+<p>লঘ্বানন্দরস। পৈতিক উন্মাদরোগের প্রথমাবন্থায় বিবিধ লক্ষণ প্রকাশ পাইলে এবং বাতরেহার অর্থবন্ধ থাকিলে ও সারিপাতিক উন্মাদ-</p>
+<p>আয়র্কেন-শিক্ষা ৷ 686 রোগে পিন্তের প্রবলতা দুষ্ট হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। অফুপান-ক্ষেতপাপডার রস, বেদানার রস বা পটোলের রস।</p>
+<p>লম্। নন্দরস। প্রস্তুতবিধি ৬০৭ প্রষ্ঠায় দ্রষ্টব্য।</p>
+<p>বীরেশ্বরস। বাতিক বা পৈন্তিক উন্মাদরোগে পিন্তের অন্ধবন্ধ ধাকিলে এবং রোগীর নিদ্রার অতাব, শরীরের ক্রমশঃ ক্রয়ভাব ইত্যাদি লক্ষণ প্রকাশ পাইলে, এই ঔষধ তাহাকে সেবন করিতে দিবে। বাতিক ও পৈন্তিক উন্নাদের মধ্য বা পুরাতন অবস্থায় ইহা সেবন করান যায়। অন্ধূপান-কেতপাপডার রস ও মধু।</p>
+<p>বীরেশ্বরস্। প্রস্তুতবিধি ৪০৪ পৃষ্ঠায় জ্রষ্টব্য।</p>
+<p>উন্মাদভঞ্জনবস। বাতিক বা পৈন্তিক উন্মাদরোগের মধ্য বা পুরাতন অবস্থায় যে কোন লক্ষণ প্রকাশ পাইলে এবং রোগীর শরীরের রুশতা দৃষ্ট হইলে, তাহাকে এই ঔষধ সেবন করিতে দিবে। ইহা সেবন করাইয়া সপ্তাহান্তর রেচক ঔষধ প্রদান করিবে। ইহা অপন্মাররোগেও প্রয়োগ করা যায়। অনুপান--ভঙ্গরাজের রস ও মধু। উন্মাদভঞ্জনরস। ওঁঠ, পিপুল, মরিচ, হরীতকী, আমলা, বহেড়া, গজপিপলী, বিড়ঙ্গ, দেবদাক, চিরতা, কটুকী, কণ্টকারী, যষ্টিমধু, ইন্দ্রঘব, রন্তচিতা, বেড়েলা, পিপুলম্ল, বেণারমূল, শব্জিনাবীজ, তেউড়ীমূল, রাধালশশারমূল, বঙ্গ, রপা ও প্রবাল; এই সকল চুর্ণ সম্ভাগ এবং সর্ববস্থান লোহচুর্ণ একত্র মিশ্রিত করিয়া জলম্বারা মর্দন করিবে। বটা ও রতি।</p>
+<p>চিন্তামনিরস। বাতিক বা পৈত্তিক উন্মাদরোগের মধ্য বা পুরাতন অবস্থায় যথোক্ত লক্ষণ প্রকাশ পাইলে এবং সান্নিপাতিক উন্মাদরোগের মধ্য বা পুরাতন অবস্থায়, বাতপিন্ত প্রবল হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। মেহাদিদোষজনিত চিত্তের বিরুতি ঘটিলে, ইহা সেবনে বিশেষ উপকার হয়। অপরাহে দেব্য। অন্থপান-হেরীতকী, আমলা ও বহেডা- ভিজান জল এবং মধু ২ ফোঁটা। ্ হিছামৰি রম। আছতৰি থি ৬৬ পৃষ্ঠায় জন্তবনা 🖓</p>
+<p>উন্মাদরোগ-চিকিৎসা। ৬৪৭</p>
+<p>চতুর্ন্মথরস। বাতিক উন্মাদরোগের মধ্য বা পুরাতন অবস্থায় যথোক্ত লক্ষণ প্রকাশ পাইলে অথবা সারিপাতিক উন্মাদরোগের পুরাতন অবস্থায় ৰায়ুর আধিক্য থাকিলে, এই ঔষধ হরীতকী, আমলা ও বহেডাভিজান জল ও মধসহ বৈকালে রোগীকে দেবন করিতে দিবে। ইহা বায়ুর রুক্ষতানাশক ও লিয়া।</p>
+<p>চতৃশ্ব গরন। প্রস্তুতবিধি ৫৯ পৃষ্ঠায় জাইবা।</p>
+<p>যোগেনদুরস। প্রমেহ বা ধাতুক্ষয় প্রভৃতি দোষে বায়ুর প্রকোপ- বশতঃ উন্মাদ রোগ উৎপন হইলে এবং বায়ুর অত্যস্ত রুক্ষতা প্রকাশ পাইলে. এই ঔষধ হরীতকী, আমলা ও বহেড়াভিজান জল এবঃ মধু অথবা গব্যদ্বগ্ধসহ সেবন করিতে দিবে।</p>
+<p>যোগেল্রস। প্রস্তাবধি ৬০৯ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>ব্বহৎ বাতচিন্তামণি। বাতিক বা পৈত্তিক উন্নাদরোগের পুরাতন অবস্থায় বিবিধ লক্ষণ প্রকাশ পাইলে এবং বায়ুর রুক্ষতা ও পিত্তের প্রবলতা বিদ্যামান থাকিলে, এই ঔষধ অপরাহে হরীতকী, আমলা এবং বহেড়াতিজান জল ও মধুসহ দেবন করিতে দিবে। যুবা, রদ্ধ ও ধাতুক্ষযাক্রান্ত রোগীর পক্ষে ইহা উৎকৃষ্ট। বৃহৎবাতচিন্তামণি। প্ৰস্তুতবিধি ৪১২ পৃষ্ঠায় জ্ৰষ্টব্য।</p>
+<p>উন্মাদগজকেশরী। শ্লৈখিক উন্মাদরোগের প্রথমাবস্থায় রোগীর স্বস্থিতভাব ও নির্দ্ধনপ্রিয়তা ইত্যাদি প্রকাশ পাইলে অথবা বাতিক উন্মাদ- রোগে শ্লেমার অন্ধবন্ধ থাকিলে, এই ঔষধ ত্বতসহ প্রাতে রোগীকে সেবন করিতে দিবে। ইহা অপস্থারে ও ভূতোন্সাদে প্রয়োগ করা যায়। উন্মাদরোগে ইহা উৎকৃষ্ট। উন্মাদগব্ধকেশরী। রস, গন্ধক, মনঃশিলাও শোধিত ধুতূরাবীজ; এই সকল দ্রব্য সমন্তাগে লইয়া মর্দন পূর্ববক ৭ দিন বচের কাথ ও ৭ দিন রাস্নার ক্রাথদ্বারা বথাক্রমে ভাবনা দিবে। বটী ৫ রতি।</p>
+<p>লন্ডনাড়ান্নত। লৈমিক উন্মাদরোগের পুরাতন অবস্থায় বায়ুর প্রকোপ</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 681 এবং ৰিবিধ লক্ষণ প্ৰকাশ পাইলে অথবা বাতিক উন্মাদরোগের পুরাতন দবস্থায় শ্লেত্মাকুবন্ধ থাকিলে, এই দ্বত রোগীকে প্রত্যহ স্বেন করিতে দিবে। অনুপান-উষ্ণচন্দ্র।</p>
+<p>লগুনাদ্য মৃত। বৎসরাতীত গৰা মৃত /৪ সের যথানিয়মে মচ্চ পোক করিবে। ক্লাথান্তবা--- থোসা বিহীন রঙন /৬া০ সোয়াছয়সের এবং বিষ্ণছাল, শোণাছাল, গান্ধারীছাল, পারুলভাল, গণিয়ারী, শালপাণী, চাকুলে, বৃহতী, কণ্টকারী ও গোক্ষর; ইহাদের প্রত্যেকে ২০ তোলা, জল ৩২ সের; শোষ /৮ সের। রন্থনেররস /৪ সের। বদরীকাথ /৪ সের। মুলাররস /২ সের। মহাদার রস /২ সের। ছোলঙ্গলেবুর রস /২ সের। আদার রস /২ সের। দাড়িমের রস /২ সের। স্থরা /২ সের, দখির মাত /২ সের ও কাঁজি /২ সের। কল্পন্রব্য-হেরীতকী. আমলা, বহেড়া, দেবদারু, সৈত্ধব, উঠ, পিপুল, মরিচ, বন্যমানী, ষমানী, চৈ, হিং ও অস্ত্র- বেতস : ইহাদের প্রত্যেকে ৪ তোলা। যথানিয়মে মৃতপাক করিয়া ছাকিয়া লইবে। মাত্রা- অর্দ্ধ তোলা হইতে এক তোলা।</p>
+<p>চৈতসন্থত। বাতিক, পৈণ্ডিক অথবা সান্নিপাতিক উন্মাদরোগের পুরাতন অবস্থায় রোগীকে এই ঘৃত সেবন করাইবে। যে সমস্ত মানসিক বিকার হইতে উন্মাদরোগ জন্মে, সেই সমস্ত মানসিকবিকার ও তজ্জনিত উন্মাদ- নাশার্থ এই ম্বত অতি উপকারী। অপরাহে সেব্য। অন্থপান- উষণ্ডন্ধ।</p>
+<p>চৈতসমৃত। ∗দশ বৎসরের পুরাতন পব্যমৃত /৪ সের। যথানিয়মে মুচ্ছীপাক করিবে। কাথ্যদ্রব্য--বেলছাল, শোণাছাল, পারুলছাল, গণিয়ারী, শালগাণী, চাকুলে বৃহতী, কণ্টকারী, গোক্ষর, রামা, এরওমূল, তেউড়ীমূল, বেড়েলা, মুর্বামূল ও শতমূলী; ইহাদের প্রস্তোকে ১৬ তোলা। জল ৬৪ সের শেষ ১৬ সের। কক্ষর্ত্ব্য-রাধানশশারমূল, হরীতকা, আমলা, ৰছেডা, রেণুকা, দেবদারু, এলবালুক, শালপাণী, তগরপাছকা, হরিজা, দারুহরিজা, খ্যামালতা, অনন্তমূল, প্রিয়ঙ্গু, নীলসুন্দি, ছোটএলাইচ, মঞ্জিঠা, দন্তীমূল, দাড়িম্বীজ, নাগেশ্বর, তালীশপত্র, বৃহতী, নালতীপুষ্প, বিড়ঙ্গ, চাকুলে, কুড়, রক্তচন্দন ও পলুকার্চ, ইহাদের প্রত্যেকে ২ তোলা, পাকার্থ জল ১৬ সের। বর্থানিয়মে ঘুত পাক করিয়া ছাকিয়া লইবে। মাত্রা-অর্দ্ধ তোলা হইতে এক তোলা।</p>
+<p>মহাচৈতসন্মত। বাতিক, পৈত্তিক অথবা সান্নিপাতিক উন্মাৰ- রোগের পুরাতন অবস্থায় রোগীর চিত্তের বিরুতিবশত: সময় সময় স্বভা- বের বৈলকণ্য অর্থাৎ কোনসময় ক্রোধ, কোনসময় বা নৃত্য, গীত হাস্ত অথবা কোন সময় স্থিরচিন্ততা ইত্যাদি দৃষ্ট হইলে, এই স্থত রোগীকে</p>
+<p>ట8ఎ সেবন করিতে দিবে। বিবিধকারণে চিত্তবিরুতি এবং বায় ও পিত প্রবন্ হইলে, রোগীকে এই মত দেবন করান কর্ত্তব্য ; কিন্তু উদরাময় ধাকিলে সেবন নিষেষ। দেবগ্রহাদিজন্ত উন্নাদরোগে এবং মৃচ্ছাও অপস্থাররোগেও এই খ্রত অতি উপকারী। বিশেষতঃ ইহা স্মতিশক্তিবর্দ্ধক। মহাচৈতসন্থত। পুরাতন গৰ্যন্থত /৮ সের। যথানিয়ৰে মৃচ্ছাপাক করিবে। কাধ্যন্তব্য- ৰিষ্ণাল, শোণাছাল, গান্তারীছাল, পারুলছাল, গণিয়ারী, শালপাণী, চাকুলে, বৃহতী, কণ্ট- কারী, গোক্ষর, রামা, ভেরেণ্ডামল, তেউডীমল, বেডেলা, মুর্বা ও শতমূলী, ইহাদের প্রত্যেক ৩২ তোলা: জল ৩/৮ সের, শেষ ৩২ সের। কক্ষর্ত্রব্য-রাখালশসা, হরীতকী, আমলা, ৰছেডা, রেণুকা, দেবদারু, এলবালুকা, শালপাণী. অনন্তমূল, হুরিন্রা, দারুহরিন্রা, প্রিয়ুকু, অনন্তমল, খ্রামালতা, নীলস্থন্দি, এলাইচ, মঞ্জিষ্ঠা, দন্তীমূল, দাডিমেরখোসা, নাগেশ্বর, বিডঙ্গ, কুড়, রক্তচন্দন, পল্লকাষ্ঠ, তালীশপত্র, বৃহতী, ও মালতীফুল, এই সকল দ্রব্য প্রত্যেকে চুই তোলা লইয়া যথানিয়মে দ্বত পাক করিবে। মাত্রা ॥• তোলা।</p>
+<p>মহাকল্যাণঘ্নত। বাতিক, পৈত্তিক বা সান্নিপাতিক উন্নাদরোগের পুরাতন অবস্থায় বায় ও পিত্ত প্রবল হইলে এবং উন্মাদরোগীর শরীর ক্রমশঃ রুশ হইতে আরম্ভ হইলে, এই য়ত অপরাহ্নে সেবন করিতে দিবে। বিবিধ রোগ হইতে মানসিক বিরুতিবশতঃ বায়ুপিত্ত প্রবল উন্নাদরোগ উৎপন্ন হইলে, এই ঘ্নত প্রয়োগে অত্যস্ত উপকার হয়। ইহা রুশ ও হর্বল উন্নাদরোগীর পক্ষে পুষ্টি ও বলবর্দ্ধক। অন্থপান- উষ্ণহয়। মহাকল্যাণমুত। গ্র্যমুত /৪ সের। ষণানিয়মে মুচ্ছাপাক করিবে। রুথ্যিক্রা---শাল- শাণী, তগরপাত্রকা, হরিলা, দারহরিলা, স্থামালতা, অনগুমূল, প্রিয়স্থ, নীলস্থুন্দি, এলাইচ, মঞ্জিষ্ঠা, দন্তীমূল, দাড়িঁমবীজ, নাগেখর, তালীশপত্র, বৃহতী, নৃতন মালতীফুল, বিডঙ্গ, চাকুলে, কুড, রক্তচন্দন ও পল্লকাষ্ঠ, এই একুশটী জব্য সমভাগে মিলিত /২ সের, জন ১৬ সের, শেষ /৪ সের। একবার প্রস্তা গাভীর ছগ্ধ ১৬ সের। কল্বদ্রব্য--চাকুলে, মাধাণী, মুগাণী, কাকোলী, শৃকশিমী, ঋষভক, ঋদ্ধি ও মেদ, ইহাদের প্রত্যেকে ৮ তোলা। যথা- নিয়মে মৃত পাক করিয়া ছাকিয়া লইবে। মাত্রা ॥• তোলা।</p>
+<p>মহাপৈশাচিকন্মত। বালকদিগের অধিক মানসিক পরিশ্রমবশতঃ ক্রমশঃ মানসিক্রিকার এবং সংসর্গদোধে বা পিতামাতার কঠোরশাসনে, চিত্তের অধীরতাবশতঃ মনের বিরুত্তিভাব হইতে উন্মাদ প্রকাশ পাইলে, Sto. এই স্থত সেবন করিতে দিবে। ইহা অপস্বারাদিরোগেও উত্তম ফলদায়ক এবং স্মৃতিশক্তি ও বুদ্ধির উৎকর্যতাজনক। বালকদিগকে এই হুত সেবন করাইলে, তাহাদিগের রুশতা নষ্ট ও বলর্দ্ধি হয়। অন্থপান উষ্ণঠন্ধ। মহাপৈশাচিকন্মত। গৰ্যন্মত /৪ সের। যথানিয়মে মুচ্ছাপাক করিবে। কল্পদ্রবা--- জটামাংসী, হরীতকী, ভূতকেশী, কুন্তারুলতা, আলকুশীবীজ, বচ, বলাডুমুর, জয়স্তা, কীর- कारकाली, टांतकाठ की, कठेकी, बांजी, ठांशांतबालू, रशोती, छल्का, छत्र छल्, भठमूत्री, ব্রাক্ষী, রাম্মা, গন্ধরাম্মা, গন্ধভাছলে, বিছুটা ও শালপাণী ; এই সমুদয় সমভাগে মিলিত /&gt; সেয়। পাকার্থ জল ১৬ সের। যথানিয়মে মৃত পাক করিয়া ছাকিয়া লইবে। মাত্রা- ॥• তোৰা ।</p>
+<p>শিবায়ত। বাতিক, পৈত্তিক, লৈল্বিক বা সান্নিপাতিক উন্মাদরোগের পরাতন অবস্থায় নানাবিধ লক্ষণ প্রকাশ পাইলে, এই ঔষধ রোগীকে দেবন করিতে দিবে। যেসকল ব্যক্তির শোক, চিন্তা, প্রভৃতি কারণে মনের বিরুতিবশতঃ উন্মাদের লক্ষণ প্রকাশ পায়, তাহাদের পক্ষে এই ন্নত অতি উপকারী। এতন্তির যন্ধা, উরঃক্ষত, বহুমুত্র, প্রমেহ, মৃত্রাদাত ও জীর্ণজ্বর প্রভৃতি রোগে রোগীর শরীর বায়ু পিত্ত প্রবল হইলে, এই ঘৃত উপকারী। ঐসমন্ত রোগ দীর্ঘকাল স্থায়ী হওয়ায় মানসিকবিকার উণ্ণস্থিত হইলে. এই ন্নত প্রয়োগ করা যায়। উন্মাদরোগে যাহাদের শরীর অত্যস্ত দ্রুর্বল ও রুশ হয়, তাহাদের পক্ষে এই ন্নত উপকারী। বন্ধ্যা স্ত্রীলোকের পক্ষে ইহা উত্তম ফলদায়ক। দেবগ্রহ বা পিতৃগ্রহাদিজন্ত অপস্থার এবং মুচ্ছ রিোগেও এই ন্নত প্রয়োগে সমধিক উপকার দর্শে। অন্থপান—উষ্ণত্বন্ধ। শিৰাম্বত। পুরাতন পৰ্যম্বত /৪ সের। যথানিয়মে মুচ্ছ পাক করিবে। কাথ্যস্তৰ্য---- পুরুষ শৃগালের মাংস /৬। সের এবং বেলছাল, শোণাছাল, গান্তারীছাল, পারুলছাল, গণিয়ারীছাল, শালপাণী, চাকুলে, বৃহতী, কণ্টকারী ও গোক্ষুর ; ইহাদের প্রত্যেকে ৪০তোলা এই সমন্ত একত্র পোট লীৰত্ব করিয়া ৬৪ সের জলে পাক করত ১৬ সের থাকিতে নামা- ইবে। গোহন্ধ /৮ সের। কল্বজব্য--- যষ্টিমধু, মঞ্জিষ্ঠা, কুড়, রক্তচন্দন, পদ্মকাষ্ঠ, হরীতকা, আমলা, ৰহেড়া, বৃহতী, ডগরপাত্রকা, বিড়ঙ্গ, দাড়িমবীজ, দেবদার, দন্তীমূল, রেণুক, ডালীশপত্র, নাগেশ্বর, ন্যামালতা, রাধালশসারমূল, শালপাণী, প্রিয়ন্তু, মালতীপুষ্প, কাকোলী, ক্ষীরকাকোলী, নীলসুন্দি, হরিদ্রা, দারহরিদ্রা, অনন্তমুল, অবগৃদ্ধা, এলাইচ, এলবালুক ও</p>
+<p>উন্মাদরোগ-চিকিৎসা ।</p>
+<p>203 চাকুলে; ইহাদের প্রত্যেকে ২ ভোলা। যথানিয়মে স্থতপাক করিয়া ছাকিয়া লইবে। যাত্রা—।। তোলা।</p>
+<p>ব্ধহৎ ছাগলাতায়ত। প্রমেহ, ক্ষয় ও প্রদার প্রভৃতি ধাতুক্ষয়জনিত রোগ হইতে মানসিক বিরুতিবশতঃ উন্মাদরোগ উৎপন্ন হইলে, এই ঔষধ প্রশ্নোগ করা একাস্ত আবশ্রুক। নিরস্তর অধ্যয়নাদিবশতঃ স্মৃতিলোপ, শরীরের হুর্ব্বগতা ও নানাবিধ রোগ হইতে চিন্তের অস্থিরতা প্রকাশ পাইলে, এই মৃত প্রয়োগে আশ্চর্য্য ফলদর্শে। অমুপান-উষ্ণতন্ধ।</p>
+<p>বৃহৎ ছাগলাত্বমুত। প্রস্তুতবিধি ৬১২ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>রহৎ দশমূলতৈল। শ্লৈমিক উন্মাদরোগের পুরাতন অবস্থায় বায়ুর অন্ধুবন্ধ থাকিলে, তজ্জন্ত রাত্রিতে নিদ্রাহীনতা বা সময় সময় হান্স, গীতাদি লক্ষণ প্রকাশ পাইলে, রোগীকে বটিকা, নস্ত প্রভৃতি ব্যবহার করাইয়া শ্লেমার কিঞ্চিৎ শমতা হইলে, এই তৈল তাহার মাথায় মালিশ করিতে দিবে। বাতিক বা সান্নিপাতিক উন্নারোগেও শ্রেমার অম্ববন্ধ থাকিলে, এই তৈল রোগীর মন্তকে মালিষের ব্যবস্থা করা যায়।</p>
+<p>বৃহৎ দশমূলতৈল। কটুতৈল /৪ দেৱ। যথানিরমে মুদ্রুপোক করিবে। কাথ্যন্তব্য---- বেলছাল, শোণাছাল, গান্তারাছাল, পারুলছাল, গণিয়ারী, শালপাণী, চাকুলে, বৃহতী, কণ্টকারী ও গোঁকুর; ইহাদের প্রত্যেক ৪০ তোলা, জল ৬৪ সের; শেব /৮ সের। আদার রস /৪ সের। নিসিন্দাপাতার রস /৪ সের। কঞ্ষ দ্রব্য---পিপুলমূল, চই, রক্তচিতামূল, জীরা, কৃষ্ণজীরা, খেতদর্ধণ, দৈন্ধব, যবক্ষার, তেউড়ী, হরিদ্রা ও দারুহরিল্রা ; ইহাদের প্রত্যেকে- ২ তোলা, শুঠ এবং পিপুল ; ইহাদের প্রত্যেকে ৪ তোলা। পাকার্থ-জল /৮ সের। যথা- নিয়মে তৈল পাক করিয়া ছাকিয়া লইবে।</p>
+<p>মধ্যমবিষ্ণুতৈল। বাতিক বা পৈত্তিক উন্মাদরোগের মধ্য বা পুরা- তন অবস্থায় রোগীর নিদ্রাহানতা, নৃত্য, গীত, হাস্ত ও শীতলদ্রব্য পানেচ্ছা প্রভৃতি বিবিধ উপনর্গ কথঞ্চিং হ্রাস হইলে, এই তৈগ রোগীর মন্তকে প্রতিদিন ৩/৪ ঘণ্টা যথাবীতি মর্দন করিতে দিবে অথব। তৈলম্বারা মস্তক সর্বলা সিক্ত করিয়া রাখিবে। তৈল মর্দনান্তে রোগীকে মধ্যাহে মান<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">1</a></sup></p>
+<p>আয়র্কেন-শিকা। 662</p>
+<p>মধ্যমনারায়ণতৈল। বাতিক বা পৈত্তিক উন্মাদরোগের মধ্য বা পুরাতন অবস্থায় নানাপ্রকার উপসর্গ পূর্ব্বাপেক্ষা কিয়দংশে হ্রাস হইলে অর্ধাৎ রোগী পূর্ব্বাপেক্ষা কথঞ্চিৎ প্রকৃতিস্থ হইলে, এই তৈল প্রত্যহ ৩। ৪ ঘণ্টা তাহার মন্তকে মর্দন করিতে দিবে। রোগীর মন্তিষ্ক উষ্ণবোধ হইলে. এই তৈলয়ারা মন্তক সর্বাদা সিক্ত করিয়া রাখিবে। সাল্লিপাতিক উন্মাদে বায় বা পিত্তের প্রাবন্য থাকিলে, ইহা প্রয়োগে সমধিক ফললাভ হইয়া থাকে। মধ্যমনারায়ণতৈল। প্রস্তৃতবিধি ৬২০ পৃষ্ঠায় ত্রষ্টব্য।</p>
+<p>ত্রিশতী প্রসারিণীতৈল। বাতিক, পৈত্তিক বা সাল্লিপাতিক উন্মান- রোগের মধ্য বা পুরাতন অবস্থায় রোগ পূর্বাপেক্ষা কিঞ্চিৎ হ্রাস হইলে, এই তৈল রোগীর মন্তকে মালিশ করিতে দিবে। দ্বৈত্মিক উন্মাদরোগের পুরাতন অবস্থান্নও এই ভৈল প্রয়োগ করা যাইতে পারে। যেসকল ব্যক্তির বায়ুর রুক্ষতা, চিন্তচাঞ্চল্য এবং হস্ত, পদাদি অঙ্গের বলহীনতা বিদ্যমান, তাহাদের পক্ষে এই তৈল অতি উপকারী। ইহা সর্ববিধ বায়বিকার অর্থাৎ অপস্থার ও মৃদ্ধ্র্ণ প্রভৃতি রোগে প্রয়োগ করা যায়। ত্রিশতীগ্রসানিগীতৈল। প্রস্তৃতবিধি ৬২০ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>শিবাতৈল। বাতিক, পৈতিক ও সানিপাতিক উন্মাদরোগের মধ্য ধা পুরাতন অবস্থায় এই তৈল প্রয়োগ করা কর্ত্তব্য। শ্রৈত্মিক উন্মাদরোগের অতি পুরাতন অবস্থায় এই তৈল প্রয়োগ করিলে সমধিক উপকার হয়। ভূতাবেশাদি জনিত উন্মাদরোগেও ইহা প্রয়োগ করা যায়। উন্মাদরোণে এই তৈল অত্যস্ত উপকারী।</p>
+<p>উন্মাদরোগ-চিকিৎসা।</p>
+<p>640 মুথা, শঠী, লাক্ষা, গৰ্বভাছলে ও রক্তচন্দন; ইহাদের প্রত্যেকে ২ তোলা। যথানিয়বে ভৈল পাক করিয়া ছাকিয়া লইবে। (শৃগালমাংদ এবং বিৰছাল, শোণাছাল প্রভৃতি দ্রব্য একত্র পোটলীবদ্ধ করিয়া সিদ্ধ করিবে )।</p>
+<p>উন্মাদরোগে---জ্ব-চিকিৎসা।</p>
+<p>হিঙ্গুলেশ্বর। উন্মাদরোগে আহারাদির নিয়মের অর্তথা হইলে অথবা অত্যধিক শীতল দ্রব্য পান বা শৈত্যক্রিয়া বশতঃ রোগীর জ্বর হইলে এবং ঐ জ্বরে শীত বা কম্প প্রকাশ পাইলে, রোগীকে এই ঔষধ আদাররস ও মধুসহ সেবন করিতে দিবে। ইহা জরের নুতনাবস্থায় প্রযোজ্য। হিন্সুলেখর। প্রস্তুতবিধি ৯ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>মৃত্যুঞ্জয়রস। উন্মাদরোগে অত্যধিক শৈত্যক্রিয়া বশতঃ অধবা আহা- রাদির অনিয়মে অর প্রকাশ পাইলে, এই ঔষধ রোগীকে পানের রস ও মধু বা আদাররস ও মধুসহ সেবন করিতে দিবে। ইহা জ্বের নৃতনাবস্থায় প্রযোজ্য। মৃত্যুঞ্জয়রস। প্রস্তুতবিধি » পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>ব্বহৎ বাতচি ন্তামণি। প্রমেহরোগ বা নানাকারণে শুক্রক্ষয় বশতঃ বায়ু প্রকুপিত হইয়া উন্মাদরোগ প্রকাশ পাইলে এবং সেই উন্মাদরোগে দীর্ঘ- কাল পর্য্যন্ত জার থাকিলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। উন্মাদ- রোগীর শরীর রশ বা ক্ষয়প্রাপ্ত হইলে, এই ঔষধ সমধিক উপকারী। ইহা জীর্ণজ্ঞরেই ব্যবহৃত হয়। অন্থপান--- হন্ধ। বৃহৎ বাতচিস্তামণি। প্রস্তৃতবিধি ৪১২ পৃষ্ঠায় স্রষ্টব্য।</p>
+<p>উন্মাদরোগে-পথ্য।</p>
+<p>উন্নাদরোগে রোগীকে পুরাতন তণ্ডুলের অন্ন, মৃগ বা বুট ডাইলের যুষ, পটোল, ব্রান্ধীশাক, বেতোশাক, নটেশাক, পুরাতন কুষড়া এবং কচ্ছপ. পাটা বা হরিণ প্রভৃতির মাংসের যুব, গব্যন্বত, ধারোঞ্চ ছগ্ধ, কিস্মিস, কল্পে- বেল, নারিকেল ও কাঁঠাল প্রভৃতি ফল সেবন করিতে দিবে। ধৃমপান, গাত্র- टिजमर्फन, मीठनजुरानभन, दृष्टित्रज्ल ज्ञान, भिद्रादिश, छग्नश्चमर्गन, आधान- প্রদান ও বিষয় জনক কার্য্য প্রভৃত্তি উন্মাদরোগে প্রশন্ত।</p>
+<p><em>Scan pages 162–184 of the <a href="https://archive.org/details/20260811_20260811_1940">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p182-1">
+<p>করান একাস্ত কর্ত্তবা । মধ্যম বিষ্ণুতৈল। প্ৰস্তুতবিধি ৬২৪ পুষ্ঠায় কট্টৰা। শিৰাতৈল। তিলতৈল /৪ সের। যথানিয়মে মুচ্ছ পিক করিবে। পোট্টলীবদ্ধ পুরুষ শগালের মাংস /২ সের এবং বিষয়াল, শোণাছাল, গান্তারীয়াল, পারুলয়াল, গণিয়ারীয়াল. শানপাণী, চাকুলে, ব্রহতী, কণ্টকারী ও গোস্থর;ইহাদের প্রত্যেকে / / ১ ছটাক, জল ৬৪ সের, শেষ ১৬ সের। হন্ধ ১৬ সের। করুত্রব্য-বিষ্ণহাল, শোণাছাল, গান্তারীছাল, পারুল্ছাল গণিয়ারীছাল, বচ, কুড়, শৈলজ, ত্থামালতা, অনস্তম্ল, বরুণ্ছাল, রামবেগুণ, বৃহতী, কণ্ট- কারী. চিতা, পিগলীমূল, ঘটমপু, সৈম্বব, বেড়েলা, গুল্ফা, দেবদার, রায়া, গঁজপিগলী,&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. বাতব্যাধি-চিকিৎসা।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. বাতব্যাধি-চিকিৎসা।
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. অপস্মাররোগ-চিকিৎসা।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. অপস্মাররোগ-চিকিৎসা।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

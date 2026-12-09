@@ -1,0 +1,625 @@
+
+<!doctype html>
+<html lang="ur" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-20220917-20220917-0703-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. دل کی بیاریان - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. دل کی بیاریان
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">رفیق بیماران (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+خانہ طبیب
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+جلداول - رفيق بماران
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ۷۵قرابادین برطانیه کے بموجب
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. فصل اول اعضا کی تشیر سے مین
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. دل کی بیاریان - بخار- نیو سونیالیٹی ذات الرید سل- دسہ کروپ کینی سور
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. رایک مرض می احتیاط وسرزیمی
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. دل کی بیاریان
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. دل کی بیاریان
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 دل کی بیاریان
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. فصاحهام امراض خلقة جراحي كاختيا
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. فصل اول بخارو کابان
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. حمی عمیاس کوڈاکٹری میں رسیٹنٹ فیور کینے ہیں ۔ سی بخاریج شل تپ لرزہ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. عام احراض ان
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. فصاحها م امراض شم كريا كمن
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ن بیارانفضل سخم- امراض کوش کے بیا کمین
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. فصل شم كليبور امراض كابيان
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. فضل بهم امراض قل کامان
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. فضل دبم حكروطحال كرامراض كا
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. فضل ازديم والأت المضم
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 دل کی بیاریان
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: دل کی بیاریان<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 دل کی بیاریان<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>۲۹ - دل کی بیاریان اکترلاعلاج ہوتی بین مگر تدابیر سناسب سے بیار کی زندگی طرہ جاتی سیے ۔ بیس جب ڈاکٹر صاحب دل کا کوئی مرض شخیص کرن اتومناسب سې کەمرىض كوارام سىم رىھىن - اىسى كوڭى بات نېرىن كەسكو ارتبح يافكريا جوش يأغصد سيدانيو وخجلد جلد جلد سيكن و دورسف وتجعاسك وزيينه بر زورسس چرسین اترین - با نخانه کے وقت زورلگان ہے۔ جہانی دروا محنت كرسف جماع كرسف-مطالعكتب بإلين دين بإ ديكرا تهم دنيا وي كاروبا الرسف سے منع کرین ۔ بعض مرض مین جسب صلاح طبیب بالکل حرکت بنمیں کرنا چابیئے۔بعض بین بقدر بنیا سب ریا جنت و بہوا خوری کیا جا زت دین زياد الشرب ياحقه بإجارينا - ببت ديم تك رات كوجاكما بهى معشر ي بدينوجه بيما رداركو جامسينيكه سريك بات كي خفيه وخلا سرتلانتي كريب اور جوا مرمریض سے سرزد ہوتا ہوا ، سیم اس سے اسکو ہر کی تدبیرو</p>
+<p>حيله كيسك بالزرسطيج دل کی ساخت بکر کئی ہوتو مقوی وزود ہضم نما دین ۔ نفخ یا قبض پوتو</p>
+<p>العلداً سکاتدارک کرائین د جلداً سکاتدار کرامین د.کوئی دوا دیجائے تونیض و بانخانہ ویت اب کا حال دیکتے رہیں اور انہیںکوئی خرابی یا اور کوئی تکلیف دیہندہ نئی علامت پر اہر تو سابنی سے اسکا حال بیان کردین ۶دل کی کوالویون کی بیماری ازر و تے شیخیص علوم ہوتو کم کی د زود بیضر ومقدمی غذاوین - دل مین جربی جنا تابت ہوتو چوالی وزود بیضر غذاک کے اور شراب وتمباکوسسے پر سم کرائین - دل کابڑ مہنا یا تحصیلجانا سعلوم ہوتو شکم سےسر سر</p>
+<p>اہوکر نہ کھانے دین پ سا رنوسسس مین کمکی وزو دیهضم دیمقوی د ملین غذا دین - دل دیچرکتا ہو اتوجاء فتهوه وستسراب وتتباكوسط برمهز كالمين اوركم مقدار مين لمكى و</p>
+<p>د در به شمرد مقوی غذاطها وین ۱ ۲۰۰۰ یکی تنفس کو دستینیا سکت من - مواکی الیون میں کوئی خرابی یا فالج یا النسج-دل ويصيره وكرده مح امراض ومواكى لتافت ومنايت درجدى لطافت وكمزوري وبابكوله ورنج وفكرونظام عصبى كفتور وغيره س</p>
+<p>سانس سليفيين دقت معلوم يو في للتى ب ب اسَمَين بيا ركواً س كروٹ برلٹا كيلن جس كروٹ براً سكودم لينے بين أساني ہو۔ کسیجت مرکاروبار مذکرسے دین جن باتون سستے نفس کمین دقت ہوتی ہو أسسه برسير كرائمين-السي تجكهه ركعين جهان تازه وصاف بهواكى بخوبي أرور مو-سیند پردائی کایلامسٹر پرستور مذکورنگا دین ۔سیند پر باجهان طبیب حكمدس سيككرين فيكرم بإنى من يجفا كرسروشانون يرتض اليان اليح كارح</p>
+<p>محمر طوين - يانى من كصيكا لموارومال جواتى ير زور زور سي مارين ، اسم يخدن تحوسك كوعربى بين نفت الدم اورداكشرى مين بها يتسيس كيت ب حب صلى اسور معروفيره ست الفا فتيخون لكن أك توزياده تردد بات بنہیں ہی تھوڑا ساخون کھرکا رہے شامل آسے تو گود ہ کسی خت موجک سبب مومكر سين بيني بياريا بيار داركو زياده كموارب شعين بوقى ليكن كمترالقدار خون آسے تومریض کوٹھنڈ سے اورانیسے مکان میں رکمیں جہان تازہ و صاف وسرد مواکی تخوبی کا مه آمد ورفت ہو۔ برف کایا نی یا نیسویا انہای کا ایس</p>
+<p>يلأمن بيار كي سركوا وينجا ركمين - بات كرنيكي ممانفت كردين ، باس اوزينا كوم ندى من ينيس بوسلت مين بيه و مرض سب حس مين ناک کیے تھنون کے اندر پیانی سوز سنس وزخم ہوکر اخرکو کیر سے</p>
+<p>ایر جاتے ہن پ .اس مین بیاردار کوچا سیٹے کہ ناک کو پہیشہ گرم یا بی سے پیلے خوب صا ا کر سے چھرجو دوا معالبے تجویز کرسے اسکی سیکا رکی نتصنون میں د سے</p>
+<p>اور برشب مرجم مجوزه طبيب اندر لكائ ، مد مد مد منا المركم من الم من الم من المن المن المن المن ا ا مزوری یا بر با سیے بین تکسیر کا جاری ہونا خوفناک سے سکت کا طرف طبيبت ماك بيويا دل كالمرض بوتوكسيقدر مفيدسي كيكن بوط بون و</p>
+<p>كزورون ين ببر حال خوف كياجاً ماسي ، حب مريض كمز وريا صنعيف بوما ينون كبشرت أست سكك ورطبيب كىصلاح بندكرنيكي بوتوحريض كوسردمكان مين سسيد بابتحاكراس كاكلو بندويتن و المصنديان كهول دين - بيمارسك دونون ما تحمدا وستي كرادين ياسر بر ركهوادين-اس سي يندنهوتو تحفيدايا في كردن ويغيت يرددانين- ناک کے تحفون کو آگلی سے بند کیا جائے یا تھنڈے یا تی بین کیر اہلکو کے ناك مرر كصديا جاست توتعبى معض دفعه خون بند بوجاتات مرتض كوغد بر الفلوانزا ايك قسم كا زكام وبائى منه - اسمين مراض كاستعا كيابيوار ومال درسيجر كوكا مرمين لاما نهين جاسيتي -غذابلكي وزودنيم ادركم درى مين مقوى شلادود ووقو وشور به جو - يانى سرديا برف كادينا ممترسد - جب شدت کی علامات رفع موجائین آب و موا تبدیل کرانا</p>
+<p>إمناسي مي به هاما - حنجره کی سوزش کولیتر تجائمتش کمت مین اسمین بخا رضتک کهانی وتنكى تنفس ونطلن بين دقت وأواز يتيمي يوى بيوتى سي بيارداركو چاسیتے کد مربض کو کرم مرکان بین رکھے۔ اور کرم آتمیٹھی یا جو کھے پرایک دیگجہ یا تی کا بھرکر کمھلا ہوار کھریسے اکہ یا تی کے ابخرون سے سکان مرطوب رسب - گرم یا بی کے ابخرے یا حسب صلاح ڈاکٹرکوئی اور دوا الکریڈیع فاص الديا تونيى دار لوط كم مريض كوسينكها وين - سكل يرتشكب ياتر فوسنط يعنى سينك اليحفى طرح كرين - مريض كوبالكل بات نه كريب دين</p>
+<p>المكى ندود بضم سيال غذا كمطلاتين ج</p>
+<p>۲۳۷ - بوالی البوعی سوزش کوبر تا تنفس کتنے میں - اور عوام میں نزار یا</p>
+<p>وكام بكوناغا لباسى مرض كانام سيع و سين مريض كوسب ردى سط كالمين - بايش مين ند تحصيكة دين تنفس میں تلیف ہوتوگ بانی کے انحوب سنگہا تمن سبب پر را تی کابلاسرحسب دستور نسکانکن - تاریب کا تیل لمین با تاریب کے تیل کے باعضا فومن حكرين يا المسي كاكرم كرم بوليش إند من - جواكى ناليان لمغم سي في مكرمغ محارج بهوتا بهوتواس طريقيه مسه قمائين كمسرمر بض كااونجا رسيم اور بأربا ركها لنست كي أست ماكيدكرين -جب بيه مرض مزسن تبوج توجوتيل مالش كامعالج تجويزكريس أسكوملين اورجهان كأكرم وخشك آب وبهوا بهود بان مربض كوليجائين - زود بضم ولملى غذاكها نيكودين ٢٠٠ - د مهكو استحماء با ١ زماء كت بن ميشمور مرض سب - جب الارى أنيوالى موتوقدرس براندى كرم بإنى مين ملاكريا تسترحا دياكاني یا دھتورا حقدین رکھر کر المنین - کھا ناکھا بیکے بعد ہی اری آ سے تو ف كوائمين ، قسص بولو مسهل دين ، أيك يا دورتي بنيك با في مين تكوكر عين بارى ين بلائين بتيزكا فى يا برا الرى كرم باينى مين الأكريلانا يبى بهتر ب وتعدى حالت من جمان كى آب وبهوا موافق بيو ويان ليجامين في مسب ير</p>
+<p>بحرافا فكطاف اورزيا ده دسوف وين + «ر» بس توداکشری بین تحاد سیس کتے من جب معاد کوشخص ک س کامرض قدارد اس توسطار دادکوچاسیشے کد حریض کوسر دی سے کا ب سب برداشت ریا ضبت کدا سن انجی آب دیوامین رکھی کابعت سے مادعت كمشه جوتخليف ديبتهده علامت ستلادل كا دبطركما بإخوان كمشرب تهوكما باكحاليني بإرزاده ليسينه آنا ونيره بيدا يوتومعالج كوآستكي اطلاعكم جاسم بالجى دندود بضم غلااشلاً دوده وفسورب وتختى وسيكود الاردين</p>
+<p>وغيره بقدار ساسب ومك مقرره بردس محد ۹۳۰ یحصی پطرہ میں سوزش ہوجائے تو ۶ سے عربی میں ذات الرہیں۔ الأاكر المين نمونيا كمتصربي باليه وه مرض سي جبعين شديد بخار ديميلومين در دو تکلیف تمنس و کمعانسی پائ جاتی سیم ۔ بلغم مین لوسیم کاسازنگ</p>
+<p>ملاہوا خارج ہوتا سے ب اسمین بیاردارکا به کام بے کہ حالج جب حکم دیے توسینہ برسینککرین یا انسی کا گرم گرم بولٹ با ند ہن اور دو گھنٹہ بعد اسکو بر لتے رہز التروع مين لكي غذا وركيفرد وده وشوريد دغيره متعوى اغذبيه كم مقدار</p>
+<p>مین باربار دین - بعدصحت کے کچی سردی سسے بچانمین ب بہم میں وحلق کے امراض بین کو ای عرق کی کنیکی صرورت ہوتو برش سی لگاستے ہین یا روئی کوتیلی مین با ندہ کر۔ بیس روئی سسے لگا نا ہوتو تیلی کو سیح بین سے چیرم اور تحقوظ تی سی ثنہنی ہوئی روک کیکہ ذراسی تیلی کے د دان سرون سکې بیج مین د دبا تی اورلیږے د دوا درامتیا طاً د پاکے سیے بھی بأنده دوا ددع مين تركرك أستكىس مقام ا وُف پرلىگا دو - ايسا</p>
+<p>د بيلاروكى كونه باند بوكه حلق مين حلى جاست ، کلی یا غراره کسی د دا کاکرانا بهوتو دواکی بوتل کو پیلے خوب بلاکوکیونکہ بعض د واتدنشین بوجاتی بین - ب مربض کوناک کردوکدانین اعتیاط سے</p>
+<p>غرالاہ کرسے کد دواحلق یا ہوا کے راستہ میں نہ جا سے پ الحرم الجزات كالمتدمين تهيتها نابهو توحسب دستور مذكور بهوشهاري س</p>
+<p>ار ملبات متنعين منهجا وُ* غذاتيلى وسسب ريع الهضم مهو في عاسيتي كبيو كمه زبان دخلق كي بياريون مين فقتيل غذامر بغبر بأنبين كملاسكتما يحفا بخير سوزش ديهن مين مصالح دار وخراشدا کھلائین- بوزمین کی سورش مین زود جنم وتیلی غذا دین ۔ مری کی سوزیش</p>
+<p>ين زود بهضم سيال غدادين اور برن تحيالمين د ام - کن به پیزگوانگریز محامین حمیس اور ڈاکٹری مین پر دخمانیٹس کیتے ہن۔ اسمين مركض كدسروي سيس بحائو - ورم كم مقام برسسينك كر وتحدر ودخ المرسم وتباست كالحرج بالمده ودسبكي غذامتناكا دوده وشور سروسكود ينبه وو الم الم -معده من فون بذرالعد ست مح الجل جس سي تمي مس كت بن أو</p>
+<p>اسمین سیا ہی، مالی خون غذا الاہوا خارج ہوتا سے ب السمين كمي تحسنته كاست تو تجيفه كملا ف كونه دين يعده ساكودانه دوره مين كما</p>
+<p>بالمشجو كمصلائمين - تصندايا في بائتين - مرف ك كرط سي جساكيين * مد ۲ - معدہ کے امراض بین خواہ اسمین رہم ہو یا سو زش غذاکے دینہین بهت احلتباطكرنا جاسيتي يعنى جب مك معالج حكم نرد يجهدنه كصلاً بين- ثقيل استسيا وشراب وجاء وجوانى اغذير ست بالكل يرم كرائين -الزامراض مین تهوطری ته وطری با ربار کمکی وتنلی چیترین شکاً دود و دساگوداند وشور به دین - بعصن صورتولنامين غذا بذر لعيد حفتنه مستحقيتهما تمين عندالضرورت حسب برايت معا بحمده کے مقام پر سنیک کرین ۔ یا برف رکمین ۔ یا رائی کی ٹی لکا تین ۲۲ - برطبمی بین بیلے دسپیسیا کیتے ہین غذا کا بند دلسبت کرنا سب کارن سے مقدم بر اگرکھانے بیٹے میں سب اعدالی دیکی تو دواسے چک فائرہ نہو کا ک المرام مع المرام المرام المرام المرام المرام المرام المرام المرام المرام المرام المرام المرام المرام المرام الم اس کامفصل بیان تورسالد غذا ورساله برضمی مین شین لکها سے اُوّ المخصر ميسب كمربياركوناكيدكردين كدامهته أبهشه جباجيا كردل سيندغداف مقرره پرالیسی حالت مین کھانے کہ دل کو خصنہ پا فکر کچھ ہنو۔ برتن صاف پڑ کھانا کھانے سے سیلے یا فوراً کھا شیکے بعدیانی نہ سکین ۔ شرب وتمباکو وچاء ومصالح دنعيره اوركشيرالمقدار كمحاف سس يريم زكرين متمياكوكم سينن - موسم گرمامین خاصکتر توشت نه کھائین یا کم کھائین ۔ بدخیمی سے سکب معدقات</p>
+<p>درد بېونومعده بررائی کې يې لکائين پاست کې کرائين ؛ ۵۷ - انتون کی سوزش مین وہ خوا کسی مفام پر بہوں چنی امعاد اعور میں م در سی سائیٹس کیا حصوقی آنتون مین ہود ان نے لئیٹ کیا مقعد میں مو (رکٹا سٹس) تو بارکوآرام سے بستر برتنا کے رکھیں چتی الاسکان پالکل حركت بمكرسف دين سيبيك كرين - ابتدائين ١٢٧ يا ١٢ كلفنته كم كجهد غذا نددین بعدته زود برضم وتیلی غذاشلاً صرف دوده پاساکودانه یا ارار وٹ یا</p>
+<p>الشجوط لأبين ۲۰۱۱ - میضه کو کالا کہتے ہن ۔ مہضہ دا لے کے دست وقط کو جتی الائک زمین پرندگرنے دین کسی کھلی یا تھیکا ہے میں لین اور فوراً اسپر راکھ یا سوکھی تکی ڈالدین اورزمین کیرکٹرا ہوتو اسکوصاف کراکے پالجی زمین بیو توطعه داکے برتن بن رکدہ کرنٹ سک سٹی اسپٹردال دین اور سب تدریز ہوتو اسکوسی اسیطرج سے برتن بین صاف کرلین اورجب مکن بہوا س مادہ کو تبہ سے باہرزمین میں دفن کروادین ۔ مرتض کالسترولیاس صاف وستحرا آس مرض بين تشتكى لبشدت بهوتى سيم ليس بانى كالإنامن منين بح بكه بنايت سرد یا نی اور ممکن بروتو برف بین شخصن کر کما ہوایا نی ۔ سود اوا تر سرد جار دین مگر تحقورًا تفورًا يلائين كيوكمدريا د ، بلاف سے صح جوجاتی سے برف مے تو چھوٹے چھوٹے کمڑے برن کے مُنہ میں رکھین ۔ تھوڑا سرکہ یا نی میں ہٰ کہ دسيت ريبن - كوليس يين براندى يا شام مين وغيره دنيا مفيد سم - بدن مریض کا مسرد ہوجا آما ہج سی گرمی لا نیکے سکتے گرم یا ٹی بو تدون میں ہر کر یا پتر يا ون يرتصيرن بخلون بين لكا دين - يا سونته كاسفوف خشك يا سرسو شك تنبل بین مظاکر زور ندورست یا کون کے تلو ون اور ماتھون پر طین یا بجا سونتطه کے تیل میں جا کفل گہ سکر اُسکی مالٹس کریں اس سے تشبیح بھی رفع ہو تح رو کے لئے مودہ پر اور تکلیف نفس کم کرنے کے واسط</p>
+<p>سىندىررائى كايل سطرىدستور مذكورك كمين بو بود واطبيب تجويز كسيسا ورحتنى حتنى دبريعدد سيفكوك أسمين فحفلت نكو کھا نیکے لئے جب معالیح اجازت دے تو کم کی دستیال مداجسیا کہ دوده يا شوريه يا أناسي نيمبرشت كملائين اورر فته رفته غذا بريار جائين ۲۷ - یحش کو دیند شری بوسلتے ہیں - اس مرض میں غذ اکے پر سے کاب یہ کیل خيال بوناجا سيري يعنى شعروع بين أشجوا ساكودانه ا ورجب مريض كمزوم موتو دوده یا شور به دین مناسب بوتودوده یا دیری چاول یا کیم سی دی سیکت میں اسط سوارو ٹی باکوئ اورتقبل غذا سرکر شدین عندالضرورت حس مقام يطبيب بتلائ موت يارى سي كرم يانى يابوًت</p>
+<p>کے یا نی سے سیکین یا پولٹس گائین ، ۸ ۷۹ ۔ قبض کو کانسٹی میشن کہتے ہیں۔ علاوہ دیگر اسباب کے زیادہ سٹھیے رسنے وورزش نہ کرنے یا الو اسیدہ کی روٹی دنجیرہ کھا نے سے بھی پہر وحض مردحها ما بهريس ايسام وتوسب كود وركرنا عاسية لعنى مربض كوييلنير کچھرنے وہوا نوری کررنے کی تاکید کرین ۔ آلو دغیرہ نہ کھا نے دین ۔ گنگنا دوده - دلیا موقر آستی کروثی تازه ترکاریان اور میوه جات کهایک</p>
+<p>اغذامین تبدیل کرتے ریمن ج ساده تبض موتو تدبير بالأكرنا مناسب مع كيكن حب طبيب كموكة انتون مین رکاوط ہوگئی ہے تواس صورت میں سواءانڈے دشور بہ ویخیرہ ک المحوى غذا دردين بككد بانى بسى كم اور عرصه بعد بلانتين - ا ور ق مبت بهوتى م</p>
+<p>الوحقندك ذرابعدست غذائهنيالين * قولنج ابت بويجه كالك كمصحبن توسيت يرفومنت كرين إبرف كوكشري</p>
+<p>اسین بانده کراسی پولی مقام در دیر رکھین پ<sup id="fnref:p346-1"><a class="footnote-ref" href="#fn:p346-1">1</a></sup> • ۵ - جگر کی بیماریون سین مرخن وشیرین و مصالح دار دنشاست، وار اغذیہ ونتہ اب سے پر ہز کرائمن - سادہ دیکی غذائطا نیکو دین چسب اجائل</p>
+<p>طبيب مقام مأوف يرسينك كرين ، ا۵ - گرده د نتاز کی اکتر بیار یون مین حسب اجازت معالج کرم بازی د</p>
+<p>مقام الون پر سیکنے سکر مربا نی میں مربض کو مبتیجات سکر میں ابخات</p>
+<p>مينيات كاشرور برآن ب + غذاا يسي مريضيون كى يكى وسا ده مشلًا دوده ماساً كوداخه با المارد من بااشجو یا کھچرمی یا دال حادل ہونا اور شہر بنی دیٹرب ور دخن کی زمادتی دمیاء ج</p>
+<p>كافى د مصالح دارا غديد ا بريب ريانا جائي +</p>
+<p>م ۵- پیتیاب مین رنگ انا جب پیتیاب مین ریت انی سیج تود وحالت</p>
+<p>موتی من آیات توده که کنگری بنگریده مست بیشاب سی نالیرون سکوره</p>
+<p>متاندين آتى بوئى كمين اتك جائ تونهايت شدت كا دروموتا ست اسوقت مقام در د بر بوست کے پانی سے سینیک کریں گرم یانی میں</p>
+<p>بتحاكين- ياك بهريبركراشجولاكين +</p>
+<p>وتفريح وقت سرخ زرديائل ريك آل موتوشراب وكوشت وترش استسياست بالكل يرم بركرامين دال تركا رى روش وخبره نباتى وساده غذا کھا نیکودین -حیوا ٹی غذاسے پر سرکارٹین ادرکوشت کے واسط بیت جی چاہے تو ترکاری کا گوشت کمہی کمہی دیدین ۔ خرب ریاضت کر کیکو ک مفيد شم كريك آن بهونو بقوى ولطيف غذا متلا كوشت الداي ملاجطا ورميوه خات كحلائمين ببجاول وغيره ست برسيز كرائمين مصرور يتنو باندمى دم سكفين تكن سرتر الب مرتسم كى ريك مين مفسر -</p>
+<p>دل ودماعی محنت سے با درکھین - دل خوش رکھنے کی تدبیر کرین ،</p>
+<p>ا د کز بلک شیم ک ریگ آنانا بت هو توٹ کر دگا جر دشلغم مه دین سر دیا</p>
+<p>اكرم بابن سع روز عس وتبدي آب وبهواكرامكين ف</p>
+<p>۳۵ - بیتیاب بین خون آسے تواسع داکٹری میں سی ٹوریا عربی</p>
+<p>يبن بول الدم كترين * اسمين مريض كواتشجو بإيبدانه بإركشي تتعظمي كالعاب يلالمين مصالح دالاغذية ۲ ۵ - پنیاب مین شکراتی بوتواست داکشری بن ڈائی بطیر سلیس</p>
+<p>کت بن جوسخت دمه اک مرض سیح ج جب قاروره کا استحان کریسکے ڈاکٹر تابت کریسے کہ بیتیاب میں شکر اً تی سے توغدا کا نہایت عدہ انتظام داکست کو کم کے ہوئی کرین کیونکہ اس مرض مین تخفیف ک امید غذا کے عمدہ بندوسکت سے بھی ک جاتی ہے اوروه بيه سب كمهتما ئي با اليسي جيزين كهجهمين شكر بالحجاتي بهرورو في وجانول وغيره سركز نددين ويوكمه نبأتات مين نشاسته موتاسيم جوجهم سك الدرجاكرست كرمين تبدل جوجا ماسي بدينوجه أسيحبى يبيزر لائنین شد برسم کی دال جوار با جرو کم محون - ارارد م - ساکوداندو و گردشم کم انامح سب مین نشا سند با یا جا ما مے اس سبب ان کا د نیامنع ہے۔ بعض کمیت ہیں کہ چنے میں نشا سے تد کم ہے آسکی روٹی</p>
+<p>دے سکتے میں - انبہ - انگور - نا سفاتی شمیتوت - انجیر- امرود - اقرد- بست کشمن کمجور ونمیرومیوه جات وایو دیتهند رو کاحبر ولغ دمطردسيم ونعيره تركا ريون كادينا بجى منع سب مكرسات وغيره حبساك سرون کا پایلتی کا یا یا لک کا ساگ یا گوتھی یا بیا زیا کرم کلا دسیت کا یجه مصابقه نهین - یا بی مبتیک پلائمن کمین حد سے زیادہ نہان ۔ جاویا کا بی کا پر ہنر نہ کرائیں لیکن ؓ اسمین بجا دست کرکے گلیسرین ملاً میں مشاب بمحصی نه دین به صرف حیوانی اغذیہ منسلًا گوشت دینی دیکھن گڑی واہ کہتے</p>
+<p>وتحصلى وغيره كصلائين تسكن كليمي نددين - دوده يل سكت بن + چذا باروتى كى ببت خوا بش كراب است جموسى كى باكلون کی روٹی پکا کر دین بکی ترکیب باب ہفتم میں کھی سے اور جواس قسم کی روٹیون سسے بیما رکی طبیعت م ٹ جاسے تو ڈب روٹی کی تلی تلی بيحا كك يعنى توس كاط كراسقد رسكيك كد قريب قريب ساد بهوجا بح</p>
+<p>اليحر سكوكملانين * مريض كوسردى سي بحائين - ميندىن ند معيك دين كمبى كبر كم يانى كاعن كريمين يعتى الامكان كرم كير بينائين كدسينة أتاريس ۵۵ - جدی بیا ریون مین با رکومسل داکشے وصاف رکھنے کہ بت تاكيد كهين - سبترولباس صاف رسيع المسكح بيختل يا دواسك كميس دوسراکیرابداوین اوربعدید بنلاکے یا صاب کرکے سمولی اباس بینا دین- اور سروقت دوائلے رہینے کی صرورت ہوتوا مدیاط</p>
+<p>ارکھین کدا و کیٹرے خراب نہوت ہ اكشرحارى امراض مين غذاسا ده ولكى بوحيوا بي ومصالح دار دشيرين ينهو- حیا دو کافی د شساب واحار رطنی ونحسره د نا موانق اغذیه مسسے کھی پر کمبر كرامكين - مكريعض مزمن المراض مين مقوى وتحرك غذا مثلاً دوده وجفيه و نینی مغیر خذاکی صرورت مہوتی سے اس ہو تو سب صلاح طبیب مقومی غذادین جن اماض کی چھوت لگتی سے جیسے کہ کھی دیخبرہ ایک سریض کو علیمدہ ركهين خاصكران كامواد باسواد الوده كيطرا دومترديك ند سكف دين ، سى مرض مين خادش بېت ېږو تې سېرو توجتى المقد د رکه چلاشيسے با زېرکمېن تفاصكرنا خنون مس ندكهماف دين - كجا كفرير ندا مارين مكرجب كسسى بیماری متلاً کرانک اکن کا میں معالج کی رائے کھڑیڈ آما رئیکی ہو تواسطرے اً مَا رِينَ كَهِ سِيتَ بِسْلِ مِنْ كَبِرْا حَصَّكُوكُرِسْقَام ما كُون بِرابك يا دوكَطنته ركبين يحمر أسير بولي بانده دين - اس شركيب اس طمز ترايم بوجائمين ك معدة تاخنون بأكسى اور جنرست كمرتدعليه وكردين وادرالون الا</p>
+<p>محزيد افك جائ توقيعي سن بالون كوكا بادي ، بالون کے اندر کوئی جلسری مرض ہوتو اچھی طرح آسترے سے ضما الردين كيوكد جب مك بال بالكل صاف ند كفح جا مُنْيَكً كسى دو</p>
+<p>كالكاتات سوديوكا</p>
+<p>39,92</p>
+<p>ار مستريا - اسكا ترجيه اكترسفىنفون ف اختناق الرح إ بأوكول كساب » اختنان ارجم اس سبب مسمكه متقدمين اطباا كدسر فنور رجم مست جائز ت ادر با رواس دجرت که اسمین ایک گولدسا ناف سے الله کریکے تک دیس أماسيم تدمريض كم بوت مين خل شرجاتا مي مريضه روتي يسبستي إدا سترا لمبنى برحيكوعوا مرطوس اجن بالجبوت كى وحدست ط ست مين لكن در حقيفت بيداكي عصبى رطن سيوجسين نوبت بنويت تشبخ بهرتا ..... ادر ارتف بالكل سېپوش ندين بېوتى يى وزېر كاراً فى سے بارى أزرجاتى سى ادر يونى بېر</p>
+<p>یا بر مفعی بانکر سے دہی نوب ہوجاتی سے - بارىكيوقت مريضيك مندبر زورز درس مخفشت بانى ك يسف المان بلندادانس ويمكاوين يموكى كطرابا زيورتك ميض موتو المراكر دار مريه خيال كريك كدم بصير به بيوش في كوى تسكوه بالكله بالكستا فى المكلي تركون كم اسقدر بيهوش نهين موتى كمه بات كوسم مدينه سيك المصلي مونس من لاتسك أكثركا ريونيط أف امونياكى سشيشى ستكمه است بن كيكن مربض ، أركوحا بَرَد له با را در دیرتک اس شیشی کونه سنگهات ایک دو بارسنگهان سی</p>
+<p>شددست بوطائ توفنها در ندسينكها مابندكردا ب المددوب کے بہت تدہیرکرین کد مراحظیہ توی ہو تو کی غذا اور کم سقدان کا کے چا، دکا بی سے پر سبز کر لین مصنطرے پانی سے خبل دہردا ہو، کا لیے، * State State سرس مربع ان موادر سفادی منولی مرو توشا دی کراوین - تبدیل آب د مواسی مجلی</p>
+<p>قامره بهوتاسي ا ۷ - خصیتدالریم کی سوز سنس کوداکمشری بین او دیرا کنش کمیت ان بیدد وطرح</p>
+<p>کا ہوتا ہے ایک شدیر دوسرا مزمن ہ جب داكتراس مرض في تتخص كرامة توشد بدين مراضيه كوكم تك كرمايا في بن صبح وشام بميهمائتين - مقامها وف پرسي خاك لرين - يا حسب، اك معاليات</p>
+<p>ی کُرم یولٹ باند من ب مجالت مزمن كرم بإنى بن مع الجهل تذمى كمانا مجامعت سوباز ركهنا عاسيتيه مر - براطنگمن وغیرہ کی سوزش - بہہ مارضہ اکثر بعدوضع حل کے ہوتا ہے - بخار مالاا- درد زمرناف بانخا مدسبت ب کی تکلیف وغیروست پیچاناجا تا ہج السمين مراجبه كواكرام سيجت للاست ركحبن يبيب خاترج بيوف س مربطيه كمز درميج كمي جو تومعانيج كاجازت سي مقوى غنوا كحلائمين يخصيبة الرحم</p>
+<p>بور مر مر مولي الم المولي الم المرين الم الم - سوزش رغم كود أكشرى مين مشرائت سيس من السكى علامات سيد بهن جارات لايرنات بهارى ين دوبا سفس ورد وسف دستا واسبسهال ومعابدار خون ير</p>
+<p>مطويت كااخراج بهوتا ونتيره سوزش حادمين مربضيه كوجت نشائ كعبن بالكى وزود بضم وتتبي غذا كحطائين سرورف كالإلى بالنبن - مجامعت منه بازد كمين - كرم إلى من كترك بنهائن قروكه كومعد وتبريا في كابل طرلكانتين - مدس مين مرتضه كوكرم بالى تنن</p>
+<p>ىبى اورىعدانا تەكرىغتەر ئىتە تىپ قدى كرىكى بدايت كرين ب ۵ - جرباین الرئم کو یوٹرائن کٹا رسکتھ ہیں ۔ اسمین رحم سے چیکنے والی رطوبت کلی</p>
+<p>رسبی ہو۔ سید عارضد د دطر ج کا ہوتا ہے ایک حاد د وسرا مزمن ا حادین مربضه کوک بتر برلیا ہے رکھین - ہلکی وزو دیم منعذ الکھلائین ۔ دما ہدا ر استیابائین کولیے کہ کرم یا تی میں بٹھائین یہ کم کے زیرین معہدیدانسی</p>
+<p>کی کرم کرم یونٹس باند میں یا سسینک کرین ۔ حجاست سے بازر کھیں ، ا - خردج الرحم-لینی رشم کم دینی این جگہ سے سیسے اکرائے توم بغیر کولستر برالما مے رکھیں۔ نٹھنٹہ سے یا نی بین کمریک بیٹھائمین ۔ جب حض کے ایا مہرن</p>
+<p>تومر بصيد كو يطلع كيمريث وخاتمي كار وبار كريف سي بازر كمعين ( ، -رحم کابر ہ جانا - بہہ ما رضہ ہوتو مربطینہ کولیت مردیں سے رکھین رخم کا دید</p>
+<p>واجتماع خون كم بروشيك لبعد تحفيد سي إني من كمرك بتحاكمين + ۸ - رحم مین رسولیان بیدا جونا جب داکتر کی شخص سے پیر مرض نابت موزو تحاسعت سنت بازر کھین ۔ ایام چیض بین برکت نہ کہینے دین۔ بعد گذر نے ایام ک کے بھی خون آمارسیع تو حرکت سنسے باز رکھیں کرم چزین شکھلائیں بہت ، پر</p>
+<p>طرار متا ا دربب جلنا بحرنا بهى اس عارضد مين مضرب · سمسيرطا ت المرحم - اس معارى مين محبامعت سيسيه بازر كمعين ملكى وزودن</p>
+<p>غذاكمطل تبن إ<sup id="fnref:p353-1"><a class="footnote-ref" href="#fn:p353-1">2</a></sup> ہوا خوری دنوب محسّت کرنے کا علوی بنائین ۔ جب جمہ سات روز ایا م کے رکا کا قوروز سرویات کوباشوی کرائین - کرم بانی مین بچمانین - میستان برارن تر ک</p>
+<p>ا- في مركز الدين + صريصيسه كمزامر ولاغر جونو مقوى غذامتك دوده وأتلسب ويورف دائن دغده ومن - جب حيض بونيوالا بهونو باشتو يدكرانكن - فلالين مح مير مينائين - متوسط درج کی ہوا خور ی کرائین بینی اسقدر زیاد ہ منب کر تکان بر جائے ب إيام چن بن سردی كلف سے خون آمارًا بند ہوجائے توكرم كرم جاء پائين. بالشوية كرائمين نيم كرم بالى بن بطهائين- أكراس تدسيروددا دغيره سيصض ماری نہوتو میں دور اری اری آئے دیگرا دو سے کم کراہ سر دیر مرد ور شا فلالهين سندجوا دينيا يسيزي سيسي بجا ناحسب برداشت سقوى غداكصلاما يبترب</p>
+<p>با سوب كرا المحرم إنى مين مبتها ناجا سبي + غرونكري سبب يطيض كابات المتد موكيا بوتو مناسب تدبيرون وسلى وطانيت</p>
+<p>سل رغ د مرک د درکرین</p>
+<p>ا ا- دلمت دسمان کے سائقہ میں ہوئیو دسمنور یا کتے ہیں + اسپین ۱۱ سے ۹٫ درجزک کے گرم پانی میں بضف کھنچ کہ بعر بعثہ کر پنچائر الألكك وفعدا وساكرس فصت أرام بدلمعلوم بونومه كمختص اندر وومن فع السال سيك بن مصل كرمانى من تحورى ملى دانى ملادين تواور تجى بتسري</p>
+<p>بعد ما سر مرتفيه كاحم كمرض ياتولنا سي وتحمه كركم الطاكر لما ون بب بمك كد مين حكايام ريم ت على يحدث سن بازر كمين - يولود ، تين ارم یا تی جرکر زیرناف و کمر بر تعبیرین یا بوست کے جو تساندہ سے سینک کرن ایام احت میں کمکی دیتھوی نیڈا کھلائیں۔ اور جب دوسری باری نز دیک اسے توروز مرد یا دوست ر دور کر م یا نی مین بچانین - جو کر مدید مرس د برسون مین جاتا سیح بدرینو جد مرتعیشہ اور آسکے خا دمون کو مناسب سیے ک</p>
+<p>بهت باركر على ب ترك مدكرين ب ۲ ا کترت کے ساتھ حیض ہونیکو داکٹری مین سنواحیا ہو ان ہون یونک میہ ما رضہ کمبی سبب سے ہوتا سے برمینو جہ منا سب زیر برمبر کا دورکرنا سیرہ مراضيم کيركود دو د مال تي مهوتو دو ده محيط ادين ا ورسفوي غذا کھلاكمين - کثرت بجامعت سے سیدرمارصنہ ہو تو اُس سے باز کر کھیں۔ کمزوری ہوتوم قوما دين - عالم شباب مين كوارى عورتون كواعضا تست كم مين اجماع خون بأتكركا فعل خراب يأقبض بإيب اسبير وغيره ست الوتوغذا كم كمعل تين تكوشت وشراب و</p>
+<p>المم مصالح دغيرة كرم جيزون سس بربهزكراتين ا امیرزا دیون کو گھرکا کام دہندا نہ کریے سے بید عارضد مود ا کاست، اُنکو سے ا جب متروع بون بلك كيرك بيناكر شخندى جكهدمين دراسخت استر برلاك ك بکمین - بلکی دسروحیزین شلاً ساکو دانه یا ارار دط یا خانو د ه وعبره کطلاً بین.</p>
+<p>تصندايانى يائين - برت مح كم مح ي المين + معو ایسیلان رطوبت ا عضا شی مخصوصدزمان کوداکشری میں کیوکور پاکہ بین شرمكاه مين سند يرسوزش بهولوكر مرانى بن ستحامين ادرحيب مزمن به تومريش كوباك دصاف ركعين - لمكى وزو دمضم غذاكحلالمين - رجم سے رطوب اً آیی ہو توہی غذا د تصبیر کے گوشت کا شور یہ کھاکمین ۔ سعدہ را سعاکوصاف رکھین مسرد بالى ستعضل وأكبرن كرائمين سأب ويهوا شبديل كروبن يسيح شام بهوا خورى</p>
+<p>کرائے ریہن 🛊 ا- حل- بہد کوئی عارضہ نہیں سے لیکن اس حالت میں اعلیاط نہ کی جائے قوارها طياويكرجوا دض كمصارض بهوسف كااندليت دربتاسي بدينو جرحالت</p>
+<p>سی کی احدیثا طون کا تبلانا حنروری سے السكامفصل بيان صحت المنسامين سمخه لكهايح مكر يختصر بهدست كدها لمدكوهمول وموافق غلادين سيوه با تركارى باكوشت كسى چيزكى ممانعت تتبين سب تكر ال ذراكم بتعارمين ومسريع الهضم وروبى غذاكها بالمترسي وسوانش بو- تقيل دزيا د د مقوى اغذيبر سي برمبز جاب شي سطى دنير د كمانيكو ي جلسب تو ب رزنه کمه ات دین - برا سفکیهون کی روتی - براسف جا نول - دال مؤلگ شور بر - دوده - دال است قدر ب ترشى غالباً برايك كدموا فتى بوسكتى بر کھانا چاکرکھا نا ۔ کھانیکے درسیان میں با رہا رہا نی نہ بینا ۔ کھا نیکے بعد قدر الأمكرنا مصبح بهى بحقوك سلك توكهه نرم غذا كمحاليتا ا ورحفط محت كرقوا عدجتكا</p>
+<p>بولايت الموسمين ذكر بواسي اليرعل كرناجا سيسيه و كسيون بن يكي وجار ون من كرم يونساك يهنا يُن تكرينك نهو- ا درصان جو</p>
+<p>اوركماككر انسين دمن + حنت ند تواسقد ر المن كديمان موجائ سرميكا رطار اردي - با برجاينوا بي في بالمهم جلين تحرس - اوريرده نشين طفر كامم دس الرين تسكن زيا ده ديريك للزارنها يكودناما يعيشاب يا يأتخانه كوردكنا يابإنجا نه كميوقت زورسي وتدنه يأكهو ترجه مرجع بهنامصر بلج حاطه كوسخت صديم بالنوف كالبات مدسنائهن مركى إكريزي بالوخت مرض کے سراحیون وسمبیت زوہ کوکون کے پاس شرحانے دین ۔ دبائی امرم منكأ حسكم ويهيضه وسسسرخ بخار وغيره كم مرايفون ستعجبى دور تطغين. دوسری عورت کے دردزہ کے دقت بھی نہیں جاما جا ۔ شیے ۔ ڈرا وٹی ظریف صورتين بجى أسير بندد كمائين - تتخالنة محمولاين يستسدوع كنين ماه مين ديادة ز احتیاط کرین یعنی علی مین سرنر تصیلے۔ وزنی حیز شراً کھا ہے۔ زینہ پر بار اِ ر نەچرىيى بەلكى يىن دوركاسفىرنە كريىپ - جاملىكوكۈكى بۈس بېۋىدا ئىكى فصيد نەكھولىين--قىحد ۋالات ناس كے گرد جۇكلىق نەلگائىن يتىزىمەل دىير مەر ويبزمقني دا فيون وكونين وتبلني مكهى وطرحي شلس وأركب ت رائمي د ايلوه</p>
+<p>وبهنك وغيره كاستعال على بلا اجازت طبيب حاذق كے ندكرين ؛ قبض برگزنهونے دین - اورجو ہوتوسو ستے دقت تقویرا دو د ہیلا دین کہ انہا صاف ہہوجا کے ۔ دودہ ناموا فق ہو پا آس سے قبض رفع تہو تو ادمایا ایک ڈم</p>
+<p>جرمن بورر کصلادین جبکی نبائیکی ترکسیپ صفحه، ۸ مین د کمهو به ماطركوميتياب بمى صدات TI جامعية تأكركوشت وصلى دنيره كمان ست جو خارجى ماده بدايرو مامرده بدريعير ميتياب تعامر ج موتا سيم ورز در در ولادت لننتج ہوگا ۔اگریشاب صاب نہ آپا نہوتو ٹھنٹڑایا نی یا دود دہل سی چوہوافق ہوتے حا ماركوب بند مجى كمعلكوا ما حياسيت مديدن صاف ريطين سرو بوالكف يا ول بن كرم كيطرانه مينت سي يسب بنه ركباتا سع بس اسكى احتباط ركلال ير · سلکت دمین بارش میں شیکھی سے بچائین ور زراکا م یا کھانسی با در دکھویا بھنجا</p>
+<p>يابخاريا وجيم فاصل دخيروا مراض مين مست كوشى مرض بهوك استباه حامله تورتون کا اکثری مثلاثا سے بیں صبح المصح ہی شکی ہو نو قد بے دورہ</p>
+<p>الادناطات، سب می جد مود از سبلی در شبک شک جائے تو سط کوا تھا کر کے ابند ہوا دین</p>
+<p>مگربهت زورسیه آسی زخمیهن +</p>
+<p>بسبط تن جائے تو دلاسا نابل کاتیل آہم۔ تد اس تقسم سریل بن ہ</p>
+<p>جماتلیون مین در دخوت فراساتیل گرم کوکے آسکی الس کر دین ہ به جالت جل بحى جب جيض بورنيك مقرر المام آت تان توطب يت ست بهوجاتى سيج أندنون مين نسبا ده مصل يحسو فياسلحت محتت كراشيس بازركيهن ۵۱- زیکی - زیج ہزا کوئ بیاری نہیں سیج مگراسومت میں تھیک طور ریسر ای</p>
+<p>نه کی جامئے توہبت ہی بیاریان ہوجاتی ہن بس زچہ کہ قارب کواین با تون کا</p>
+<p>خيال ركھنا جاسيتي ، جس مكان من بحد بيدا جوده صاف وجواداركم يتصكم دس باره باخد لبنا دير جوطا وخشك بوصبمين نى نهو- ددطرف در وازك - دوطرف كمركمان بك مسرد بی است میں پورپ کی طرف کا اورگرجی بین دکھن کی جانب کا کا راً مدیہو آم</p>
+<p>مسردىكا ومم موتوطرورسرومواست بيالين - يردي الدادي -</p>
+<p>المواسك في يرزحه كالمالك نه يركعين - أس مكان مين ديبوني نه كرين - كمريوسم</p>
+<p>مسرامين يلتوضف فترومت اليسى كمصبعين وبوان ندستك زجه سے عليمدہ كعين</p>
+<p>کچه مضایقه تهین ز دردنده کے وقت بہت عورتین زجاخا ندمین حمع ہنون ادرکا ناکچوسی ندکرین بلكهايك مؤسشياردائى اور دوابك تجربه كا رعورتين صرورى كامون مين مذ</p>
+<p>د سيف سک سلم د مان رمين تو بهترسدي به جوعورتين وبإن موجو ديهون ان كوجا سيئي زجيري ژيارسس نيد پائين او</p>
+<p>اُسکوشی دین کیونکه عورت کا دل مضبوط ہو گا تو تکلیف کمرہوگی 🛿 جب بهلادر د شروع بوتو حورت کو چلنے بچر نے یا کھڑا رہن کی بدایت کرین ادر جب خاص در د معلوم بو تو اکش و مبیخ ب کر کرا سکوکھیں جب محدد</p>
+<p>كامَنه كطف لكَر تونرم تجعيسا في ربائتين كردف ثماوين ب - ریکنے کے بعد در در کم جوجا سے نو آہستہ آہستہ میٹ کا مذاکا نی ہونا ہو،</p>
+<p>انول مُنْتَف بين دير ببوجاتُ توزم ، حقيب سي بيط كاملنا يس بجز. بعدى مدابوسنك زجركو كحز اكرنايا ادمرأ دسركرو شادانا مفتر بلكدابك تيي نا سے کو سکے جو ڈنگ جوڑی لیپٹ کرچیت لٹا دین اور آسسے پالکل ند پھنز</p>
+<p>یتے کہ ایک رات دن تو یا کُنا نہ بیٹیاب کے لئے بھی نہ استیف دین ﴿ ز چاخاند مین فتوروغن نهوست دین ناکه بحد حن کرز چرکمی گفت ارام سی سوسی الطه دس دوزتك زجيركواكنر ليثاح استيت اورمس كميس روزنك أشحف بيتمف مين احتياط ركحمين اورجاليس روزيك إس فاعده كي ايندي</p>
+<p>لرين تواور محمى بمترسي ا</p>
+<p>چله اندر رطومت کا اخرارج بوتا مرتها بواسط کی را کی کد کاکوم</p>
+<p>كرم كريك مقام تحضوص يرركهنا اورجب تربهو بدل دالنا حاسبتي ب ز چیرکوسیلانه رکھی صدورت سے وقت کرم بانی سرنملائمین سردیا بی سرکچائین</p>
+<p>الباس دلب ترومکیک صبات وستحرا بهو ، غذاكى بابت بيه احتياط جاسية كهجب بيلا دردست دوع بوتوكم كمرم دوده يلأمين جب بحير دالكم منه كمصف سك توبجا فكرم دود حك جوشد يرسرونيا موايا فى دين معدمجد مصنف كريما مسس موتو موسم كا خيال كري ومى بانى</p>
+<p>دے سکتے میں ب سجر بهوسف سے دوتین دن تک تو دود و وساکو دانہ واشجو دن میں دوتین با رہ يحريصينه مهوسط كيمهون ياسوجي كادليا تجركهج ي وحرمرا تجردال حيباني دشورج</p>
+<p>وكررفة رفته معولى عذا يسا أتين ا بان تازه ياجوشد يا بواجوميت سردندو بكه تاز وساكر الم يلاكمين - حوشد سن</p>
+<p>کے دقت ایک گروسوتھ کی اسمین دان دین تواور بھی بہتر سے</p>
+<p>أوير وسؤنتهم وكمعاسف وغيرة قيل ودبر يضم غذاست يرب كرائس ال بيشاب كريف بين تكليف بوتوكرم بإنى مين كبط البكو ببكود نجور مخ وكيقام الخ</p>
+<p>کوسینک دین ۹ مقام مخصوص کا در دوجین د در کرنیکو کیلاگرم کرکے اس سے سیکنا اور ومتعطى سيسكني كمحقط بعد دووه وكرم مانى سب دن مين دوبار دبوة الهاجا ا - بیوا برل فیورکو بندی مین برسوت کی بماری کمت مین - میروه عارضه مجكد مجد حضف فكمشمر وتشقص وواد بعد حرفضه سكاديرنات ورد شديد</p>
+<p>معدارزه ديخارك بدوتاب اوررطوب كآ أنابند بروجاً باسب ، بيي بركرم يا فى سيە سىسىنىكىن ، كرم كىرا بىنائين ...سردىكان مىن ركھين- سريع الهضم ومقوى غذا كمطلائين حسب احازت معالي برانشري بلائين ، ۷ اینگهیت بالخولینیس- بهه وه عارضه به که بعد وضع حل لانون دیا وُن ک</p>
+<p>وريدون ين وردناك ورم بوجا باست + مقام ما دُف يرسينك كرين - (وريا وُن كوسم يدها وكسيتقدرا ونجا ركهين بعه رفع ہو سف شدت کے تیل مجوڑہ معالج کی مانش کرکے فلالیوں کی بٹی لیسیط دین</p>
+<p>غذامقوی نیتلاً یخنی دشوریه و دود ه و مضبه دخیره کھلائین 🗧 ۸۱ - زجه کی دیدائی کوسوار سرک مینیا کمصف مین اسمینَ شدت کا نزیان ہوتوبا جاز معالج سربنية واكرتهف يأنى بين كيرانجكوكر سرمر ركهين ا دربرا برتركرية</p>
+<p>ریہن مگر حور تون کے بال کٹوا ناکوئی پیند بنہیں کرتا 🔹 بهت روز کا مرض بوجا بے توسقوی غذا دین ا درمزیض دارکوہر وقت موجود ک اسینے مربض کاخیاں رکھنا چاسیئے کہ مربطیہ ویوا کمکی میں کوئمی بچا سرکت نہ کریے یا السی خونش وافارب ود دست واشاکوم بضد کے مکان میں شاہے دیں۔ ا درج بهکان مین مربضه بوداسمین کسیت بداند سر ارکھین ا درشتور وغل نهو یف دین</p>
+<p>جب صحت بورف بلك تواب وبهوا تبدل كرادين بي 14۔ بھٹنون کے زنچم- مرد فعر بج میدا ہونے کے بعد نو بو جاتے ہون تو حس کے اخبر مینون سے بی صبح شام صابون دکرم بابی سے تجتنیان دبلواد پاک</p>
+<p>ياموم ومكبن شركاون ماكه ده يعطف يا وين + أكرلعبه بحد بيلا جوسف مح بحثنان تصف جاوين ادرمها ليحكو كي دوا أسير ككانيكي تجو ار توجب بجه دوده بی سیک وه دوالگادین اور جب بهم بجه که دوده بینی کا دقت آوست تجعثنون كوخوب اتجح طرح دبهوكر يوخيه كريجه كودوده يلاون كيؤك</p>
+<p>مبض د دانس بوتی بوتی برجس سے سجیہ کوسمنت نفصان کمنی سکتا بر اورجو بحظنيون مين ببت لكليف بوتو بحدكا دوده جندروزس الخ تيطادين</p>
+<p>ا درمهنوعی غذا و د و ده دغیره بر آسکی پر درمش کرین 🕻 ۲۰ - تفینلا - اس کوانگریزی مین انفلامیشین آفدی برسط سکتے ہیں ۔ اسمین</p>
+<p>یتا نون مین سوزش ددنیل مروجات مین ب حسب المستح معالج كم سينكتا ويولن باند بنا كما غذا كمحلها ستطح مين روال مانده كرا سيك سمارا سي سي ليتان كوركمنا يكمي كمين دوره كوجوس كرانكال دنيا چاستے اور بہتر ہیدسیے کہ کاہلی وجہالت کو دور کریسکے عین ابتدایین دوچار ن بالمس دغيره بانده كرداكشرسس شكاف دلوادين ورنه دنس كويون برى تحفظ دما</p>
+<p>جاست کا توجا بجا ناسور بوحا سُنتَ ب يبيب كنلجاسنيكم بعد مقوى غذا كطلأنين يجيعونا دنبل بوتويجه كوأس بيتان كا دوده پاسیکتے بین لیکن بڑا دنیل ہوتون پائین آسکا دورہ تو چرس کرمینک بن ا ور د دسری بستان مین دنب نهو توصرف اسی کا دود و پلامین لیکن نعض دفد</p>
+<p>الحديك دوده ميضاس تدرست يستان من محدد في بوجا كاسب +</p>
+<p>بيحوكي عاربو</p>
+<p>لم إحدًا</p>
+<p>ا - بچونی برورش ما سب ربرایهی - اس طبعه ایک طور بر بحون کی برو</p>
+<p>کے طریقیون کا بیان کرناموز دن نہیں سے کیکن ہند دستان میں ا ب احتیاطی کے سبب ہبت سبح علف ہو سے میں لیڈاضرور ہوا کہ مخت</p>
+<p>حال بهر تھی نکھا جائے بجون کامکان صاف دہوا دارمو۔ ہواکے رخ بجہ کی جاریا ٹی ندرکھیں موسم سردہد ہوکواڑدن کے بند کرنے ویردے ڈالنے کا کچہ مضابقہ نہیں کیکن ردمت ندان یا درسکے سے ہوا ور دستنی کی الدور فت بھی ضرور ہو گر سند بحون کے مکان بین تیز روشتی د شور دخل ہو نانہیں چاہئے ۔ زهرمي اسنسيا وبتهيار دخيره اليست موقع برز ركصين جمان محككا تقدحا يتكح يبلا ہوتے ہي بچ کا سُنہ دَ آنگھ وناک صاف کرکے سنسگرم با بی سے دیں اوركني بيفته تك روزمره ايكيا ركرم باني ست تهلا ديا كرين بعده بوجب تتو کے تھندس پاکرم پانی سے صابن لگا کرندلا ویں۔ گرمیون میں قوی بحون سم شا فالمايان تحذر الكركمزور ديم الفقدر الكرم بواجا، نہلانیکے دقت خوش مزاجی سے بیش آئین ۔ بعد عنل کے جارحار کا مرسم خاصكرران واعن وخيره كورومال ست فشك كريسك مير ب بدا دي ا يوترست ومسترجب سيط موجائبين بايانخاط فاعيشاك متن تعرجا يمن با تحصیك جاملين توبدل دين مصبح كومنه با تصر دينوادين - بال بون نوسك الحون كالباس بعيتكا بواوسلا وتنك نهو كمكذبتك دصاف دابسا لخرسلا بوكه اتاریف دیپناشنین اًسانی بهوا دربدن پرکہین دبا و نہ طریب کیس گرمیونن مل کے اور جاڑون میں فلالین کے کرتے بہنا نا بہتر سے - یا وُن کو ضرور التركبنا اورسب رسركمای تویی رکھونا جاسیتے ، کیطرے دن میں دوبار ور نہ اکمپارتو ضرور بدادین کمطری بدانوان کیونت احتیاط رطعین که سرد بواند لگے. الجار ون بین فلالین کالیاس بهترسی کیو کمدر دی دارکس ون کا قد بانا و د</p>
+<p>الوجه غفلت آنمین اک لگواسے تواس کا تجعا نامشکل بہوتا ہے ﴿ ابعد يدات ب ك دوتين مفتدتك تو دنرات بجد سوتا ريتاب بعد ولي تدب کم نا چاسینے کہ دن کا کرسو وسے تاکہ لات کو آ سکے محافظ دق ہون چید ذوبرسس کا بہوجا ہے تو لات کو سات آ تھھ سیج شکا دین صبح ہی اتھا وان</p>
+<p>اور دېږين کې د د تين گېفنط سالميږي ب المجوي النيك سلح كوى نشد شلاً افيون ونجره دينا يا يتحصر بلامان جاسيتي الس بی ضرورت موتولوری دیزانیتی مناسب اکفاظ مطور اِگ کیک کدناکافی بوا اب - كمانا كمعلاكريا دوده يلاكر فوراً بحكوندس الدين - يواسك تتع شلانا ، الاسوات يوس يحكوهكا بالاسوكراً تصف يسرد بدايين لكالنا مضريب و بجوان کی قدرتی ریاضت بعنی التصرا ون با رسف سکھنلنے کو دست کو نسکی اوردندما وُن جلاسَتِيك ليُ زورست كم يتين - جب بزام وجائ توليط ميان مین المصلین دوشیف ک اجازت وین مگرسردی وبارش کے وقت با میر واخرى كينا المسيرين ف بيدا موف سے الحقد دسس دن ك توجب بحير كودود وكى خوا بستس، ويلائين کجرجا رجارگصنته بعدیلانیکی عادت ڈالین ۔ با ربا ریہت سا دودہ نہ پلائین دوده باكر محدكوا سطرح ند آطهائين كداسكا بيط سنع فهدسات دن كا ہو جائے تو کا نے دودہ میں پہلے ہورت یا بی ملائین ہر تبریج کم کرتے کرتے خالص دودہ سکتک بول یعنی دودہ بلائیکی شیسیت کے وركي سے بلائمين ، حب كئى دانت دود ہ كے خل أئين توسا كودانہ يا سوجى را د وده مین کاکر باقدرس ڈبل روٹی یا بسکط دورہ میں تجکو کردفتہ رفتہ جو عذا بسند دموا فق موديتا شروع كرين-الكماريبت سي غذائد دين محدقوي اور طیر سات ماہ کی عمر سے سواء شیر ما در دیگر اغذیر کے کھا نیک عادی ہوتو برسس روز کی عمر من دو دہ تھیڑا دین گمر جاڑے کا مرسم ہویا دانت کنگتے</p>
+<p>بون يا مجد كمر در بوتوكم عرصه بعد تحظر المين * د در د چرا سیکے بعد نرم د خوب کلی ہوئی وّنا زہ غذا دین - حب بح طراب و توبتدریج دال وروشی و کچه ترکاری و خیر و دن - زیار ده متحانی کا ان کی</p>
+<p>عادت ند دالين + بجبكوا تحاسف بحقاسفين احتباط ركمعين كم استفروث نداكما في - تین ماه تک بلاسهما رسبه میدیا نه بیخانین - شنیع محدکو تخطا سیچیوژن -</p>
+<p>بجد کے ساتھ ٹوش مزاجی سے تفکو کرین ، مد بارىك عام احتياط فلسى اعتالىس دوار دوارا راد بر من بر الله عك الما كر عكر مسس لودر ماكيس الراس الدين بلكه محدكوا ا طبيعت برحصور دين ياغذاكم كردين مكربهيه تداسركاركرنهون باكوثي سخت مرض جوتو نوراً حکیم سے علاج کرائین اور بے صلاح متابح کے کسی د داکا استعال بیجے دوآسینے مین بڑی ضد کرتے ہیں بس اسوجہ سے د وا ندینا عقل تحفلات سيحيه مناسب ميبرسي كمرمهلا تحيسلا كرحيت وخوش مزاجى كےمكم اُسکو دوا دیدین- دوایل نیکے گئے پاکسی اوروجہ سے معالج کاڈریچہ كوندد كمائين كيونك محركم مومعالي كاخوف بوجا تاب توده معالي كودكمة ایسا روما دمچلتا سی که معالی کوم ض کی تشخیص کرنا محال ہوجا تا ہے ، بجون کی بیا ریون مین اکثر عورتین ندرآسیب وغیرہ کا دیم ڈال کرمرتق کے افارب کودوا دینے سے برگٹ تہ ۔ اور پھالا بچوںک آ تاریب دی ہ مین ببتلاکرتی بین جس سے بعض دفعہ علاج کرنے کا دقت لکلجا ماہے اسطيح اليسع توبهات بين مبتلا بونا بيأركوديده دالت تدبا تقديحكودينا بي يس بركرا سيس باتون مين كيسكرموا يدس عاقل بنون ادرموال</p>
+<p>کے حکم سے مسراوتجا وزینہ کرین ؛ مكان من شوروغل بهوا ورصاف وبهوا دار يحتى الامكان ابسا عليحد، مكا</p>
+<p>يوصبين دوسي سيح اوراد مى نداسكين تومبت بهترسي ، متروتباس مريض كالمصاحف بهويه يوترطب بالمخانه وخده سيس تحرجا نين تداكمه وبوكرسكملادين ادريا مخانه بإتي جواب فتريا يوترسب يرتط جوا ومعاليك بمحصانتكى خرورت بوتواسكواته كرعليجد ومكان يبن ذبك كرركعدين كيجب سل بو سکت بون تواسط پر بوالین احتساط رکھیں کرم بھی کوتل ہے</p>
+<p>اور بطرے بدلنے کے وقت تھنڈی ہوا مرتض کونہ لگجا کے ب غذاوبى دين جومعالج مف تجويزك بهوايتي خوشي سب داف يا تجل يالجهدا ورمنين وبناتياسيني - اوراكثرقا عده ب كديم جاسب جنقدراور جاسب جو كجعه كمحاجا مكرحب معالج دريا فت كرما مي توتعي كهت بهن كدمر بض في كحصر نهين كلما يا آسك مین ال کطویل کا جمعین کنتی اس غلط بیا تی سے مرض کی شخص میں اکثر غلبطی مہوجا اسيح بدينيو صرمناسب سيم كدغذاك بابت يا ادرجو كمحدجال فوضح تصحيح بلاكم وكاست</p>
+<p>ایان کردسن 🗧 سن المح وبان الم المحصر كم المن المك مكر العض علامتون الم التركيب الم بجد کے کس عضومین مرض بیرا ورجب ان علامات سے کسی مرض کا شعبہ ہوتو قوراً</p>
+<p>معالج كومطلع كرين جنائجه ومعلامات بهديهن * بيتانى برجين يرسب سجيه ما تحديسرى طرف ليجاسط تودردسركا نشبهه برداسم الصين تتجراف لكين سركرم بروجات - جوك جوك بخسف تواسست قالال کار سجد کے ہونت سکھلے بورے ہون اور اون کو سک کی طرف سکو کر مرود سے تو دردست مسمهاجاتا بهر سوزسشى دردشكم يوتوكم الون كوسميت كرمت يرد ريباسيه الدركيسان وشارت سنع درديوتالسب يوقت خفس كاك سك فتعن جلد جلد حرك كرين اورصل جائين اوردم مستحف كيوقت سيت بيو لخائ اور سكيد يرجنش تلاتو خنال كساجاتا ست كرست يشعن دروست - المهين ست بهواللاد زخاص ستصير قايم زروسكين تودماغي مرض كالشبهد موما سع سبحير سوم جواكب جومك طريب با الكوافعون كوجهان مريكه كرالكليون سيسانيتك فأفط کمنٹکل سے متہیان کھلین یا ہا تھون کے شینچے نیچے کی طرف مٹرے ہون توجا یا جاماً ب كرنتيني بونيوالاسي- دستون مين سرّ س با يحتّا بوادوده سايا با إيارتكت سبزاجاه جويا بهت تبلد بأكئى بارامت ياريج اخراج ليست بالتليف بح</p>
+<p>موتويي ك بارى مجى جاتى ب + جونے روسے پریجی ضرور فیال کرنا چاسٹے کہ وہ بجوک سے روتا ہو پاکسی ادسف باعث شلاً كيرًا وغيره ديما فساسه بادرد دينمره سسها در يحد بات بجرك ، ن با دا به کونجر به سسے مامل بوسکتی ب ۔ ز کام دخیر و سسے کمطانسی بوتو وہ خونیا مرض بنین بر محرًا واز بینچه جاست یا کما سند مین تحن کی سی آداز بروجیسی اد ماتی برتن کوچھو کی کے ایک ایست کھا کست ایک بنبی سانس کے اور آسین</p>
+<p>ایک آداز بدا بوتوجد معالج سے رجوع کرنا جاستے ،</p>
+<p>إسم - خاص خاص بياريون بين مريض داركواسطر حاحتيا طكرتى جاسي + التنبخ يعنى كنوشن جو بحول كوبوما سي حسكوب يدى مين كرير سي كقيم بن السبر ارم بانی مین جیکی حرارت عموماً ۹۹ درجه کی مورکردن یک بخصانین اورسب ر الخفنة إلى خالين اوردسل منت تك ياني مين ركهين - بعدة فكال كركس - است جلدی جدی بدن یو تحصر کریز اارم دین او ترب کی عام احتیاطون کا خیال رکھیں جنکا سیکھے ذکر موجکا ہی۔ ایک بینا سالانی کا پلاسٹر بٹرہ ک م ی برگردن الم تیکر سبرین کا و تک (دریا دُن کے تکودن د پندلیون بر لكانين - با ني مين كير التكوكرسر مر ركميين اور برا مرتمد كرست ريب - جن</p>
+<p>بجون كونتيج كاخرت موسسادي ومكى عدا كمعلاسن ا دمان میں اجتماع خون پایا جائے جسے داکٹر تج جین آفدی برین کمتو بن توسید حالتهين حسب صلاح معالج تحيركوسرد مكالناسين ركعين اورونان شوردغل بغوف دين ادر اسر ريندايا في لكائين مبيع شام سياحتيا طين كركرم بان سوس كرامين بلى غذاكمان مزسن حالت مين غذا بلكى دين اورخيال ركصين كمه بجركو بإنخا نداحيس طرح جوجابا كسب اوركرم ما فى ين تمك بارائى كلمول كر شكرامين - اورجب افا قد جواجا</p>
+<p>توآب وبهواکی تبدیلی کرادین ۲ الترمين بابى مجع جونيكوعربى بين استنسقا والاس اورد داكشرى ين بتدركوها کت بن به دوطرت کابوتا بهجایک شد ترمین بجد کامتراج حرّ حرط وعکین اور أسكو بخارد قبض ودردسروغيره يهوما سب - دوسب امرس صبين د ماغ کے اندا</p>
+<p>ای ترجاماسی اورسسربرا بوجاماسی ب بهدم ض موروتی جو توجاسیتے کہ بچہ کی ان اسکو دودہ نہ پواسے اورکسی دیہاتی وايدكوديدس اورسسردى سي أست بجائ فذاساده بهو خب تك خار والربين فرنيل أتمين ووده ندبش بائتين - جب بجد بطرا بتوسبى ودماغى محنت سب بجائمين - طصل ميدان بين مواخورى كوائين استقدر ريا صنت نهوسف دين ك بجه تفك جاست خيال ركموين كمقبض منو جب سركرم وقبض دعيره بهوتو</p>
+<p>فوراً علاج كرائين في مزمن مرض کی ابتدامین معالیج کے حکم کی تعمیل کرین - ایک بشیمینہ کا کن توب سربر بهتادین لیکن سرگرم بهوجاست تواسکو آبارلین - بانی ناسلے ود با وَبَهْنَهَا بَکُترکیبین معالی بونکرسکتا بر - ننداسقوی وزد دست منل دوده دخینی کارنیا جا بچ مركى كود الشرى بين ايى كيسى كتصبين - اس مرض بين ساده ومقوى غذا كھلانے وجسمى ورزش و آب و بوا تبديل كمراف سوبست فائده بوتاسي - در كرك کام مین شغول رکھین گوشت بہت کم کھا نے کو دمین یا بالکل نہ دین درورہ وترکار فالج كور البيدس كمتح بين السمين علاوه دواكح مفلوج عصوكا فعل قائيم كنتيكم المح اس عضوكو آجمسته أيسب تدحركت ديما دور نرمى سنع مالت كرنا جا يلزكا عرصتك بيكا ررمنى سن عصلات خشك نهوجائين - سُلًا بالحدن مفلون بهون تو أبهسته أبيبيتهالش بحيكرين ا دريجه كو ذرا ذراأ بهشتكي سناء تحوثري دور تك جلاكم يحراوين - ايك فاتحمه مفلوج بوتوتندرست بالحدكوكم ومش وصدتك بانده وينا ورمبلاكرا وركمه جزد سينه كالايج دكم مفلوج بالخصر كوي بلكا بوجعد أتطوين الكوكى شفاعجولين - ان تركيبونك سوامعالي جودوا تحويز كرست آسك مالش كن اور با خون مغلوج مون تو دیر کر کر با نی کر تر بر س مجمی دن :اور با خون مغلوج مون تو دیر کر کر کر با نی کر تر بر س مجمی دن :ار کا م کر اکم مین کر برا سکت مین - تحلیف تنفس دور کر نے کے لئے جواس کا التر بعد المر المراجى بتى كو يتهو تيل بين تركر المك كم اندر داخ كرين باك</p>
+<p>استصفاقهل جانين ادراسا فيستعبجه دم يلت سككا درجعا في ستع بجه ووده المربى سط توجيريا بتى وغيره كدرامير سط بلاوين جركابيان يستع بوجكا سب</p>
+<p>رطوبت خشک ہو کراک سے تنصون میں جمع ہوجا نے تواسکو آ بر کی سب</p>
+<p>بر من جرار می این اینبس و کام چرم همان ای تو آست طرک کر کم کمار سکت تاب کوریز اکی انبیت ماین بدىنوچراسىين زياد دا ھۆياطكرنا جاسىئے ئىنى بجەكوسىردى سے بحاكمين - بیاس کے سبب زیادہ دودہ میںا چا سبٹ ٹوکم یہ دین کھا ماکھا تا ہوتو کھا ناکم كحلائين لمكه آش جويلائين - لات كوكرم يا في مين به احتياط تمام بتحائبن + سیس اسحالت سے بھی مرض طرہ جائے اور مواکی نالیون تک این جائے تواسي برنكائيل بوسلتي بن اسمين اوري زياده اجتياط كرنى تبرتى بجر اینی معالج کے حکم کی کما حقد همیں کرنا سردی سے سچانا تنگی تنفس دورکرزیکے</p>
+<p>سلِيُ كُرم يا بني مين كمر يك بتحانا يسبينه بررائي كي بي لكانا جاسيًه ب قصبته الربير کی سوزش کو کروب کہتے ہیں۔ جب کھا نسبنے میں تھوں تھیں کی آواز کاست بههر بهوتو فوراً معالج کو مطلع کرین ا درا سے حکہ کے بموجب جلیہ گرم پانی بین موجب قاعدہ مقرر ہے بٹھائین ۔ گھرسے با ہرنہ کفلنے دین۔ كمعاناكم كحلامين يحبر مكان مين مجدرسي وهسرد نهو ملكه وعان أمك وتكجير مین یا بی مجرکراک برر کھیدین تاکہ انجزات سے اس مکان کی ہوا مرطوب کے الوكر كمانسى كوداكشرى بين بوينك كاف كمص بن - يسك درج مين تحكو سردی سے بچائین - مکان کے اندر رکھیل گرم کیٹر اپنائین ۔ لمکی دزو دہن غداشيرين وتعابدا راستيا جديدا كوندنى بالمعسورس كمانيكودين - نوبتى كحالسي كم وقت درد واخراج بلغم بويا نهويا اورجوحال بومفصل معالج كي لدوبردبيا ن كردين كسى دواك دسين يا بلااستعال دوا كغنودگى و جهره يرسبرنجي معلوم دسب توفوراً اسكى اطلاع طبيب كودين ينفس متطلق</p>
+<p>بوترسيديها فيكالاسطيكادينه فالمقدر بورف تكرك كوكى شربي كجدك معده مين نه طحرب تو دو كمعنة ك نه تودوده لائين نه کچه غذاً کملائين جب دوا پضم جوينے لگے تو آش جو پائين انتصروس تحفظ كمست نهوتومان كا دوده ياكا في كے دودہ مين قدر یا نی الکر تحدوری تصور ی مقدار مین بائین - معدہ کے مقام پر حصول سا</p>
+<p>رائىكايلاسىترىكائين. برتيقنى ين جبكو المسيد يسياكترين بجركى غذاكاكانى بندوب تراجا مینی ایک دفعہ زیادہ نہ کھلائین بلکہ کم مقدار میں اورکٹی بار کرکے دیں جس</p>
+<p>امتلانهو يهبت دن کامرض مروجا سے تو آب ویہوا تبدیل کرائتین ہ انتشعهال ويحتن بين بجى غذاكا بندويست كرنا ضرور كالمرسيح بعنى لمكى و ز دو به صمر غذا کھلا کین بیخش ہیں سیٹ پرسینیک کریکی بھی صرورت طرتی ہے: حیجک میں تیکالگوا نیسے مبتر کوئی حفظ القد م علاج نہیں برجن بحون سے أثيكا لكجانا بجراكترتو أسطحنهين كلتي اورجو لنطح توبه تتخفيف نكلتي بهته جريحك سلط تود الشرائك ابتدائى درجه بين سردجيزين دسية بين ا درم ريض كوسرد میواداریکان بین سطحتوبین - نیزابکی وزود خصم د کم کھلاتے میں کیؤکد سابق سك الطرون وعربي طبيون ك راست برخلاف حال سلح واكطرون كى تبهراً</p>
+<p>سی کم اوو بر وسینے و کرم مکان میں رکھنے سے دانے زیادہ نظلتے ہن اورنداده دانون کالکل مصرسی مگر بار کمز ور بوتوگم ادوید د د کرم کا مین کلعنا چاسیئے جب دانے کیلئے گلین توفیاں کھین کہ مریض کو بے میں وكمزورى وجبهم يرسم ديجا بجلوم بوتومعانيكو مطلعكرين وكثرت سه داغ</p>
+<p>کی ہون توبیاری شروع ہونے سے پانچوین چیٹے دن بعد مقوی عذاکھلا</p>
+<p>دا نے بلنے کے دقت آنکھون کے پو شخ عیولکر رو جامین نوکرم بانی سے آن کو</p>
+<p>د مرو دالاکرین - مندمین کوئی دا نه مروا در اطر کا شرا بوتو کار سے کلی کرادین او سجه چهوا موتوکر م ان کی بیکاری سے متنہ صاف کردین ۔ دانون من تصحب بو تومیتها تیل لگادین ادر بچتر با تحد مین تبطر کی تصیلی با نده دین بعدافا</p>
+<p>ک مقوی غذا دین ۲ فستره كوميزلز كمصحبن طيبكالكا باخسيره كوروك منين سكما-اسمين بيماركوكرم رکصنا ادر کمکی دستقوی دستیال غذا تصور سے تحویر سے عصد بعد دینا چاہئیں۔ دانون سے بجورسی ارٹنیک پوقت کمجلی زیا دہ ہوتوٹ مکیوقت سے کوگر بان مين سل ديدين - داف المجمى طرح ند كلك جون توسع كج ست صرور</p>
+<p>مشور ، کرین ینفس مین نگلیف موتوسیند بر رای کی ٹی لگانین ؛ حتجك ست محفوظ ركصف كم لتوثيكا لكوابا جائح توميه خيال ركصاحا لدجس بجدست رطوبت لسكريكا لكاياجا ناس وه لاغرومركض نهو أسكوملك رض بجى كورى نهوا بشك ياس بالقصيا دغيره موروثى امراض من سنه بھی ہوئی مرض آ کے خاندان میں ندیا یا جائے ۔ جس بجر کے شکا لگا یا جائر اگرد، مربض مو یا است دانت شکت بون یا بیٹ من کم خران باکوئ حبدى مرض بردتو حيندر دز لعبنى حب مك بيد وحومات و در بنون شيكا تدكروا م المحورته وغيره جربج سيف بوأسكى استين ا دم حرد الين اورشكا لكاشك بعد احتياط ركحين كمدوه تجير نجائ جب داف وتحشرا بكن توخال ركعين كد اركرست وستلوث ندجانمين أكرركر وغيرهست دانون برصدمه بنجكرورم الہوجائے اور سوزش ہوجائے تو انہ پرخفٹ یا نی میں کیڑا تھا کو کر رکھین ویک جائین توبولٹس با ندہین ۔ اگربعبٹ کا لگانے کے کوئی داند بھی نہ اکھے</p>
+<p>تواسع كوناقص مجهكر دوبارة سكالكوائين 🗧 بچون کی اکھیں دکھین ہوا ن کے علاج سی عافل ہون اور جسب پار پت معا ر مدایری وغیرہ مین دونتین بارگرم یا نی سو د مہونا اور بوست سے پا نی سی سینک کرنالیری بناکرلگانا - آنهون پیسلسبزکیرابا ندبنا - دایرکا دوره خلب مخ</p>
+<p>أتكويد الماريط برا بروتو المى غذادينا جاسيت + جليري المراض بين بجون كوصابن مكركرم بإنى سيعنل دنيا ادرصاف وستحطر وكمفنا - غذا ندود جنم ولكى دينا ترش كركم استسياس يرم زرانا حاسية ليرخب س استطريب دونس وه مرض سي جبين نجره كاسواخ دسبب</p>
+<p>لتنبخ کے کم دہیت بند ہوجاتا ہے ؛ اسمین چرنیس کو طریب ا ور کھطے ہوستے ہوا دا رکمان میں رکھیں۔ نوبت کیوت مرتض كوسيديا بتخاكرا ورسركو قدرب ساسف حطكاكر بالبر يوامين لائين او متنه بر تصنطرا بی چھڑکین - اس سنے افاقد نہوتو گرم پانی میں بھا میں ادر من المرد حيط كين يقيل غذيد ست يرب رامين لمى ومقوى خذادين</p>
+<p>مدل أستوجو اكرائين + الفنطائي ويشبط فيور - يعد ودنجا ر برجسين محد محده دا معامين خرابي</p>
+<p>وورد سرويخ رفضي اكميت بارياكي مرتب شدي وخفيف موباد بتاسي ته</p>
+<p><em>Scan pages 337–374 of the <a href="https://archive.org/details/20220917_20220917_0703">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p346-1">
+<p>- سوزش صنعاق کوبری طونا مندش بوت مین - اسین بخار وشدیدوردشتهم بوناسیم مقام دردبر با تحد کیا کبط اسکنی کی بھی بر داشت نہیں</p>
+<p>ار موتى يديد الماسخت مرض سب مریض کو الکل حکت نی کریے دین - یوست کے جوشا ندہ کی بیٹ بیسینککرین - کھانیکو گوشت یا انڈا یا سیکٹیویا ارار دیٹ یا آ شہو دین - برن کدائین&#160;<a class="footnote-backref" href="#fnref:p346-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-1">
+<p>- حض کے بند ہو کیکو ڈاکٹری میں میور پاکتہ ہن عورت قوى بوتوسم بشه بلكى وكم غذاكما المن المحرس است بر بهزار&#160;<a class="footnote-backref" href="#fnref:p353-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. رایک مرض می احتیاط وسرزیمی">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. رایک مرض می احتیاط وسرزیمی
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. فصاحهام امراض خلقة جراحي كاختيا">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. فصاحهام امراض خلقة جراحي كاختيا
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

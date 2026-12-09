@@ -1,0 +1,632 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-20260811-20260811-1940-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. হিক্না ও শ্বাস-চিকিৎসা। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. হিক্না ও শ্বাস-চিকিৎসা।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্বেদ শিক্ষা ৩য় খন্ড (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্ব্বেদ-শিক্ষা। তৃতীয় খণ্ড।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+সূচিপত্র।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+“আয়ুর্ব্বেদ-শিক্ষার” প্রশংসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্ব্বেদ-শিক্ষার পরিশিষ্ট।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্ক্বেদ-শিক্ষা। তৃতীয় খণ্ড।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. হিক্না ও শ্বাস-চিকিৎসা।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. হিক্না ও শ্বাস-চিকিৎসা।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 হিক্না ও শ্বাস-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. বাতব্যাধি-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. উন্মাদরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. অপস্মাররোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. মুচ্ছ বিরাগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. আমবাত-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বাতরক্ত-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. উরুন্তন্তরাগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. শূলরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. উদাবর্ত্ত ও আনাহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. হন্দোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বৃদ্ধি, অন্ত্রবৃদ্ধি ও ভ্রগ্নরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. শ্লীপদরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. কার্শ্য, স্থৌল্য ও মেনোরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. শীতপিত্ত, উদর্দ্ধ ও কোঠরোগ-চিকি ৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. উপদংশ ও ফিরঙ্গ-চিকিৎস।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. গলগশুদিরোগ-চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ভগন্দর-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 হিক্না ও শ্বাস-চিকিৎসা।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-">Chapter 1: হিক্না ও শ্বাস-চিকিৎসা।<a class="headerlink" href="#chapter-1-" title="Permanent link">&para;</a></h1>
+<h2 id="11-">1.1 হিক্না ও শ্বাস-চিকিৎসা।<a class="headerlink" href="#11-" title="Permanent link">&para;</a></h2>
+<p>639 ্ৰক্ষিচ ; এই নকল দ্ৰব্য যয়তাগে নিলিত /১ সেৱ। যথানিয়য়ে স্বৃত্ত পাক ক্ষমিয়া ছাড়িয়া</p>
+<p>স্কেৰে। নাত্ৰা ।• তোলা।</p>
+<p>সরভঙ্গরোগে-পথ্য।</p>
+<p>স্বরভঙ্গ কোন ব্যাধির সহিত বিশ্তমান থাকিলে, তদন্থসারে পথ্য প্রদান</p>
+<p>করিবে। সাধারণতঃ পুরাতন তভুলের অগ্ন, হংস বা কুরুট মাংসের যুব, কচি- - স্বলা, মুগ, বুট প্রভুতি স্বতপরু ডাইল স্বরভঙ্গরোগীর হিতকর। কিস্মিস,</p>
+<p>পান, খ্বত, গোলমরিচ, উষ্ণজল প্রভৃতি দ্রব্য রোগী সেবন করিতে পায়ে।</p>
+<p>দধি, তৈলপক দ্রব্য, শীতল জল, অমদ্রব্য, আহারাত্তে জলপান. অধিক বাক্য- কথন : এই সকল ম্বরভঙ্গরোগে অহিতকর।</p>
+<p>হিক্না ও শ্বাস-চিকিৎসা। মহাহিকা এবং খাসও পাঁচপ্রকার যথা-মহাখাস, উদ্ধাস, ছিলখাস, তমক- খাস এবং ক্ষুদ্রখাস।</p>
+<p>অমজা হিকার লক্ষণ। অপরিমিত পান ও ভোজনদ্বারা বায়ু কফের সহিত সহসা প্রকৃপিত হইয়া উর্দ্ধগামী হইলে, যে হিকা উৎপন্ন হয়, তাহাকে অন্নজা হির্রা কতে।</p>
+<p>যমলা হিকার লক্ষণ। বায়ু কফের সহিত মিলিত হইলে, যে হিকা মন্তক ও গ্রীবাদেশ কাঁপাইয়া বিলম্বে এক সময় ছই বার উৎপন্ন হয়, তাহাকে যমলাহিকা কহে।</p>
+<p>ক্ষুদ্রা হিকার লক্ষণ। বায়ু কফের সহিত মিলিত হইলে, যে হিকা ক্লক্রমূল হইতে বিলম্বে অল্পবেগে উথিত হয়, তাহাকে ক্ষুদ্রাহিকা কহে।</p>
+<p>গন্তীরা হির্কার লক্ষণ। বায়ু কফের সহিত মিলিত হইলে, যে হিরু। মান্তিমূল হইতে উৎপন্ন হয় এবং যাহাতে তৃষ্ণা, জন্ন বা অতীসান প্রভৃতি উপদ্রব বিশ্বমান ধাকে, তাহাকে গন্ধীরা হিকা কহে।</p>
+<p>হিকা ও শাস-চিকিৎসা।</p>
+<p>1239</p>
+<p>মহাহিকার লক্ষণ। বায়ু ককের সহিত মিলিত হইয়া, যে হিকা উৎপন্ন করে ও যাহাতে সর্ব্বশরীর কম্পিত এবং মন্তক, জন্ম, প্রভৃতি মর্শ্ব- श्रान विमीर्भ थांग रवांग इग्न. जाशांत गशाहिकां करहा, अरे हिकां भूनःभूनः উৎপন্ন হয়।</p>
+<p>ক্ষুদ্রেশ্বানের লক্ষণ। রক্ষদ্রব্য সেবন, পরিশ্রম ইত্যাদি কারণে কোষ্ঠা- শ্ৰিত বায়ু কুপিত হইয়া উদ্ধলিকে গমন পূৰ্বক যে খাস উৎপন্ন করে, তাহাকে ূক্ষুদ্রশ্বাস কহে। এই শ্বাসে রোগীর পান ভোজনাদির ব্যাঘাত বা অঙ্গে ঁবেদনাহয়না, এবং পরবর্ত্তী অন্তান্ত খাসের ত্যায় ইহা কণ্টকর নহে। এই খাসে বায়ুর প্রবলতা লক্ষিত হয়।</p>
+<p>তমকশ্বাদের লক্ষণ। বায়ু প্রতিলোমভাবে স্রোতঃসকলকে আশ্রয় করিয়া গ্রীবা ও মস্তকে বেদনা উৎপাদন করতঃ শ্লেম্বার সহিত মিলিত হইয়া সন্দি উৎপাদন করে, এই অবস্থায় কফদ্বারা বায়ু আর্ত হইলে, ঘুরঘুর শব্দ- সহ তীব্রবেগে হৃদয়ের কষ্টব্রনক শ্বাস উৎপন্ন হয়, তখন রোগী শ্বাসের প্রবলবেগবশতঃ অস্ককার দর্শন করে, রুশ এবং পিপাসাযুক্ত হয় ও ক্লাসের বেগ বশতঃ মোহপ্রাপ্ত হইয়া থাকে, অপিচ হাদয়স্থিত শ্লেমা স্থানাস্তরিত না হওয়া পর্য্যস্ত যথোচিত কষ্ট, অন্থতব করে। আবার ঐ লেমা স্থানাস্তরিত হইলে কিছুকাল স্থস্থ হয়। তখন কণ্ঠদেশ চুলকানবং বোধ এবং কষ্ঠ- সহকারে শব্দ উচ্চারণ করিতে সমর্থ হয়। স্বাদের কণ্ঠে শয়ন করিয়া নিদ্রা যাইতে পারে না এবং বায়ু দারা পার্শ্বে বেদনা উৎপন্ন হয়, রোগী উপবিষ্ট হ'লৈ কথঞ্জিৎ স্থথবোধ করে, উষ্ণদ্রব্য আকাজ্ঞা করে। রোগীর চল্লুময় ফুলা বোধ হয়, কপালে ঘর্ম্ম হয়, মুখ শুকাইয়া যায়, পুনঃ পুনঃ শ্বাস হয় এবং তাহার বেগে সর্র্মশরীর চালিত হয়। এই তমকশ্বাস মেক্লাগয়, শীতলজ্ঞল বা শীতলন্দ্রব্য এবং পূর্ব্ষদিক হইতে আগত বায়ু ম্বাব্রা ও শ্লেম্ববর্দ্ধক দ্রব্য সেবনে বর্দ্ধিত হয়। এই প্রকার লক্ষণান্বিত তমকশ্বাস যাপ্য, কিন্তু নৃতন হইলে কখনও কখনও সাধ্য হয়। তমকশ্বাস কন্ধপ্রধান।</p>
+<p>প্রতমক শ্বাদের লক্ষণ। পূর্ব্বোক্ত তমকর্ষাসের সহিত জ্বর, মুর্চ্ছা থাকিলে, তাহাকে প্রতমকশ্বাস কহে। এই প্রতমকশ্বাস উদাবর্ত্ত, আমাজীর্ণ,</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 435 বাৰ্দ্ধক্য, ধূলি-সেবন এবং মল মৃত্রাদির বেগধারণ বশতঃ উৎপন্ন ও অন্ধকারে রদ্ধিপ্রাপ্ত হয়, কিন্তু শীতল দ্রব্যদার। আন্ত প্রশ্যিত হয়। এই রোগে রোগাঁর অস্ক্ষকারে প্রবেশবৎ বোধ হইয়া থাকে।</p>
+<p>ছিমশ্বাসের লক্ষণ। ছিন্নশাস অত্যস্ত কণ্ঠপ্রদ। এই রোগে সর্বশরীর যেন বিচ্ছিন্ন হইয়া খাস্ত্যাগ হয়; এবং সমস্ত শরীরের বলসহকারে রোগী যেন খাস পরিত্যাগ করে এইরপ বোধ হয়। পরস্তু রোগীর হৃদয়চ্ছেদবৎ (तकना, উদরে तक्कनत भौड़ा, चर्म्य, मुर्ष्ट्ना, तछिङ्ठान खाना, अम्भपूर्व नित्व, দুর্ব্বলতা, এক চক্ষুর রক্তিমা, চিডের চঞ্চলতা, প্রলাপ, মুথের শুদ্ধতা, শরী- রের বিবর্ণতা ও প্রলাপ এই সমস্ত লক্ষণ প্রকাশ পাইয়া থাকে এবং সন্ধির বন্ধন বিমুক্তপ্রায় অবস্থায় রোগী শীন্নই প্রাণ পরিত্যাগ করে। এই খাসে বায়ু ও শ্লেমা প্রবল এবং পিন্তের অন্থবন্ধ থাকে।</p>
+<p>উদ্ধিখাসের লক্ষণ। উদ্ধৰাদে রোগীর খাদ দর্বদ। উদ্ধগামী হয়; এ খাসের বেগ দীর্ঘকাল পর্যন্ত অধোগামী হয় না, মুথের স্রোতঃসকল লেল্লাদ্বারা আক্সাদিত ও কুপিত বায়ুদারা আক্রাস্ত হয়, উদ্ধ দুষ্টিতে রোগী ইতস্ততঃ দর্শন করে, চক্ষুম্বয় চালিত হইতে থাকে, ও মোহ, বেদনা, হুর্বলতা, প্রভৃতি ম্বারা পীডিত হয়। রোগীর উর্দ্ধাস প্রবল হইলে অধোষাস নিরুদ্ধ হয় এবং ঐ অবস্থায় মোহ উপস্থিত হইলে মৃত্যু ঘটে। এই খাস বাতাশ্রিত।</p>
+<p>মহাশ্বাদের লক্ষণ। বায় উর্দ্ধগত হইলে রোগী মন্ত রষের ন্যায় সর্বদা গোঁ গোঁ শব্দযুক্ত খাসত্যাগ করে এবং তাহার শাস্ত্রজ্ঞান নষ্ট ও বৃদ্ধিভংশ হয়. চক্ষু ইতন্ততঃ বুৰ্ণিত হইতে থাকে, চক্ষু ও মুখমগুল ল্গুৰু অৰ্থাৎ ক্ৰিয়া- রহিত হয়, দাস্ত ও প্রস্রাব বন্ধ এবং বাক্য উচ্চারণক্ষমতা লোপ হয় ও দুর হুইতে স্বাস কর্ণগোচর হয়। এই রোগে রোগী অতি হর্বল হয়, এবং শীন্থই প্রাণত্যাগ করে।</p>
+<p>হিকা ও শ্বাস-চিকিৎসা-বিধি।</p>
+<p>হিক্কারোগ শব্দার্থদারা নির্ণীত হইয়াছে, অর্থাৎ হিক্ এইরপ শব্দ উচ্চা- দ্বিত হইয়। মুখ ছইতে নিৰ্গত হয়, এই জন্মই উহাকে হিৰু। কৰা বহে। হিৰুাৱোগে বায়রই প্রাধান্স থাকে, মেন্না তাহার অন্থগত থাকে, এবং তৎসহযোগে প্রাণ-</p>
+<p>হিকা ও শ্বাস-চিকিৎসা।</p>
+<p>612 বায় ও উদানবায় হিকশব্দ করিয়া উথিত হয়। এই শব্দ উচ্চারণকালে প্লীহা, যরৎ প্রভৃতি যন্ত্রসমূহ যেন মুখে আগতপ্রায় বলিয়া প্রতীয়মান হয়। অন্নজা, যমলা, ক্ষুদ্রা, গন্তীরা এই চারি প্রকার হিজা উদরের ভস্থান বিশেষ হুইতে উথিত হয়। কুদ্রহিকা জ্রুর (বক্ষঃ এবং কণ্ঠদেশের সন্ধি-স্থান) আশ্রয় করিয়া উত্থিত হয়, গন্তীরা হিকা নাভিদেশ হইতে উত্থিত হয়, অল্ললা, যমলাও গন্তীরাহিকার স্থান সম্বন্ধে মতভেদ আছে। হিকারোগে এইরপ সংপ্রাপ্তিভেদে ক্রিয়ার ভেদ হয়; কিন্তু খাসরোগে সেইরপ হয় না, ইহাই হিরু। ও খাসের প্রভেদ। খাস ও হিরু। এই উভয় রোগের সংপ্রাপ্তি ভিন্ন। খাসরোগে ফৃস্ফুসের ক্রিয়ার বৈলক্ষণ্য দৃষ্ট হয়। খাসরোগে খাসগ্রহণ- কালে বায়ু ফুস্ফুসে আগমন করে, পরে সমস্ত উদরে প্রবেশ করতঃ অন্তাত্ত বায়ুর ক্রিয়া নির্বাহ করে। সমস্ত খাসরোগেই বায়ু প্রবল হয়, এবং শরীরের মন্ত্রাদির ক্রিয়ার ব্যতিক্রম ঘটে; নানাপ্রকার রোগবশতঃ ফুসফুসে বায়ুর গতির এইরপ বিভিন্নতা হইয়া থাকে এবং তজ্জন্তই একই শ্বাসবায় মহাশ্বাস, উদ্ধখাস, ছিনখাস ইত্যাদি নামে অভিহিত হয়, অর্থাৎ ফুসুফুস, যকুৎ প্রভৃতি যন্ত্রের বা জ্বরাদি রোগের অবস্তান্দ্রসারে তমক বা ছিন্নশাস উৎপন্ন করে এবং রোগ অসাধ্য হইলে, ঐ খাসই আবার উর্দ্ধ ও মহাধাসে পরিণত হইয়া থাকে। এই প্রকার একই শ্বাসরোগ অবস্থাভেদে পৃথক পৃথক নামে অভিহিত হয়। সাধারণতঃ পরিশ্রম, বেগে গমন ও রুক্ষ দ্রব্যাদি ভোজন মারা যে খাস্বায়ু প্রকুপিত হয়, তাহাকে ক্ষুদ্রখাস কহে। বিবিধ কারণেই খাসবায়ুর প্রবাহ- বশতঃ ক্ষুদ্রস্বাস প্রকাশ পায়। জ্বরাদি রোগে যন্ত্রণা বশতঃ বা শিশুদিগের ফুসুফুদে অৱ শ্লেমা সঞ্চিত হইলেও ক্ষুদ্রখাস প্রকাশ পাইতে দেখা যায়; ফুসুফুসে সর্দ্দি সঞ্চিত এবং শারীরিক যন্ত্রাদির বৈলক্ষণ্য হইলে বা বাতাদির রুক্ষতা বশতঃ ঐ সর্দ্দি ফুন্দুন হইতে নির্গত না হইলে, তখন খাসকণ্ঠ উপস্থিত হয়; রোগী শয়ন করিতে কষ্ট বোধ করে, হৃদয়ে বেদনা ও মোহ উপস্থিত হয়। শেষা বক্ষঃস্থলে আবদ্ধ হওয়ায় বক্ষস্থলে ঘর্ষর শব্দ ও কাসের বেগ এবং ম্বরতঙ্গ হেইয়া থাকে, এই সকল লক্ষণ উপস্থিত হইলে, ঐ খাস তমকখাসে পরিণত হইল বুঝিতে হ'ইবে। শিশুদিগের বক্ষঃস্থলে শ্লেমা আবদ্ধ হইলে এরপ খাসের লক্ষণ প্রায়শং প্রকাশ পায়। তমকখাসে জ্বর</p>
+<p>আয়র্কেন-শিক্ষা। 620 প্রকাশ পাইলে, ঐ খাসই আবার প্রতমক খাসে পরিণত হয়, রুশ ও হুর্বল ব্যক্তির প্রতমকখাস আবার বিবিধ কারণে প্রবল হইলে, মৃত্যুর পুর্ব্বে ছিরখাসরপে পরিণত 💐 রা থাকে, ছিরখান হইতে ক্রমশঃ উর্ন্ধান ও মৃত্যু- কালে ৰহাশ্বাস হইতে পারে। উদ্ধশাস ও মহাশ্বাস উপস্থিত হইলে ফুস- ফুপে রক্তের ক্রিয়া একেবারেই বন্ধ হয়; কিন্তু অন্তান্ত খাদে ফুস্ফুসের ক্রিয়া তাদুশ রোধ হয় না। অতএব উদ্ধ খাস ও মহাখাসের চিকিৎসাকালে বিশেষ সতর্কতা অবলম্বন একাস্ত কর্ত্তব্য। ক্ষুদ্রখাসে রোগীর খাসযন্ত্র অর্ধাৎ ফুসফুস সামাস্ত আঘাত প্রাপ্ত হয়, কিন্তু উহা যথন তমকখাসে পরিণত হয়, তখন ফুসফুসের নিকটবর্জী অন্তান্ত যন্ত্রগুলিরও ক্রিয়ার বৈলক্ষণ্য ঘটে, তজ্জন্ত পার্খে বেদনা এবং জ্বরাদি লক্ষণ প্রকাশ পায়, স্নতরাং ক্ষুদ্রখাস অপেক্ষা তমকশ্বাস কষ্টকর, আবার তমকশ্বাস অপেক্ষা ছিন্নশ্বাস আরও কষ্টকর, তবে চিরশ্বাসে রোগীর জ্ঞান অনেকস্তলে লোপ হয় বলিয়া যন্ত্রণাবোধের ক্ষমতা ধাকে না। ছিনখাস অন্তিমকালে উদ্ধাস বা মহাখাসে পরিণত হইয়া থাকে, কিন্তু ক্ষুদ্রশ্বাস সর্বাদা তমক, ছিন্ন বা উদ্ধর্যাসে পরিণত হয় না, দৈহিক যন্ধের ক্রিয়ার ব্যতিক্রম বশতঃ বা রোগের প্রবল অবস্থায় কখন কখন উর্দ্বাস বা মহাশ্বাসাদিতে পরিণত হয়। সামান্স সন্দিকাস হইতেও, রুক্ষাদি ক্রিয়াবশতঃ তমকশ্বাস জন্মে। এই পাঁচ প্রকার শ্বাসের মধ্যে মহাখাস, উর্দ্ধাস বা ছিন্নখাস রোগীর বিপজ্জজনক। খাসের চিকিৎসাকালে বাজ লক্ষণ ও নাডীর গতি পরীক্ষা করিয়া খাঁদের ভেদ নিরুপণ করিবে, কারণ অনেক ন্তলে মহাখাসই ভ্ৰমবশতঃ ছিন্ন ও উৰ্দ্ধখাস বলিয়া প্ৰতীয়মান হয়, স্তরাং রোগের উৎকট অবস্থায় খাস প্রকাশ পাইলে, তথনই তাহার চিকিৎসা করা কর্ত্তব্য ; নচেৎ রোগী সহসা মৃত্যুমুখে পতিত হুইতে পারে।</p>
+<p>জনেকস্তলে ২৷৪ বার হিকা হইতে ক্রমশং খাস প্রকাশ পাইয়া থাকে, এরপ অবস্থায় হিরানিবর্ত্তক ঔষধ প্রদান করা কর্ত্তব্য; হির্কারোগের চিকিৎসাকালে বাতাদি দোষের প্রকোপ বশতঃ কোন্ জাতীয় হিকা প্রকাশ পাইয়াছে, তাহা নির্ণয় করা উচিত। অনেক স্থানে বমন বা রুক্ষ- ক্রিয়াম্বারা বায় প্রকুপিত হইলে হিরু। প্রবল হয় ; যাহা হউক বে কোন হিন্ধা প্রকাশ পাইলে, কফ ও বায়্নাশক উষ্ণবীর্য্য ঔষধ ও পথ্য রোগীকে</p>
+<p>623 প্রদান করিবে। হির্কারোগে বমন প্রবন্ধ থাকিলে, বাতপিত্ত নাশক ক্রিয়া কর্ত্তব্য। অবস্থাভেদে ধুমপানাদি দারাও অনেকস্থলে হিরুার উপকার হয়। মরজা ও যমলা হির্জা অনেকস্থানে ঔষধ প্রয়োগ ভিন্নও নিরন্ত হইতে দেখা য়ায়; কিন্তু অত্যাত রোগে কশ ও হর্বল ব্যক্তির এ সমস্ত হিকাই কষ্টকর হইয়া পড়ে, যাহা হউক অলব্দা হির্কায় যতদুর সম্ভব শাসপ্রশ্বাস রোধ, বিষ্মন্ধ- উৎপাদন, শীতল জল গাত্রে সেচন, মনে অত্ত চিন্তার উদ্রেক, নিয়মিত্ত আহার, কোষ্ঠগুদ্ধিকারক ঔষধ এবং হুন্স পানীয় ও আহার্য্য হিতকর। সাধারণতঃ টাবালেবুর রস, মধু ও দৈম্ববলবণ সহ সেবন করাইলেও আনেক উপকার হয়, অথবা পিপুল ও খেন্ডুরের মাথী একত্র করিয়া রোগীকে স্বেন করিতে দিবে। যমলাহির্কারোগেও ঐ সমস্ত প্রদান করিবে, অবস্থা বিশেষে উহাম্বারা উপকার না হইলে, ছাগত্বর সাধিত শুগ্রীক্ষীর রোগীকে সেবন করান ৰাইতে পারে। ক্ষুদ্রাহিকা অনেক স্থানে খাসের সহিত প্রকাশ পাইতে দেখা যায় অর্থাৎ খাদ ও হিরু। এক দঙ্গে প্রকাশ পায়; জ্ঞাবার অনেক স্থানে পুন:- পুনঃ বমনের সহিতও প্রকাশ পাইয়া থাকে, এইরপে ঐ হিজা বাতাল্রিত বা শেখামিশ্রিত হইয়া প্রকাশ পায়। খাসের সহিত ক্ষুদ্রাহিকা প্রকাশ পাইলে, ভার্গ্যাদিযোগ, ভণ্ঠ্যাদিচুর্ণ ও শৃঙ্গ্যাদিচুর্ণ প্রভৃতি ঔষধ রোগীকে দেবন করিতে দিবে এবং বমনের সহিত অথবা বমনবেগ হ্রাস পাইলে, যে হিক্কা প্রকাশ পান্ন, তজ্জন্স চন্দ্রকান্তিরস, পিপ্লল্যান্স লৌহ প্রভৃতি ঔষধ ব্যবস্থা করিবে। অনেক স্থানে সহজ অবস্থায় হিরু। প্রকাশ পায়, তাহাতে হিঙ্গ্রান্ত- ধূম অথবা মাষকলাইয়ের ধুম প্রয়োগ দ্বারা বিশেষ উপকার হয়। অন্সান্ত রোগের সহিত ঐ সমস্ত হিরু। প্রকাশ পাইলে, রোণীর ধুমপান অস্ঞ্ হয়, বিশেষতঃ যাহাদের ধূমপান অসহু, তাহাদিগকে ঔষধ প্রয়োগ করা কর্ত্তব্য।</p>
+<p>অনেক স্থানে বায়ুৱ প্রবলতা বশতঃ</p>
+<p>হিকার</p>
+<p>ন্থায় উদ্গার প্রকাশ পায়, এ উদ্গার উপযু)পরি ৩। ৪। বা ৫ পাঁচ দিন পর্য্যস্ত বা ততোধিক কাল বিদ্যমান থাকে, ঐ উদ্গার আবার সময় সময় যমলা হিকার ভায় এক সময় হুইবার উথিত হয় এবং উহাতে কোষ্ঠকাঠিক্স ব্দন্ম ও কোষ্ঠবন্ধের সঙ্গে ঐ উল্গার ক্রমশঃ রুদ্ধি পাইতে ধাকে. রোগীর আহার করিতে ইচ্ছা থাকে না, এইরপ উদ্যার উর্দ্বাতকর্ত্তক</p>
+<p>আয়র্কেন-শিক্ষা। 653 প্রকাশ পায়, উচ্চা বাতব্যাধি চিকিৎসার অন্তর্গত; স্নতরাং এই স্থানে আলোচা নহে ৷ পূর্ব্বেই উক্ত হইয়াছে, পুনঃপুনঃ বমন দ্বারা হিক্কা প্রবল হইলে, বমননিবা- রক ঔষধ প্রয়োগ করা একান্ত কর্ত্তব্য। বমননিবারক চন্দ্রকান্তিরস, পিপ্পল্যান্ত- লোহ প্রভৃতি যে সমস্ত ঔষধ পূর্ব্বে উক্ত হইয়াছে, তাহা বমন ও হির্কা উভয় নিবর্ত্তক। কারণ বমন নির্ত্তিকারক ঔষধ সকল বায়ু ও পিত্তনাশক, অতএব বমনের যে কোন অবস্থায় বায়ুপিত্তের আধিক্য থাকিলে, ঐ সমস্ত ঔষধই বিশেষ উপকারী। জ্বর, অতীসার বা অন্ত কোন রোগে হিন্ধা প্রকাশ পাইলে, বাতাদি দোষভেদে ঔষধ নিরপণ করিবে অর্ধাৎ বাতশ্লেমাশ্রিত কোন রোগে হিকা প্রকাশ পাইলে, ঐ রোগে শ্বাসও প্রায়শঃ প্রবল হয়, এইরপ অবস্থায় খাস ও হিরা উভয় নিবর্ত্তক শৃঙ্গ্যাদিচুর্ণ, তার্গ্যাদিচুর্ণ, শুষ্ঠ্যাদিচুর্ণ প্রভৃতি ঔষধ সেবন করাইবে এবং কোনও রোগে বায়ু বা পিতের অধবা বাতপিত্তের প্রকোপ বশতঃ হিরা দৃষ্ট হইলে, পিপ্ল্যান্তলোহ ও অন্তান্ত যোগ প্রয়োগ করিবে। এই সমস্ত ঔষধ মহাহিকা গন্ধীরাহিকা প্রভৃতি রোগে প্রযোগ করা যায়।</p>
+<p>ফুস্ফুসের ক্রিয়ার ব্যতিক্রম বশতঃ খাস উৎপন্ন হয়। মহাখাস, উর্দ্ধখাস, ছিলখাৰ প্ৰভৃতি সমন্ত খাৰ্বরোগেই ফুন্ফুসের ক্রিয়ার ব্যতিক্রম ঘটে, তাহা পূর্বেই বর্ণিত হইয়াছে, এক্ষণে উহার লক্ষণ অঞ্চসারে পৃথক পৃথক ঔষধ নিরপিত করা থাইতেছে। সর্দ্দি কাস, নবজ্ঞর, বা সান্নিপাতিক জ্ঞররোগে বক্ষঃস্থলে শ্লেমা সঞ্চিত হুইলেও, খাসের প্রবন্ধতা লক্ষিত হয়, এরপ অবস্থায় প্রথমতঃ ক্ষুদ্রখাদের লক্ষণ প্রকাশ পায়, স্নতরাং ঐ লেয়া যাঁহাতে পরিপাক হয়, এইরপ ঔষধ প্রদান করা কর্ত্তব্য ; শ্লেমার পরিপাক হইলে, খাস, জর ও কাসাদিও হ্রান পাইয়া থাকে, এই অবস্থায় খাসকুঠার, খাসভৈরব- রস প্রভৃতি ঔষধ সেবন করাইলে উপকার হয়, কিন্তু উপবাসাদি রুক্ষক্রিয়া- বশুভঃ সন্দি বক্ষঃস্থলে শুদ্ধ হাইলে, রোগীর খাসকালে এক প্রকার সন্ সন্ শঙ্গ হয়, এরপ শব্দ হইলে রোগীর বক্ষংস্থলস্থিত সঞ্চিত প্লেমা যাহাতে তরল<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">1</a></sup></p>
+<p>৫২৩ ঐ খাস নিবারণের জন্ত শৃঙ্গাদিচর্ণ, ভার্গ্যাদি কাথ প্রভৃতি সেবন করান কৰ্ত্তব্য। ঐ খাদ অনেক স্থানে উৰ্দ্ধ বা ছিন্নখাদে পরিণত হইয়া থাকে, তখন কেবলমাত্র ঐ সকল ঔষধ দ্বারা রোগের নিরুত্তি হয় না, স্তুতরাং শ্বাসচিন্তামণি, রহৎ খাসচিস্তামণি প্রয়োগ করা আবশুক; গেঁয়ার প্রকোপান্দুসারে খাস- বেগের সহিত অনেক স্থলে জ্ঞানের হাস হয়, তথন রহৎ কফকেতু, সেম- স্থনররস প্রভৃতি ঔষধ প্রয়োগ করা কর্ত্তব্য। ইহাতে খাদের গতি কথঞ্চিৎ সামা হুইলে এবং সম্যক্রপে জ্ঞানের সঞ্চার না হুইলে, রোগীকে শেষা নিঃসারক ঔষধ সেবন করাইবে। ফুস্ফুসস্থিত খেমা হ্রাস না হইলে, জ্ঞানের সঞ্চার হয় না আগবচ এরপ খাসে মুহুমুহিঃ জ্ঞান বিলুপ্ত হয়। সন্নিপাত জ্বরের তায়, অপন্যার, আক্ষেপ, পক্ষাধাত, কাস, তমকখাস প্রভৃতি ৰহুবিধ পীডার নতন বা পুরাতন অবস্থায় বিকারভাব উপস্থিত হইলে. ফুসফুসে ঐরপ ক্রিয়া প্রকাশ পায় এবং রোগীর জ্ঞান হ্রাস হয়।</p>
+<p>অতী- সার, বিহুচিকা, অলসক, উদদ্দ প্রভৃতি রোগের সাংঘাতিক অবস্থায় অপান বায়ুর ক্রিয়া রোধ হওয়ায় উর্দ্ধাসের লক্ষণ প্রকাশ পায় অর্থাৎ ঐ সকল খাসে উদ্রাগ্মান প্রকাশ পাইয়া ক্রমান্বয় খাস বলবান হইতে থাকে; এরপ অবস্থায় খাসের মুখ্য ঔষধ দ্বারা খাসনির্ভি হয় না, যেহেতু উদরে বায়ুঁ স্তন্থিত হওয়ায় বায়ুর উর্দ্ধ ও অধোগামী ক্রিয়া একবারে লোপ হইয়া যায়; এমতাবস্থায় বায়ুর অন্থলোমক ঔষধ প্রদান একাস্ত কর্ত্তব্য, অর্থাৎ উদরে প্রলেপ, গুহুদেশে বর্ত্তিপ্রয়োগ বা নিরুহবস্তি প্রদান করিবে। খাদের ওঁষণও তৎকালে প্রদান করিলে শীঘ্রই উপকার পাওয়া যায় ।</p>
+<p>তমকখাসরোগ সমধিক কষ্টপ্রদ, এই খাসে রোগী যন্ত্রণায় অস্থির হয়, স্থতরাং যাহাতে আশু খাস নিরুত্তি হয়, সেই সমস্ত ঔষধ প্রদান না করিলে. রোগী অধীর হইয়া পড়ে, এই তমকখাস নুতন হইলে এবং রোগী সবল থাকিলে প্রায়শঃ আরোগ্য হয়, কিন্তু পুরাতন হইলে, কোনও ঔষধে সমূলে বিনষ্ট হয় না, কেবল যাপ্য থাকে, যাহা হউক তমক খাসরোগে বাতাদির হ্রাস রদ্ধি অন্থসারে ঔষধ প্রয়োগ করিলে অনেক স্থানে পুরাতন অবস্থায়ও বিশেষ উপকার পাওয়া যায়। 628</p>
+<p>আয়র্কেন-শিক্ষা।</p>
+<p>ভমকখাসের প্রথমাবস্থায় মহালক্ষীবিলাস, এরগুতৈল মিশ্রিত দশমূল কার্থ, চন্দ্রামৃত রস, খাসকুঠার বা দ্রাক্ষারিষ্ট প্রস্তৃতি ঔষধ বাতশ্লেত্মপ্রবন্ধ রোগীকে অবস্থাভেদে প্রদান করিলে, বিশেষ উপকার হয় ; কিন্তু বাতপিতাধিক রুশ ব্যক্তির পক্ষে ঐ সকল ঔষধ তাদুশ কার্য্যকারী নহে; মহাখাসারি লোহ খাসচিস্তামণি (মতাস্তরে), খাসকাসচিন্তামণি প্রভৃতি ঔষধ ঐ অবস্থায় দেবন করাইবে। বাতশ্লেমাধিক ব্যক্তির তমকশ্বাস পুরাতন অর্থাৎ এক- বংসর অতীত হইলে তার্গাণ্ডড়, বসস্ততিলক, তরুণানন্দরস, মহা খাসারি- লোহ ও ব্লহৎ বাসাবলেহ প্রভৃতি ঔষধ একাস্ত প্রয়োজনীয়। বাতপিতাধিক ব্যক্তির পক্ষেও খাসের পুরাতন অবস্থায় মহাখাসারিলোহ, শুঙ্গীগুড়ন্নত, চ্যবনপ্রাশ ও দশবুলবটুপলকত্বত প্রভৃতি ঔষধ সমধিক উপকারী। খাস- রোগের প্রত্যেক অবস্থায় কোষ্ঠকাঠিন্স থাকে এবং বায়ু ও শেষাের প্রকোপ আহুবঙ্গিক প্রকাশ পায়; এমতাবস্থায় কোষ্ঠশুদ্ধি কারক অথচ বাত- শেষার অহুলোমক এরগুতৈল মিশ্রিত দশমূলকাথ, কনকাসব বা ভার্গী- গুড় প্রভৃতি ঔষধ ব্যবস্থা করিবে। পুর্ব্বোল্লিখিত হৃত সেবন দ্বারা কোষ্ঠগুদ্ধি হইলে অনেক স্থলে উপকার হয়; কোষ্ঠগুদ্ধি না থাকিলে খাদবেগ প্রায়শঃ দুরীভূত হয় না, ইহা বিশেষরপে পরীক্ষা করিয়া দেখা হইয়াছে। এই খাস রাত্রিতে শ্লেয়ার প্রকোপ বশতঃ রদ্ধি পাইয়া থাকে : এমন কি রোগী শয়ন করিতে পারে না, বশিয়া রাত্রি অতিবাহিত করে। শাঁতকালে হিম লাগাইলে বা শীতল দ্রব্য ভোজনম্বারা ম্বাসরোগী এরপ উৎপীড়িত হয় যে. জন্মশঃ ৫i9 বা &gt; দিন পর্যাস্ত যন্ত্রণায় ছটুফট করে, দিনে একট স্থস্ত ধাকে, রাত্রিতে কণ্ট দ্বিগুণতর রুদ্ধি হয়। এইরপ অবস্থা হইলে কনক ধুতুরার ধৃম (কনক ধুতরার পাতা শুদ্ধ করিয়া তাহা দ্বারা প্রস্তুত চুরুট) রোগীকে টানিতে দিলে ও চন্দ্রামৃতরস মধ্যে মধ্যে সেবন করাইলে অনেকাংশে আন্ত উপকার পাওয়া যায় ; কিস্তু উহাঘারা রোগু সমূলে নষ্ট হয় নান নুতন ৰা পুৱাতন তমকশ্বাসে পূৰ্ব্বোৱিখিত নিয়মে বায়ুপিন্তাদিভেদে রোগীর শারী- রিক অবন্ধা বিবেচনা করিয়া ঔষধ সেবন করিতে দিবে। পুরাতন অবস্থায় রোগীর খাসের বেগ কিছু হ্রাস হইলে বাসাচন্দনাদি তৈল বক্ষে মালিশ করিতে দিবে। তমকখাস অতি পুরাতন অর্থাৎ তিন চারি বৎসরের হইলে,</p>
+<p>হিকা ও শ্বাস-চিকিৎসা।</p>
+<p>620 এবং রোগী অত্যস্ত ক্লশ হইলে, যাহাতে শরীরের বল রন্ধি পান্ন ও শেলা সহবে নির্গত হয়, এরগ ঔষধ ও পুষ্টিকাব্রক পধ্য প্রদান করা আবত্তক। পুরাতন অবস্থায় ছাগলাত ত্বত, চ্যবন প্রাশ, বসন্তুতিলক প্রভৃতি ঔষধ প্রয়োগ করিলে রোগ যাপ্য থাকে, শরীরের রক্ত ও বল রদ্ধি এবং কোষ্ঠশুদ্ধি হয় ও রোগী অনেকাংশে উপকার বোধ করিয়া থাকে, সাধারণতঃ যে সমস্ত ঔষধ সন্দি- নাশক অথচ কোষ্ঠশুদ্ধিকর, সেই সমস্ত ঔষধ ও পথ্য দ্বারাই অতি পুরাতন শ্বাস অনেকাংশে নিরত হয়।</p>
+<p>তমকশ্বাদের সহিত অবর বিজ্ঞমান থাকিলে, তাহাকে প্রতমক খাস কহে। প্রতমকশ্বাসে জরের জন্স জ্বরারি অন্ন, মহারাজবটী, জ্বরাশনিলোহ প্রভৃতি ওবধ বাতপিতাদি দোষভেদে অত্যন্ত উপকারী এবং শেষা ও কাস- লাঘবার্থ মহালক্ষীবিলাস, বসন্তুতিলকরস প্রভৃতি ঔষধ প্রদান করা কর্ত্তব্য। তমকখাসে জন্ন প্রবল হটলে, অনেক স্থানে ফুসফুসের ক্ষয় বশতঃ ঐ রোগ ষন্ধার লক্ষণে পরিণত হয়, ঐ অবস্থায় কাস ও খাসবেগ প্রবল হইতে থাকে ও রোগী শীঘই মৃত্যুমুখে পতিত হইতে পারে, স্নতরাং যাহাতে এইরপ হুৰ্ঘটনা ঘটিতে না পারে, তৎপ্রতীকারার্ধ প্রথম হইতেই রোগীকে পুষ্টিকর খাত্ত প্রদান এবং যন্ধারোগোক্ত কাঞ্চনাত্র, রুহৎ কাঞ্চনাত্র, বসন্ততিলক প্রন্থতি উষধ প্রয়োগ করা বিধেয়।</p>
+<p>প্রতমক খাদরোগে জ্বরাদি উপদ্রব প্রবল হইলে, খাদের বেগ প্রায়শঃ নিরন্ত হয় না; যেহেতু ফুস্ফুসের ক্ষয়, বা ফুস্ফুসে রক্তশোধন ক্রিয়ার অভাব ঐরূপ সাংঘাতিক অবস্থায় পরিণত হয়, এইরূপ অবস্থায় কেবল সান্নিপাতিক জাঁর চিকিৎসার নিয়মান্থসারে রৃহৎ কফকেতু, খাস্কুঠার, রুহৎ খাষ্চিম্ভামণি (মতাস্তরে), শৃঙ্গাদিচুর্ণ ও পঞ্চকোল কাথ প্রভৃতি ঔষধ প্রযোগ করা কর্ত্তব্য, জ্বনিবারণার্থ হুচিকাতরণ বা বিষসংযুক্ত কোন ধ্বব প্রয়োগ করা রিধেয় নহে, তাহাতে খাসের বেগ বদ্ধিত হইতে পারে। খাসের বেগ হ্রাস হইলে অনেক হলে জ্বর ক্রমশঃ হ্রাস পাইতে থাকে, খাসাপ্রিত জ্বরের নৃতনাবস্থায় মৃত্যুঞ্জয় রস, কফকেতু প্রভৃতি ঔষধ প্রয়োগ করা যাইতে পারে; জর একটু পুরাতন হইলে জ্বরারি অত্র, মহারাজবটী প্রস্তৃতি সেবন করাইবে। 626</p>
+<p>আয়ুর্ক্বেদ-শিক্ষা।</p>
+<p>ছিল বা উর্দ্ধশাস উপস্থিত হইলে, মুখ্যরোগের উপর নির্ভর না করিয়া খাসকেই মুখ্যরোগ মনে করিয়া তাহার চিকিৎসা করিবে। উর্দ্ধাস প্রবল হইলে, অধঃখাস রুদ্ধ হইরা যায়, এইরপ অবস্থায় প্রায়শঃ রোগী মৃত্যুমুখে নিপতিত হয়। স্বলব্যক্তির যে কোন নৃতনরোগে ছিল্ল বা উর্দ্ধাস প্রকাশ পাইলে, রহৎ কফকেতৃ, শেরস্বন্দর রস প্রভৃতি ঔষধ বিশেষ উপকারী; ৰেছেতু ৰায়ুপিন্তের ক্লক্ষতা বশতঃ শেল্পার প্রকোপ ঐ সমন্ত ঔষধ সেবনে হ্রাস পাইয়া থাকে। শ্লেমার নিবর্ত্তক ঐ সমস্ত ঔষধ তৎকালে বায়ু, পিন্তু ও শ্লেম্বা এই তিন দোষেরই আশু নিরন্তিকারক। শ্বাসের বেগ প্রশমনার্থ খাসচিন্তামণি, বৃহৎ খাসচিন্তামণি, ভার্গ্যাদিকাথ প্রভৃতি ঔষধ ও বক্ষঃ- স্থলে স্বেদ প্রদান করা কর্ত্তব্য। এই সকল ক্রিয়াবারা শ্বাস কিঞ্চিৎ হ্রাস হইলে, সবল রোগীকে বমনকারক ঔষধ প্রয়োগ করিয়া ফুসুফুসস্থিত শ্লেষা উদ্গীৱণ করিবার চেষ্টা করিবে: কারণ বক্ষঃস্তলস্থিত শেষা উথিত না হইলে, রোগীর প্রাণ আগু বিনষ্ট হইতে পারে। এইরপ চিকিৎসা দ্বারা ন্ধনেক স্থানে এরণ বিপদনাশক খাস নিরন্ত হইয়াছে। তবে এইরণ স্থলে চিকিৎসকের পারদর্শিতা এবং সাহসিকতার আবগ্রক। মহাশ্বাস উপস্থিত হইলে কোনক্রমেই তাহা দুরীভূত হয় না; তথাপি শ্লেমার তরলতা সম্পাদক ৰূাথ ও বাহ্ উষণ অথবা বমনকারক তুর্থকযোগ শারীরিক বলাত্নপারে প্রয়োগ করা ঘাইতে পারে; কিন্তু হর্বল, শিশু, বৃদ্ধ, গভিগী ও বিবিধ পুরাতন রোগে পীড়িত ব্যক্তিকে ঐরপ বমনকারক উষধ প্রয়োগ করিলে কোন ফলই হয় না; বরং রোগী মতক্ষণ জীবিত থাকে. ততক্ষণ ঔষধের যন্ত্রণায় ছট্চট্ করে। যন্দ্রা, তমকগ্রাস, রক্তপিত প্রভৃতি রোগে খাস পূর্ব হইতেই প্রবল হয়, সেই জ্বাই ঐ সমস্ত রোগে মৃত্যুর সময় নিরপণ করা কউসাধ্য ; তবে অন্তান্ত বাহু লক্ষণ ছারা রোগীর মৃত্যু-চিহ্ন অনেকাংশে অবগত হওয়া যায়।</p>
+<p>হিকা ও শ্বাসরোগে--- ঔষধ।</p>
+<p>ভার্গাদিযোগ। ক্ষুদ্রা হিকা ( বক্ষ:স্থলের সন্ধি হ'ইতে বিলম্বে অল্প বেগে যে হিকা উদ্গত হয়) এবং যে হিকা বাতলৈত্মিক জ্বর, কাস প্রভৃতি রোগে</p>
+<p>হিকা ও শ্বাস-চিকিৎসা।</p>
+<p>629 উপত্রবরপে প্রকাশ পায়, অথবা তমকখাস, ছিন্নখাস, প্রভৃতি রোগে এই ঔষধ উষ্ণ জলের সহিত সেবন করিতে দিবে। হিরু বা খাসের সহিত কাস বিশ্বমান ধাকিলে, উহা উপকারী। বালক, বৃদ্ধ, গর্ত্তিনী সকলেরই সেবা। অমুপান---উষ্ণ জল।</p>
+<p>ভার্গ্যাদিযোগ। বামনহাটীর মূলের ছালচুর্ণ এবং ওঁঠচুর্ণ সমভাগে মিল্লিত করিবে। মাত্রা---/• আনা। পূর্ণবয়স্ক ব্যক্তির পক্ষে /• আনা।</p>
+<p>প্রবালযোগ। বাতপৈত্তিক বা পিত্তশৈত্মিক অর, কাস, উদ্বাদয় প্রভৃতি রোগের উপদ্রবরপে ক্ষুদ্রা বা গন্ধীরা হির্কার লক্ষণ প্রকাশ পাইলে, এই ঔষধ রোগীকে মৃত ও মধুর সহিত সেবন করাইবে। দীর্ঘকাল পর্যাস্ত হিকা স্বায়ী হ'ইলে এবং হিকার সহিত অন্তাত্ত লক্ষণ প্রকাশ পাইলে, ইয়া উপকারী। কেবলমাত্র হির্কার বেগ প্রবল হইলেও ইহাতে উপকার হয়।</p>
+<p>প্রবালযোগ। প্রবাল ভন্ম, শশ্ব ভন্ম, হরীতকী, আমলকী, বহেডা, পিপুল, গেরীমাটি, এই দকল দ্রন্যের চর্ণ সমভাগে লইয়া মিন্সিত করিবে। মাত্রা—১০ আনা।</p>
+<p>চন্দনযোগ। বাতপৈত্তিক বা পিতলৈশ্বিক জ্বর, কাস, গ্রহণী, উদরাময় প্রভৃতি রোগের উপদ্রবরূপে ক্ষুদ্রহিকা, গন্ধীরাহিকা বা মহাহির্কার বেগ প্রবল হইলে. এই ঔষধ রোগীকে সেবন করিতে দিবে। হির্কারোগে এই ঔষধ অতি উত্তম। হিরুার সহিত অক্সান্স উপদ্রব থাকিলে, তাহাও ইহাতে নিরন্ত হইয়া থাকে। চন্দন যোগ। খেত চন্দন যসিয়া তাহার সহিত নারিকেলের ফুলের চুর্ণ মিশ্রিত করিয়া রোগীকে ৮০ আনা বা ৮০ আনা মাত্রায় মুপে রাখিয়া সেবন করিতে দিবে।</p>
+<p>তিক্রাযোগ। বাতিক বা বাতপৈত্তিক জ্বর, কাস ও অতীসার প্রভৃতি রোগে ক্ষুদ্রা বা গন্ধীরা হিকা প্রকাশ পাইলে এবং রোগীর কোঠবছ পাকিলে, এই ঊষধ মধুর সহিত সেবন করিতে দিবে। তিক্তাযোগ। কটুকীচুর্ণ ও স্বর্ণ দৈরিক সমভাগে লইয়া মিল্রিত করিবে। মাত্রা /• আনা।</p>
+<p>পিপ্ললীযোগ। পৈতিক বা পিতলৈত্মিক অৱ, কাস, অতীসার,</p>
+<p>আয়ুর্ক্বেদ-শিক্ষা। 626 প্রভৃতি রোগে কুল্রা বা গন্তীরা হিকা প্রকাশ পাইলে, রোগীকে এই ঔষধ মধুর সহিত মিশ্রিত করিয়া সেবন করিতে দিবে। পিশ্নলীযোগ। পিপুলচুর্ণ এবং খেজুরের মাথী সমপরিমাণে লইয়া মিশ্রিত করিবে। মাত্রা /০ জানা। ু বিল্লীদিযোগ। তমকশ্বাসরোগে খাসের বেগ প্রবল হইলে, এই ঔষধ অত্যন্ত উপকারী, ইঁহা সেবসে দীর্ঘকালের তমকখাস বিনষ্ট হয়। বিশ্বাদিযোগ। বিশ্বপত্ররস, বাসকপত্ররস, সমূল সাদ। ডানকুনীপাতার রস, এবং সর্মপ তৈল একত্র মিশ্রিত করিবে। মাত্রা---&gt; তোলা বা ২ তোলা।</p>
+<p>হরিদ্রোদিচুর্ণ। পুরাতন বা নৃতন বা বাতপৈত্তিক বা পিত্তশ্লৈছিক যে কোন রোগে ছিলমাস বা কুত্রমাস প্রকাশ পাইলে এবং কাস, কর প্রভৃতি রোগে খাসের বেগ থাকিলে, এই ঔষধ সার্ষপ তৈলের সহিত মিশ্রিত করিয়া চাটিয়া দেবন করিতে দিবে, কিন্তু যে খাস শীঘই প্রাণনাশক, তাদশ খাদে ইহা প্রয়োজ্য নহে। তমকখাদে ইহা ব্যবস্থা করা যায়। হরিত্রাদিচর্ণ। হরিত্রা, মরিচ, কিস্মিস, পুরাতন গুড়, রাস্না, পিপুল, শঠীরপালো, এই এই সকল জব্যের চুর্ণ সমভাগে লইয়া মিপ্রিত করিবে। মাত্রা /০ আনা বা /০ আনা।</p>
+<p>শুঠ্যাদিচুর্ণ। বাতশ্লেমাশ্রিত কাদ প্রভৃতি রোগের লক্ষণরূপে ক্ষুদা- হিকা, গন্তীরা হিকা, ছিন্নখান বা তমকখাস প্রকাশ পাইলে এবং কাদের বেগকালে শ্লেমা নির্গত না হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। ষাহাদের কাস শুষ্ক এবং খাসের বেগ প্রকাশ পায়, তাহাদিগের পক্ষে ইহা .উপকারী। অন্থপান---উষ্ণজল। শুষ্ঠ্যাদি চুর্ণ। গুঁঠ, ইক্ষুচিনি, বামন হাটীর ছাল এবং সৌবর্চনে লবণ ; এই সকল দ্রব্যের চুর্ণ সমন্তাগে লইয়া মিশ্রিত করিবে। মাত্রা 🖉 আনা। বালকদিগের পক্ষে /০ আনা।</p>
+<p>শৃঙ্গ্যাদিচুর্ণ। বাতলৈমিক বা লৈমিক জব কাদ প্রভৃতি রোগে, হিকা. ক্ষদ্ৰখাস, উদ্ধৰ্খাস বা ছিনখাস প্ৰবল হইলে অথবা তমকখাসে এই ঔষধ উষ্ণজলসহ সেবন করিতে দিবে। ইহা বায়ুর অন্থলোমক অর্থাৎ উদ্ধ বায়ুকে জধোগামী করে এবং বাতশৈত্মিক কাস, অরুচি ও সন্দি প্রভৃতি বিভয়ান</p>
+<p>৫২৯ থাকিলে প্রয়োগ করা যায়। এই ঔষধ খাস ও কাসরোগে উৎকৃষ্ট, প্রতমক- খাসে ও শ্বৈগ্নিক বিকারে অতাস্ত উপকারী। ্ শুঙ্গ্যাদিচুর্ণ। প্রস্তুতবিধি ৪৭ পৃষ্ঠায় ভ্রষ্টব্য।</p>
+<p>কনকধ্রম। তমকখাসে রোগীর খাসের বেগ নিরস্তর প্রকাশ পাইলে এই ধম রোগীকে পান করিতে দিবে। তমকখাদের নৃতনাবস্থায় এই ধূমপানে শ্বাসের বেগ অল্পকালের মধ্যেই প্রশমিত হয়। ় কনকধুম। কনকধৃতূরার ফল, পাতা ও শাধা কুট্রিত করিয়া গুকাইয়া লইবে, পরে তামাকের ন্যায় উহার ধুম গ্রহণ করিবে।</p>
+<p>হিঙ্গ্বান্তধূম। হিকারোগে নিয়ত হিকার বেগ প্রকাশ পাইলে, খাসের প্রকোপকালে এই ধূম গ্রহণ করিতে দিবে।</p>
+<p>হিঙ্গান্তধূম। হিং এবং মাধকলায়ের চুর্ণ সমান পরিমাণে লইয়া মিজিত করত নিধুম অঙ্গারাগ্নিতে রাগিয়া তাহার ধূম একটা নলদারা গ্রহণ করাইবে।</p>
+<p>গুড়ুচ্যাদি কাথ। তমকশাস দীৰ্ঘকাল স্থায়ী হইলে অথবা কাসের সহিত দীর্ঘকাল পর্যাস্ত শ্বাসের অন্তবন্ধ থাকিলে, এই কাথ রোগীকে দেবন করিতে°দিবে। গুড় চ্যাদি কাথ। গুলঞ্চ, বাসক, বেলছাল, শোণাছাল, গান্তারিছাল, পাকুলছাল, গনি- য়ারিছাল, এই সকল দ্রব্য সমভাগে মিলিত ২ তোলা, জল ৩২ তোলা, শেষ ৮ তোলা, প্রক্ষেপার্থ--কাকড়াশঙ্গী, গুঁঠ, পিপুল, মুথা কুড়, শঠী; মরিচ, ইক্ষুচিনি ইহাদের চুর্ণ সমভাগে মিলিত॥• তোলা, প্রদান করিবে।</p>
+<p>গুড়ুচ্যাদি কাথ ( মতান্তরে )। তমকখাসের নৃতনাবস্থায় অথবা বাতজকাসে রোগীর খাসের প্রবলতা দৃষ্ট হইলে, এই কাথ রোগীকে পিপুল- চুর্ণ সহ প্রাতে সেবন করিতে দিবে। ইহামারা কাস এবং শ্বাস উত্তয় প্রশ-<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">2</a></sup> 000 দেশ, পৃষ্ঠ, হৃদয়, প্রভৃতি স্থলে বেদনা থাকিলে, এই কাথ রোগীকে কুড়চর্গ অর্দ্ধ তোলাসহ প্রাতে সেবন করিতে দিবে। দশমূল কাথ। প্ৰস্তুতৰিমি १৫ পৃষ্ঠায় জ্লাইব্য।</p>
+<p>ভার্গাদি রাথ। প্রতমকখানে বা বাতরৈত্মিক জর, কাস, প্রভৃতি রোগে খাসের বেগ অধিক হইলে, এই কাথ রোগীকে সেবন করিতে দিবে। ভার্গ্যাদি কাথ। প্রস্তুতবিধি ৪৭ পৃষ্ঠায় জটবা।</p>
+<p>কণ্টকার্য্যাদি অবলেহ। তমকখাসরোগের নৃতন অবস্থায় খাসের বেগ অধিক হইলে অধবা খাসের সহিত কাসের বেগ ধাকিলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। পুরাতন বাতিক কাসে জ্বরাদি বিশ্বমান ধাকিলেও ইহা প্রযোগ করা যায়। ক টকার্য্যাদি অবলেহ। এস্ততবিধি ২২৪ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>ভাগীগুড। তমকখাদে বা প্রতমকখাসরোগে খাদের নিরম্বর বেগ ধাকিলে, এই ঔষধ দেবনে তাহা হ্রাস পাইতে থাকে, খাসরোগে ইহা উৎরুষ্ট ঔষধ। পুরাতন তমকখাসেও এই ঔষধ সেবনে উপকার পাওয়া যায়, ইহা অগ্রিদীপক এবং কোষ্ঠগুদ্ধিকারক। ন্ধাৰ্গীগুড়। প্ৰস্তুতবিধি ৫১৪ পৃষ্ঠায় সন্থবা।</p>
+<p>শুঙ্গীগুড়য়ত। তমকখাসরোপের পুরাতন অবস্থায় খাসের বেগ অধিক হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। তমকশাসরোগে শরীরের রশতা ধাকিলে এবং বায় ও পিতত্রধান শরীরে ইহা অত্যন্ত উপ- কারী। এতন্তির বাতিক ও গৈতিক কাস, উদ্ধর্গত রক্তপিন্ত, স্বরভঙ্গ ও যন্দ্রারোগে এই ঔষধ অত্যস্ত কার্য্যকারী। অন্থপান-উষ্ণজন। শুলীগুড়ঘুত। প্রস্তুতবিধি ৫১৪ পুষ্ঠায় জুইব্য।</p>
+<p>চবেনপ্রাশ। বায়ু বা পিন্তপ্রবল তমকখাসে রোগীর শরীর অত্যস্ত রুশ হইলে অথবা পুরাতন খাসরোগে শরীর অত্যন্ত রুশ হইলে, এই ঔষধ রোগীকে মধুসহ সেবন করিতে দিবে। বৃদ্ধব্যক্তির খাস বা কাসরোগে ইহা অত্যস্ত উপকারী, কিন্তু খাসের সহিত্ত জ্বর থাকিলে সেবন করাইবে না।</p>
+<p>চ্যৰন প্ৰাশ। প্ৰস্তুতবিধি ২০২ পৃষ্ঠায় স্ৰষ্টব্য।</p>
+<p>চন্দ্রকান্তি রস। বাতপিত, পিতনের বা পিতপ্রধান জর, অতীদার প্রভৃতি রোগে হিন্ধা প্রকাশ পাইলে এবং তৎসঙ্গে বমনানি বিষ্ণমান ধাকিলে. এই ঔষধ রোগীকে শশারবীজ বাটা ও গুনহন্ধসহ সেবন করিতে দিবে।</p>
+<p>চক্রকান্তি রস। প্রস্তুতবিধি ১৮ পুষ্ঠায় ত্রষ্টব্য।</p>
+<p>পিপ্লল্যান্ত লোহ। পৈডিক, বাতপৈডিক বা পিন্তলৈছিক আর, অতী- সার প্রভৃতি রোগে হিকা প্রবল হইলে, এই ওঁষধ রোগীকে সেবন করিতে দিবে। ইহা বমনে প্রয়োগ করা যায়। অন্থপান - শশারবীজ এবং স্তনচৃষ্ণ।</p>
+<p>পিপল্যাতলোহ। এক্তবিধি ১৭ পৃষ্ঠায় জুইবা।</p>
+<p>শ্বাসচিন্তামণি। বাতলেশ্বজর অথবা সান্নিপাতিক জ্বর, অতীসার প্রভৃতি রোগে উদ্ধর্ষান, ক্ষুদ্রস্বান বা ছিন্নখানের লক্ষণ প্রকাশ পাইলে এবং শাসেরবেগ ক্রমশঃ প্রবল হইলে, এই ঔষধ রোগীকে বহেডাখসা এবং স্তনগ্রন- সহ সেবন করিতে দিবে।</p>
+<p>শ্বাসচিন্তামণি। প্রস্তৃতবিধি ৪৮ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>র্বহৎ শ্বাসচিন্তামণি। সালিপাতিক জর, অতীসার, কাস প্রভৃতি রোগে উর্দ্ধ, ছিন্ন বা মহাখাদের লক্ষণ প্রকাশ পাইলে, এই ঔষধ রোগীকে বহেডাখদা ও স্তনহন্ধ বা শুঁঠ ও বামনহাটীর কাথের সহিত দেবন করাইবে।</p>
+<p>বৃহৎ খাসচিন্তামণি। প্রস্তুতবিধি ৪৮ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>রহৎ শ্বাসচিন্তামণি (মতান্তরে)। তমকখাস বা প্রতমকখাস- রোগে শ্বাস প্রবল হইলে, এই ঔষধ রোগীকে উঁঠ ও বামনহাটীর কাথসহ সেবন করাইবে। নৃতন বা পুরাতন তমকশ্বাস এবং নৃতন প্রতমকশ্বাসে খাদের প্রবলাবস্থায় জরাদি বিশ্তমান থাকিলে, ইহা রোগীকে সেবন<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">3</a></sup></p>
+<p>আয়র্কেন-শিকা। 102 তালীশপত্র, লবঙ্গ, স্বর্ণ ও বুক্তা ইহাদের প্রত্যেকে ॥• তোলা ; এই সমস্ত চুর্ণ একত্র মর্দন করিয়া কণ্টকারীর কাথে ৩ বার ভাবনা দিবে। বটী ৩ রতি।</p>
+<p>শ্বাসকুঠার রস। তমকখাসরোগের নৃতনাবছায় বা নৃতন প্রতমক খাসরোগে জর, সর্দি অথবা পার্শবেদনা প্রবল হটলে, এই ঔষধ রোগীকে নেবন করিতে দিবে। ইহা সরিপাত অরে খাস, কাস প্রভৃতি ধাকিলে প্রয়োগ করা যায়। স্বরতঙ্গরোগেও এই ঔষধ উপকারী। অন্থপান--- শুষ্ঠী ও বামনহাটীর কার্থ অধবা আলার রস। ইহা সন্নিপাত জ্বরাদিতে জ্ঞানহাস হইলে নস্তরপে প্রয়োগ করা যায়, এতন্তির সন্দিজ্বর, হুর্যাবর্ত্ত, অর্দ্ধাবভেদক প্রভৃতি রোগেও প্ররোগ করা যাইতে পারে। শাসকুঠার রষ। রস, গন্ধক, বিষ, সোহাগার থৈ, মনঃশিলা ইহাদের প্রত্যেকে ১ তোলা, মরিচ ৮ তোলা, পিপুল ৬ তোলা, ওঁঠ৬ তোলা; সমন্ত চুর্ণ একত্র জলে মর্দন করিবে। ৰটী &gt; রতি। মতান্তরে—এই ঔষধে গুঁঠ ৩ তোলা, পিপ্পলী ৩ তোলা এবং মরিচ ৭ তোলা প্রদান করা যায়।</p>
+<p>শ্বাসগজাস্কুশ। তমকথাসের নৃতন অবস্থায় বাতপ্রেগা প্রবল হইলে এবং প্রতমকখানে জ্বরাদি উপদ্রব হাস হইলে অধচ বাতলেমার প্রবলাবস্থায় খাদের বেগ থাকিলে এই উষ্ধ রোগীকে দেবন করিতে দিবে। ইহা তমক ধাবে অতি উপকারী। অহপান—বহেড়াবদা এবং স্তনহন্ধ বা শুঁঠ ও বামনহাটীর কাথ। খাসগজারুশ। অর্ণ ১ তোলা, রৌপ্য ২ তোলা, অভ্র ৩ তোলা, বঙ্গ ৪ তোলা, কপুর e ভোলা এই সমস্ত একত্র মর্দন করিয়া বাসক, লবঙ্গ, খেতচন্দন এবং মালতীপুষ্প ইহাদের প্রত্যেকের কাথে ৮ বার ভাবনা দিবে। বটী চণক ( বুট ) প্রমাণ।</p>
+<p>শ্বাসকাসচিন্তামণি। তমকশ্বাসরোগের পুরাতন অবস্থায় এবং প্রত- মক খাসরোগে অর, পার্খবেদনা প্রভৃতি হ্রাস হইলে, রোগীকে এই ঔষধ সেৰন করিতে দিবে। বাতশ্লেমা প্রবল থাকিলে, রুশকায় ব্যক্তিকে অথবা বাতপিত প্রবল ব্যক্তির নৃতন খাসরোগে ইহা প্রয়োগ করা যায়। অন্থপান--- শিপুলচর্ণ ও মধু। ্ধাসকাসচিন্তামণি। প্ৰস্তুতৰিধি ২৫৯ পৃষ্ঠায় স্লষ্টব্য।</p>
+<p>হিকা ও শ্বাস-চিকিৎসা।</p>
+<p>100</p>
+<p>শ্বাসচিন্তামণি (মতান্তরে)। বাতপিত বা বাতলেম প্রবল তমকশ্বাস এবং প্রতমকশ্বাসরোগে জরাদি উপদ্রব হ্রাস হইলে, পুরাতন অবস্থায় এই ঔষধ অতি উপকারী। খাদচিন্তামণি ( মতাত্তরে )। প্রস্তৃতবিধি ২৮৮ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>বসন্তুতিলক। তমকখাসের নৃতন অবস্থায় বাতশ্লেমা প্রবল হইলে অথবা প্রতমকশ্বাসে জর, পার্শবেদনা প্রভৃতি উপদ্রব অল্প থাকিলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। বাতপিত্ত প্রবল ধাকিলে, রুশকায় ব্যক্তির পুরাতন তমকখাসে এই ঔষধ অতি উপকারী। অরুপান---পিপুলচূর্ণ ও মধু। বসস্তুতিলক। প্রস্তুতবিধি ২০২ পৃষ্ঠার জ্ঞরা।</p>
+<p>মহা শ্বাসারিলোহ। নৃতন বা পুরাতন তমকখাসরোগে অথবা নৃতন বা পুরাতন প্রতমক খাসরোগে জ্বর, পার্খশূলাদি উপদ্রব হাস হইলে. রোগীকে এই ঔষধ দেবন করিতে দিবে। বাতপিত্ত প্রবল ব্যক্তির খাসরোগে অধবান্তন খাদরোগে জ্বরাদি উপদ্রব না থাকিলে কিন্ধা বাতলেল প্রবল ব্যক্তির পুরাতন খাদরোগে এই ঔষধ তুল্য কার্য্যকারী। ইহা রক্তপিন্ত, পুরাতন জর, কাদরোগেও প্রয়োগ করা যায়। অরুপান -বহেডা ঘদা ও ন্তন হয়। মহাশাসারি লোহ। এস্ততবিধি ২৮৯ পৃষ্ঠার দ্রষ্টব্য।</p>
+<p>কনকাসব। নৃতন বা পুরাতন তমকখাদরোগে রোগীর সর্দ্দি, পার্শ্ব- বেদনা, কাস প্রভৃতি বিশ্বমান থাকিলে, এই ঔষধ সন্ধ্যাকালে রোগীকে সেবন করিতে দিবে। বাতলেরপ্রবল রোগীর পক্ষে এই ঔষধ অতি উপকারী। বায়ু এবং পিত প্রবল সবল রোগীরও ইহা সেবনে উপকার হয়। কনকাসৰ। রৌদ্রে শুরু মূল, পত্র, ফর এবং শাখা সহিত থুতুরা ৩২ তোলা, বাসক- শুলেরছাল ৩২ তোলা, যষ্টমধু, পিপুল, কণ্টকারী, নাগেশ্বর, ওঁঠ, বামনহাটী এবং তানীশপত্ত ইহাদের প্রত্যেকে ১৬ তোলা, ধাইফুল ১২৮ তোলা, ত্রাক্ষা ১৬০ তোলা এই সকল দ্রব্য কৃটিত করিয়া একটা সুবৃহৎ পাত্রে রাখিবে এবং জল ১২৮ সের, ইক্ষুচিনি ১২॥০ সের ও মধু ৬। সের প্রদান করিয়া ঐ পাত্রের মুখ এরপ ভাবে বন্ধ করিয়া রাখিবে যেন বায়ু পাত্রান্ড্য-</p>
+<p>আয়ুর্কেদ-শিক্ষা। 208 ভবে প্রবেশ নাকরে, এইরপে ১ মাস রাখিয়া ঐ পাত্রের মুধ খুলিয়া উহার জবাংশ ছাকিয়া কাচপাত্রে পূর্ণ করত মুখ বন্ধ করিরা রাখিবে। মাত্রা ॥• তোলা।</p>
+<p>দশমূলষট পলক ঘৃত। তমকখান বা প্রতমকখানরোগে অরাদি উপদ্রব হ্রাস হইলে, রোগের পুয়াতন অবস্থায় এই হৃত উষ্ণ হয় সহ সেবন করিতে দিবে। যাহার অগ্নি সবল এবং কোষ্ঠবদ্ধ তাহার পক্ষে এই য়ত সেবন আবশ্বক। ইহা পুষ্টিকারক এবং কোষ্ঠশুদ্ধিকারক অধচ বাতমেন্ন- নিবৰ্ত্তক ৷ দশমূল বট পলক মৃত। প্রস্তেবিষি ২০০ পুষ্ঠায় ব্রষ্টব্য।</p>
+<p>বাসাচন্দনাদি তৈল। তমকখাসের পুরাতন অবস্থায় এবং পুরাতন প্রতমকশ্বাসে রোগীর অরাদি উপদ্রব অপেক্ষাক্তত হ্রাস হইলে, বাতপিভাধিক রোগীকে এই তৈল গাত্রে বিশেষতঃ বক্ষঃস্থলে মালিশ করিতে দিবে। বাত- গ্লেমাধিক বা পিতলেমাধিক রুশ ব্যক্তিকেও ইহা মালিশ করান যাইতে পারে। জীর্ণজর, ক্ষয়কাস ইত্যাদি রোগেও ইহা উপকারী। ৰাসাচন্দনাদি তৈল। প্ৰস্তুতবিধি ২০৪ পৃষ্ঠায় দ্ৰষ্টব্য।</p>
+<p>প্রতমকশ্বাদে—জ্বরচিকিৎসা।</p>
+<p>রুহৎ কস্তুরীভৈরব। প্রতমকখাদে রোগীর জ্বর অত্যস্ত প্রবল হইলে এবং খাস ও জারবেগে, রোগী অত্যস্ত হকলে হইলে, এই ঔষধ দিনে ২া&gt; বার এবং স্থাত্রিতে ২া&gt; বার মাত্র পানের রস ও মধুসহ সেবন করিতে দিবে। খাসরোগে জন্ন অতি প্রবল না হইলে ইহা সেবন করাইবে না। বায়ুর রুক অবন্থায় কড়ুরীর পরিবর্ত্তে কপূরি প্রয়োগ করা যায়। বৃহৎ কন্তুরী ভৈরব। এক্সতবিধি ৪০ পৃষ্ঠায় জ্রষ্টব্য।</p>
+<p>প্রতমকশাসরোগে অর প্রবল হইলে, এই ঔষধ</p>
+<p>মৃত্যুঞ্জয় রস। পানের হুস এবং মধু সহ রোগীকে দিনে ও রাত্রে ২।০ বার সেবন করিতে দিবে। রোগীর কোষ্ঠবদ্ধ থাকিলে আদার রস এবং দৈদ্ধব লবণসহ সেবন করাইবে। মৃত্যুঞ্জয় রস। এক্সতবিধি ৯ পৃষ্ঠায় জ্রষ্টব্য।</p>
+<p>4.94</p>
+<p>জুরারি অন্ত। প্রতমক খানরোগে আরের মধ্যাবছায় এই বধ রোগীকে সেবন করিতে দিবে। বায় ও শ্লেপ্সপ্রধান ব্যক্তির আবে কাস ও খাস উভয় প্ৰবল হ'ইলে ইহা দেবন করান যায়। বাতরেম বা লেমপ্রধান ব্যক্তির প্রতমক খানে ইহা উৎক্লই ঔষধ। বাতাধিক ব্যক্তিকেও প্রতমক খাসে অরের অবন্থা ভেদে ইহা ব্যবস্থা করা যায়। অনুপান আদার রস এবং মধু।</p>
+<p>অরারি অভা এব্যতবিষি ৬৮ পৃষ্ঠার ব্রষ্টব্য;</p>
+<p>জরাশনিলোহ। প্রতমক খাসে জরের অল্পাবস্থায় এবং শ্লেয়া হ্রাস হইলে. এই ঔষধ পানের রস ও মধুসহ দেবন করিতে দিবে। ইহা খাসরোগীর পুরাতন জ্বরে জত্যস্ত উপকারী। বাতপিত্তের প্রবলাবস্থায় এই ঔষধ সেবনে সমধিক উপকার পাওয়া যায় এবং খাস রোগীর প্রমেহাদি বিশ্বমান থাকিলে তাহাও ইহাতে দুরীভূত হয়।</p>
+<p>জরাশনি লোহ। প্রস্তুতবিধি ১৪ পৃষ্ঠায় জ্রষ্টব্য।</p>
+<p>মহারাজ বটা। প্রতমক খাসে জ্বরের মধ্যাবস্থায় বা অল্লাবস্থায় এবং খাসবেগ পূর্ব্বাপেঞ্চা হ্রাস হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। খসিরোগীর শরীর অত্যস্ত রুশ হইলে অথবা প্রমেহ, কাস প্রস্তুতি বিভ্তমান ধাকিলেও ইহা রোগীকে সেবন করান যাইতে পারে। এই ওবধ অতি প্রষ্টিকর। মহারাজ বটা। প্রস্তৃতবিধি ১০২ পৃষ্ঠায় স্রষ্টব্য।</p>
+<p>প্রতমকশ্বাসে--- শ্লৈখ্যিকবিকার-চিকিৎসা।</p>
+<p>পঞ্চকোল কাথ। প্রতমকখাসে রোগীর খাস এবং তৎসঙ্গে জ্বর, হৃৎশূল, পাৰ্খশূল এবং দৈত্মিক লক্ষণ সকল প্ৰকাশ পাইলে, এই কাধ অৱত্মৱ মাত্রায় সৈদ্ধর লবণ সহ রোগীকে ২ ঘণ্টা অন্তর সেবন করিতে দিবে। পঞ্চকোল কাথ। এক্ততবিধি ৪৪ পৃষ্ঠায় ত্রষ্টব্য।</p>
+<p>কঞ্চকেতু রস। প্রতমকখাসে রোগীর সহসা গেন্বা প্রবন্ধ এবং পুর্বাপেকা খাদের প্রবনতা ও তৎসবে অর, পার্থশূলাদি দৃষ্ট হইলে, এই 695 ঔষধ রোগীকে সেবন করিতে দিবে। ইহা সর্দ্দি ও অরনাশক। অক্সপান--- আলাররস ও মধু। া কক্ষকেতৃরস। সোহাগার থৈ, পিপুল, শগুভন্ম ও বিষ; এই সকল প্রব্যের চুর্ণ একত্ত করিয়া আদার রস বারা ৩ দিন ভাবনা দিবে। বটী ২ রতি।</p>
+<p>ব্বহৎ কৃষ্ণকৈতু। প্রতমকখাসে খাস প্রবল হইলে এবং তৎসন্ধে জর. বক্ষঃস্থলে বেদনা, পার্শ্ববেদনা, নাড়ীর গতির বিপর্যায়, বিশেষতঃ শরীরের ও হন্ত পদাদির শীতলতা, দাহ প্রভৃতি প্রকাশ পাইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। খাদের বিপর্য্যয় হইলে, ইহা অত্যস্ত উপকারী। অন্থপান--- তালের বাগুড়ার রস ও মধু।</p>
+<p>বৃহৎ কৃষ্কেন্ঠু। প্রস্তৃতবিধি ৫৭ পৃষ্ঠায় এইব্য।</p>
+<p>শ্লেত্মস্রন্দর রস। প্রতমকখাদে রোগীর জর, খাস প্রভৃতি প্রবল হওয়ায় পাৰ্শনল বা বক্ষঃস্থলে বেদনাও বক্ষঃস্থলে শ্লেমার আধিক্য লক্ষিত হুইলে, রোগীকে এই ঔষধ সেবন করিতে দিবে। অন্থপান--আদার রস ও শধু। ু লেমসুন্দর রস। প্রস্তুতবিধি ৫৭ পৃষ্ঠায় দ্রষ্টবর্গী</p>
+<p>হিকারোগে—পথ্য।</p>
+<p>হিকারোগ জরাদির সহিত প্রকাশ পাইলে, মুখ্যরোগের নিয়মাহুসারে পথ্য প্রদান করিবে। সাধারণতঃ হির্কারোগে মৃত্রবিরেচক পথ্য প্রদান করা কর্ত্তব্য। জ্বরাদি হাস হইলে রোগীকে লযু পথ্য দিবে। জ্বরে হিরু, বমন প্রবল থাকিলে ও অর ক্রমশঃ হ্রাস হইয়া আসিলে তখন অরপধ্যের উপযুক্ত সময়। এইরোগে পুরাতন শালিতণ্ডুলের অন্ন, গোধুম (ময়দা), পুরাতন কুলখ- কলায়ের যুষ, পটোল, কচিমূলা, রস্থন প্রভৃতি তরকারী, লাবপক্ষী ও জাঙ্গল- প্রাণীর মাংস যুষ এই সকল হিতকর। যে সমন্ত দ্রব্য কোষ্ঠগুদ্ধিকর অথচ অগ্নিবর্দ্ধক, তাহাই এই রোগে পথ্য প্রদান করিবে। হিরুরি প্রবলাবস্থায় উষণ্ডল পান করা কর্ত্তব্য। হির্কারোগীর শীতলভল পান, রুক্ষ এবং শীতল দ্রব্য সেবন, যাযকলায়, অয়দ্রব্য, তৈলভর্জিত দ্রব্য প্রভৃতি একবারে পরি- ত্যাগ করা উচিত।</p>
+<p><em>Scan pages 47–67 of the <a href="https://archive.org/details/20260811_20260811_1940">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p53-1">
+<p>হয়, তজপ ঔষধ প্রদান করা কর্ত্তব্য।</p>
+<p>সমিপাত বা বাতশ্লৈত্মিক জ্ঞারের পরিণত ক্ষবস্থায় প্রায়শঃ খাস লক্ষিত হয়,&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>মিত হয়।</p>
+<p>ওড় চ্যাদি কাথ ( মতাস্তরে )। গুলঞ্চ, ওঁঠ, বামনহাটী, কণ্টকারী, তুলসীপাতা এই সকল দ্রব্য সমভাগে মিলিত ২ তোলা, জল ৩২ তোলা, শেষ ৮ তোলা।</p>
+<p>দশমূলক থ। তমকখাসরোগে খাসের বেগ প্রবল হইলে এবং পাখ-&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>করাইলে উপকার হয়। পুরাতন শ্বাসরোগেও অনেক স্থলে উপকার পাওয়া যায় ৷</p>
+<p>রুহৎ খাস্চিস্তামণি ( মতান্তরে )। স্বর্ণসিম্পুর ২ তোলা, অভ্র ২ তোলা, লৌহ ২ তোলা, রৌপ্য ২ তোলা, স্বর্ণমাক্ষিক ২ তোলা, তামা ২ তোলা এবং মসংশিলা, কপুরি, দারুচিনি,&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: আয়ুর্ক্বেদ-শিক্ষা। তৃতীয় খণ্ড।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+আয়ুর্ক্বেদ-শিক্ষা। তৃতীয় খণ্ড।
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. বাতব্যাধি-চিকিৎসা।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. বাতব্যাধি-চিকিৎসা।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
