@@ -1,0 +1,1562 @@
+
+<!doctype html>
+<html lang="te" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-charakasamhitavol4-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>విషయ సూచిక - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+విషయ సూచిక
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Charaka Samhita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ఉపోద్ఘాతము
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+విషయ సూచిక
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+విషయ సూచిక
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+విషయ సూచిక
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+సంస్కృత గ్రంథములు
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. కల్ప స్థానము
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. సిద్ధి స్థానము
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+విషయ సూచిక
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">విషయ సూచిక<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">విషయ సూచిక<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>వి ష య సూ చిక.</p>
+<p>క ల్ప స్థా న ము</p>
+<p>స్రథమాధ్యాయము.</p>
+<p>విషయము.</p>
+<p>పుటసంఖ్య.</p>
+<p>మదనఫలములో వమసాషధయోగ విషయము.</p>
+<p>పుటసంఖ్య.</p>
+<p>ములు నూటముప్పసిమూడు. వమ వ్యాఖ్యానప్రారంభము కల్పస్థానమునందలి విషయనిర్దేశము</p>
+<p>నౌషధ్, ప్రయోగవిధి:</p>
+<p>mathbf{2}</p>
+<p>మదనఫల వమన-వి రేచనపడముల నిర్వచనము</p>
+<p>కషాయయోగములు లో మిది వమన-వి రేచనౌష ధములు వమనవి రేచన</p>
+<p>వమనము చక్కగాకానియెడ చేయదగిన</p>
+<p>ముల గ ర్ధించువిధము</p>
+<p>యుపాయము వమనవి రేచనయోగ ముల సంగ్రహము</p>
+<p>వమనౌషధమున సెంధవలపణమును mathbf{5}</p>
+<p>లే నెను జేర్చువిధి వమనవి రేచనాష ధములకు దేశ్ కాలాది</p>
+<p>సంపద్వి శేషనుుచే పీర్యాధిక్యము</p>
+<p>రా. మదనఫలమాత్రాయోగము లెని చేశ లై విధ్యము</p>
+<p>ඛාය</p>
+<p>ర. ఫలపిప్పరీ&amp; రాది వమనయోగ జాంగలదేశలక్షిణము అనూపదేశలక్షిణము</p>
+<p>ములు నాల్గు సాధారణదేశలక్షణము</p>
+<p>ດ. ఫలపిప్పలీఘృతయోగము ఔాషధమునకుండవలసిన దేశాదిసమృ n. వమనమునక్ ఫలపిప్పల్సామాణ</p>
+<p>ద్వివరణము</p>
+<p>యోగము ఆయాయాషథమును గ్రహింపదగిన<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">1</a></sup></p>
+<p>పుటసంఖ్య. విషయము.</p>
+<p>పుటసంఖ్య.</p>
+<p>విషయము.</p>
+<p>ი. చేదుసారకు సురాయోగ మొకటి 34 ఆధ్యాయవిషయసంగ్రహము</p>
+<p>ఒ. ఆరపటీరయోగములు అధ్యాయసమా_ప్తి</p>
+<p>2. జీరయోగము ఏడవది</p>
+<p>ద్వితీయాథ్యాయము.</p>
+<p>రా. జీరయోగాము ఎనిమిదవది జీయూతకల్పమునం దాశ్రయము</p>
+<p>ారెండు</p>
+<p>షర్యాయనామములు ი. చేమసొరకు చేరిన ఘే)యయోగ దేవదాళిగుణము</p>
+<p>మొకటి ٤. దేవదాళీయోగములు ముప్పది</p>
+<p>3. చేదుసొరకాయ మాంస-తైల.ళృుత</p>
+<p>తొమ్తిని, అందు జీరయోగము</p>
+<p>యోగములు</p>
+<p>లారు</p>
+<p>౬. వర్ధమానఫలయోగము కషాయ ೧. సురామండముతో జీమూతక</p>
+<p>ములతో నారు.</p>
+<p>యోగ్ మొకటి</p>
+<p>F. చేదుసొరకు అతిమధురాదిక షాయ ೧೨. దేవదాళికి కషాయముతో చేరిన</p>
+<p>ములతో యోగములు తొమ్తిని</p>
+<p>కల్పనాయోగములు పండ్రైండు ,, 2. దేవదాళికి రేల మున్న గుకషాయ</p>
+<p>ర. చేదుసొరవ రైయోగము లెనిమిది</p>
+<p>ముల నేడిటితో యోగములు</p>
+<p>౫. చేదుసొర లేహయోగము లైదు రా. దేవదాళీఫలమాత్రాయోగము లెని ი. చేదుసొరగింజలమంథయోగ</p>
+<p>ඛාස.</p>
+<p>`మొకటి. ४. దేవదాళికి పానసాధనన్వరన</p>
+<p>మాంసరసయోగ మొకటి</p>
+<p>యోగములు నాల్గు</p>
+<p>అధ్యాయవిషయసంగ్రహము n. దేవదాళీ ఘృతయోగ మొకటి</p>
+<p>చతుర్ధాథ్యాయము. ఆధ్యాయవిషయసం గ్రహము ఆధ్యాయసమా_షి</p>
+<p>ర్. ధామార్గ వకల్పము</p>
+<p>తృతీయాధ్యాయము.</p>
+<p>థామార్గవ (పెద్దచేదుబీర) పర్యాయ</p>
+<p>నామములు. 3. ఇమ్వౌళకల్పము</p>
+<p>పెద్దచేదుబీరచే వమనముల జేయించదగిన చేదుసొర పర్యాయనామములు</p>
+<p>రోగ ములు చేదుసొరను వమనమున 🛐 యువయో</p>
+<p>ెసెద్ద చేదుబీరను వమనౌషధమునకె గింపదగినవిషయములు</p>
+<p>గ హింపదగినయంగములు ი. ఇమ్వౌకు(చేదుసొర)కు</p>
+<p>ະກວະນວຊີດ</p>
+<p>F. ఛామార్గ వములో వమనాషధ -చిన వమనయోాగములు</p>
+<p>నలువది యైదు, అందు జీరయోగము రెని</p>
+<p>యోగములు అరువది, అందు మిసి-అందు మొదటియోగము</p>
+<p>పల్లవగుటికాయోగములు తొమ్రిని 42 ర. ఇత్వాకుశ్రీరయోగములు నాల్లు</p>
+<p>థామార్గ పశ్తీర- సురాయోగములు ఐదు „</p>
+<p>ໍຍູ່ພະນວຊນູງ. విషయము.</p>
+<p>విషయము,</p>
+<p>పుటసంఖ్య. F. చేదుబీరకు సంబంధించిన కషాయ</p>
+<p>చిన్న చేదుబీరకు సంబంధించిన వమన</p>
+<p>యోగములు లొమిది</p>
+<p>యోగము లరువది. ని. అందు ი. చేదుబీర కన్న ముతో యోగ</p>
+<p>త్రీరాదియోగము లైదు</p>
+<p>F. చిన్న చేమబీరకు కషాయములతో</p>
+<p>మొకటి ი. ఆ స్పేయయోగం బొకటి</p>
+<p>యోగములు లొమిసి</p>
+<p>F. లేహయోగములు తొమ్తిని ౧౨. శకృద్రసయోగములు</p>
+<p>పండ్రైండు ი3. పదిమూడుకషాయయోగములు</p>
+<p>೧೦. పిచ్చాయోగములు చది ೧೦. లేహయోగములు పది n. యూషముతో. కల్కద్యాగ</p>
+<p>ఆరు వర్కియాయోగములు,</p>
+<p>ఘృతయోగము</p>
+<p>ొమొకటి ০০. పదునొకండుక షాయయోగములు ,,</p>
+<p>చేమబీరకు మాంసరసయోగము ი. ఘృతయోగ మొకటి</p>
+<p>లేదు అధ్యాయవిషయసంగ్రహము ი. ఇక్టురసయోగ మొకటి</p>
+<p>ఆధ్యాయవిషయసం గ్రహము</p>
+<p>పంచమా ధ్యాయము.</p>
+<p>అధ్యాయసమా ప్రి ౫ి. వత్సకకల్పము</p>
+<p>స_ప్రమాథాςయము. వత్పక (కొడిసెపాల) పర్యాయ</p>
+<p>నామములు</p>
+<p>2. శ్యామా-లి,వృత్కల్పము ొడినె పాలలో స్ర్తీ పురుష భేదలడ్ ణములు,,</p>
+<p>అధ్యాయప్రారంభము కొడిసె పాలగుణాదులప్రాశ్స్త్రము</p>
+<p>విరేచనములలో తెగడకు శేష్టత్వము F. కొడిసెపాలకు క సాయములతో</p>
+<p>తెగడ పర్యాయనామములు</p>
+<p>చేరినయోగములు తొమిని</p>
+<p>తెగడసామాన్యగుణములు రా. కొడినె పాలచూర్త మునకు జీవకాది</p>
+<p>తెగడభేవములు, అందు ఎఱ్ల తెగడ</p>
+<p>కషాయయోగములు విదును సర్త</p>
+<p>`వేరుగుణములు</p>
+<p>పాదిజలముతో కూడిన యోగములు</p>
+<p>నల్ల తెగడ పేరుగుణములు</p>
+<p>మూడు</p>
+<p>లివృత్తును గ్రహించువిధి ດ. కృసరములో నొకయోగము</p>
+<p>వి రేచనాషభో బయోగవిధి అధ్యాయవిషయసంగ్ సాము</p>
+<p>110. ఈ త్రేవృత్కల్పమునందలి ఆధ్యాయసమా_ప్తి</p>
+<p>యోగములు నూటపది.</p>
+<p>షష్టాథ్యాయము.</p>
+<p>9. అుదు కాంజికాదులతో</p>
+<p>యోగములు తొమ్రిది ౬. కృత పేధనకల్పము</p>
+<p>సైంధవాదులలో చేరిన త్రవృచ్చూర్ణ కృత వేధనపర్యాయ నామములు</p>
+<p>యోగములు పండ్రైండు కృత వేధనగుణాదులు</p>
+<p>పిషయ నూ చిక</p>
+<p>పుటసంఖ్య.</p>
+<p>పుటసంఖ్య. విషయము.</p>
+<p>విషయము. ంగా. తెగడకు మూత్రమాతో యోగ</p>
+<p>త్రివృద్యాగము లారు, అందు ములు చదునెనిమిది</p>
+<p>వర్ష్ ర్తూపయోగ్య యోగము ი. తెగడళు ఆరిమధురముతో</p>
+<p>శరత్కాలాపయోగ్యయోగము</p>
+<p>ేవామంతో పయోగ్యయోగము</p>
+<p>యోగములురెండు,</p>
+<p>అందు</p>
+<p>మొదటియోగము</p>
+<p>్షగీ స్టాహామాగ్యయోగము ດ. తెగడకు జీవకాదులతో జేరిన</p>
+<p>ఋతుసామాన్యముగను, శిశిరఋతువు</p>
+<p>యోగములు చదునాల్గు, అతి</p>
+<p>నందును ఉపయోగించదగిన త్రివృ</p>
+<p>మధురయోగం బొకటియు</p>
+<p>ద్యోగ ము 2. టీరాదులతో యోగము లేదు 63</p>
+<p>వసంతర్శవునందును ఋతుసామాన్య</p>
+<p>ులయ్రాలుముగను ఉపయోగింపందగిన త్రివృ73 ೧೨. తెగడళు లేహయోగము లెనిమిది, 3. మూడవలేహయోగము</p>
+<p>ద్యోగము ర. నాల్గవలేహయోగము</p>
+<p>3. ఘృఠయోగములు మూడు, ౧. ౫ి. ఐదవ లేహాయోగము</p>
+<p>త్రీరియోగ మొకటియు ४. శర్కరామాదకాదియాగములు</p>
+<p>.౨. తెగడళు సురాయోగములు రెండు 75</p>
+<p>నాల్లు<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">2</a></sup><sup id="fnref:p12-2"><a class="footnote-ref" href="#fn:p12-2">3</a></sup></p>
+<p>ఫుటసంఖ్య విషయము•</p>
+<p>విషయము.</p>
+<p>పుటసంఖ్య. n. అందు మొదటిది దాళ్ళారు</p>
+<p>అధ్యాయసమా ప్తి</p>
+<p>దశమాధ్యాయము.</p>
+<p>యోగము .... చతురంగులమునకు సురామున్న</p>
+<p>೧೦. సుధాకల్పము</p>
+<p>గు ై దిటితో ై దుయోగములు ,,</p>
+<p>సుధా (జేముడు) చ్రయోగమునకర్నులు,, 2.రా. రేలమజ్జకు కషాయయోగములు</p>
+<p>జేముడు నుపయోగింపదగనివారు</p>
+<p>సుధా భేదములు</p>
+<p>ారెండు F. లేహయోగము తొమిదవది</p>
+<p>సుథాపర్యాయనామములు no. ఘృతయోగములు కెండు, అందు</p>
+<p>సుధాశ్వర్తగ ,హణనిధి; కాలము</p>
+<p>మొదటియోగము</p>
+<p>2. సుధాయోగములు ఇరువది, అందు</p>
+<p>సౌపీరకాదియోగములు ఏడు იი. రెండవ ఘృతయోగము</p>
+<p>రా-్. ఘృత, మాంసరసములతో ౧౨. అరిష్టయోగం బొకటి అధ్యాయవిషయసం గ్రహము</p>
+<p>రెండు సుధాయోగములు იం. పానకములో జేరిన సుధాయోగ అధ్యాయసమా_షి</p>
+<p>మొకటి</p>
+<p>నవమాధ్యాయము.</p>
+<p>೧೧. మ్రేయరూపమైన సుధాయోగ F. లిల్వకకల్పము</p>
+<p>మొకటి తిల్వక (లాద్దుగ) పర్యాయనామములు ,,</p>
+<p>೧೨. లేహరూ వమైన సుధాయోగ లాద్దుగ నుపయోగించువిధి</p>
+<p>మొకటి ం౬. తిల్వకముతో వి రేచనయోగములు n3-n2. యూషాదులతో</p>
+<p>సుధా</p>
+<p>షదునారు, ౫ి. అందు దధిమం</p>
+<p>యోగాములు మూపును, వుత్ప్య</p>
+<p>డాదులతో సైదుయోగములు 85</p>
+<p>మాంసములతో రెండుయోగ ౬. లాద్దుగకు సౌపీరకముతో</p>
+<p>ములును</p>
+<p>యోగ్ మొకటి</p>
+<p>౧౮-౨౦. ఘృతయో-గములు ొండు, ౭-౮. లొద్దగు సురాయోగ మొక</p>
+<p>సురాయోగ మొకటియు 95</p>
+<p>టియు, అరిష్టయోగ్ మొకటియు86</p>
+<p>అధ్యాయవిషయసం గ్రహము ೯. ಕಂಪಿಲ್ಲ ಕರ್ಮಾಗ ಮುಕಟಿ</p>
+<p>అధ్యాయసమా_ప్తి იం. తిల్వక లేహయోగములు మూడు,</p>
+<p>ఏ కాద శాధ్యాయము.</p>
+<p>అందు మొదటిది ౧౧. తిల్వక లేహయోగము రెండవది</p>
+<p>೧೧. స ప్రాశంఖనీకల్పము. ೧೨. తిల్వక లేహయోగము మూడవది ,,</p>
+<p>స ప్రలాశంఖనీపర్యాయనామములు</p>
+<p>స ప్రలాశంఖనుల నుపయోగింపదగిన ი3-೧౬. ఘృతయోగములు నాల్లు,</p>
+<p>వ్యాధులు</p>
+<p>అందు మొదటియోగము</p>
+<p>స షలాశంఖనులనుండి గ్రహించదగిన ఘృతయోగములు మూడు ఆధ్యాయవిషయసం గ్రహము</p>
+<p>యంగములు విషయము.</p>
+<p>పుటసంఖ్య.</p>
+<p>విషయము.</p>
+<p>పుటసంఖ్య</p>
+<p>౧౬. మూడవ లేహయోగము n-ne. స ప్రధాశంఖనీలతో</p>
+<p>చేరిన</p>
+<p>వి రేచనయోగములు ముస్పది n 2-nF. లేహయోగములుమూడు 10;</p>
+<p>తొమిది, అందు</p>
+<p>౨ం. చూర్ణయోగ మొకటి</p>
+<p>క షాయ</p>
+<p>యోగములు పదునారు</p>
+<p>౨౧. ఇత్ుయోగ్ మొకటి n2. ఆరు లైలయోగములు, అందు</p>
+<p>౨౨-౨౯ మాంసరసయోగములు ఎని</p>
+<p>మొదటియోగము</p>
+<p>ඛාධ</p>
+<p>108 ౧౮-౨౨. ఐదు లెలయోగములు</p>
+<p>30-3౨. యవా౫్వాదియో⊁ములు .లి3. ఘృతయోగము లెనిమిది, అందు</p>
+<p>మూడు</p>
+<p>33-38. ఉత్రారికా - మోదక</p>
+<p>మొదటిఘృళయోగానము ఎర-30. ఏడు ఘృఠయోగములు</p>
+<p>యోగములు రెండు 3_3౫ి. లేహయోగములు</p>
+<p>మూడు,</p>
+<p>3 ౫ి. మద్యయోగ్ మొకటి</p>
+<p>109</p>
+<p>సురాకంపిల్ల యోగములు</p>
+<p>3౬. భశ్యుయోగ్ మొకటి</p>
+<p>ెరెండు</p>
+<p>100</p>
+<p>32. చూర్ణయోగ మొకటి 3౬-3౯. సౌపీరకాదియో గములు</p>
+<p>3రా. మరియొక మోదకయోగము</p>
+<p>110</p>
+<p>3 ౯. ఆసవయోగములు అయిదు,</p>
+<p>నాల్లు</p>
+<p>101 అధ్యాయవిషయసం గ్రహము</p>
+<p>అందు "మొదటి యాగవ</p>
+<p>102 ఆధ్యాయసమా_ప్తి</p>
+<p>యోగము</p>
+<p>111</p>
+<p>రం. ఆసవయోగము రెండవది</p>
+<p>ద్వాదశాధ్యాయము.</p>
+<p>రం. ఆసవయోగము మూడవది ౧.౨. దంల్కీద వంలీకల్పము</p>
+<p>102</p>
+<p>ర౨_ర3. ఆసవయోగములు రెండు 112 దంతీ-ద్రవంతీపర్యాయనామములు 103</p>
+<p>రర. మదిరాయో-గ మొకటి దంలీద్ర వంతులగ్ర హ్యాంగములు,</p>
+<p>ర౫-రం. సాపీరకాదియోగములు</p>
+<p>వానిసంస్కారము దంతీ ద్రవంతీగుణములు</p>
+<p>104</p>
+<p>అధ్యాయవిషయసంగ్రహము</p>
+<p>113 ೧-2. దంతీద్రవంతీ విరేచనాషధ</p>
+<p>వమనవి రేచనా షధ యో. గ సంఖ్యా వివర</p>
+<p>యోగములు గలుపదెనిమిది,</p>
+<p>ణము</p>
+<p>114</p>
+<p>అందు దధ్యాదులలో నేడు</p>
+<p>స్త ధాన ద్రవ్యమానుబట్టి</p>
+<p>ఆయాయోగ</p>
+<p>కల్క-యోగములు</p>
+<p>ಸಂಜ್ಞ</p>
+<p>115 రాంం. దంతీద్ర వంతీయోగములు</p>
+<p>విరుద్ధపీర్యసంయోగముచే గల్లుగుణ</p>
+<p>మాంసరసములతో మూడు 105</p>
+<p>ములు</p>
+<p>116 ი3. స్నేహయోగములు మూడు</p>
+<p>విరుద్ధపీర్య గ్రవ్య సంయోజనమునకు గర-గాని. దంతీ- ద్రవంతుల లేహ</p>
+<p>కారణములు</p>
+<p>యోగములు ఆరు, అందు</p>
+<p>ఔ షధమునకు వీర్యాధిక్యకల్పనమునకు</p>
+<p>ెండు లేహయోగములు106</p>
+<p>117 విషయము.</p>
+<p>ఫుటసంఖ్య.</p>
+<p>విషయము.</p>
+<p>పుటసంఖ్య. ద్ద వ్యాంతరసంయో గాధిప్రయోజనం 117</p>
+<p>ఔాషధము కఫముచే నిరుద్ధమగునెడ అను క్రవమనాద్యాషధకల్పనావిధి 118</p>
+<p>'చేయదగినవిధి</p>
+<p>126 వమనాద్యౌషధములలో తీజ్ఞ-మధ్య-</p>
+<p>విరేచనాషథము వాతముచే నావరింకు</p>
+<p>మృదు భేనములు, వానిలకుణము</p>
+<p>బడు నెడ. కల్లులక్షణములు, చికిత్స „</p>
+<p>లును</p>
+<p>పిత్రావృతలత్లి సిమాని చికిత్ప</p>
+<p>127 తీశ్ర్మాషధలకుణము</p>
+<p>119</p>
+<p>వి రేచనౌషధము కఫముతో గూడినఫుడు మ ఛ్యాషధలక్షణము</p>
+<p>కల్లులక్షణములు, చికిత్పయం మృద్వౌషధల&amp;ణము</p>
+<p>ఔేషధము నిరుద్ధ మైనపుడు అవస్థా తీష్ణాద్యాషధముల నుపయోగింపదగిన</p>
+<p>వి శేషమునుబట్టి లంఘనవిధి</p>
+<p>విషయము</p>
+<p>120</p>
+<p>విరేచనముకాకయే ఔేషధము జీర్ణ తీట్ఝ్ -మధ్య -మృదువ్యాధిలక్షణములు</p>
+<p>మైనచో జేయవలసిన చికిత్స</p>
+<p>128 పిత్రము కనబడునందాక వమసాచధ</p>
+<p>విరేచనముగాకయే దోషములు 💩</p>
+<p>చ్ర యోగ విధి</p>
+<p>121</p>
+<p>ణించువారికి చేయదగినయు పా తి విధబలానుసారముగ నాషధ</p>
+<p>యము</p>
+<p>చ్ర యోగ విధి</p>
+<p>స్ని గ్దరూష్ విరేచనౌషధముల నుపయో ఔేషధాంతరము నుపయోగించవలసిన</p>
+<p>.గించదగినవారు</p>
+<p>129</p>
+<p>122</p>
+<p>సమయము</p>
+<p>విధిపూర్వక సంశోధన ప్రయోజనము వమనాషధ స్రయోగమున ఔషధ</p>
+<p>కోష్ఠ బలాద్యనుసారముగ శోధనాషధ</p>
+<p>జీర్ణ కాలమును నిరీత్రించ నవ</p>
+<p>మాతాకల్పనవిధి</p>
+<p>130</p>
+<p>సరము లేదనుట</p>
+<p>ఔ్షధములకు సంబంధిం-చిన మానపరి ఆవస్థావిశేషముచే విరేచనాషధమున</p>
+<p>భాష, అందు పంశీమొదలు శా</p>
+<p>పునః చ్రయోగవిధి</p>
+<p>ణమువరకుంగల మానములు దుర్భలాదులకు స్వల్పవిరేచనమున</p>
+<p>ద్రంశుణమానము</p>
+<p>131</p>
+<p>123</p>
+<p>జేయదగినవిధి</p>
+<p>కర్ష మానము దోష శేష శమనో పాయము మృదుశోధనాషధమును ప్రయోగింప</p>
+<p>శు_కి-పల- ప్రసృతమానములు</p>
+<p>132</p>
+<p>కుడవ-మాని కామానములు</p>
+<p>దగినవారు</p>
+<p>124</p>
+<p>చ్ స్థ-ఆఢకమానములు విరేచనౌషథ మూర్ద్వమగ వ్యాపించి</p>
+<p>కంస-దోణమానములు నపుడు జేయదగనచికిత్స</p>
+<p>125</p>
+<p>ళూర్ప-గోణీమానములు దోషము వెడలకున్నప్రుడు చేయదగిన</p>
+<p>వాహ-తులామానములు -చికిత్స దోషముచే నాషధము నిరోధించబడి</p>
+<p>ద్రవ-ఆర్ధ )ద్రవ్యములకు డ్వైగుణ్య నప్పడు చేయుచికిత్స దోషాలి చ్రవృత్తియందు చికిత్స</p>
+<p>తులా-పలములకు ద్వైగుణ్యని షేధము134 విషయము.</p>
+<p>పుటసంఖ్య.</p>
+<p>విషయము.</p>
+<p>పుటసంఖ్య. ఆను క్రమానాది నిర్ణయపరిభాష:</p>
+<p>3. ‘‘కింకృతాఒకృతేషం రింగం?</p>
+<p>స్నే హపాకపరిభాష</p>
+<p>శథై వారికృ రేషం?” అనుమూ</p>
+<p>134 శ్నే హపాకవిధియండు ఆను క్రద్రవా</p>
+<p>డవ్ స్త్ శ్న మునకు త్రరము. అందు</p>
+<p>నిర్ణ య పరిభాష</p>
+<p>వమనసమ్యగ్యోగల&amp;ణము</p>
+<p>135</p>
+<p>150 తి,విధ స్నే హపాకములు, వానిలకుణ</p>
+<p>వమ నాౖసమ్యగ్యో గల&amp;ణము</p>
+<p>ములు</p>
+<p>వమనా 2.లియోగ లక్షుణములు (లె)విధపాశోపయోగ్యములు</p>
+<p>136</p>
+<p>వి రేచన సమ్య గ్యోగలక్షణములు</p>
+<p>151 మాన దై ్టివిధ్యము</p>
+<p>విరేచనా≥యోగలక్షణములు కల్పస్థానో క్రవిషయసంగ్రహము</p>
+<p>వి రేచనా 2. లియోగలక్షణములు అధ్యాయసమా_ప్తి</p>
+<p>137</p>
+<p>నిరూహి≥_నువాసనవిధానము</p>
+<p>152</p>
+<p>సి ద్ధి స్థా న ము.</p>
+<p>అనువాసనవ_స్థి కాలనియమము</p>
+<p>153</p>
+<p>అనువాసనమున కొన్నినియమములు</p>
+<p>్ట ప్రథమాథ్యాయము.</p>
+<p>“సంఖ్యా? కా” అను నాల్గవ వ్యాఖ్యాన ప్రారంభము</p>
+<p>139</p>
+<p>్ర్ శ్న మున కు త్రరము. అందు సంచకర్త కల్పనావిషయమై యగ్ని</p>
+<p>దేషానుసారముగ ప్రసిసంఖ్యా</p>
+<p>వేశుల పండెండు ప్రశ్నములు</p>
+<p>140</p>
+<p>నియమము</p>
+<p>154 1. ‘‘కా కల్పనా పంచసు కర్త</p>
+<p>సూక్తా” అను మొదటి ప్రశ్న</p>
+<p>శోధనానంతరము మరల శోధనము</p>
+<p>జేయుటకు కాలావధి</p>
+<p>మున కు త్రము, ఆందు స్నేహ</p>
+<p>155</p>
+<p>5. ‘‘కింగుణో వ_స్త్రి?’’ అను సైదవ</p>
+<p>కర్త కాలావధి</p>
+<p>141 స్నే హవిధిగుణము</p>
+<p>స్రశ్నమున కుత్తరము, అందు</p>
+<p>143 ే్విదకర్త గుణము</p>
+<p>ఆస్థాపనప_స్తి గుణములు వమనవిరేచనముల దోష్లాలి-శన</p>
+<p>నిరూహానంతరము అనువాసనవ సిచే</p>
+<p>ముళ్లై యాహారవిధి</p>
+<p>కల్లుగుణములు</p>
+<p>156 ైపై జెప్పిన యాహారనియమమునకు</p>
+<p>నిరూహానువాసనవస్తుల సామాన్యగుణ</p>
+<p>కారణము</p>
+<p>144</p>
+<p>ములు</p>
+<p>157 2. ‘‘క్రమశ్చ కకి!’ అను రెండవ</p>
+<p>6. ‘‘ కేషంచ కశ్చ వ_స్త్రి’’ అను</p>
+<p>స్త్ శ్న మున కు త్రము, అందు</p>
+<p>సారవ ప్రశ్న మున కృత్తరము. వమన-విరేచన సేవన క్రమము</p>
+<p>అందు విషరీతగుణవ_స్థికల్పనవిధి 158</p>
+<p>నియతముగ శోధనము చేయదగిన వమన-విరేచనానంతరము ేపయాది క్ర మముగ నన్న సంసర్జన క్రమము 145</p>
+<p>వ్యాధులు ేపియాదిక్రమ ప్రయోజనము</p>
+<p>సం ోధన స్తి ఆ రర్హులు</p>
+<p>148 ల్రీ విధశుద్ధిలక్షణములు</p>
+<p>148</p>
+<p>వ స్త్రియొక్క విశేషగుణములు</p>
+<p>159 విషయము.</p>
+<p>ఫుటసంఖ్య. 🏼</p>
+<p>పుటనంఖ్య.</p>
+<p>విషయము.</p>
+<p>12. చక్కగ వస్త్రి యోగము వ_స్తియొక్క_ సమ్యగ్యోగ _ అయోగ_</p>
+<p>అరియోగముల విశేషలక్షణములు.</p>
+<p>చేసినను సాధ్యములైన గొన్ని</p>
+<p>వ్యాధులును శమించకుండు</p>
+<p>అందు లాల్కాలిక సమ్య గ్యోగ</p>
+<p>సామాన్యల&amp;ణము</p>
+<p>160</p>
+<p>టకు కారణములు</p>
+<p>167</p>
+<p>ొన్ని రోగములు నిరూహావ స్త్రి సమ్యగ్యోగలక్షణములు „</p>
+<p>తగుచికిత్పచే</p>
+<p>శమించకుండుటకు మరికొన్ని నిరూహవ_స్యయోగలక్షణములు</p>
+<p>ఇతరకారణములు నిరూహవ స్యతియోగలశుణములు</p>
+<p>161</p>
+<p>అధ్యాయో క్రవిషయసంగ్ర హము అనువాసనప_సి సమృగ్యోగలక్షణములు,,</p>
+<p>168</p>
+<p>ఆధ్యాయసమా_ప్తి ఆనువాసనవ_స్యయోగల&amp;ణములు</p>
+<p>ద్వితీయాథ్యాయము. అనువాసనవస్తి ఆరియోగల&amp;ణములు162 అనువాసనవౖస్థియండు స్నేహము</p>
+<p>అధ్యాయప్రారంభము</p>
+<p>169</p>
+<p>బయట ెండలదగిన కెలము</p>
+<p>విషయని ర్దేశము</p>
+<p>సామాన్యముగ పంచకర్తానర్తులు, కర_-కాల-యోగవస్తులస్వరూపము,</p>
+<p>వానికి వేరు పేరుగ సంఖ్యావిభౌ</p>
+<p>అర్తు లును</p>
+<p>171</p>
+<p>వమనక ర్రానర్తు లు</p>
+<p>గము</p>
+<p>వమనానర్హులకు వమనముచే గల్గు నిరూహాంగముగ చేయబడు అనువాసన</p>
+<p>163</p>
+<p>వ్యాచత్తులు</p>
+<p>ష_స్తి సంఖ్యావిపరణము.</p>
+<p>173</p>
+<p>వమనము చేయదగినవారు శిరో విరేచన నస్యకల్పనావిధి, అందు</p>
+<p>విరేచనము జేయదగనివారు</p>
+<p>175</p>
+<p>164</p>
+<p>నస్య ప్రయోగము</p>
+<p>ఆనర్త్తులకు విరేచనమువలన గల్లు శిరో పె రేచననమ్య గ్యోగ - అయోగ - ఆతి</p>
+<p>వ్యాపత్తులు యోగలక్షణములు</p>
+<p>విరేచనము చేయదగినవారు</p>
+<p>177 పంచకర్త ప్రయోగో పసంహారము</p>
+<p>165</p>
+<p>ఆస్టాపనవ స్థి కనర్తులు</p>
+<p>178 7_-8. వ_స్టికర్తి జేసికొనునపుడు విస</p>
+<p>అనర్పుల కాస్థాపనవ సిచే గల్లువ్యాప</p>
+<p>ర్హించవలీసినకృత్యములు, వాని</p>
+<p>179</p>
+<p>త్తులు</p>
+<p>ాకాలనియమము</p>
+<p>ఆస్థాహనవ_స్తి చేయదగినవారు</p>
+<p>180 9-11. వస్త్రామధము లోన స్రైవేశించ</p>
+<p>అనువాసనవ స్థికనర్తులు</p>
+<p>182</p>
+<p>కుండుటకును, చిరకాలమునకు</p>
+<p>అనర్హుల కనువాసనముచే గల్లువ్యాప</p>
+<p>్జై టవెడలుటకును కారణ</p>
+<p>త్తులు</p>
+<p>166</p>
+<p>183</p>
+<p>అనువాసనవ స్త్రీకర్తు లు</p>
+<p>ములు</p>
+<p>శిరిో వి రే చనమునక నర్హులు 10. వస్త్యాషధము శ్రీఘముగ</p>
+<p>బయటవెడలుటకు కారణ</p>
+<p>అనర్హులకు శిరో విరేచనముచే గల్గం</p>
+<p>184</p>
+<p>వ్యాపత్తులు</p>
+<p>ములు</p>
+<p>ఫుటసంఖ్య. విషయము.</p>
+<p>విషయము.</p>
+<p>పుటసంఖ్య. శిరో వి రేచనమున కర్తులు</p>
+<p>186</p>
+<p>స్నేహము శ్రీఫుముగ బైట రాకుండు</p>
+<p>201 శిరోవిరేచనము చేయదగినకాలము 187</p>
+<p>టకై చేయుకృత్యము</p>
+<p>8. నిరూహవ స్త్రియందు కషాయ అధ్యాయవిషయసంగ్రహము</p>
+<p>స్నే హముల పరిమాణము ైపెవిధిని షేధములయందు వైద్యుని</p>
+<p>202 యూహ ఆవశ్యకము</p>
+<p>188</p>
+<p>వయోా భేదము ననుసరించి నిరూహ ఆధ్యాయసమా ప్రి</p>
+<p>189</p>
+<p>ప స్త్రిప్రమాణము</p>
+<p>9. వ సిని చేసిన వెనుక శయనము,</p>
+<p>త్పతీయాధ్యాయము.</p>
+<p>204</p>
+<p>్ ష శ స్థశయ్య ఆధ్యాయ్ణప్రారంభము</p>
+<p>అనువాసనానంతరము భోజ్యవిధానము ,, వ_స్తివిషయమై యగ్ని పేశుని చ్రశ్న</p>
+<p>10. గొన్నిదోషహరనిరూహవస్తులు, ములు</p>
+<p>అందు వాతహరవస్తులు ఐదు, 1. వ స్థివిషయ్ మొ ముఖ్యముగ</p>
+<p>(පංదා "మొదటీవ స్త్రి)</p>
+<p>205</p>
+<p>గమనించవలసినవిషయములు190</p>
+<p>2. స్థిరాదినిరూహన స్త్రి (వాత 2. వ_స్త్రి సేత్రమును నిర్ణించుటకు</p>
+<p>206</p>
+<p>హరము, రెండవది)</p>
+<p>దగిన లోహాదిద్ద వ్యములు 191</p>
+<p>3. ఏరండనిరూహన స్థి (వాత 3-5. వయో≥నుగుణముగ వ సి</p>
+<p>హరము మూడవది)</p>
+<p>శేత్ర ప్రమాణవిధి, ఆకృతి,</p>
+<p>4. వాఠహరనియాహన స్త్రి (నాల్ల</p>
+<p>192</p>
+<p>గుణంబును</p>
+<p>208</p>
+<p>వది)</p>
+<p>6. వ_స్తియంత్రనిరాణవిధి</p>
+<p>193</p>
+<p>5. వాతహరనిరూహవ స్థి (విడవది),</p>
+<p>7. నిరూహవ స్త్రీప్ర యోగ విధి</p>
+<p>1. కిత్తహరనియాహవస్తులు నాల్లు.</p>
+<p>(కల్పము)</p>
+<p>194</p>
+<p>(පංරා ඣා්සසිය)</p>
+<p>209 నిరూహవ స్థివిధానము</p>
+<p>2. షి తహరనిరూహవ స్త్రి (రెండవది) ,, నిరూహావ_స్తి ఆసమ్యగ్యాగమున గల్గు</p>
+<p>3. పి త్రహరనిరూహావ సి (మూడ</p>
+<p>వ్యాపత్తులు</p>
+<p>197</p>
+<p>వది)</p>
+<p>210 వస్త్యాషథమున ద్రవ్యనిశేష్ట్ర మము198</p>
+<p>4. ఓ తమారనియాహావ స్త్రి వామపార్శ్వశయనమునకు ప్రయో</p>
+<p>211</p>
+<p>(నాల్ల వది)</p>
+<p>199</p>
+<p>జనము</p>
+<p>1. కఫరోగములయం దుపయో వాత-పురీష వేగముకల్లినపుడు నిరూహ</p>
+<p>గింపదగిన</p>
+<p>నిరూహావస్తులు</p>
+<p>వ స్త్రీ చ్రయోగ విధి</p>
+<p>నాల్లు (అందు మొదటిది)</p>
+<p>212 ాత-పిత్త-కఫములకు చ్రత్యేకముగ</p>
+<p>2. కఫరోగమున రెండవనిరూహ</p>
+<p>నిరూహవ స్త్రిసంఖ్యావిధి</p>
+<p>213</p>
+<p>చ స్త్రీ నిరూహావ స్త్రీ 🕱 ట పెడలినపిదచ చేయ</p>
+<p>3. కఫహరనిరూహవ స్థి</p>
+<p>షలసినకృత్యము</p>
+<p>200</p>
+<p>(మూడవది) విషయము.</p>
+<p>పుటసంఖ్య.</p>
+<p>పుటసంఖ్య.</p>
+<p>విషయము. 4. కఫహరనియాహవ స్త్రి</p>
+<p>కఫావృత స్నే హలక్షణము</p>
+<p>227</p>
+<p>214</p>
+<p>కఫావృత స్నే హవ్యాపచ్చికిత్స</p>
+<p>(నాల్గవది)</p>
+<p>ఆధికాహారవృత స్నేహలడ్ ణము సంసర్త - సన్ని పాతములయందు చేయ</p>
+<p>దగిన నిరూహవ స్త్రి</p>
+<p>215</p>
+<p>ఆహారావృత స్నేహవ్యాపచ్చికిత్ప వాతాదిదోషానుసారముగ నిరూహ</p>
+<p>మౡవృత స్నేహల&amp;ణము, చికిల్పయు228</p>
+<p>స్నేహ మూర్ద్వగత మైనపుడు గల్గ</p>
+<p>216</p>
+<p>వ_స్తి సంఖ్యానిర్ణయము నిరూహానంతరము చాతాద్యనుసార</p>
+<p>లక్షణములు</p>
+<p>ముగ భోజననియమము, దోషాను</p>
+<p>ఊర్ద ్దగత స్నే హవ్యాపచ్చికిత్స</p>
+<p>229</p>
+<p>స్నేహము బైటవెడలకున్నను ఉపద</p>
+<p>సారముగ ననువాసనవ స్త్రి సేష</p>
+<p>217</p>
+<p>వము లేనఫుడు చికిత్సాని షేధము 230</p>
+<p>విధియు</p>
+<p>218 ఆధ్యాయో క్రవిషయసం గ్రహము</p>
+<p>అనువాసనవ స్థియందు</p>
+<p>స్నేహము అధ్యాయసమా_ప్తి</p>
+<p>వెడలినషిదప నాహారనియమము,</p>
+<p>జలపానము</p>
+<p>చతుర్థా ధ్యాయము</p>
+<p>ఉష్ణాదక పానగుణము</p>
+<p>231</p>
+<p>219 ఆధ్యాయ్పారంభము</p>
+<p>ఆనువాసనవ స్త్రిషయమై కొన్ని అధ్యాయప క్రవ్యవిషయని రైశము</p>
+<p>232</p>
+<p>నియమములు ఆనువాసనవ స్త్రి లేలయోగములు,</p>
+<p>ఆనువాసన నిరూహావస్తులలో నొక్క</p>
+<p>ఆందు వాతహరబిల్వాది తెలము</p>
+<p>దాని నే యువయోగించం జనదని అనువాసనమునకు శతాహ్వాది తైలము 220</p>
+<p>నిషేధము ఆనువాసనమునకు దీపనీయ (యమక)</p>
+<p>మాతావ స్త్రి అర్రులు, దానివరి</p>
+<p>221 స్నే హము</p>
+<p>మాణము</p>
+<p>233 పిత్తహర చందనాది తెలానువాసనమ్డి ,,</p>
+<p>మాతాన సిగుణము</p>
+<p>234 కఫరోగముల కనువాసనవ స్త్రిలము 222</p>
+<p>అధ్యాయో క్రవిషయసంగ హము కఫహరమదన ఫలతెలానువాసనవసి</p>
+<p>235</p>
+<p>అధ్యాయసమా_ప్తి విడంπాది ైలేలము</p>
+<p>పంచమాథ్యాయము. స్నేహావ_స్తి (అనువాసనవ_స్తి) గుణ</p>
+<p>224</p>
+<p>ములు</p>
+<p>235</p>
+<p>అధ్యాయప్రారంభము స్నేహవ_స్తి అనువాసనమిథ్యాయోగ</p>
+<p>236</p>
+<p>అధ్యాయవిషయని ర్దేశము</p>
+<p>ఆ గాహ్యవ స్త్రి నేత్రములు, వానిదోష</p>
+<p>వ్యాచత్తులు వాతాద్యాపరణమునకు కారణములు 225</p>
+<p>ములు వా తాపృత్ స్నే హలక్షణము, దాని</p>
+<p>ఆ గాహ్య వస్తులు పానిటిగే భ్రామ లైని</p>
+<p>237 చికిత్ప</p>
+<p>మిదియ్య పిత్తావృత స్నేహలక్షణయం, దాని</p>
+<p>వ స్త్రీ ప్రాహాగము చేయు వైద్యు స్దోధములు శ్రామాలు</p>
+<p>226 -చికిత్ప విషయము.</p>
+<p>ఫుటసంఖ్య.</p>
+<p>విషయము.</p>
+<p>పుటసంఖ్య. వ_స్త్రియంత్రమును బిగించక యంప</p>
+<p>ొంచెముగ స్నేహనముచేసి విరే</p>
+<p>యోగించిన</p>
+<p>గల్లవ్యాపత్తులు,</p>
+<p>చనము చేయింపవలసినవారు</p>
+<p>244</p>
+<p>వాని చికిత్ప</p>
+<p>238</p>
+<p>స్నే హావి రేచనము 🛪వ్వరికి? రూజ్ డు త ప్ర జీతాదిదో షములచే గల్గు</p>
+<p>విరేచన మెవ్వరికి?</p>
+<p>245</p>
+<p>వ్యాపత్తులు, వానిచికిత్స</p>
+<p>సంశోధనమున సమ్యగ్యోగ్ పప_ర్తి వ_స్త్రీ యూర్ధ్యముగ బోవుటకు కార</p>
+<p>స్నే హ స్వేదవిధుల లే యోజనము</p>
+<p>ణము, దాని-చికిత్స</p>
+<p>246</p>
+<p>ఆహారము జీర్ణ ముకానియపుడు సంశో వ్తిని స్రయోగించునఫుడు నడుమ</p>
+<p>ధనము ల్రాగినచో గల్లులక్షణ</p>
+<p>నిలిపినచో గల్లువ్యావత్తులు,</p>
+<p>వాని చికిత్స</p>
+<p>ములు</p>
+<p>239 వ స్థిసేత్ర కంపనముచే గల్గువ్యాప</p>
+<p>మాత్రావదౌ షధగుణములు</p>
+<p>247</p>
+<p>ఔ్షధ సేవనసమయమున మనస్సున</p>
+<p>త్తులు, వానిచికిత్ప ప,మాణాధికముగ పసిేశత్రమును</p>
+<p>కే కాగ రయావశ్యకము</p>
+<p>వమనవి రేచనములకు ముందుదినము</p>
+<p>స్ర వేశింప జేయుటవలన గల్లు</p>
+<p>చేయవలసిన భోజననియమము</p>
+<p>వ్యాపత్తులు, వానిచికిత్ప</p>
+<p>సమ్యక్ శుద్ధిలక్షణములు వ స్త్రీయంత్ర మును పొల్లగ ప్ర పేశించ</p>
+<p>248</p>
+<p>సమ్యగ్యోగానంతరము ఔషధేేష</p>
+<p>శేయుటవల్ల గల్లవ్యాపత్తులు,</p>
+<p>మున్న చో వమనము చేయించ</p>
+<p>వానిచికిత్స</p>
+<p>240</p>
+<p>వ లెననుట ఆతిపీడనమున గల్లవ్యావత్తు, దాని</p>
+<p>249</p>
+<p>సమ్యగో గ్రగయం క్రమన ల యాజనము ,, . -చికిత్స</p>
+<p>వమనవి రేచనానంతరము ేపయాది అధ్యాయో క్రవిషయసంగ్ర హము</p>
+<p>క్ర మమునకు ప్ర యోజనము</p>
+<p>250 అధ్యాయసమా ప్తి</p>
+<p>241</p>
+<p>తర్పణాద్ర మము నాచరించవలసిన</p>
+<p>షప్టాధ్యాయము.</p>
+<p>విష యము</p>
+<p>జీర్ణాషధలర్షణములు ఆధ్యాయోష్ క్రమము</p>
+<p>251 విషయని ర్దేశము</p>
+<p>ఔషధా౽జీర్ణల&amp;ణములు సంశోధనయోగ్య కాలవిభౌగ-నిర్ణయ</p>
+<p>వ్యాపత్తును కల్లించునౌషధము ములు</p>
+<p>242</p>
+<p>వమనవి రేచన వ్యాపగ్రులు పది, ఆవి సంశోధనమున కైన ప్రాపృడారిఋతు</p>
+<p>కల్లుటవ హేతువులు</p>
+<p>252 విభౌగము</p>
+<p>సంశోధన (వమనవిరేచన) సమ్య వమనాదిశోధనముల పరుసగ జేయు</p>
+<p>గ్యాగ-అరియోగ - అయోగ నపుడు నడుమ స్నేహాస్వేదక_ర</p>
+<p>ములస్వరూపము వ్యతానిర్ణయము</p>
+<p>244</p>
+<p>అయో•గవివరణము</p>
+<p>253</p>
+<p>పుటసంఖ్య. విషయము.</p>
+<p>పుటసంఖ్య.</p>
+<p>విషయము.</p>
+<p>జీవర క్త పరీత్త శోధనా≥.యోగమున చికిత్స</p>
+<p>265</p>
+<p>254 రొండవతూరి శోధనము చేయదగని</p>
+<p>జీవాదానవ్యాపచ్చికిత్స</p>
+<p>266</p>
+<p>జీవాదానవి శేషచికిత్ప</p>
+<p>వారు</p>
+<p>7. విభ్రశ భేదములు మూడు, వాని శోథనాయోగమునగల్గ వ్యాపత్తులు 255</p>
+<p>చికిత్ప</p>
+<p>267 అయోగమునగల్లు మరిశొన్ని వ్యాప</p>
+<p>8. గ్రమ్భమను వ్యాపత్తులత్ ణము,</p>
+<p>త్తులు శోధనా≥యోగజన్యవ్యాపత్తులకు</p>
+<p>-చికిత్స</p>
+<p>268</p>
+<p>9. ఉప్పద్ద వరూ చెప్పాన త్రులక్షణము,</p>
+<p>256</p>
+<p>-చికిత్స శోథనా≥.లియోగమున గల్గువ్యాప</p>
+<p>దానిచికిత్పయు</p>
+<p>10. క్లమమనువ్యాపత్తు, దానిచికిత్ప269</p>
+<p>257</p>
+<p>త్తులు</p>
+<p>అధ్యాయో క్రవిషయసంగ్రహము శోధనాలియోగజన్యవ్యాపత్తల</p>
+<p>అధ్యాయసమా_ప్తి</p>
+<p>270</p>
+<p>సామాన్య చికిత్స వమనా≥_లియోగచికిత్స</p>
+<p>258</p>
+<p>స_ప్తమాథా్యయము. వమనాలియోగమునం దవస్థానుసార</p>
+<p>వ_స్త్రీవ్యాపత్సిద్ధిప్రారంభము</p>
+<p>ముగ చికిత్స</p>
+<p>259</p>
+<p>1-2-3 వ స్థివ్యాపత్తులు-పండెండు, వమనాతియోగమున మరిగొన్ని విశేష</p>
+<p>వానిసామాన్యకారణములును271</p>
+<p>-చికిత్సలు</p>
+<p>1. వ_స్తివ్యా చత్తులు</p>
+<p>చండ్రెండు, శోధనారియోగమున ేపయాద్రమ</p>
+<p>అందు అయోగవ్యాపత్తుయొక్క</p>
+<p>260</p>
+<p>లక్ష్మణము</p>
+<p>272 1. ఆధానాదిపదివ్యాపత్తులలకుణంబు</p>
+<p>అయోగవ్యాపత్తుచికిత్స</p>
+<p>273</p>
+<p>లును చికిత్సలును. ఆందు ఆధ్రాన</p>
+<p>2. వస్త్యతియోగవ్యాపత్తులకుణము, మను వ్యాపత్తులత్ళణము</p>
+<p>చికిత్పయు</p>
+<p>274</p>
+<p>వ_స్త్యతియోగమునగల్లు దాహమునకు</p>
+<p>261 ఆధ్తానచికిత్స</p>
+<p>-చికిత్స 2. వరిక ర్తికాలక్షణము సంపాపియు, చరిక్రికాచికిత్స</p>
+<p>262</p>
+<p>3. క్లమమను వ_సివ్యాపత్తులతణము చరిక ర్తికయం దామ•వస్థిక-చికిత్స</p>
+<p>275</p>
+<p>క్ల మమను ప_స్తివ్యాపత్తు చికిత్స 3. చరి స్పావమను వ్యాపత్తులక్షణము „</p>
+<p>4. ఆధ్షానమను వ్రసివ్యాపత్తులకుణం 276</p>
+<p>263 షర్మిస్తావచికిత్స</p>
+<p>ఆధ్తానవ్యాపత్తుచికిత్స</p>
+<p>277 4. హృద్ధ )హమను వ్యాపత్తులక్షణము,,</p>
+<p>ని. హిక్లయను వ_సివ్యాపత్తులత్ హృద )హచికిత్స</p>
+<p>264</p>
+<p>278</p>
+<p>ణము 5. అంగ గ హావ్యాపత్తులత్ ణము,</p>
+<p>హిక్కావ్యా పచ్చికిత్స</p>
+<p>265</p>
+<p>చికిత్పయు</p>
+<p>6. హృదయస్రా ప్రియను వ స్థిన్యా 6. జీవాదానమను వ్యాపత్తులకుణము „</p>
+<p>279</p>
+<p>చత్తులత్ ణము, దానిచికిత్ప విషయము.</p>
+<p>పుటసంఖ్య.</p>
+<p>విషయము.</p>
+<p>పుటసంఖ్య. 7. ఊర్ధ్వగతమను వస్తివ్యాపత్తు</p>
+<p>హరంబును చర్ణ కరంబును నగు</p>
+<p>లత్తుణము</p>
+<p>279</p>
+<p>నిరూహావ స్త్రి</p>
+<p>289 ఊర్ధ్వగతవ స్త్రీ నాకర్షించునుపా</p>
+<p>2. వాతహరనియాహావ స్త్రి</p>
+<p>290</p>
+<p>యము</p>
+<p>280</p>
+<p>3. వాతహారనిరూహవ స్త్రిండవది ఊర్థ SKవ స్త్రివ్యాపచ్చికిత్స</p>
+<p>281</p>
+<p>4. శు క కరనిరూహవ స్త్రి అవస్థా భేదముబట్టి చికి త్సావి శేషము</p>
+<p>5. మేహాదిహర పంచలి క్రనిరూహ 8. ప్రవాహిక యనువ స్త్రివ్యాగత్తు</p>
+<p>చ_స్త్రి</p>
+<p>291</p>
+<p>లక్షణము</p>
+<p>6. కి మినాళన విడంగాదినిరూహ చ,వాహికావ్యాపత్తుచికిత్ప</p>
+<p>282</p>
+<p>ప_స్త్రి 9. శిరో ర్దివ స్త్రీవ్యాపత్తుల కుణము</p>
+<p>7. వృష్య (శుక్రవృద్ధి) కరనిరూహ శిరో ర్తి చ స్త్రి వ్యాపత్తు చికిత్స</p>
+<p>283</p>
+<p>చ స్త్రీ</p>
+<p>292 10. అంగా_ర్తియను వ_స్తివ్యాపత్తు</p>
+<p>8. మల భేదనకరనిరుాహావ స్త్రి</p>
+<p>లక్ష్ణము</p>
+<p>9. మూత్రకృచ్ఛ)మునకు శ్వదంప్రైది అంగార్తి వర్షివ్యా పచ్చికిత్స</p>
+<p>284</p>
+<p>నియాహచ స్త్రి 11. చరిక_రిక యనువ స్త్రివ్యాపత్తు</p>
+<p>వ స్త్యయో గాతియోగ ములయందు-నికిశు</p>
+<p>లక్ష్ణము</p>
+<p>285</p>
+<p>-చికిత్ప</p>
+<p>293 చరిక్రికావ్యా శత్తు చికిత్స</p>
+<p>వ స్త్రీ యోగమునకల్లిన గుదదాహాదు 12. చరి స వమను వ స్త్రి వ్యాచత్తు</p>
+<p>లకు ద్రాక్షౌరసాదిపానము లక్షణము</p>
+<p>286</p>
+<p>విరేకాతిరేకముచే గల్గినఫురీషడ్య సరి స వవ్యా పత్తు చికిత్ప</p>
+<p>మునకు చికిత్స</p>
+<p>294 వ స్త్రీయొక్క- మృదుత్వ-రీట్ల్ల త్వముల</p>
+<p>వ స్త్రీమిథ్యాప్ర యోగ ముచే సంభ గల్పించువిధము</p>
+<p>287</p>
+<p>వించు అతీసారములచికిత్సలు, వ స్పిప్రయోగముచే సర్వశరీరమల</p>
+<p>అందు ఆమారిసారచికిత్స హరత్వ సిర్ణయము</p>
+<p>పురీషాద్యతిసారములై దిటికిని సామాన్య2 వ స్త్రీరమునందలి మలాంశమును</p>
+<p>చికి త్సాని ర్దేశము</p>
+<p>295 మా తృము హరించువిధము</p>
+<p>288</p>
+<p>వ స్త్రిమిథ్యాయోగముచే సంభవించు అధ్యాయోక్రవిషయసంగ్రహము</p>
+<p>ఆతిసార భేదములు</p>
+<p>ముప్పది ఆధ్యాయసమా_ప్షి</p>
+<p>యారు, వానివివరణము</p>
+<p>అష్టమాథ్యాయము.</p>
+<p>అతిసారో చద్ర వములు</p>
+<p>296 అధ్యాయ్హప్రారంభము</p>
+<p>289</p>
+<p>్లైవై జెచ్పబడిన చికిత్సా భేదములకు జేరు విషయని ర్దేశము</p>
+<p>ేవరుచికిత్సలు, అందు ఆమాతి 1. మార్గవస్నే హానములైన నిరూహ</p>
+<p>సారచికిత్స వస్తులో మైది. అందువాత</p>
+<p>ేకేవలఫురీషాలిసారమునళు చికిత్స</p>
+<p>297 విషయము.</p>
+<p>పుటసంఖ్య.</p>
+<p>విషయము.</p>
+<p>ఫుటనంఖ్య.</p>
+<p>ప్రధానమర్త పరి పాలనో పాయము -కేవలవా లాలిసార చికిత్స</p>
+<p>297</p>
+<p>311 ేకేవల రక్త-పిత్త-కఫాలిసారముల</p>
+<p>హృడయమర్తము వాతము వికృతి</p>
+<p>చికిత్సలు</p>
+<p>జెందిన-చో చికిత్ప</p>
+<p>శరోమర్త వాతవికృలి చికిత్స ద్విసంసర్గా 2 తిసారముల ముప్పదిటి</p>
+<p>312</p>
+<p>కిని చేరు చేరు చికిత్సలు</p>
+<p>వ_స్తిమర్త వాతవికృతిచికిత్ప లి చతుః-పంచసంసర్ధాతిసారకల్పనము,</p>
+<p>హృదయాది మర్తరక్షణావశ్యకత,</p>
+<p>వానిచికిత్సావిధానము</p>
+<p>వానిరశ్రణో పాయసంగ్రహము 314</p>
+<p>300</p>
+<p>హృదయాది మర్పత్రయరోగముల ఆమాదు లారిటియొక్కయు, పురీ</p>
+<p>షాదు లైదిటియొక్కాయు సం</p>
+<p>చికిత్సాప్తారంభము</p>
+<p>సర్థమంన చికిత్పాకల్పనము</p>
+<p>హృదయమర్రోగములు, అందు</p>
+<p>301</p>
+<p>ఆపతం త్రవాత లడ్ ణములు, అరిసారహరఘృతము</p>
+<p>315</p>
+<p>సంస్థాష్టియు ఆతిసారహరయవాగువు</p>
+<p>302</p>
+<p>ఆపతానక వాతలక్షుణములు ెండవయవాగు మరికొన్ని యవాగువులు</p>
+<p>అపతంత్ర కవాతహరచ్రథమననస్యము 316</p>
+<p>శిరో వి రేచనన స్యము ఇంకొకయ వాగువు</p>
+<p>303 ళూరోవక్తాలిసారచికిత్సాసంగ్రహము „</p>
+<p>ఆవతంత కహరయవ క్వాథ పానము అధ్యాయో క్రవిషయసంగ హము</p>
+<p>ఆపĕం త్ క హరహిం⊤్విక్వాఫ</p>
+<p>304 అధ్యాయసమా పి</p>
+<p>పానము</p>
+<p>ఆపతంత్ర కమున శోధన (నిరూహ)</p>
+<p>నవమాథ్యాయము.</p>
+<p>వ_స్త్రి షేధము</p>
+<p>317 వ స్త్రిమర్తీ యసిద్ధి ప్రారంభ ము</p>
+<p>305</p>
+<p>తంద్రానిదానము సంప్రాప్తియు మర్తములసంఖ్య</p>
+<p>తంద్రాలశుణములు మర్తములలో హృదయ-శిరో-వ స్త్రి</p>
+<p>తంద్రా చికిల్సితము</p>
+<p>318</p>
+<p>మద్ ములకు ప్రాధాన్యము</p>
+<p>306</p>
+<p>వ స్థిగతరోగమాలు, అందు మూత్ర హృదాళ్రితధమనులు</p>
+<p>307</p>
+<p>మునకు సంబంధించినరోగములు</p>
+<p>308 శిరోమర్పైశి ,తవివరణము</p>
+<p>పదిమూడు వస్తిమర్పా శిరతవివరణము</p>
+<p>1. మూత్రోక సాదల కుణము, చికిత్ప హృదయాదిమర్త తయర&amp; ణావశ్యకత,,</p>
+<p>319</p>
+<p>2. మాత్రజారలత్రణము హృదయమర్తాభిఘాతమున కల్గు</p>
+<p>మూ త జఠర చికిత్ప</p>
+<p>809</p>
+<p>న్యాపత్తులు</p>
+<p>3. మూత్ర స్పచ్ఛ)లక్షణము</p>
+<p>320 శిరోమర్హాభిఘాతమున కల్గరోగములు ,,</p>
+<p>4. మూ లో కృద్ధలకు ణము వ స్త్రిమాల్ల స్మార్థులు ,,</p>
+<p>5. మాత్రశ్రయలశ్రణము మర్తాళి తవ్యాధిచికిత్సలలో వ స్త్రికర</p>
+<p>6. మూతా ై తీకలక్షిణము</p>
+<p>321</p>
+<p>310</p>
+<p>ప్రాశ స్త్యము</p>
+<p>చ-క-సి—__D</p>
+<p>పుటసంఖ్య.</p>
+<p>విషయము. విషయము.</p>
+<p>పుటసంఖ్య.</p>
+<p>నస్యకర్త గుణములు, శిరోరోగముల 7. ఆష్టీలా లక్షణము</p>
+<p>321</p>
+<p>335</p>
+<p>యందు దానిపాశ స్త్యము 8. వాతవ_శిలత్రణము</p>
+<p>నస్యకర్త భేదములు 9. ఉష్ణ వాశలక్షణము</p>
+<p>నావన-ఆవపీడ-ధ్రాపననస్య భేదములు 336 10. వాతమండలికాలకుణము</p>
+<p>322</p>
+<p>ధూమపాన- ్ ప్రతీమర్శ-నస్యముల 11. రక్ష గృంథిలక్షణము</p>
+<p>కృత్య ప్ శేష ములు</p>
+<p>323 12. విడ్విఘాతలకుణము</p>
+<p>శిరో వి రే చనన స్యము ను పయోగింప 13. వ స్త్రిమండలలకుణము, దానిభేద</p>
+<p>337</p>
+<p>దగిన వ్యాధులు</p>
+<p>ములును</p>
+<p>సంతర్పణనస్యము నుపయోగింపదగిన వ స్త్రికుండలసాధ్యాసాధ్యలకుణములు 324</p>
+<p>వ్యాధులు మూత్రవెచ్చికివ్యాథులకు చికిత్సా</p>
+<p>శమన-ధ్రాపన-ధూమపాననస్యముల</p>
+<p>ඩයි</p>
+<p>నుపయోగింపదగినవ్యాధులు ఉ త్తరవ స్త్రియంత్రనిర్మాణము, అందు</p>
+<p>338</p>
+<p>బి రేచనన స్యాష ధకల్పనము ఫుష్ప సే త్రము</p>
+<p>ఆవపీడనస్యమును ప్రయోగించు ఉ తరవ స్త్రి స్ప్రేహాపరిమాణము</p>
+<p>325</p>
+<p>339</p>
+<p>విధానము ఉ త్రవ స్త్రిప్రయోగవిధి</p>
+<p>340</p>
+<p>ధూమనస్యోపయోగ్ ప్రయోగము ఈ తరవ స్త్రియందు స్నేహాకర్ష ణమునకు</p>
+<p>స్త్రధాపననస్యము నుపయోగించు</p>
+<p>326</p>
+<p>వర్షి ప్రయోగము</p>
+<p>క్రమము</p>
+<p>327 ఉ త్తరవ స్త్యానంతరవిధి</p>
+<p>నస్యకర్త యందు మిథ్యాహారాదులచే స్త్రీల కు త్రవ స్త్రి ను చయోగించవలసిన</p>
+<p>గల్లవ్యాపత్తులు, అందు విరేక</p>
+<p>కాలము</p>
+<p>నస్యముచే గల్గువ్యాపత్తులు, వాని</p>
+<p>328 ఉత్రవస్తి వస్తినేత్ర ప్రమాణము</p>
+<p>341</p>
+<p>చికిత్పయు ఉ త్రవస్త్రిప్రయోగము విశేషవిధి</p>
+<p>329</p>
+<p>స్నే హననస్యమిథ్యాయోగమున గల్గు స్త్రీల కు త్రవ స్త్రిప్రయోగ క్రమము</p>
+<p>342</p>
+<p>వ్యాపత్తులు, వానిచికిత్సయు శిరోమర్త గతరోగములు, అందు శం</p>
+<p>రూ శ్రవస్యమా చే గల్లు వ్యాపత్తులు,</p>
+<p>శిరోరోగలకుణము,</p>
+<p>ఖకమను</p>
+<p>వాని-చికిత్సయు</p>
+<p>330</p>
+<p>దాని-చికిత్స ఆర్ధా≥వభేదకనిదానము, ల&amp;ణము 331</p>
+<p>నస్య ప్రయోగవ్యత్యయముచేగల్గిన</p>
+<p>343</p>
+<p>తిమిరరోగమునకు చికిత్స ఆర్ధావభేదక శిరోరోగచికిత్స సూర్యావ_ర్తల&amp;ణము</p>
+<p>్ర స్థిమర్శనస్యోపయోగ్ క్రమము,</p>
+<p>333</p>
+<p>334</p>
+<p>దానగల్గుగుణము సూర్యా పర్త చికిత్స</p>
+<p>344</p>
+<p>ఆధ్యాయో క్రవిషయసంగ్రహము ఆనంతవాతలత్రణము, చికిత్స</p>
+<p>అధ్యాయసమా_ప్లి</p>
+<p>335 శిరఃకంపవాతము, దానిచికిత్స విషయము.</p>
+<p>పుటసంఖ్య.</p>
+<p>పుటసంఖ్య.</p>
+<p>విషయము.</p>
+<p>18-21. సాంగాహికవ స్తియోగ</p>
+<p>దశమాథ్యాయము.</p>
+<p>ములు నాల్గ</p>
+<p>353 అధ్యాయోచ్,క మము</p>
+<p>345</p>
+<p>22-23. చర్చిస్తాపయోగవ స్త్రి అధ్యాయవిషయని ర్దేశము</p>
+<p>యోగములు రెండు బలాద్యశుగుణముగ నౌషధముల విభ</p>
+<p>24-25. దాహహరవ స్తియోగ</p>
+<p>.జించి చేయబడువస్త్రిగుణోత్తరము „</p>
+<p>ములు రెండు</p>
+<p>346 వ స్త్రీపాళ స్త్యాము</p>
+<p>26-27. పరికర్తో పయోగ్యవ స్త్రి వి రేచ నాదిశోధనములకన్న వ స్త్రికి</p>
+<p>354</p>
+<p>యోగములు రెండు</p>
+<p>్శేష్టత్వము</p>
+<p>28-29. ' ప్రవాహణో పయోగ్య ప సిభేదములు, వానియుపయోగ</p>
+<p>వ స్థియోగములు రెండు</p>
+<p>మునకు జేరినవిశేషవిధి</p>
+<p>30-31. వస్త్రతియోగమున నుప బృంహణీయవ_స్తికిని శోధనీయవ_స్తికిని</p>
+<p>యోగించదగిన</p>
+<p>చ సి</p>
+<p>347</p>
+<p>అనర్తు లు</p>
+<p>యోగములు రెండు కార్యవిశేషములబట్టి వస్తిసంస్కార</p>
+<p>32-34. జీవాదానమను వస్తివ్యాప</p>
+<p>విశేషవిధి</p>
+<p>348</p>
+<p>తున కూయోగించదగిన వస్త్యావాక్కడ వ్యములు, వానియుక</p>
+<p>వ సియోగములుమూడు 355</p>
+<p>యోగనిర్హయము</p>
+<p>349</p>
+<p>35-36. రక్షిల్తో పయోగ్యవ స్త్రి వ్యాధిబలాద్యనుసారముగ లీ్ర్హు-మృదు-</p>
+<p>యోగములు రెండు 356 అవాషద వ్యముల జేర్చునియమము,,</p>
+<p>37. ప్రామహోపయోగ్యవ స్త్రియోగ సిద్ధవస్తులు ముప్పదియేడు, వానియుప</p>
+<p>మొకటి</p>
+<p>350</p>
+<p>యోగవిధి</p>
+<p>అధ్యాయోక్రవిషయసంగ్రహము</p>
+<p>357 1-3. ముష్పదియేడువస్తులవివరణము,</p>
+<p>అను క్రవ సేకల్ప నావిధి అందు వాతమున ప్రశాస్త్రములగు</p>
+<p>అధ్యాయసమా ప్రి</p>
+<p>358</p>
+<p>మూడువ సియోగములు 4-6. షిత్రవికారముల ప్రశానములగుమూడువస్తులు</p>
+<p>ఏకాదళాధ్యాయము.</p>
+<p>351</p>
+<p>ఆధ్యాయప్రారంభము 7-9. కఫరోగములకు ప్రశాసము</p>
+<p>వ స్థియోగములయందు ఫలాదిగుణతార</p>
+<p>లయిన మూడువ సియోగములు,,</p>
+<p>తమ్యమును నిర్ణయించుట్లై ఋషి 10-13. పక్వాశయశోధనములగు</p>
+<p>సమా పేశము</p>
+<p>359</p>
+<p>ాాల్గువ స్తియోగములు 352</p>
+<p>మదనాదిఫలముల గుణాదినిర్ణయమున 14-17. వృష్య (శు క - మాంస</p>
+<p>శౌనకాదులయభిప్రాయములు</p>
+<p>వృద్ధికర) వస్తియోగ</p>
+<p>ఫలగుణములవిషయమున నారేయ</p>
+<p>సిద్దాంతము</p>
+<p>361</p>
+<p>ములు నాలుగు</p>
+<p>មាស់លាល់</p>
+<p>పుటసంఖ్య. విషయము.</p>
+<p>విషయము. దేవదా 🎙 మున్న గువాని చ్రత్యేకోవ</p>
+<p>సతతరోగులకు ఆనువాసనవ స్త్రియోగ</p>
+<p>370 యాగము; మదనఫలపాశ స్త్రము 361</p>
+<p>ములు వ స్త్రీగుణములనుడ్దేశించి శిష్యగణ</p>
+<p>బాలుల కుపయోగ్యములగు నిరూహ-</p>
+<p>అనువాసనవ స్త్రియోగములు</p>
+<p>362</p>
+<p>్ర కృశ్న ము</p>
+<p>అధ్యాయవిషయసంగ్రహము వ సిగుణములగూర్చి యా త్రేయుల</p>
+<p>అధ్యాయసమా_ప్తి చ్ర శంస</p>
+<p>ద్వాదళాధ్యాయము. గజాశ్వాదిజంతుచికిత్స, అందును</p>
+<p>363 వ స్త్రీశ్ స్థత్వము</p>
+<p>ఆధ్యా యోచ్చ మము గజాదుల కుపయోగింపదగిన వసి</p>
+<p>వమనాదిశోధనానంతరము రోగిని</p>
+<p>364 యంత్రము</p>
+<p>మిథ్యో వచారములనుండి కా గజాదులకు వ స్త్రీకర్తయం దువయో</p>
+<p>372</p>
+<p>పాడువిధము</p>
+<p>గించదగిన వ స్త్రేస్త్ర పరిమాణము</p>
+<p>సంశుద్ధకాగ్ని సంధుక్షణమునకు గజాదుల కుపయోగింపదగిన వస్త్యా</p>
+<p>ేపియాది క్రమవిధి</p>
+<p>373</p>
+<p>365</p>
+<p>షధమాత్రానిర్ణయము</p>
+<p>మధురాదిరస్క మాఖ్యాసము</p>
+<p>ేపయాది క్రమముచే స్వస్థతనొందిన గజాదిజంతుసాధారణమగు వస్త్యాషధ</p>
+<p>375</p>
+<p>యోగము</p>
+<p>వానిలక్షణములు ఏనుగులకు విశేషవస్ప్రేషధయోగ</p>
+<p>స్త్రతిసొందనివాడు విసర్జించవలసిన</p>
+<p>విషయము లెనిమిది</p>
+<p>కల్పనము</p>
+<p>ఉచ్చెర్భాష్య-అతిసంభాషణాదులచే గో ఫులకు వస్త్యాషధయోగము</p>
+<p>366</p>
+<p>వేరు వేరుగ గల్లవ్యాధులు</p>
+<p>376 ఖర-ఉ ష్ట్రముల కుపయోగింపదగిన</p>
+<p>ఉచ్చెర్భాష్యాదులచే గల్గున్నాధుల</p>
+<p>వస్త్రావధయో•గము</p>
+<p>యొక్టాసంగ్రహము మేకలకును గొఱియలకును వస్త్యాషధ</p>
+<p>1. ఉచ్చెర్బాష్య-ఆరిసంభాషణ</p>
+<p>యోగము</p>
+<p>ములచే గల్లువ్యాధులు ఎల్ల ప్పుడును రోగపీడలు</p>
+<p>367</p>
+<p>2. రథమోభముచే గల్గువ్యాధులు</p>
+<p>377 ద్విశాదులకు దీర్ఘ కాలము రోగములు</p>
+<p>3. అరిచంక మణమున గల్లు</p>
+<p>పీడించుచు సంభవించుటకు కారణ</p>
+<p>378</p>
+<p>వ్యాధులు</p>
+<p>ములు</p>
+<p>4. అత్యాసనముచే గల్దువ్యాధులు సతతరోగపీడితులకు ఫలవర్షివ్రయో</p>
+<p>5. అజీర్ణ -ఆధ్యశనములచే గల్లు</p>
+<p>368</p>
+<p>గము</p>
+<p>వ్యాధులు</p>
+<p>6. విషమ-ఆహితాశనములచే గల్గ సతతరోగులకు నిరూహావ స్త్రి</p>
+<p>369 ేవరొ కనిరూ హవ స్థియోగ ము</p>
+<p>379</p>
+<p>వ్యాధులు</p>
+<p>పుటసంఖ్య.</p>
+<p>విషయము.</p>
+<p>పుటసంఖ్య. విషయము. 7. దివాస్వప్పముచే గల్గువ్యాధులు 379</p>
+<p>12. స్థిరాది (హాస్వపంచమూలాది) 8. మైథునముచే గల్గువ్యాధులు</p>
+<p>•యాపనప స్త్రి</p>
+<p>390</p>
+<p>కుళ్కు టాణ్ణరసకల్పనముననుసరించి 1. ಸಾಹಷ್ಟುನ ಹಾನಿಮಿದಿಂಟಿಕೆ ವರುಸಗ</p>
+<p>కల్పించబడిన ఆతిదేశికయావన</p>
+<p>చికిల్పితము, అందు</p>
+<p>ఉజైచి</p>
+<p>380 ర్భాష్య-అతిభాష్యలచికిత్స</p>
+<p>వస్తులు మూడు (3) 2-3-4 రధనంజోభ-చంక్రమణ-</p>
+<p>13. తిత్తిర్యాది యాచనవ స్త్రి</p>
+<p>అత్యాసనములచే గల్ల</p>
+<p>యోగము</p>
+<p>381</p>
+<p>14. ద్విపంచమూలాది యాపనవ స్థి</p>
+<p>వ్యాధులచికిత్ప</p>
+<p>391</p>
+<p>యోగము అజీర్ణ -అధ్యశనముల చే గర్గిన</p>
+<p>15. మయూరాదియాచనవ స్త్రి</p>
+<p>వ్యాధులచికిత్స</p>
+<p>యోగము 6, విషమ-అహితాశనములచే గల్లు</p>
+<p>మయూరకల్ప సౌకారము విష్కిరాది</p>
+<p>వ్యాధులచికిత్స</p>
+<p>గణములై దిటి చే సిద్ధము చేయబడిన 7. వవలు నిదురించుటచే గర్జిన</p>
+<p>382</p>
+<p>వస్తులు నూటపదు నైదు (115) 392</p>
+<p>్టె షి కవ్యాధులచికిత్స 8. స్త్రీ సంభోగముచే గల్గువ్యాధుల</p>
+<p>16. గో ధాదిమాంసములచే సిద్ధమగు</p>
+<p>చికిత్స</p>
+<p>యాపనావ సి</p>
+<p>17. కూర్త మాంససిద్దయాపనావ స్త్రి 1. ఒక్కొతయాగమువంతున నిర్దే</p>
+<p>యోగము పదు నేడవది. కర్క</p>
+<p>శింపబడిన యాపనవస్తులు ఇరు</p>
+<p>వదితొమ్తిది (29), అందు</p>
+<p>టకాదిసిద్ద ఆతిదేశికవ స్త్రియోగ</p>
+<p>ములు పది (10) యు</p>
+<p>383 ముస్తాదియాపనవ_స్త్రి</p>
+<p>393</p>
+<p>384 2. ఏరండమూలాదియాపనవ స్త్రి</p>
+<p>18. గోవృషాది సిద్ధయాపనావ స్త్రి 394</p>
+<p>19. కర్కటకరసాదీయాపనావ స్త్రి 3-4 సహచరాది-బృహత్యాది</p>
+<p>385</p>
+<p>యాపనవస్తులు రెండు</p>
+<p>యోగము</p>
+<p>20. దశమూలాదియాపనావ స్త్రి</p>
+<p>386 5. బలాదియాపనవ స్త్రి 6. బలాదియాపనవ స్త్రి రెండవ</p>
+<p>యోగాము</p>
+<p>387</p>
+<p>యోగము</p>
+<p>జాంగలమృగ-విష్కిర-ఆనూప-బిలే 7. హాఫుషాదియాచనవ స్త్రి</p>
+<p>388</p>
+<p>శయజంతువులచే దశమూలాది 8. హాస్వహంచమూలాదియాహనవ స్త్రీ „</p>
+<p>కల్ప్ కారము సిద్ధము చేయ 9. బలాదియాపనవ స్త్రి మూడవ</p>
+<p>టడిన యాపనావస్తులు ఏబది<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">4</a></sup> విషయము.</p>
+<p>ఫుటసిఖ్య.</p>
+<p>పుటనంఖ్య.</p>
+<p>విషయము.</p>
+<p>యాపనావ స్థియోగములవివరణము 404 22. మధుఘృతాదియాననవ స్త్రి</p>
+<p>యోగము రెండవవిధము</p>
+<p>యావనావ సి బైటవెడలకున్న చేయ</p>
+<p>396 23. మధుఘృతయాచనవ స్త్రి</p>
+<p>405</p>
+<p>దగినవిధానము</p>
+<p>397</p>
+<p>యోగము మూడవవిధము</p>
+<p>యాపనావ స్థ్యతి సేవనముచే గల్లు 24. సురాసాపీరకాది యాపనవ స్త్రి</p>
+<p>ను ష ద , షములు</p>
+<p>ఆలి సేవనా వ్రవముల చికిత్స</p>
+<p>యోగము 25. ద్విపంచమూలాది యావనవైస్త్రి</p>
+<p>406</p>
+<p>అధ్యాయో కవిషయసం గ్రహము</p>
+<p>యోగము</p>
+<p>398</p>
+<p>సిద్ధిస్థానపదనిర్వచనము 26. శతావర్యాది తెలసిద్ద</p>
+<p>త్త్రోషాసంహారము</p>
+<p>అను</p>
+<p>వాసనరూప యాపనావసులు</p>
+<p>ఈతం త , పఠనమున గల్గుఫలము</p>
+<p>మూడు,</p>
+<p>అందు</p>
+<p>చ్ర తిసంస్క_ ర్తక ర్తవ్యము, చరక చృఢ</p>
+<p>‘మొదటి</p>
+<p>యో•గము</p>
+<p>407</p>
+<p>బల్ష ప్రతిసంస్కారవిభౌగము 27. బలాదిత్రెలసిద్ధయాపనా (అను</p>
+<p>ముప్పదియారుతంత్రయుక్తులు, వాని</p>
+<p>వాసన) వస్తియోగము</p>
+<p>408</p>
+<p>400</p>
+<p>వివరణము 28. సహచరాది తెలసిద్ధయాచనా</p>
+<p>409</p>
+<p>తం త్రయు_క్షి చ్రయోజనము</p>
+<p>అనువాసనవ స్థియోగము</p>
+<p>401</p>
+<p>ఈతంత్రమునకు ప్రాశాస్త్రము శతపాక-సహస్త పాకవ స్త్రిధానము 402</p>
+<p>410</p>
+<p>శా,స్త్రస్తానఫఅము. యాపనావ స్త్రి సామాన్యగుణములు 403</p>
+<p>ఈతంత్ర పఠనము చేగల్లు దృష్టాలు యాపనావ స్త్రీష్ణ యోగమున విస</p>
+<p>దృష్టఫలము</p>
+<p>ర్టించవలసినవి</p>
+<p>412</p>
+<p>ఆధ్యాయసమా ప్తి</p>
+<p><em>Scan pages 9–28 of the <a href="https://archive.org/details/CharakaSamhitaVol4">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p9-1">
+<p>కాలము</p>
+<p>‘చేరి రెండు ఔషధ గ్రహణనియమము</p>
+<p>౬. ఫలపిప్పలీవ రైయోగము లారు 22 ఔ షధముల భద్ర పరచువిధము వమనవి రేచన ద్రవ్యములను భౌవన-ఆలా</p>
+<p>రం. (మ్రంగ్రాత్తులచే నుత్కారికా-</p>
+<p>డనముల జేయదగిన ద్రవ్యములసంగ</p>
+<p>హము</p>
+<p>3... ఫలపిష్పలీశష్కులీఅపూపయోగ వమనార్థము మదనఫలముల (మ్రంగ</p>
+<p>ములు చేరి ముప్పదిరెండు</p>
+<p>కాయల) గ్రహించువిధము</p>
+<p>శష్కు లీ-ఆఫూ పయోగములు వమనములకు సమ్రంగ కాయల సిద్ధము</p>
+<p>೧೦. కొన్ని వమనయాగ ములు</p>
+<p>ా చేయంరీతి</p>
+<p>మదనషర్యాయ నామములు&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>౬. ఆరవది లేహయోగము</p>
+<p>ములు రెండు, అందు సౌపీరకయో 2. ఏడవది లేహయోగము</p>
+<p>గము ని. తెగడతో పానకాదియోగము తుషోదకమను రెండవకాంజికర్యాగము76 లై దు ೧೦. తెగడకు షాడబాదులతో పది ი. తర్పణయోగములు రెండు; అుదు</p>
+<p>యోగములు మొదటి యోగము విరేచనాషధమును సేవించు నఫుడు ౫ి. ఐదు మాదకయోగములు, అందు</p>
+<p>వాంతి కాకుండుటైక</p>
+<p>మూడు మొదటియోగము</p>
+<p>యోగములు, ఉపచారములును రా. ఎనిమిదవ లేహయోగము అధ్యాయసమా_ప్తి . రెండవ మోదకయోగము;</p>
+<p>అప్షమాథ్యాయము. (కల్యాణగుడము) రా. చతురజ్దుళకల్పము 3. తెగడకు వ్యోపాదులలో మూ చతురజ్దులపర్యాయనామములు డవ మోదకయోగము చతురజ్దుల (రేల) గుణములు వాని ४. తెగడకు పథ్యాదులతో మోదక</p>
+<p>యుపయోగానము యోగము నాల్గవది రేలను ఔషధో పయోగముగ చేయు గి. విదవ మోదక యోగము</p>
+<p>విధము ౬. వర్షాడిఋతువు లారిటియందును ౧.౨. రేలకు సంబంధించిన</p>
+<p>వి రేచన&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-2">
+<p>పేరు ‘ పేరుగ</p>
+<p>యోగములు పండ్రైండు. నుపయోగింపదగిన&#160;<a class="footnote-backref" href="#fnref:p12-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>తొమ్షి (59) యోగములు 395</p>
+<p>యోగము</p>
+<p>10. బలాదియాళనవ స్త్రీ (నాల్గవ</p>
+<p>21. మాధు తెలిక వ స్తియోగములు.</p>
+<p>389</p>
+<p>అందు మధు-ఘృతాది యా</p>
+<p>యోగానయి)</p>
+<p>11. శాలిపర్ణ్యాచియాపనవ స్త్రి</p>
+<p>చనవ స్తియోగము</p>
+<p>396&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ఉపోద్ఘాతము">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ఉపోద్ఘాతము
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: సంస్కృత గ్రంథములు">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+సంస్కృత గ్రంథములు
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
