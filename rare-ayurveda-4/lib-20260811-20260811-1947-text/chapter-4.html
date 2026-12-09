@@ -1,0 +1,840 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-20260811-20260811-1947-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. প্রমেহরোগ-চিকিৎসা - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. প্রমেহরোগ-চিকিৎসা
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্বেদ শিক্ষা (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-শিক্ষা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-শিক্ষা চতুর্থ খণ্ড
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. প্রমেহরোগ-চিকিৎসা
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. প্রমেহরোগ-চিকিৎসা
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 প্রমেহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. গনোরিয়া বা ঔপসর্গিক মেহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. সোমরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. মূত্রকুচ্ছরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. মূত্রাঘাত-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. অশ্মরীরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ব্রণ-শোথ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ত্রণরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. বিদ্রধি-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. বিসর্প-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. স্নায়ুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বিস্ফোটক-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. পিউকা-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ত্বকরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. মসূরিকা-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. রসন্থামসুরি-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. রোমান্দ্রী-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. কুষ্ঠরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. পিত্তরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. কফরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. শিরোরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. চক্ষুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. কর্ণরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. নাসারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. ওষ্ঠরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. দন্তরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. দন্ত-বেষ্টরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. জিহ্বারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. তালুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. গলরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. সর্ব্বসররোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. স্ত্রীরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. সূতিকারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. শিশুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. শয্যামূত্র-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. বিষ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. রসায়ন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. বাজীকরণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. বীর্য্যন্তন্ত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ধাতুদোর্ব্বল্য-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. কামোন্মাদ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. ক্লীবতা বা ধ্বজভঙ্গ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 প্রমেহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-">Chapter 1: প্রমেহরোগ-চিকিৎসা<a class="headerlink" href="#chapter-1-" title="Permanent link">&para;</a></h1>
+<h2 id="11-">1.1 প্রমেহরোগ-চিকিৎসা<a class="headerlink" href="#11-" title="Permanent link">&para;</a></h2>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>Soft কচ্ছপিকানি প্রমেহ-পীড়কা বহির্গত হ'ইলে, রোগীর জীবনের আশা থাকে না।</p>
+<p>মেহরোগের অপর অসাধ্য লক্ষণ। মৃর্ন্ডা, বমি, জ্বর, খাস, কাস, বীদর্প এবং গাত্র-গুরুতা; এই সকল উপদ্রব উপস্থিত হইলেও যোগী মত্যমধে পতিত হয়। অপর বীজ-লোবে অর্ধাৎ পিতা, পিতামহ হইতে বে প্রমেহ উৎপন্ন হয়, তাহাও অসাধ্য। কুলজ অর্ধাৎ বংশ পরম্পরাগত মেহ ও কুষ্ঠাদি সমন্তরোগই অসাধ্য।</p>
+<p>গণোরিয়া বা সবিষ (মহ। গণোরিয়াও মেহ মধ্যে পরিগণিত এবং উহা হইতেও পরিণামে মধুমেহ উৎপন্ন হইতে পারে।</p>
+<p>মেহরোগের পরিণাম ও মধুমেহের নিদান। বথাসময়ে চিকিৎসা না করিলে, সমস্ত মেহরোগই কালবিলম্বে মধুমেহরোগে পরিণত ও অসাধ্য হইয়া থাকে।</p>
+<p>স্ত্রীদিগের মেহরোগ না হওয়ার কারণ। স্ত্রীদিগের মাসে মাসে রঞ্জোরক্ত প্রবর্ত্তিত হয় বলিয়া শারী্রিক সমস্ত দোষই দূরীক্বত হয়, এজন্স,— তাহাদের প্রমেহরোগ উৎপন্ন হয় না কিন্তু গণোরিয়া ও প্রদর উৎপন্ন হয়।</p>
+<p>মধুমেহরোগের উৎপত্তি ও লক্ষণ। মধুমেহ ছই প্রকার। ধাতু- ক্ষয়বশতঃ বায়ু কুপিত হইলে, একপ্রকার উৎপন্ন হয় এবং পিত্ত ও কফ ' বায়ুর পথ রুদ্ধ করিলে এক প্রকার উৎপন্ন হয়। মধুমেহরোগে মধুর তায় প্রস্রাব হয়। ধাতুক্ষয়বশতঃ বায়ু প্রকৃপিত হইলে, যে মধুমেহ উৎপন্ন হয়, তাহাতে কেবলমাত্র বায়ুর প্রকোপই দুষ্ট হয়; কিন্তু পিত ও কফ দারা বায়ুর গতি রুদ্ধ হইলে, যে মধুমেহ উৎপন্ন হয়, তাহাতে ত্রিদোষের প্রকোপ- লক্ষণ অকন্মাৎ উপস্থিত হয়; পরস্তু বায়ুর পথ অবরুদ্ধ হওয়া মাত্রই রোগ বর্দ্ধিত হয় ও আবার বায়ুর ক্ষীণতা উপস্থিত হইলেই মৃত্র-পথ পরিষ্কার হয় এবং বায়ু চলাচল করিতে পারে, এইরপ ক্ষণে ক্ষণে বায়ুর ক্ষীণতা ও পূর্ণতা দৃষ্ট হয়, এই রোগ কষ্টসাধ্য। মানব-শরীর মধুররসবিশিষ্ঠ বলিয়া সকল প্রকার মেহরোগেই প্রায়শঃ মধুররসযুক্ত প্রস্রাব হয়, স্থতরাং সর্ব- প্রকার মেহরোগকেই মধূমেহ আধ্যা দেওয়া যাইতে পারে।</p>
+<p>WISCAR-FMENII</p>
+<p>2014</p>
+<p>अत्यहरतांभी व व्यातांभा-मयूभ्य । त्यहरतांभी त युत्वत व्याविनज (ৰোলাটেন্ডাব) ও পিন্ধিৰতা বিনষ্ঠ হইয়া নিৰ্ম্মল এবং তিক্ত ও কটুৱসবিশিষ্ট মুক্ত নির্গত হইলে, রোগ আরোগ্য হইয়াছে, বুঝিতে হইবে।</p>
+<p>প্রমেহ-পিড়কার উৎপত্তি,নাম ও লক্ষণ। উপযুক্ত সময়ে প্রমেহ- বোগের চিকিৎসা না করিলে, ঐ রোগ হইতে কালে দশপ্রকার পিডকা উৎপন্ন হইয়া থাকে। ঐ সকল পিড়কা সন্ধি, মন্ম ( মণ্ডক ও অগুকোষ প্রভৃতি স্থান) ও মাংসসংযুক্ত স্থানেই উৎপন্ন হয়। ১। যে পিড়কার চতুর্দ্দিকের বেষ্টন শরার ত্রায় উন্নত এবং মধ্যস্থান উন্নত, সেই পিডকার নাম শরাবিকা।২। যাহার আরুতি ও পরিমাণ খেত-সর্ধপের ক্লায়. তাহাকে শর্ষপিকা কহে। ৩। যে পিড়কা কল্ডপের ত্যায় আরুতিবিশিষ্ট ও দাহযুক্ত, তাহাকে করুপিকা কহে। ৪। যে পিড়কা মাংস-জালে আবুত ও অত্যধিক দাহযুক্ত, তাহার নাম জালিনী । ৫। যে পিডকা দেখিতে নীলবর্ণ, আকারে বড়, বেদনা বিশিষ্ট এবং পৃষ্ঠে বা উদরে জন্ম ও যাহা হইতে ক্লেদ স্রাব হয়, তাহাকে বিনতা কহে।৬। যে পিড়কা দেখিতে নীলবর্ণ অথচ ক্ষুদ্র ক্ষুদ্র পিড়কা দ্বারা আরত, তাহাকে পুল্রিণী কহে। ৭। ষে পিডকার আরুতি ও পরিমাণ মহুরের ন্তায়, তাহার নাম মহুরিকা। যাহার উপরিভাগে রক্তবর্ণ বা রক্তবর্ণ পিডকা সঞ্চিত হয়. তাহাকে অলম্বী কহে । ৯। যে পিড়কা ভূমিকুমাণ্ডের তার গোলাকার ওঁ কঠিন হয়, তাহাকে বিদারিকা কহে। ১০। যে পিড়কা বিদ্রধিরোগের লক্ষণবিশিষ্ট হয়, তাহাকে বিদ্রধি কহে।</p>
+<p>পিডকার অসাধ্য লক্ষণ। মন্দাগ্রিযুক্ত ব্যক্তির মলম্বার, হৃদয়, মন্তক, ন্তদ্ধ ও মৰ্মস্থানে পিড়কা উৎপন্ন হইলে এবং তৎসঙ্গে, পিপাসা, খাস, মাংস- সক্কোচ, মেহ, হিকা, মন্ততা, জন্ন, বিসর্প ও মন্দ্রাবরোধ প্রভতি উপদ্রব ধাকিলে. তাহার রোগ অসাধ্য।</p>
+<p>যেহরোগ হইতে উক্ত দশপ্রকার পিড়কা জন্মে; স্থতরাং মেহরোগ যে দোৰ হইতে উৎপন্ন হয়, পিড়কাতেও সেই দোষেরই অস্কুবন্ধ থাকে, ল্বর্ধাৎ বান্তিক মেহরোগে পিড়কা উৎপন্ন হইলে, বাতের প্রকোপ, পৈন্তিক মেছ হইতে পিড়কার উৎপত্তি হইলে, পিত্তের প্রকোপ এবং দৈল্লিক মেছ</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>209 /ছইতে পিড়কা উৎপন্ন হইলে, তাহাতে শ্লেমার প্রকোপ থাকে। প্রমেহ- ব্যতীত মেদ দুষিত হইলেও ঐসকল পিড়ক। উৎপন্ন হইতে পারে। যে পর্যান্ত পিড়কা-সকল স্বীয় স্বীয় আকার ধারণ না করে, সেই পর্যান্ত উহাদের সম্পূর্ণ- লক্ষণ প্রকাশ পায় না।</p>
+<p>মেহ ও মধুমেহ রোগের নিদান ও বিস্তারিত লক্ষণ।</p>
+<p>মেহ রোগের নিদান ও উৎপত্তির যে সকল কারণ আয়ুর্ব্বেদে উক্ত হই- য়াছে, তাহা পাঠ করিলে, মনে হয় যে, মেহ একটি সাধারণ রোগমাত্র ; কিন্তু চিকিৎসায় অভিজ্ঞতা থাকিলেত কথাই নাই; বিশেষ অভিনিবেশ সহকারে আলোচনা করিলেও বুঝিতে পার। যায়, মেহ অতি কঠিন ও শাঁরাত্মক ব্যাধি। মাধব-নিদানে উক্ত ২ইয়াছে ;--পরিশ্রম বা শ্রমজনক কর্মানা করিয়া কেবল বসিয়া থাকা, শয়ন করা বা নিদ্রা যাওয়া, দধি, গ্রাম্য মাংস (ছাগ, মেষ প্রভৃতি), ঔদক মাংস ( কচ্ছপ প্রভৃতি ) ও আফুপ মাংস ( সঙ্জল ভূমিজাত প্রাণীর মাংস) ভক্ষণ, নৃতন তণ্ডুলের অন্নভোজন, চুগ্ধ ও নৃতন জন পান, গুড় হইতে প্ৰস্তুত দ্ৰব্য অৰ্থাৎ চিনি, মিশ্ৰী প্ৰভৃতি মিষ্ঠ দ্ৰব্য ও কফ- জনক যে কোন দ্রব্যই হ'উক, তাহা ভক্ষণ করিলে, মেহরোগ উৎপন্ন হয়। ইহাই নিদানোক্ত মেহ উৎপত্তির কারণ।</p>
+<p>স্থ্র্নত বলেন,—দিবা-দিদ্রা, পরিশ্রম না করা, অলসভাবে কালযাপন, শীতল, স্নিগ্ন, মধুর, মেদ-জনক ও তরল দ্রব্য পান বা ভক্ষণ করিলে, বায়ু, গিও ও শ্লেমা পরিপাক না হইয়াই ( ডাক্তারী মতে ডায়াবিটিনু মেলিটানের উৎপত্তির সহিত ইহার বেশ মিল আছে) মেদধাতুর সহিত একত্র হইয়া মূত্র-বাহিনী নাড়ীর মধ্যে প্রবেশ পূর্ব্বক অধোভাগে গমন করে এবং তথায় মৃত্রাশয়ের মুখ আশ্রয় করিয়া ভেদ বা বিদারণবৎ বেদনাসহ মুত্র-মার্গ দ্বারা ক্ষরিত হইয়া থাকে। ইহাই স্থশ্রুতোক্ত মেহ-রোগের নিদান।</p>
+<p>মেহরোগের এই নিদান পাঠ করিলে, মেহরোগ যে অতি কঠিন, তাহা মনে হয় না। কিন্তু কারণ, সামাত্র হইলেও গন্তীর ধাতুকে আশ্রু করিয়া উৎপন্ন হয় বলিয়া ইহা যেমন হুৱারোগ্য বা হুঃসাধ্য, তেমনি মারাক্সক,</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। Sob একবার শরীরে বদ্ধমূল হইয়া মধুমেহে পরির্ণত ও তাহা হইতে বিদ্রধি- নামক পিড়কা উৎপন্ন হইলে, রোগী প্রায়শঃ মৃত্যুমুখে পতিত হয়।</p>
+<p>মেহরোগ সাধারণতঃ ত্রিন প্রকার বাতিক, পৈত্তিক ও শ্নৈত্বিক। পূর্ব্বোক্তকারণে দূষিত শ্লেমা মূত্রাশয়স্থিত মেদ, মাংস ও শরীরস্থ ক্লেদ দূষিত করিয়া রৈশ্বিক মেহ উৎপাদন করে। এইরপ উঞ্চবীর্য্য দ্রব্য-ভোজন ও রৌদ্রে বা অগ্নির তাপ দেবনে পিত্তপ্রকুপিত হইয়া মৃত্রাশয়স্থিত মেদ, মাংদ ও শরীরস্থ ক্লেদ দূষিত করিয়া পৈত্তিকমেহ উৎপাদন করে। নানাকারণে ব্বন্ধিপ্রাপ্ত ও শ্লেমা লঙ্খনাদি দ্বারা ক্ষীণ হইলে অধচ ঐ কারণে ( লঙ্খ- নাদি দ্বারা) বায় রদ্ধিপ্রাপ্ত হইয়া বদা, মজ্জ। (অস্থিমধ্যগত লেহ) ওজ ও লসীকা নামক ধাতুসমূহ দূষিত এবং মুত্রাশয়ের মুধে আনয়ন ও মৃত্রমার্গ দ্বারা নিঃসারিত করিয়া বাতিকমেহ উৎপাদন করে।</p>
+<p>উক্ত বাতিক. পৈত্তিক ও শ্লৈখিকমেহ আবার বিংশতিভাগে বিভক্ত। শ্লৈষিক দশপ্রকার, পৈত্তিক ছয়প্রকার এবং বাতিক চারিপ্রকার। এক্ষণে প্রশ্ন এই, বাতজাদি ত্রিবিধ মেহ আবার নানাভাগে বিভক্ত ও বিভিন্ন নামে অভিহিত হওয়ার কার্ধণ কি ? তহুত্তরে বক্তব্য এই,—যেমন খেত, পীত, ক্লফ, খাম ও লোহিত প্রভৃতি বর্ণের ন্যুনাধিক্য ও সংযোগ- বিশেষে পিঙ্গলাদি নানাবর্ণের উৎপত্তি ও নাম কল্পিত হয়, তদ্ধপ দোষ ৬ দুষ্যের তুল্যতা সত্ত্বেও তাহাদিগের (দোষ ও দুষ্যের) সংযোগের ন্যুনাধিক্য বশতঃ মেহরোগে মৃত্রের বর্ণাদির বিভিন্নতা হয় বলিয়া এক দোষজনিত (বায়ু, পিন্ত বা শ্লেমা) মেহরোগ আবার বহুভাগে বিভক্ত ও বহুনামে অভিহিত হয়। দোষ অর্থাৎ বায়ু, পিত্ত ও কফ। দূব্য অর্থাৎ মেদ, রক্ত গুক্র, আব্ধু (দৈহিক জলীয় পদার্থ), বসা (মাংস-মেহ), লসীকা (চন্দ্র ও মাংসের অভ্যন্তরন্থ জলীয় পদার্থ) মজ্জা (অস্থি মধ্যস্থিত স্নেহ), রস, ওজঃ ( সর্বধাতুর সার পদার্থ) ও মাংস। ত্রিদোষ অর্থাৎ বায়ু, পিত ও কফ এসকল দূষ্য পদার্থকৈ দূষিত করিয়া সর্বপ্রকার মেহ উৎপাদন করে।</p>
+<p>উষধের ক্রিয়ার সমতাহেতু অর্থাৎ কটুতিক্তাদি যে যে উষধ শ্লেম প্রশমক, সেই সেই ওঁষণই মেদ-নাশক বলিয়া শ্লৈত্বিক দশপ্রকার মেহ সাধ্য। ঔষধের ক্রিয়ার বিষমতাহেতু অর্থাৎ মধুরাদি যে সকল ঔষধ পিত-</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>202 প্রশমক, তাহারাই মেদ-বর্দ্ধক বলিয়া পৈত্তিক ছয় প্রকার মেহ যাপ্য এবং বায় অতিশীন্ন গন্তীর ধাতু সমূহকে ( বসা, মজ্জা, ওজ্ঞ: ও লসীকা প্রভৃতিকে ) আশ্রয় করিয়া বিষম অনিষ্টোৎপাদন করে বলিয়া কোনও ঔষধেই তাহার প্রতীকার হয় না. এজন্স, বাতিক চারি প্রকার মেহ অসাধ্য।</p>
+<p>মেহরোগ উৎপন্ন হ'ইবার পূর্ব্বে রোগীর দস্ত, জিহ্বা, চক্ষু ও কর্ণাদিতে অধিক মল-সঞ্চয়, হস্ত ও পদের জ্ঞালা, দেহের চির্কণতা ( তৈলমর্দনবৎ চাক্চিক্য) এবং পিপাসা ও মুথের মধুরতা (মিষ্টাশ্বাদ), এই সকল লক্ষণ উপস্থিত হইয়া থাকে। ইহাই মেহরোগের পূর্ব্বরপ।</p>
+<p>আবিলযুত্র অধিক পরিমাণে নির্গত হওয়া সর্ব্বপ্রকার মেহরোগের সাধাৰণ লক্ষণ।</p>
+<p>মেহরোগের উৎপত্তির কারণ, পূর্ব্বরূপ ও সামাত্র লক্ষণ বর্ণিত হইল। মেহ সাধারণতঃ তিন প্রকার, তাহা পূর্ব্বেই উক্ত হইয়াছে, কিন্তু উহা হইতে বিংশতি প্রকার মেহরোগ কল্লিত হইয়া থাকে। ঐসকল মেহরোগের বিশিষ্ট লক্ষণও পৃথক রূপে ইতঃপূর্ব্বে বর্ণিত হইয়াছে এবং বাতিক, পৈত্তিক ও ধ্রৈত্মিক মেহরোগের উপসর্গও স্বতন্ত্র উক্ত হই- য়াছে, যাবৎ উপসর্গ উপস্থিত না হয়, তাবৎ ঐ অবস্থাকে প্রথম অবস্থা, উপসর্গবিশিষ্ট হইলে ধিতীয় অবস্থাও পীড়কাযুক্ত বা মধুমেহরোগে পরিণত হইলে, তাহাকে রোগের তৃতীয় অবস্থা বলা যাইতে পারে।</p>
+<p>কতকগুলি রোগে মেহ উপসর্গরপে প্রকাশ পায়। যন্ত্রা, অর্শ ও আম- বাত প্রভৃতি রোগে-মেহরোগের লক্ষণ প্রায়াশঃ উপস্থিত হইতে দেখা যায়।</p>
+<p>মধুমেহ স্বতন্ত্র রোগ নহে, মেহরোগেরই প্রবন্ধ অবস্থা বা ততীয় অবস্থা মাত্র। ষণ্ণাসময়ে চিকিৎদা না করিলে, সর্ব্বপ্রকার মেহরোগই কালবিলন্ধে মধুমেহে পরিণত হয় ; কারণ, মানব-দেহ সাধারণতঃ মধুর রস্বিশিষ্ট, আমরা যে সকল মধুর রসবিশিষ্ট দ্রব-দ্রব্য পান বা আহার করি, তাহাই পরিপাক ও মধুজাতীয় শর্করায় পরিণত হইয়া শরীর পুষ্ট ও মধুর রসদংযুক্ত হয়। এ অব- স্থায় মেহরোগের পরিণামে যখন সেই শরীর পোষণকারী মধু-জাতীয় শর্করা নির্গত হয়, তখন শরীরও তৎসলে ক্রমশঃ ক্ষুপ্রাপ্ত হইতে থাকে। শর্করা বা চিনি অন্তান্ত মেহরোগেও নির্গত হইতে পারে, কিন্তু তাহা প্রকৃত মধ্যমহ</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 220 নহে। ঐ শর্করা মধু-জাতীয় বলিয়া পরীক্ষাৰারা প্রমাণিত হইলে, তাহাকে মধুমেহ কহে। তবে অন্তজাতীয় শর্করাও পরিণামে মধুজাতীয় শর্করায় পরিণত হইতে পারে, ইহ। স্মরণ রাখা কর্ত্তব্য। যখন মধুজাতীয় শর্করা মৃত্রনালী ধারা নির্গত হইতে থাকে, তখনই প্রকৃতপক্ষে ক্ষয়ের লক্ষণ প্রকাশ ও শরীরের হর্ব্বলতা দিন দিন রুদ্ধি পায়, পিপাসা নিবারণের জন্ত অত্যধিক জলপান করিলেও পিপাদার নির্ন্তি হয় না, অত্যধিক আহার সত্ত্বেও ক্ষুধার্বনি এবং শরীর-ক্ষয়, পেশী ও স্নায়ু মণ্ডলীর শিথিলতা, অলস্তা, ছুৰ্বলতা, ক্লশতা, মুখ-শোষ, কোষ্ঠবদ্ধতা, গাত্ৰ-দাহ মন্তক-বুৰ্ণন ও ছর্বলতা, মানসিক ব্যাকুলতা, শারীরিক অবসাদ, মূত্রাধিক্য, মধুর ভায় মৃত্রের বর্ণ ও আস্বাদ প্রভৃতি নানাবিধ লক্ষণ প্রকাশ পায়। অবশেষে বায়ু, পিত্ত ও কফ রক্ত, মেদ ও মাংসাদি দুষ্য ধাতুসমূহকে গভীররপে আক্রমণ ও দূষিত করিয়া প্রমেহ-পিড়কা জন্মায়। প্রথম বা দ্বিতীয় অবস্থায় যে পিড়কা উৎপন্ন হয়, তাহা তত যন্ত্রণা-দায়ক বা শীভ্র মারাত্মক নহে ; কিন্তু রোগের বর্দ্ধিত অবস্থায় বিদ্রধি-নামক যে ভয়ঙ্কর পিডকা উৎপন্ন হয়, তাহা সদ্যো মৃত্যুপ্রদ, অনেকস্থলে ঐ পিড়কা অন্ত্র করিবার সময়েই রোগীর জীবন বহির্গত হইতে দেখা গিয়াছে। শীতমেহ ও ইক্ষুমেহ উভয়রোগেই মধুর- রসবিশিষ্ঠ মৃত্র নির্গত হাইলেও উহা মধুমেহ বাচ্য নহে, তবে অবণ রাখা উচিত যে, উহা হইতেও পরিণামে মধুমেহ উৎপন হইতে পারে। মধুর ভায় বর্ণযুক্ত মৃত্র, মধুর ক্রায় সেই মৃত্রের আস্বাদ এবং তাহা হইতে মধুজাতীয় শর্করা নির্গত হইলে, তাহাই মধুমেহবাচ্য। এই মধুমেহ আবার হুই প্রকার। ধাতৃক্ষ্ম বশতঃ বায়ু অত্যস্ত প্রকুপিত হইয়া বায়ু বা পিন্তপ্রধান, ক্ষীণ বা রশশরীরে এক প্রকার মধুমেহ উৎপাদন করে এবং অত্যন্ত শ্লেম-বর্দ্ধক অন্নপানীয় প্রচুর পরিমাণে সেবন দ্বারা অত্যধিক মেদ বর্দ্ধিত হইয়া মেদ বা শ্লেম্নপ্রধান শরীরে অন্ত প্রকার মধুমেহ উৎপাদন করে। প্রথমোক্ত মধু- মেহে অত্যধিক বায়ুর প্রকোপ বর্ত্তমান থাকে, বায়ু অতি শীভ্র অনিষ্ট উৎপাদনে সমর্থ, বিশেষতঃ বসা, মজ্জা, ওঙ্গ ও লগীকা প্রভৃতি ধাতু অত্যধিক ক্ষয়প্রাপ্ত হইলে, শরীরের সেই ক্ষয়িত অংশ ঔষধ দ্বারা সহজে পুরণ করা অসন্তব এবং প্রত্যহ যদি অধিক পরিমাণে মধুজাতীয় শর্করা</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>222 নির্গত হইতে থাকে, তবে.তাহার বহির্গতি রোধ করাও সাধ্যাতীত; এই সকল কারণে উহা অসাধ্য; কিন্তু শেষোক্ত মধুমেহে অত্যধিক মেদ- বুদ্ধিবশতঃ শ্লেমার সহিত পিন্ত প্রকুপিত হইয়া বায়ুর গমন-পথ রোধ করিলে কেবলমাত্র বায়ুর প্রকোপ লক্ষণ দৃষ্ট হয়, কিন্তু তাহাও স্থায়ী নহে, আবার মেদ বা শ্লেমনাশক ক্রিয়াদার। শ্লেমা ও পিন্ত প্রশমিত হওয়া মাত্রই বায়ুর গমন পথ পরিষ্কার হয় ও বায়ু সহজে গমনাগমন করিতে পারে, এইজন্তই ঐ রোগ অধ্যাধ্য নহে; কণ্টসাধ্য। এই রোগে রোগীর শরীর স্থলাকার দষ্ট হইলেও ক্রমশ: এত অধিক দর্ব্বলতা অসিয়া উপস্থিত হয় যে, উঠিতে বসিতেও কষ্টবোধ হয়, পরস্তু মেদ-রুদ্ধি বশতঃ এইরপরোগীর পুনঃ পুনঃ বিদ্রধি হওয়ার সমধিক সন্থাবনা।</p>
+<p>ডাক্তারি-মতে মধ্রমেহ রোগের লক্ষণ।</p>
+<p>ডাক্তারী মতে বাহাকে ডায়াবিটিস কহে, তাহা সাধারণতঃ হুইভাগে বিভক্ত। ডায়াবিটিস্ থেলিটাস্ও ডায়াবিটিস্ ইন্সিপিডাস্। আয়ুর্বেদে যাহা মধুমেহ নামে অভিহিত, ডাক্তারী, মতে তাহাই ডায়াবিটিসু মোলটাসু এবং আয়র্বেদমতে যাহা সোমরোগ নামে বিখ্যাত, ডাঞ্চারী মতে তাহাই ডায়াবিটিস ইনসিপিডাস। ডাক্তারীমভে ডায়াবিটিস মেলিটাসের এবং ডায়াবিটিদ ইন্সিপিডাসের যেসকল নিদান ও লক্ষণ উক্ত হইয়াছে, আয়ুর্ব্বেদোক্ত মধুমেহরোগের ও সোমরোগের নিদান ও লঞ্চণের সহিত তাহার বিলক্ষণ সৌসাদৃশ্র বিদ্যমান। এস্থলে অগ্রে ডায়াবিটিস্ মেলিটাসের নিদান ও লক্ষণ বর্ণিত হইতেছে।</p>
+<p>ডান্ধারি মতে নানাকারণে এ রোগ হইতে পারে। শৈত্যক্রিয়া, উত্তপ্র শরীরে শীতল জল পান বা শৈত্যক্রিয়া, অধিক পরিমাণে শর্করা বা মিষ্টদ্রব্য কিম্বা খেতসার (ভাত, ময়দা, আটা প্রভৃতি) তক্ষণ, অলস ও নিক্রিয়তাবে কাল-যাপন, মানসিক-পরিশ্রম, মস্তক, মেরুদণ্ড ও অন্সান্স অঙ্গপ্রত্যকে আঘাত, মানসিক ছন্চিন্তা ও তজ্জনিত উৰেগ এবং সায়সম্বস্ধীয় পীডা প্রভূতি নানাকারণে মস্তিছ ও লায়ু-বিধানের বিক্নতি-বশতঃ এই রোগ উৎপন্ন হয়। মেডুল। হইওঁ উথিত সায়ু-বিধান মেরু-মজ্জার মধ্য দিয়া</p>
+<p>আয়ুর্ক্বেদ-শিক্ষা। 275 বহির্গত হইয়া, তাহারই একটি শাধ। যরুৎ ও অন্তটি মৃত্র-গ্রন্থির সহিত মিলিত হইয়া উভয়কে পরিচালিত করিতেছে, স্থতরাং উপরোক্ত কারণে মেরুমজ্জা- ব্যাপী নায়বিধানের বিক্লভি বশতঃ শর্করাযুক্ত (ডায়াবিটিস মেলি- টাস্) বা শর্করাশুরু (ডায়াবিটিস্ ইন্সিপিডাস্) বহুযুত্ররোগ উৎপন্ন হয়। 👌 উভন্ন রোগেই মেরুমজ্জাব্যাপী স্নায়-বিধানের একই প্রকার বিরুতি ঘটে।</p>
+<p>আমরা সচরাচর যে সকল বস্তু আহার করি, তনাধ্যে খেতসারের জ্ঞান সর্বাপেক্ষা অধিক, পরস্ক ঐ খেতসার মধুররসবিশিষ্ট, স্নুতরাং তন্মধ্যে শর্করার জংশ থাকে। আবার যে সকল মিষ্টদ্রব্য আহার করি, তন্মধ্যে প্রত্যক্ষভাবে বহুল পরিমাণে নানাজাতীয় শর্করাথাকে, স্বস্থশরীরে যরুৎ দারা ঐ শর্করার কিয়দংশ দ্রাক্ষা বা আক্সুরজাতীয় শর্করায় পরিণত হয় ও তদ্ধারা শরীরের পুষ্টি সাধিত হয় এবং অবশিষ্ঠাংশ যরুৎ-কোধে সঞ্চিত থাকে, ইহাকে ইংরা- জ্ঞীতে গ্লাইকোজেন কহে। অনন্তর শরীরের পোষণকার্য্যে শর্করার অভাব হইবামাত্র, উক্ত বরুৎ-কোষস্থিত সঞ্চিত গ্লাইকোজেন নামক পদার্থ হইতে আর্শ্বর-জাতীয় শর্করা উৎপন্ন হইয়া, তদ্ধারা ঐ অভাব পূরণ হয়। এস্থলে মারণ রাধা উচিত, ইক্ষুজাতীয় শর্করাছারা প্রত্যক্ষভাবে শরীর পোষণ হয় না; নানাজাতীয় শর্করা আক্সুরজাতীয় শর্করার পরিণত হইলেই, তদ্ধারা শরীন্ন পোষণ হইয়া থাকে, কিন্তু বছমুত্রবোগে স্নায়ু-বিধানের বিহৃতি ও ষক্তের হর্মলতাবশতঃ যক্তের কোবসকলও হর্মল এবং শিধিল হয় ও ভাহাদের মুখরন্ধ বিস্থৃত হইয়া পড়ে, তখন যরুৎ শর্করাংশসকল স্বীয় আয়তাধীন রাধিতে ও ঐ শর্করা হইতে প্লাইকোজেন উৎপাদন করিতে সমর্ধ হয় না, তজ্জন্য উহা শরীরের পোষণ-কার্য্যে ব্যবহৃত না হইয়া মুত্রের সহিত নির্গত হইয়া যায়; কিন্তু অত্যধিক শর্করা সঞ্চিত হইলে, লালা বা খর্ম্মের সহিত নির্ণত হুইতে পারে। ইহাই ডাব্রুারী মতে বছযুত্ররোগের সংপ্রান্তি।</p>
+<p>এই রোগে স্ত্রীলোক অপেক্ষা পুরুষ এবং বৃদ্ধ ও তরুণ-বয়স্ক অপেক্ষা এবীণ ব্যক্তিরা অধিক আক্রান্ত হইয়া থাকে। যুবকেরা এই রোগে আক্রান্ত হুইলে, রোগ সাংখাতিক হইয়া পড়ে; কিছ ৪৫ বঁৎসরের পর হইলে তাদৃশ</p>
+<p>প্রমেহরোগ-চিকিৎসা ৷</p>
+<p>220 সাংখাতিক হয় না। ২৫ ১৩ বৎসরের পর ৬০। ৬৫ বৎসর বয়সের মধ্যেই এই রোগের আধিক্য দৃষ্ট হয়। ইহা কুলজব্যাধি।</p>
+<p>লক্ষণ। রোগের প্রথম অবস্থায় স্ত্রীও পুংজনেন্দ্রিয়ের এক প্রকার চর্দ্মরোগ ( পামা বা একজিমা ) হয় এবং ঐ লক্ষণদারাই অধিকাংশস্থলে রোগ নিশীত হইয়া থাকে। এক প্রকার ডায়াবিটিস আছে, তাহার প্রবল আদ্রমণ সহদা দৃষ্ট হয়, কিন্তু তদ্বাতীত এই রোগ প্রায়শঃ ধীরে ধীরে বর্দ্ধিত হইতে থাকে। প্রথমাবস্থায় বিশেষ যন্ত্রণা অরুভূত হয় না, (আয়ুর্বেদেরও এই মত) অনন্তর ক্রমশঃ তৃষ্ণা বুদ্ধি, ক্ষুণা বুদ্ধি, কোষ্ঠ- বদ্ধতা, খন খন মৃত্র-ত্যাগ, মৃত্রাধিক্য ও মৃত্রের সহিত অধিক পরিমাণে শর্করা নির্গত হওয়া প্রন্থতি লক্ষণ প্রকাশ পায়; পরন্ত প্রস্তাব ও শর্করা থতই অধিক পরিমাণে নির্গত হইতে থাকে, ততই বলক্ষয় ও ক্ষণতক্ষা বলবতী হয় এবং ভূরি ভোজনেও অতৃস্তি ও ছর্ব্বলতা ব্রদ্ধি পায়। অতঃপর সর্বদা জল পান করিলেও পিপাসার শান্তি হয়না, মুখ-শোষ, জিহ্বার গুষ্ঠতা, রক্তান্নতা ও তজ্জনিত হস্ত, পদ ও চক্ষ জ্ঞালা এবং শোধযুক্ত হয়। রোগের পরিণত অবস্থায় নানাবিধ স্ফোটক ও কার্বাঙ্কল উৎপন্ন হয় এবং ওজঃক্ষয় (য়্যালবুমিনিউরিয়া নির্গত) হইয়া থাকে। মৃত্র পরীক্ষা করিলে, তাহাতে দ্রাক্ষা বা আঙ্গুরজাতীয় শর্করা অধিক পরিমাণে দৃষ্ট হয়। যুত্তের মধুরতার্বশতঃ মিষ্টগদ্ধ নির্গত হয়। মৃত্রে পিপীলিকা বা মাছি বদে, মৃত্র পাত্রে করিয়া রাখিয়া দিলে, তাহার তলায় এক প্রকার পদার্থ জমিয়। যায় এবং গরমন্থানে রাধিয়া দিলে ফেণা বা গ্যাব্দা উথিত হয়। রোগী জল যত বেশী পান করে, তত বেশী পরিমাণে মৃত্র নির্গত হয়। শর্করা বছল- দ্রব্য বা খেতসারময় পদার্থ যত বেশী আহার করে, মৃত্রে শর্করার পরিমাণও ততই অধিক বুদ্ধিপ্রাপ্ত হয়, আবার মাংসাদি আহার করিলে, শর্করার পরিমাণ ক্রমিয়া যায়।</p>
+<p>এই রোগের পরিণামে রোগীর রুস্রুস্ প্রদাহ ও অজ্ঞানতা বা ডায়াবিটিস কোমা উপস্থিত হইয়া সহসা মৃত্যু হইতে পারে। ইহাই ডাব্ডাল্লী মতে ডায়াবিটিস্ খেলিটাসের অর্থাৎ মধুযেহের লক্ষণ। আয়ুর্ব্বেলোক্ত মধু- মেহের পহিত এই রোগের মিল করিয়া দেখিলেই বুঝিতে পারা যায় যে,</p>
+<p>আয়র্ক্সেন-শিক্ষা। 228 ঐ দুইটি একই ব্যাধি। ডায়াবিটিদ ইন্সিপিআদের লক্ষণ অতঃপর সোম- রোগে বর্ণিত হইবে ।</p>
+<p>বিশেষ লক্ষণ। রোগীর হর্ববলতা, অবসতা, শীর্ণতা, অত্যধিক পিপাসা, আহারাস্তে (বিশেষত: দিবাভাগে) পিপাসার বৃদ্ধি, ক্ষুধাধিক্য, কোষ্ঠকাঠিত, স্বায়ু দৌর্বল্য, রাত্রিকালে প্রস্রাব-বৃদ্ধি, অনিদ্রা বা নিদ্রা হইলেও খন খন প্রস্রাবত্যাগ ও পিপাসার কন্স নিদ্রান্তক, রতিশক্তির হীনতা প্রভৃতি লক্ষণ প্রায়শঃ মধুমেহ রোগে প্রকাশ পায় এবং এই সকল লক্ষণ স্বারা সহজে রোগ নির্ণয় করা যায়।</p>
+<p>মেহ ও মধুমেহ চিকিৎসা-বিধি।</p>
+<p>মেহরোগগ্রস্ত ব্যক্তিরা ছই শ্রেণিভুক্ত। এক প্রকার স্থুল ও বলবান, অন্ত প্রকার রুশ ও হর্বল। স্থলকায় ও বলবান ব্যক্তিদিগকে অগ্রে বমন ও বিরেচন প্রদান পূর্ব্বক উদ্ধাধঃ শোধন করিয়া পশ্চাৎ ভষধ প্রয়োগ করিবে। রুণ ও চুর্বল মেহরোগীর পক্ষে বমন ও বিরেচন প্রশস্ত নহে, ভাহাদিগকে সংশমন অর্থাৎ দোষ-প্রশমক এবং সংবৃহণ বা বল ও রক্ত- মাংসাদি বন্ধক ঔষধ ও পথ্য ব্যবস্থা করা কর্ত্তব্য; কারণ রুশ ও হর্বল শরীর স্বভাবতঃ বাতপিতাধিক, স্থতরাং তদবস্থায় মেহরোগে ধাতৃস্রাব প্রযুক্ত তাহাদের শরীর অত্যধিক বায়ু প্রধান হইয়া পড়ে, এই জন্ত ডাহাদের বল- রক্ষা, রূণতা বিনাশ করা ও শরীরের ক্ষয়িত অংশ পূরণ করা সর্বাগ্রে আবেশ্রক। বলরকার দিকে দৃষ্টিপাত না করিলে মারাত্মক লক্ষণ উপস্থিত ও তদ্ধেত রোগী শীঘই মৃত্যুমধে পতিত হইতে পারে। স্থলকায় ও বলবান ব্যক্তিদিগের প্রথম বা বিতীয় অবস্থায়, তদ্রপ লক্ষণ প্রায়শঃ দৃষ্ট হয় না, কিন্তু রূশ ও হর্মল ব্যক্তিদিগের পক্ষে অধিকাংশস্থলে প্রথম অবস্থায়ই তৎ- বিপরীত লক্ষণ পরিদৃষ্ট হয়। অনেকস্থলে দেখা গিয়াছে, এই প্রকৃতির লোক মেহরোগের কিছুমাত্র প্রকোপ বুঝিতে বা অনুভব করিতে পারে নাই, অথচ হঠাৎ মধুমেহের লক্ষণ উপস্থিত হইয়া মৃত্যুমুখে পতিত র্টযাচে।</p>
+<p>সর্বপ্রকার রোগেই রোগের লক্ষণ অন্ধযায়ী চিকিৎসানা করিলে,</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>234 আশামুরপ ফলপ্রাপ্তির সন্তাবনা নাই, পরন্ত অধিকাংশস্থলেই বাতজাদি বিবিধ রোগে একই ঔষধ প্রয়োগে অনিষ্ঠ হইয়া থাকে। বাতিক, পৈত্তিক ও দৈমিক প্রত্যেক মেহরোগের লক্ষণ ও উপদর্গ স্বতন্ত্র স্বতন্ত্র, কোনও একটির লক্ষণের ব৷ উপসর্গের সহিত অপরটির লক্ষণের বা উপসর্গের মিল নাই। রহৎ বঙ্গেশ্বর এই রোগে একটি প্রসিদ্ধ ঔষধ, কিন্তু পুনঃ পুনঃ প্রয়োগ করিয়া দেখা গিয়াছে, ইহাদারা শ্লৈন্বিক মেহে যেমন উপকার হয়, বাতিক বা পৈত্তিক মেহে তদ্রপ উপকারত হয়ই না: পরস্ত বাতিক মেহরোগে উপয়্রপরি কিছু দিন প্রয়োগ করিলে, মলরোধের এবং পৈতিকমেহে মৃত্র- রোধের লক্ষণ প্রকাশ পায়। আবার প্রমেহচিন্তামণি একটি প্রসিদ্ধ উষধ, তদ্বারা পৈত্তিক ও বাতিকমেহে যেমন উপকার হয়, শ্লৈত্মিকমেহে, তাদৃশ উপকার হয় না, বরং শ্রৈত্বিক মেহে নাসাস্রাব প্রভৃতি উপসর্গ উপস্থিত হয়। এই জন্মই লক্ষণভেদে দোষের বলাবল বিচারপর্দ্মক ঔষধ ব্যবস্থা করা উচিত। সামান্ত ফোড়া প্রভৃতিতেও লক্ষণ অনুমায়ী ঔষণ প্রয়োগ না করিলে, উপকারের পরিবর্ত্তে বিপরীত ফল হয়, ইহা বোধ হয় অনেকেই লক্ষ্য করিয়াছেন, যে প্রলেপ দ্বারা শ্রৈত্বিক ক্ষোটক প্রশামিত হয়, সেই প্রলেপ ষারা পৈত্তিক স্ফোটকের দাহ অত্যও বর্দ্ধিত হয়, এই জন্স শাস্ত্রকারগণ যেহ- হুনিত পিডকার পর্যান্ত বাতাদি দোষভেদে লক্ষণ নির্দ্ধেশ করিয়াছেন। দশ. বিশ বা তদধিক 'সংখ্যক দ্রব্য দারা আয়ুর্ব্বেদীয় একটি ঔষধ প্রস্তুত হয়, স্থতরাং তাহা যে অশেষ গুণযুক্ত হইবে, তাহাতে সন্দেহ কি ? কিস্তু সাধারণ- ভাবে ঐ ঔষধ আবার বায়ু পিত্তাদি বর্দ্ধক কি প্রশমক তাহা নির্ণয় করা আবশ্যক। ইহাই চিকিৎসকের রুতিত্ব।</p>
+<p>থেহরোগে আমাশন্ন, পর্কাশয় ও বস্তি বা মৃত্রাশয়গত বায়ু প্রকুপিত হইয়া যাহাতে নানাবিধ উপদর্গ উৎপাদন করিতে না পারে, মেহরোগ- চিকিৎসা-কালে, ভৎপ্রতি লক্ষ্য রাখা কর্ত্তব্য। আমাশয়গত বায়ু কুপিত হইলে, তরল দান্ত, পর্কাশযুগত বায়ু কুপিত হইলে, মলরোধ ও বন্তিগত বায়ু প্রকৃপিত হইলে, মৃত্র-রোধ বা পুনঃ পুনঃ মৃত্রত্যাগের প্রবৃত্তি এই সকল লক্ষণ উপস্থিত হয় এবং তাহা হ’ইতে ক্রমশঃ কঠিন মৃত্রক্লচ্ছ, মৃত্রাঘাত ও অশ্মরী প্রভৃতি অতি কঠিন ও মারাত্মক রোগ উপস্থিত হইতে পারে। এই</p>
+<p>আয়ুর্কেদ-শিক্ষা। 235 ৰুত্ত ব্ৰহৎ বৰেশ্বর বাতিকমেহে প্রয়োগ করিন্তে হইলে, তৎসবে বায়ুনাশক অথচ বিরেচক অপর একটি যোগ প্রয়োগ করা উচিত, ঐ অবস্থায় চন্দ্র- প্রভাগুড়িকা বা মেহমুলার দারা উদ্দেশ্ত সিদ্ধ হইতে পারে। এইরপ পৈত্তিক মেহে প্রয়োগ করিতে হইলে, একবেলা কুশাবলেহ বা প্রমেহ-চিস্তামণি ব্যবস্থা করিবে। আবার প্রমেহ-চিন্তামণি শ্লৈত্বিক্রমেহে প্রয়োগ করিতে হইলে, একবেলা বৃহৎ বঙ্গেশ্বর বা চন্দ্রপ্রভাবটী কিম্বা মেহমুদার ব্যবস্থা করা উচিত। রহৎ বঙ্গেখর রসে মৃত্রের পরিমাণ অংতি শীঘ্র হ্রাস পায়। ব্বহৎ সোমনাথরস যে কোন অবস্থায় প্রয়োগ করা যাইতে পারে, ইহাদারা প্রমেহের জ্ঞালা যন্ত্রণা, মত্রকুচ্ছতা, মত্রাধিক্য বা বহুমুত্র ও সর্ব্বপ্রকার মেহ- বোগে ম্মান্চর্যা ফল পাওয়া যায়। চন্দ্রকান্তিরস প্রস্তুতের উপাদান সম্বন্ধে বিবেচনা করিলে মনে হয়, ঔষধটি একটু উষ্ণবীর্ষ্য, কিন্তু বাস্তবিক তাহা নহে, উহার উপকরণ একট উষ্ণবীর্য্য হইলেও ভাবনার দ্রব্যগুলি একট শীতবীৰ্ষ্য বলিয়া উষ্ণবীৰ্ষ্যের প্রভাব নষ্ট করে ; স্মৃতরাং উহা সকল অবস্থায়ই প্রযোজ্য। ফলতঃ ঐ হুইটি ঔষধ যেমন মেহের উপসর্গ নাশক, তেমনি ধাতু পোষক, স্মৃতরাং ধাতুক্ষয়জনিত এমহরোগে অন্ততের ত্যায় উপকারী; আবার অন্তান্ত মেহরোগেও প্রয়োগ করিলে, শীঘই ধাতু পুঠ হয় ও তল্লিবন্ধন মধমেহের লক্ষণ উপস্থিত হইতে পারে না। বসস্তকু ইমাকররস সকলের সহা হয় না, কোন কোন ধাতুতে শরীর একটু গরম ইইয়া পড়ে, কিঃ অন্তুপান পরিবর্ত্তন করিয়া দিলে, সহজেই সহ্ত হয়। ইহা ধাতুক্ষয় ন(শক ও ওজবর্দ্ধক, স্মৃতরাং মধুমেহের অবস্থায় সর্ব্বাপেক্ষা অধিক উপযোগী।</p>
+<p>বাতিক, পৈন্তিক ও নৈত্মিক মেহের প্রথম অবস্থায় ত্রিফলাদি কাথ বা মুন্তকাদি কাথ প্ৰত্যহ প্ৰাতে, অগ্ৰোধাদি চুৰ্ণ বা ত্ৰিফলাদি চুৰ্ণ মধ্যাহে ও মেহকুলাস্তুক বা কুশাবলেহ বৈকালে সেবন করিতে দিবে, কিম্বা একবেনা বিভঙ্গাদিলোহ ও একবেলা শুক্রমাতকা বটী ব্যবস্থা করিবে। সাধারণতঃ এই সকল ঔষধ প্রথম অবস্থায় প্রয়োগ করিলেই আরোগ্যের সম্ভাবনা। কিন্ধ প্রথম অবস্থায় চিকিৎসার অভাবে রোগ কিঞ্চিৎ পুরাতন বা দীর্ঘকাল ষ্ঠায়ী হইলে, নানাবিধ উপসর্গ শীঘ প্রশমনের জন্স কাথ ও চুর্ণ প্রভূতি প্রায়াগ করিলে শীন্ন ফল পাওয়া যায় ও উপসর্গ প্রশায়িত হয়; কিন্তু ধাতু-</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>229 খটিত ঔষধের ফল সর্বাপেক্ষা স্থায়ী ও ধাতৃঘটিত ঔষধই রোগ সমূলে আরোগ্য করিতে সক্ষম। প্রথম অবস্থায় কাথ চর্ণাদি প্রয়োগ করিলেও রোগ নির্মাল হইতে পারে। প্রথম অবস্থায় প্রাতে বঙ্গেশ্বর, মধ্যাহে বঙ্গাষ্টক বা স্বৰ্ণবঙ্গ ও বৈকালে কুশাবলেই যথোচিত অস্থপানে সেবন করিতে দিবে। এই সকল ঔষধে মৃত্তের আবিলতা ও পরিমাণের আধিক্য অধবা মৃত্রের বিভিন্ন বর্ণতা ক্রমশং বিনষ্টহয় ও চুর্বল শরীর স্বল হইয়া থাকে। দ্বিতীয় অবস্থায় মেহকুঞ্জরকেশরী বা সর্বেশ্বর রস. ঔষধে রোগ বিনষ্ট হইতে পারে। প্রথম, দ্বিতীয় ও তৃতীয় যে অবস্থায়ই প্রস্রাবে অত্যধিক জ্ঞালা যন্ত্রণা ও মৃত্রকুজুতা বাম্ত্রাঘাতের লক্ষণ লক্ষিত হউক, কুশাবলেহ ব্যবস্থা করিবে; ইহা ঐ সকল অবস্থায় প্রত্যক্ষ কলপ্রদ উৎকৃষ্ট ঔষধ। মুত্রমার্গদারা রক্ত নির্গত বা মৃত্রের আবিলত। ও বিভিন্ন বর্ণতা নষ্ট ও মূত্রাশয়ের দোধ সংশোধন করিতে স্থলত ঔষধের মধ্যে ইহা অতি শ্রেষ্ঠ। মেহরোগ মধুমেহে পরিণত হ'ইলে বা হওয়ার লক্ষণ দৃষ্ট হ'ইলে, যাহাতে মধুৰাতীয় শৰ্করার বহির্গমন রহিত হয় এবং শর্করা নির্গমন জন্ত শরীরের ক্ষয়িত ধাতব পদার্থের অভাব পূর্ণ হয়, তৎপ্রতি তীক্ষ দৃষ্টি রাথিবে। শর্করা নির্গত হইলেই সতর্ক হওয়া উচিত; ঐ অবস্থায় শর্করা বহির্গমনের গতিরোধ না করিলে, অবিলম্বে মধুমেহে পরিণত হইয়া শরীর ধারণোপযোগী বিশিষ্ট উপাদানগুলি ক্ষয় করিতে থাকে। রসরক্রাদি ধাতুসমূহ ক্ষয়িত হইলেও বরং তাহা ঔষণাদি দারা পূরণ করা সম্ভব, কিন্তু ওজ সর্ব্নণাতুর শার, যাহাতে উহা ক্ষয়িত হুইতে না পারে, তৎপ্রতি স্থতীক্ষ দৃষ্টি রাখা উচিত। এইজন্ত প্রথম ও দিতীয় অবস্থায় যে সকল ঔষধ উক্ত হইল. তাহা প্রয়োগে ততীয় অবস্থায় উপকার না হইলে, রহৎ বঙ্গেশ্বর, রহৎ দোমনাথ, চন্দ্রকান্তিরস, রুহৎ হরিশঙ্কররস বা বসন্তকুস্থমাকররস প্রভৃতি অবস্থাভেদে ষণোচিত অস্থপানে প্রয়োগ করিবে। কোষ্ঠ-কাঠিন্স থাকিলে, চল্লপ্রভা গুড়িকা, মেহমুলার বা গুক্রমাতৃকাবটী রাত্রে সেবন করিতে দিবে। থাতুগত জীর্ণজন্ন থাকিলে, অধুর্বমালিনীবসন্ত প্রয়োগ করা উচিত। ধিতীয় বা তৃতীয় অবস্থায় জননেজিয়ে বা মৃত্রাশয়ে দাহ থাকিলে, বন্তিযোগ ষারা পিচ কারী প্রয়োগ করিবে। ইহাতে সন্থুঃ জ্ঞালা যম্ভণার লাখব হয়;</p>
+<p>আয়র্কেদ-শিক্ষা। 275 পরৱ গণোরিয়া বা বিষাক্ত মেছ হইলে, ইহা প্রয়োগে তাহার জীবাণু ধ্বংস প্রাপ্ত হইয়া থাকে, কিন্তু কোষরুদ্ধি থাকিলে বা রোগের প্রথমাবস্থায় ব্যবহার্য্য নহে। মেহরোগে স্বর্ণবঙ্গ একটি উৎক্লই ঔষধ। ইহা সর্ব্বাবস্থায় উপযোগী ও সর্ব্ধ প্রকার মেহরোগ বিনাশ করিতে সক্ষম। শুক্র উৎপাদন করিতে, পাতলা শুক্র গাঢ় করিতে, বল, স্মৃতিশক্তি বুদ্ধি ও সাধারণ স্বাস্থ্যের উন্নতি সাধন করিতে ও শুক্রমেহ বিনষ্ট করিতে সহজ ও স্থলভ •ঔষধের মধ্যে ইহার শক্তি অসীম। স্বগীয় 🗸 রমানাধ কবিরাজ মহাশয় একটি যোগ প্রায়শ: ব্যবস্থা করিতেন, আমরাও উহা প্রয়োগ করিয়া আশ্চর্য্য ফল প্রাপ্ত হইয়াছি। উহা স্বর্ণবঙ্গ-পঞ্চক নামে অভিহিত। সর্ব- প্রকার মেহরোগের যে কোন অবস্থায় উহা প্রয়োগে আশাতীত ফললাত হয়। মধুমেহের পুরাতন অবস্থায় যখন অন্তাত উষধে প্রস্রাবের চুর্দমনীয় বেগ প্রশমিত না হয়, তথন আফিং ঘটিত ঔষধে অত্যস্ত উপকার হয়। চিকিৎসক শিরোমণি স্বর্গীয় গঙ্গাধর কবিরাজ মহাশয় এই অবস্থায় একটি ঔষধ ব্যবস্থা করিতেন, উহার নাম হেমনাথরস, উহার একমাত্র দোষ এই আফিং মিশ্রিত বলিয়া কিঞ্জিং ধারক, গ্রহণীর অবস্থায় মেহ, মধুমেহ কিন্ধা দোমরোগ উপস্থিত হইলে, অতি উপকারী, কিন্তু অন্তান্ত অবস্থায়ও বিরেচক অন্থপান সহযোগে কিস্বা চন্দ্রপ্রতা গুড়িকা বা ‘মেছমুল্গর বটিকা একবেলা ব্যবস্থা করিলে, অন্ত বেলা ইহ। প্রয়োগ করা যাইতে পারে। স্বর্গীয় গঙ্গাপ্রদাদ দেন মহাশয় একটি ঔষধ ঐ অবস্থায় ব্যবস্থা করিতেন, উহার নাম কালপূৰ্ণচন্দ্ৰ, উহাও আফিং মিশ্ৰিত ও আন্ত ফলপ্ৰদ, কিন্তু গৱম ধাততে শৈত্যগুণবিশিষ্ট ও কোষ্ঠ কাঠিন্তে মৃত্ব বিরেচক অরুপান সহযোগে ব্যবস্থা করিতে হয়। তিনি আরও একটি যোগ ব্যবস্থা করিতেন, তাহার দাম লাল পূর্ণচন্দ্র। উহা সর্বপ্রকার মেহ বিনাশক; তবে প্রথম অবস্থায়ই উহা প্রয়োগে, বিশেষ ফল পাওয়া যায়। মেহরোগের যে অবস্থায় যে অন্তুপানে কালপুর্ণচন্দ্র ও স্বর্ণবঙ্গ পঞ্চক ব্যবস্থা করা যায়, ঠিক সেই অবস্থায় ও সেহ অন্থপানে বৃহৎ চল্ডোদয় মকরধ্বজ ব্যবস্থা করা ঘাইতে পারে। ইহা মেহনাশক, গ্রহণী বা অগ্নিমান্দ্য বিনাশক, বলকর ও পুষ্টিকর, পরত প্রস্তাবের চুর্দমনীয় বেগ প্রশমন করিতে 'সক্ষম, তবে গরম ধাতৃতে</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>272 কোষ্ঠ-কাঠিক উপস্থিত না হয়, তজ্জক ত্রিফলার জল অন্তুপানে প্রয়োগ করা উচিত। মেহরোগের যে কোন অবস্থায় মত্রাশয়ে দাহ, প্রস্রাব জ্ঞালা, গাত্রদাহ, মৃত্রকৃষ্ণ্র বা মৃত্রাঘাতের লক্ষণ প্রকাশ পাইলে, প্রমেহমিহির তৈল তলপেটে বা সহু হইলে সর্বাঙ্গে মর্দন করিতে দেওয়া যায়, কিন্তু আর বা গ্রৈত্বিকমেহে নাগাস্রাব প্রভৃতি শ্লেম-ব্লদ্ধির লক্ষণ বর্ত্তমানে প্রযোজ্য নহে। রোগের পুরাতন অবস্থায় এবং জ্বর না থাকিলে, দাড়িমাগ্রন্থত, বা রুহৎ .দাডিমান্তন্নত প্রযোগে স্থফললাত হয়। অনেকস্থলে পুরাতন অবস্থায় কেবল মাত্র ঐসকল স্নত প্রযোগে রোগ আরোগ্য হইতে দেখা গিয়াছে। মধ- মেহ হইতে যন্থা বা ক্ষয়ের লক্ষণ এবং জ্বর, কাস ও শোধ প্রভৃতি উপসর্গ উপস্থিত হইলে, ক্ষয়রোগোক্ত রহৎ বসন্তুতিলক বা রহৎকাঞ্চনাভ্র যথোচিত অরুপানে সেবন করিতে দিবে এবং ঐসকল উপদ্রব প্রশায়িত ও শবীব স্বল হইলে, রহং চন্দনাদিতৈল গাত্রে মর্দ্দন ও তৎসঙ্গে ছাগলাগ্বস্থত বা রহৎ- ছাগলান্বয়ত অথবা বৃহৎ অখগন্ধায়ত বৈকালে সেবন কন্নিতে দিবে।</p>
+<p>ত্রিফলাদি ক্বাথ। বাতিক, পৈত্তিক বা শ্লৈত্মিক মেহরোগের প্রথম অবস্থায় মৃত্রের আবিলতা ও পরিমাণের আধিক্য এবং মৃত্রনির্গমনকালে জ্বালা যন্ত্রণা প্রভৃতি লক্ষণ প্রকাশ পাইলে, এই ঔষধ রোগীকে প্রত্যহ প্রাতে সেবন করিতে দিবে। जिल्लांपि कांथ। इत्रोउँकी, आंगलकी, नरइड़ा, (मनमांक, मांक्रश्तिमा ७ मुथा : मुगडार्ग মিলিত ২ তোলা, জল ০২ তোগা, শেষ ৮ তোলা। প্রকেপ হরিদ্রা-চুর্ণ ও মধু।</p>
+<p>মুস্তকাদি কাথ। বাতিক, পৈত্তিক বা শ্লৈমিক মেহের প্রথম অব- স্থায় মত্ত্রের আবিলতা, পরিমাণের আধিক্য, পিচ্ছিলতা. হরিদ্রাভা ও ধাতুক্ষরণ প্রভৃতি দৃষ্ট হইলে, এই ঔষধ প্রত্যাহ সেবন করিতে দিবে। মুত্তকাণি কাথ। মুথা, রাধালশশা, দারুহরিস্তা, হরীতকী, আমলকী ও বছেড়া; প্রভ্যেকে সমভাগে মিলিত ২ তোলা, জল ৩২ তোলা, শেষ ৮ তোলা। প্রকেপ হরিল্রা-চুর্ণ ।• জানাও মধু।• জানা।</p>
+<p>আয়র্কেন-শিক্ষা। 250</p>
+<p>ন্তপ্রোধাদি চুর্ণ। বাতিক, পৈতিক বা ঝৈলিক মেহরোগে প্রস্তাব আলা-যন্ত্রণা, মৃত্যুছি: প্রস্রাবের বেগ, মৃত্তের আধিক্য, আবিলতা এবং ধাছু-আৰ প্ৰস্তৃতি উপসৰ্গ ধাকিলে, এই ঔষধ ব্যোগীকে মধ্যাহ্ছে সেৱন করিতে দিবে। ইহার বিশেষ গুণ এই যে, ইহা সেবনে প্ররুত হইলে, মেহ- জনিত পিড়কা বহির্গত হইবার আশঙ্কা থাকে না। অঞ্পান-পাধর কুচির পাতার রস ও হরিদ্রা-চর্ণ বা ত্রিফলার জল। ক্সর্রোধাদিচুর্ণ। বটছাল, যজ্ঞভুমুর ছাল, অথথছাল, শোণাছাল, সোন্দালেরআঠা, পীতहान, ( बजाद गान ), बायत थाँ हि, कायत थाँ हि, कास्टरतन, शियान, अर्व्युनहान, थपवुक, (योत्रा, पष्टिषयु, (लांध, वक्र्नहान, भानिधार्याप्तारात हान, भन्ठा, (यरमुक्रो, प्रछोम्न, চিতা, पड़रत, कत्रक्ष, इतीछकी, खागनकी, वाइडा, कुडुठी ७ (गांधिछ (उना ; এই मकल জব্যের চুর্ণ প্রত্যেকে সমভাগে মিপ্রিত করিবে। মাত্রা--চারি আনা।</p>
+<p>ত্রিফলাদি চুর্ণ। প্রমেহরোগে মুত্ররোধ অথবা পুনং পুনং মৃত্রত্যাগের প্রবৃত্তি বা মৃত্যবন্ধ এবং তৎসঙ্গে জননেন্দ্রিয়ে ও বন্তিদেশে জ্ঞালা যন্ত্রণা উপস্থিত হুইলে, এই ঔষধ রোগীকে বৈকালে বা মধ্যাহে সেবন করিতে দিবে। ইহা মৃত্রক্ষজ্ঞেও প্রযোগ করা যায়। অনুপান-ত্রিফলার জল। जिङ्गानि हर्ग। इतो ठको, सांगलको, बाइडा, देवसवनवर्ग ७ कांकूछ चीझ-हर्ग अल्जाक সমভাগে মিঞ্জিত করিবে। মাত্রা--চারি জানা।</p>
+<p>কুশাবলেহ। বিংশতিপ্রকার মেহ, বিষাক্ত মেহ, নৃত্রকৃদ্ধ, মুত্রাখাত ও অশ্মরীরোগে প্রস্রাবে অবহু আলো-যন্ত্রণা, জননেন্দ্রিয়ের বা মুত্রাশয়ের প্রদাহ, কোঁটা ফোঁটা প্রস্রাব, সরুধারে প্রস্রাব, প্রস্রাবের সহিত রক্ত বা পূঁয নির্গমন অধবা প্রসাবের পরিমাণের অল্পতা প্রভৃতি উপদর্গ উপস্থিত হইলে এই ঔষধ অসাধারণ ফলপ্রদ। গণোরিয়ার জালা-যম্বণা প্রশমনে ইহার জায় দন্তঃ ক্ষলপ্রদ ঔষধ সচরাচর দৃষ্ট হয় না। মেহরোগন্ধনিত বাতিকও পৈত্তিক শিরোরোগে ইহা প্রয়োগে আশ্চর্য্য ফল পাওয়া যায়। মেহ বা গণোবিয়াৰনিত চক্ষুরোগে অর্থাৎ চক্ষু-আলা, চক্ষু করকর করা, চক্ষু লাল হওরা, চক্ষুতে পিচুটি পড়া প্রভৃতি উপসর্গ, ইহা সেবনে অচিরে প্রশমিত হয়। আদার রসের সহিত ব্যবস্থা করিলে খাগ, মুড়ি ভিন্ধান অলসহ হিজা ও বন্ধি, ডাবের জলসহ ব্যবস্থা করিলে, অমণিত ও শূলরোগে অসাধারণ</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>255 উপকার হয়, এমন কি এই ঔষধের প্রভাবে মধুমেহে মধুম্বাতীয় শর্করার বহির্গমন রোধ এবং শস্ত্রসাধ্য অন্মরী পর্যাস্ত নির্গত হুইতে দেখা গিয়াছে। স্বর্গীয় কবিরাজ অবিনাশচন্দ্র কবিরড একটি রোগীকে এই ঔষধ ব্যবস্থা করিয়াছিলেন। কয়েকদিন ঔষধ প্রয়োগের ফলে এফটি রহৎ পাথরী প্রস্রাবের সঙ্গে নির্গত হটয়াছিল, এইরপ রহৎ পাথরী যে ক্ষুদ্র মত্রমার্গবারা কি প্রকারে বহির্গত হইল, তাহা ভাবিয়া উপস্থিত দর্শকগণ সকলেই বিস্থয় প্রকাশ করিয়াছিলেন। এতন্তির ইহা সেবনে বহুমুত্ররোগজনিত দাহ ও পিপাসার শান্তি হয়। ফলতঃ ইহা মত্রাশয়ের শোধক ও পৈত্তিক লক্ষণাক্রান্ত মেহরোগে অদ্বিতীয়। সাধারণ অন্তপান-ত্রিফলার জল। কুশাবলেহ। কুশ, কাশ, বেণা, কৃষ্ণ ইক্ষু ও গাগড়া, ইহাদের প্রড্যেকের মল ৮০ জৈলো, জ্বল ৬৪ সের, শেষ ৮ সের । এই কাগ ছাঁকিয়া তাখাতে ছই সের ইক্ষু চিনি গুলিয়া পুনর্ববার ছ'াকিয়া পাক করিবে এবং লেহবৎ গাঢ় ৬ইলে, পাত্র নামাইয়া ষষ্টিমধু, কাঁকুড়বীজ, কুমড়া- ণীজ, শশাধীজ, বংশলোচন, আমলকী, তেজপত্র, দারুচিনি, এলাইচ, নাগেশ্বর, বরুণছাল, গুলগ ও প্রিয়ঙ্গু; ইথাদের প্রত্যেকের চুর্ণ ২ তোলা প্রক্ষেপ দিয়া মৃতাক্ত পাত্রে রাখিবে। মাত্রা—অন্ধতোলা ২ইতে এক তোলা।</p>
+<p>মেহকুলান্ত্র । বাতিক, পৈত্তিক বা শ্বৈষিক মেহরোগের প্রথম অবস্থায় প্রস্রাবে জালা-বন্ধণা, ধাতু-আব, মৃত্রের আবিলতা ও বিভিন্ন বর্ণতা, মুত্রাশয়ের প্রদাহ, পিপাদা, মুত্রকুক্তুতা, অগ্নিমান্দ্য, শরীরের পাওুতা, অরুচি ও মৃত্রাঘাতের লক্ষণ লক্ষিত হইলে, বিশেষতঃ কোষ্ঠ-কাঠিন্য বিভমান থাকিলে, এই ঔষধ প্রয়োগ করিবে। ইহা মৃত্রকল্ড, মুত্রাখাত ও অশ্বরীরোগেও মহোপকারী। অন্থপান—আমলকীর রস বা আমলকীর জল কিন্ধা কুলথকলায়ের কাথ। মেহকুলাস্তক। বঙ্গ, অত্র, পারদ, গন্ধক, চিরতা, পিপুলমুল, হরীতকী, আমলকী, ৰহেড়া, ওঁঠ, পিপুল, মরিচ; তেউড়ী, রসাঞ্জন, বিড়ঙ্গ, মুথা, বেলওঁঠ, গোক্ষুর ও লাড়িম- বীজ ; ইহাদের প্রড্যেকের ১ ভোলা ও বিগুদ্ধ শিলাজড় ৮ ডোলা একত্র করিয়া বনকাঁকু- ডের মূলের রসে মর্দন করিবে। বটী—ও রতি।</p>
+<p>বিডঙ্গাদি লোহ।" সহজ ও স্থলত ঔষধের মধ্যে ইহা উৎকৃষ্ট ও</p>
+<p>আয়ুর্ক্বেদ-শিক্ষা। 222 সর্বদ। ব্যবহার্যা ঔষধ, তবে মেছরোগের প্রথম অবস্থায়ই বেশী ফলপ্রদ। সর্বপ্রকার মেহ ও মৃত্রদোষে ইহা ব্যবস্থা করা যায়, কিন্তু রোগ ধাতুগত হইয়া পড়িলে, ইহাদারা তাদৃশ উপকার হয় না। অন্থণান---মেহরোগে হরিদ্রার রস ও মধু।</p>
+<p>বিডঙ্গাদি লৌহ। বিডঙ্গ, হয়ীতকী, আমলকী, বহেডা, মুথা, পিপুল, ভঁঠ, জীয়া ও কৃষ্ণজীরা: প্রত্যেকে সমভাগ ও সর্বসমান লোহ একত্র মিশ্রিত করিবে। বটা—৬ রতি।</p>
+<p>শুক্রমাতকাবটি। বাতিক, পৈতিক ও শৈষিক মেহের প্রথম বা দ্বিতীয় অবস্থায় নানাবিধ লক্ষণ, বিশেষতঃ কোষ্ঠ কাঠিন্স ও পিপাসাবা দাহ প্রকাশ পাইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। সাধারণ ওষধের মধ্যে ইহার উপকারিতা উল্লেখযোগ্য। মেহরোগে ক্ষধামান্দ্য বা জরভাব প্রভৃতি প্রকাশ পাইলে, ইহা সেবনে বেশ উপকার হয়। চুর্বল শরীরে বল রক্ষার্থ এবং মৃত্রকুচ্ছু ও অশ্মরীরোগে ইহা প্রয়োগ করা যায়। অন্ধূপান--শ্লৈত্বিকমেহে--দাড়িমের রস, পৈত্তিকও বাতিকমেহে--- ছাগীছম্ব। শুক্রমাতকা বটা। গোক্ষর, হরীতকী, আমলকী, বহেডা, তেজপত্র, এলাচি, রসাঞ্জন, ধনে, চৈ, জীৱা, তালীশপত্র, সোহাগার থৈ ও দাডিম বীজ : ইহাদের প্রত্যেকে ৪ তোলা ও বিশুদ্ধ গুগু গুলু ২ তোলা; একত্র মর্দন করিয়া তৎসহ পারদ, পর্ব্ধক, অভ্র ও লোহ, প্রত্যেকে ৮ তোলা মিপ্রিত করিবে, অনন্তর পাড়িমের রসে মর্দন করিয়। মৃতভাণ্ডে রাখিবে। বরী-এক আনা।</p>
+<p>राङ्ग्रभ्वत् । (मश्द्राणित अथम व्यवहां हेरा अत्याण व्याना-यह्नण ७ ধাতুস্রাব প্রভৃতি উপসর্গ প্রশমিত হয়। অরুপান---মধু।</p>
+<p>বঙ্গেশ্বর। বঙ্গ ও রসসিন্দুর সমভাগে লইয়াজলে মর্দন করিবে। বটী—২ রতি।</p>
+<p>বাতিক ও পৈত্তিক মেহরোগের প্রথমাবস্থায়, বিশেষতঃ</p>
+<p>বঙ্গাষ্টক । শ্বৈত্বিকমেহরোগে অগ্নিমান্দ্য, আমদোষ ও পৈত্তিকমেহে তরলদাস্ত বা মেহ- রোগে জ্বে-ভাব থাকিলে, এই ঔষধ রোগীকে সন্ধ্যার সময় সেবন করিতে দিবে। অরুপান---আমলকীর রস, হরিদ্রাচুর্ণ ও মধু। প্রবল বছযুত্তেও ইহা প্রয়োগ করা যায়।</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>220</p>
+<p>ৰঙ্গাষ্টক। এক্সতৰিধি ৪৫০ পুষ্ঠায় দ্ৰস্টব্য।</p>
+<p>স্বর্ণবঙ্গ। বাতিক, পৈত্তিক ও গৈগ্নিক মেহের প্রথম ও দ্বিতীয় অব- স্থায় রোগীর মেহ-দোষ-নাশ এবং বল, কান্তি, শুক্র, স্মৃতিশক্তি ও অগ্নিবৃদ্ধি বাসাধারণ স্বাস্থ্যের উন্নতি বিধানার্থ এই ওঁষধ সর্বদা ব্যবহার্য। ইহা প্ররোগে শুক্রমেহ ও বিষাক্তমেহে স্থফল পাওয়া যায়।</p>
+<p>ম্বর্ণবঙ্গ। শোধিত বঙ্গ ২ তোলা, লোহপাত্রে রাথিয়া চল্লীর উপর স্থাপন করিবে, অনস্তর বঙ্গ গলিয়া গেলে, তাহাতে ২ তোলা শোধিত পারদ নিঃক্ষেপ করিয়া, তন্মুহর্ত্তে ২ তোলা নিশাদলচর্ণ নিঃক্ষেপ করিবে এবং পরক্ষণে আবার ২তোল। গন্ধকচর্ণ দিবে এবং গন্ধক গলিয়া গেলেই অনতি শীঘ্র পাত্র নামাইয়া খলে উভিষ্কপে মর্জন করিয়া কজ্জলীর আয় করিবে। অনন্তর ৰোতলে পুরিয়া এ বোতল স্থল্মবন্থ ও কর্দমধারা লিপ্ত ও গুষ্ক করিয়া খড়ী দ্বারা বোতলের মুখ বন্ধ করিবেও রসসিক্ষরের তার ৪ প্রহর আল দিয়ানামাইবে। পশ্চাৎ শীতল হইলে, বোতল ভাঙ্গিয়া স্বর্ণবৎ পদার্থ গ্রহণ করিবে। ব্রস্সিন্দুর প্রস্তুত প্রধালী দ্রষ্টব্য। মাত্রা--২ রতি।</p>
+<p>স্বর্ণবঙ্গ পঞ্চক। স্বর্ণবঙ্গ যে যে অবস্থায় প্রয়োগ করা যায়, ইহাও সেই সেই অবস্থায় প্রয়োগ করা যায়, বিশেষতঃ যখন মেহ-জনিত চুর্বলতা ৬ ক্ষয় উপস্থিত হয়, তখন এই ঔষধ অতি উপকারী। ইহা প্রাতঃম্বরণীয় চিকিৎসকপ্রবর রমানাথ ঐ সকল অবস্থায় প্রায়শঃ ব্যবস্থা করিতেন। অরুপান-- দ্বত ও মধু।</p>
+<p>স্বর্ণবঙ্গ-পঞ্চক। স্বর্ণবঙ্গ। চারি আনে, শিলাজতু। চারি আনা, লোহ হুই আনা, অভ এক আনাও মৰুৱন্ধীজ বা স্বর্ণসিন্দুর এক আনা; একত্র থিশ্রিত করিবে। যাত্রা---- ২ রতি।</p>
+<p>মেহকঞ্জরকেশরী বিংশতিপ্রকার মেহ ও বিষাক্ত মেহরোগের দিতীয় বা তৃতীয় অবস্থায় বা মেহ হইতে ক্ষয়, চুকলতা, মধুজাতীয় শক্রা নির্গমন, অগ্নিমান্দ্য, পিড়কা, প্রস্রাবে ও মুত্রাশয়ে জ্ঞালা, মৃত্রক্লজ্ব, মৃত্রাঘাত, সঙ্গারে বা ছইধারে প্রস্রাব, প্রস্রাবের আবিলতা বা বিভিন্ন বর্ণতা, এবং ষক্সান্ত উপদৰ্গ উপস্থিত হইলে, তাহা প্ৰশমন করিতে ইহা অন্বিতীয়। পরস্ত ইহা অগ্নি, বল, কাস্তি, রগরক্তাদি ধাতু এবং ওদ পরিবর্দ্ধক। অন্ধূপান---</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। পিতাধিক শগ্রীরে আমলকী ভিজান জল ও মধু। প্লেপ্রধান শরীরে মধু, বায়প্রধান শরীরে হৃত ও মধু।</p>
+<p>মেহকুঞ্জরকেশরী। পারদ, গন্ধক, লোহ, অভ, সীসা, বঙ্গ, সোণা, হীয়াও মুক্তা; এই সকল দ্রব্য সমভাগে মিশ্রিত করিয়া শতমূলীর রসে মর্দনপূর্বক মুশামধ্যে ছাপন করিবে, অনস্তর কর্দম ও বস্ত্রখওখারা মূদা লিও করিয়া ঘূটিয়ার অগ্নিতে পুটপাক করিবে। বটী---২ রতি।</p>
+<p>সর্ক্রেশ্বররস। বাতিক, পৈন্তিক বা শ্রৈত্মিক মেহের দ্বিতীয় বা তৃতীয় অবস্থায় শর্করা নির্গমন, হরিদ্রা বা অন্তান্ত বর্ণের প্রস্রাব, প্রস্রাবে জ্ঞালা- যন্ত্রণা, কিম্বা হস্তিমেহ, শীতমেহ, ইক্ষুমেহ ও ক্ষোব্রমেহ উপস্থিত হইলে বা ঐ সকল মেহ মধ্যেহে পরিণত হইলে এবং তজ্জন্য মধু-জাতীয় শর্করা বহির্গত, মৃত্রকুচ্ছতা; মৃত্রামাত, স্বশ্যরী, মেহঙ্গনিত হর্ব্বলতা, ধাতৃ বা ওজক্ষয় এবং ক্লশতা প্রভৃতি উপদর্গ প্রকাশ পাইলে, এই ওঁষধ রোগীকে নেবন করিতে দিবে। ইহা অত্যস্ত পুষ্টিকারক। অহুপান-আমলকীচুর্ণ ও মধু। সর্বেশ্বর রস। সোণা, রূপা, মুক্তা, শিলাজতু, লৌহ, অন্ত, স্বর্ণমাক্ষিক, ষষ্টমনু, মরিচ, পিপল ও ওঁঠ: সমভাগে লইয়া একত্র মন্দনপূর্ববক কেন্ডর্তা।, ভীষরাজ ও সিদ্ধির রসে ৰা ক্লাথে পৃথক্ পৃথক্ মৰ্দন করিবে। বটী ২ রতি।</p>
+<p>রহৎ বঙ্গেশ্বররস। বাতিক, গৈত্তিক বা গৈন্মিক মেহের শুরু-ক্ষরণ. মত্রাধিক্য, মৃত্রের আবিলতা ও অন্তান্ত বর্ণাভা, মৃত্রকৃচ্ছতা, প্রস্রাবে জালা, মুত্রাশয়ে দাহ, শর্করা নির্গমন, প্রমেহজনিত পাওুতা, ধাতুগত জ্বর, প্রস্রাবে রক্তনির্গত, গ্রহণী, আমদোষ, মন্দাগ্রি, অরুচি, ক্ষীণতা, ওজক্ষয় বা তেজক্ষয় প্রস্তুতি উপস্র্গ উপস্থিত হইলে, এই ঔষধ ব্যবস্থা করা যায়। মধুমেহ হুইতে ক্ষয়ের লক্ষণ উপস্থিত হুইলে, ইহা দ্বারা ক্ষয়িত ধাতুর পূরণ এবং রুশ ও চর্বল শরীর পুষ্ট ও বলবান হয়। সোমরোগে ও মূত্রাতীসারে ইহা ধারা আশ্চর্য্য ফল পাওয়া যায়। অর্হপান--- গব্যত্ম ও মধু, বত্তমৃত্তে যজ্জ- ডুমুর চুর্ণ ও মধু, মেহরোগে গ্রহণী বা তরলদান্ত থাকিলে মুথার রস বা জীরা-চুর্ণ ও মধু। গৃহৎ বঙ্গেশ্বর রস। এছতেবিধি ২৬০ পৃষ্ঠায় জটব্য।</p>
+<p>প্রয়েহরোগ-চিকিৎসা।</p>
+<p>256</p>
+<p>অপূর্ব্বমালিনীবসন্ত। বাতিক, পৈত্তিক ও শ্বৈত্মিকমেছের নানাবিধ লকণ উপস্থিত হইলে, বিশেষতঃ মেহ হইতে মধুমেহ ও ক্ষয়, জীর্ণজ্জর এবং কাস প্রকাশ পাইলে, এই ঔষধ সেবন করিতে দিবে। ইহা বল ও পুষ্টি- কারক এবং রসরক্তাদি ধাতু-বর্দ্ধক। অমুপান--গুলঞ্চের রস ও মধ।</p>
+<p>অপুর্ব মালিনীবসন্ত। প্রস্তৃতবিধি ২৬০ পৃষ্ঠায় জ্লইবা।</p>
+<p>চন্দ্রকান্তিরস। বাতিক, পৈত্তিক ও শৈষিক মেহরোগে শুক্রকরণ. মুত্রাধিক্য, প্রস্রাবে জ্ঞালা, রক্তনির্গমন, কাস, জ্বর, পিপাসা, গাত্রদাহ, মুত্রাশয়ে জ্ঞালা, অগ্নিমান্দ্য এবং রসরক্তাদিধাতু ও ওলঞ্চয় প্রভৃতি লক্ষণ উপস্থিত হইলে, এই ঔষধ রোগীকে প্রযোগ করিবে। ইহাতে ক্ষাঁণ রোগী সবল ও হৃষ্টপুষ্ট হয়। মধ্ৰমেহে মধুজাতীয় শৰ্করা নির্গমন রোধ করিয়া শরীর নীরোগ করিতে ইহা অধিতীয়। মেহ হইতে ধ্বজন্তঙ্গ প্রভৃতি উৎকট ব্যাধি উপস্থিত হ'ইলে, তাহাও ইহাতে বিনণ্ট হ'ইয়া থাকে। মধ্যমহ হ'টতে ক্ষয়ের লক্ষণ দেখা দিলে ইহা অতীব উপকারী। অন্ধ্রপান---আমলকীর রস। চন্দ্রকান্তি রন। প্রস্তুত্রবিণি ২৬: পৃঠান দুটবা।</p>
+<p>বসন্তকুত্বমাকর রস। বাতিক, পৈত্তিক ও শ্বৈথিক মেহে প্রস্রাবে জ্ঞালা যন্ত্রণা, শুক্রকরণ, শর্করা নির্গমন, ইক্ষুরসের তায় মধু নির্গত হওয়া, প্রস্রাবের নীচে চণের ভায় পদার্থ সঞ্চিত হওয়া, মৃত্রের আবিলতা, পিচ্ছিলতা, মধুৱতা, খেতাতা, হরিদ্রাতা, জ্বরতাব, দাহ, তৃষ্ণা, মলতেদ,বিশেষতঃ মধুমেছে ক্ষয়ের লক্ষণ উপস্থিত হইলে ও তজ্জনিত বিদ্রধি, কাস, রক্তহীনতা, হর্বনতা, রুশতা, শোধ, অগ্নিমান্দ্য, খাস, রক্তসংযুক্ত যুত্রত্যাগ কিন্তা অনবরত বছলপরিমাণে বা হুর্দমনীয় বেগে মুত্র নির্গত হওয়া এই সকল লক্ষণ উপস্থিত হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। বিধাক্ত থেহ- রোগের বিষ নষ্ট করিতে ইহা অন্বিতীয়। মধুজাতীয় শর্করার বহির্গমন রোধ করিয়া রসরক্তাদিধাতু ও শরীর পোষণ করিতে ইহার শক্তি অসীম : আয়ুর্ব্বেদ অনন্ত ঔষধ রত্নের ভাণ্ডার, কিন্তু ইহার তায় অন্তত শক্তিশালী ঔষধ आग्न स्विंगि नाहे वलिल अछा कि दय ना । देश रायतन करा, वनी, भनिक</p>
+<p>আয়র্কেন-শিক্ষা। 255 পর্য্যস্ত বিনষ্ট হয়। অরুপান— মৃত, চিনি ও মধুবা • যজ্ঞ চুমুর চুর্ণ ও মধু, গরম ধাততে ত্রিফলার জল।</p>
+<p>ৰসন্তকুসুমাকর রস। প্রস্তুতবিধি ২৬০ পৃষ্ঠায় জ্লষ্টব্য।</p>
+<p>(মহ-মুদগর-বটিক)। মেহরোগের প্রথম বা দিতীয় অবস্থায় প্রস্রাবের সহিত শুক্র-নির্গমন, ঘোলাটে বা লালবর্ণের প্রস্রাব অথবা প্রস্রাবের নিয়ে চূণের ভায় পদার্থ সঞ্চয় ও প্রস্রাবে জ্ঞালাযন্ত্রণা ইত্যাদি উপদর্গ থাকিলে, বিশেষতঃ কোষ্ঠকাঠিন্স উপস্থিত হইলে এই ঔষধ রোগাকে সেবন করিতে দিবে। মেহরোগে অরুচি, মৃত্তরুজ্বতা, মৃত্তাখাত,পিড়কা কিম্বা মধ্যমহরোগে রক্তহীনতা, পাণ্ডুতা, অরুচি বা বিদ্রধি প্রকাশ পাইলে এই ঔষধ প্রয়োগ कर्ता यांग्र। देवकाल (भवा। अरुलान--- हागीइक्ष।</p>
+<p>মেহমৃদ্যার বটিকা। প্রস্তুতবিধি ৪০২ পৃষ্ঠায় অন্টব্য।</p>
+<p>চন্দ্রপ্রভা গুডিকা। মেহরোগে খোলাটে বা হরিদাবর্ণের মৃত্রনির্গত হওয়া, প্রস্রাবের নীচের চুণের তায় পদার্থ সঞ্চয় এবং প্রস্রাবে জ্ঞালাযন্ত্রণা ও কোষ্ঠবদ্ধতা প্রভৃতি উপদর্গ উপস্থিত হইলে, এই ঔষধ রোগীকে দেবন করিতে দিবে। মেহ বা মধুমেহরোগে রোগীর কাস, অরুচি, জীর্ণজর, পাণ্ডুতা, দাহ, পিপাসা বা অগ্নিমান্য প্রভৃতি থাকিলেও ইহা ব্যবস্থা করা যায়। চলপ্রভাগুড়িকা। প্রস্তুতবিধি ৪৫০ পৃষ্ঠায় জইব্য।</p>
+<p>মহা বক্সেশ্বর। বাতিক, পৈতিক বা শৈলিক মেহের যে কোন অবস্থায়, বিশেষতঃ মেহ বা সোমরোগ হইতে মধুমেহের লক্ষণ প্রকাশ পাইলে, কিন্ধা ধাতুক্ষয় বশতঃ ক্ষীণকায় ব্যক্তির সহসা মধুমেহের লক্ষণ উপস্থিত হুইলে, এই ঔষধ রোগ্যীকে রসরস্ঞাদি ধাতুর ও শরীরের পোষণার্থ প্রয়োগ করিবে। প্রস্রাবে জালা-যন্ত্রণা, নানাবর্ণাভা, মৃত্রহুচ্ছ তা, শুক্র- নির্গমন, মুত্রাখাত বা অশ্বরী ও শর্করা নির্গমন প্রকৃতি উপদর্গ ইহা দেবনে জচিরে প্রশমিত ধয়। পূর্ববঙ্গের প্রসিদ্ধ চিকিৎসকগণ ঐ সকল অবস্থায় ইহা প্রয়োগ করিয়া থাকেন। রুহৎ বঙ্গেশ্বর বা বুহৎ সোমনাথ রস যে যে</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>259 অবস্তায় প্রয়োগ করা যায়, এই ঔষধও সেই অবস্থায় প্রয়োগ করা যায়। অন্তপান-গব্যক্তর ও মধু।</p>
+<p>মহাৰঙ্গেশর। প্রস্তুত্বিধি ৪৫০ পুষ্ঠায় লষ্টব্য।</p>
+<p>ব্রহৎ সোমনাথরস। মেহরোগের প্রথম বা দিতীয় অবস্থায় বস্তি- গত বায়ুর প্রকোপবশতঃ মৃত্রক্ষড্রতা, পিন্তের প্রকোশ বশতঃ মৃত্রাশয়ে বা জননেন্দ্রিয়ে দাহ এবং পিপাসা, মুত্রের আধিক্য, সোমরোগ বা বছযুত্র, যুত্রের নানাবর্ণাভা, আবিলতা, সরুধারে বা হুইধারে মুত্র নির্গত হওয়া অথবা মধুমেহ জনিত ক্ষয়, মধুজাতীয় শর্করা-নির্গখন, কাস, অরুচি, অলসতা, অবদাদ, পাণ্ডতা ও অগ্নিমান্দ্য প্রভৃতি উপসর্গ উপস্থিত হটলে, এই ঔষধ রোগীকে দেবন করিতে দিবে। ইহা মৃত্রকুচ্ছ, মৃত্রাঘাত এবং অশ্মরীরোগেও মহোপকারী। অন্ধপান--বায়-পিত্ত-প্রধান শরীরে ত্রিফলার জল ওমরু। শ্লেপ্রধান শরীরে আমলকীচর্ণ ও মধু। পূহৎ সোমনাথ রস। প্রস্তাতবিধি ৪৫৪ পৃঠায় জাইবা।</p>
+<p>প্রমেহমিহির তৈল। বাতিক ও পৈত্তিক মেহরোগের প্রথম, ধিতীয় বা তৃতীয় অবস্থায় এবং শৈল্পিকমেহরোগের তৃতীয় অবস্থায় বা মেহ মধুমেহে পরিণত হঁইলে, মেহদোষ নিবারণের জন্ত এই তৈল উদরে বা সর্বাঙ্গে মালিশের ব্যবস্থা করিবে। পিন্তের প্রকোপ বশতঃ মেহরোগের উপদর্গ অর্থৎে হাত-পা-জালা, গাত্র-দাহ, প্রবল পিপাসা, মুধশোষ, তালু-শোষ, বন্তি-প্রদাহ, জননেন্দ্রিয়-প্রদাহ, বন্তিগত বায়ুর প্রকোপবশতঃ উদরাগ্নান, মৃত্রকচ্ছতা, মৃত্র-নির্গমনে জ্ঞালা-যন্ত্রণা, কোঠ-কাঠিতা, বমি, ঘুৰ্ণুষে জ্ঞার, অক্ষণা এবং মধুমেহরোগে ধাতুক্ষয় বশতঃ রসরক্তাদি বৃদ্ধি ও শরীরের পুষ্টি- বিধানার্থ এই তৈল মর্দ্ধনের ব্যবস্থা করা যায়। বস্তিগত বায়ুও পিত্তের প্রকোপের আধিক্যে উদরে এবং শরীর পোষণার্ধ ও গাত্র-দাহ বা মেহরোগ বিনাশের জন্ত সর্ব্বাঙ্গে মালিশের ব্যবস্থা করিবে। থআনেহমিহির ভৈল। তিলভৈজে / ৪ সের। কক্ষ 'ব্য— শুল্ফা, দেবদারু, মুখা, হরিয়া, দারুহরিজা, মুর্বা-মূল, কুড়, অধগন্ধা, খেতচন্দন, রেণুক, চট্কী, যষ্টমণূ, রায়া, দারুচিনি,</p>
+<p>আয়ুর্ক্বেদ-শিক্ষা। 252 এলাচি, ৰামনহাটী, টে, খনে, ইন্দ্ৰখৰ, করপ্ল-বীজ, অঞ্চর, তেজপত্র, হরীতকী, আমলকী, বহেড়া নালুকা, বালা, বেড়েলা, গোরকচাকুলে, মঞ্জিচা, সরলকাষ্ঠ, পলুকাষ্ঠ, লোধ, মৌহী, বচ, জীরা, বেশার মূল, জায়ফল, বানক-ছাল ও তগরপাত্রকা; ইহাদের প্রত্যেকে ২ তোলা। জাধাত্রব্য-- লাক্ষা ル সের, জল ৬৪ সের, শেষ ১৬ সের ; শতম্বনীর রস /৪ সের, হন্ধ /৪ সের, দধির মাত ১৬ সের। যথানিয়থে তৈল পাক করিয়া চাকিয়া লইবে।</p>
+<p>দাডিমাদ্য দ্বত। মেহরোগের দিতীয় বা তৃতীয় অবস্থায় মৃত্রকুচ্ছতা, মুত্রের বিবন্ধতা, দাহ, পিপাসা, মুখ-শোষ, তালু-শোষ ও রক্তহীনতা প্রভৃতি লক্ষণ প্রকাশ পাইলে. এই মৃত রোগীকে সেবন করিতে দিবে। অবে বা উদরাময়সত্তে সেবন নিষেধ। অরুপান—উষ্ণত্বর। দাভিমাভম্বত। গব্যস্থত /৪ সের। কক্ষরব্য-দাডিমবীজ, বিডঙ্গ, হরিন্রা, চৈ, জীরা. इत्रोछकी, आधनकी, वर्ड्स, अंठ, शिशून, शाकूत, यमानी, थरन, शिशून-मून, लाध अ দৈশ্ববলবণ, ইহাদের প্রত্যেকের ২ ডোলা, পাকার্থ জল ১৬ সের। বথানিয়মে মৃত পাক কবিয়া ভাঁকিয়া লইবে। যাত্রা---অর্দ্ধতোলা।</p>
+<p>রুহৎ দাড়িমাদ্য ন্থত। থেহ' রোগের দ্বিতীয় বা তৃতীয় অবস্থায় বিশেষতঃ মধুমেহরোগে কাস, খাস, হৃদ্রোগ, পিড়কা বা যুরক্ষার লক্ষণ প্রকাশ পাইলে, এই ঘত রোগীকে সেবন করিতে দিবে। ইহা সেবনে শর্করা- নির্গমন ও মুত্রকুচ্ছতা প্রভৃতি নানারোগের শান্তি হয় এবং মেহজনিত ক্ষয় রোগ বিনষ্ট ও রসাদি ধাতুর পুষ্টিসাধন হইয়া থাকে। জর কিন্ধা অজীণ বা উদ্বাময় সত্ত্ব সেবন নিষেধ।</p>
+<p>वुइ९ मोडिमाछ पुछ। गरा पुछ /8 (मत्र। कदार्थ--- मोडिगरीक, टे, जोवा, रिएक, হরিল্লা, দারুহরিল্লা, কিসমিস, পিও থেজুর, তালের মাথী, নীলোৎপল, গজপিপুল, বনযমানী भहा निम, कारकाली, ७ ठे. वठ, (प्रवनांक, टेठ, कुछ, शाखांत्रीमुलात छाल, यहिमधु, अमल्लमूल, রাধালশশা, মুর্বা, বংশলোচন, কাকড়াশুলী, ধনে, কুলথকলায়, মহামেদ, নিমছাল, বৃহতী ( ব্যাকুড় ), কণ্টকারী, ডানকুনী, হরীতকী, আমলকী, বহেড়া, বাগকছাল ও ছাতিমছাল, এই সকল स्रवा সমভাগে খিলিত /&gt; দের। कांधा स्वा--- माড़िश्वी / / भा स्वत अल ०२ त्मत, শেষ /৮ দেৱ। ধথানিয়নে মৃত পাল করিয়া ছাকিয়া লগৈে। মাত্রা---মন্ধ তোলা হইতে</p>
+<p>ব্য এক তোলা।</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>るかる</p>
+<p>বস্তিযোগ। মেহরোগে অত্যধিক জ্বালা যন্ত্রণা থাকিলে কিন্ধা জননে- ল্রিয়ের মধ্যে ক্ষত উৎপন্ন হঁইলে, এই যোগবারা জননেল্রিয়ে পিচ্কারী প্রয়াগ করিবে। ইহা মেহ বিশেষতঃ বিষাক্ত মেহরোগের জ্ঞালা-যন্ত্রণা ও ক্ষত প্রশমিত এবং জীবাণু নষ্ট করিতে অন্বিতীয়। এইরপ আশু-প্রতীকারক ওঁবধ সচরাচর দৃষ্ট হয় না। কলিকাতার প্রসিদ্ধ চিকিৎসকেরা এই ধন্বস্তরি সদৃশ উষধ ঐ সকল অবস্থায় প্রায়শঃ প্রয়োগ করিয়া থাকেন। মেহ বা গণোরিয়ার কিঞ্চিৎ পরাতন অবস্থায় প্রযোজ্য, কিন্তু কোষ-রদ্ধি থাকিলে প্ৰায়াগ কবিৰে না।</p>
+<p>ৰস্তিযোগ। শোধিত তুতে ভন্ম দধির মাত সহ উত্তমরূপে মিশ্রিত করিবে। এরপ পরিমাণে ভুত্তে ভন্ম মিঞ্জিত করিবে, দেন দধির মাত দেখিতে ঈষৎ সবুজ বা ভুতিয়ার বর্ণসুক্ত হয়, পরে পরিদ্ধার স্থন্ন কাপড দিয়া ছাকিয়া লইবে এবং তদ্ধারা পিচ কারী প্রয়োগ করিবে। সকালেও বৈকালে একবার প্রয়োজ্য। যাবৎ জ্বালা বস্ত্রণা বা ক্ষত প্রশমিত নাহয়, তাবৎ প্রয়োজ্য। তৃতিয়ার পরিমাণ বেশী হইলে জ্ঞালা করিতে পারে। এইরপ ত্রিফলার জলে বা জীবিত শামুক অথবা গুগুলীর জলে তুতিয়া মিশাইয়া পিচ্কারী প্রয়োগ করা যায়। জীবিত শানুক পাথরে রাখিরা দিলে, তাহা হইতে যে এল বাহির হয়, তাহাই লইবে।</p>
+<p>মেহরোগে—বহুমৃত্র-চিকিৎসা।</p>
+<p>কালপূর্ণচন্দ্রস। মেহরোগে মৃত্রাধিক্য প্রকাশ পাইলে কিংবা মধু- মেহরোগে মৃত্রের পরিমাণ হ্রাদের জন্ত এই ঔষধ রাত্রিতে প্রয়োগ করিবে। ইহা প্রয়োগে অতি শীন্ত্র মুত্রের পরিমাণ হ্রাস পায়। এই ঔষধ একবার প্রযোগ করিবে এবং সকালে মধ্যাহ্নে ও বৈকালে অন্তান্ত উষধ প্রযোগ করিবে। এই উষধ প্রয়োগে মূলরোগ ও প্রস্রাবের পরিমাণ হাস পাইলে, ঔষধের মাত্রা ক্রমশঃ হ্রাস করিয়া আনিবে ও কিছুকাল পরে বন্ধ করিবে। কারণ আফিং মিশ্রিত ঔষধ চিরাভ্যস্ত করা কর্ত্তব্য নহে। অন্থপান--যজ্ঞ-<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">1</a></sup></p>
+<p>আয়ুর্ব্বেদ-শিক্ষা।</p>
+<p>হেমনাথরদ। মেহরোগে মুত্রাধিক্য প্রকাশ পাইলে কিম্বা মধুমেহ- রোগে মত্ত্রের পরিমাণ হ্রাসের জন্ম ঔষধ প্রয়োগ করিবে। ইহা প্রয়োগে মৃত্রের পরিমাণ হাসের সঞ্চে সঙ্গে খাতুস্রাব বা হুতার ত্যার শুক্রস্রাব, শর্করা- বহির্গমন, প্রস্রাবের হর্দ্দমনীয় বেগ, হাত পা আলা, জননেন্দ্রিয়ের প্রদাহ, খোলাটে প্রস্রাব, প্রস্রাবের সঙ্গে খড়ীগোলার তায় ধাতুলাব প্রভৃতি প্রশমিত হয়। ইহা বল, পুষ্টি ও শুক্রবর্দ্ধক। অন্মুপান---মোচার রস বা যজ্ঞ- ভুনুরের রস। হেমনাধরস। পারদ, গন্ধক, স্বর্ণ ও ধর্ণমাক্ষিক প্রত্যেকে ১ তোলা এবং লোহ, কণ্ঠ র, প্রবাল ও বঙ্গ প্রত্যেকে আর্দ্ধ তোলা। আফিঞ্চের কাথ, মোচার কাথ ও যজ্ডমুরের রসে সাতবার করিয়া ভাবনা দিবে। বটী ২ রতি।</p>
+<p>প্রমেহরোগে—তৃষ্ণ ও বমন-চিকিৎসা।</p>
+<p>চন্দনাদি কাথ। মেহ, মৃত্রকুচ্ছ, মৃত্রাঘাত ও অশ্মরী প্রভৃতি রোগে পি তের প্রকোপ বশতঃ অত্যধিক দাহ উপস্থিত হইলে, এই কাথ রোগীকে দেবন করিতে দিবে। ইহাতে মেহজনিত দাহ, মলভেদ, জ্বর ও পাণ্ডুতা নষ্ট হয়।</p>
+<p>চন্দনাদি কাৰ্য। প্ৰস্তুতবিধি ৪০৭ পৃষ্ঠায় দ্ৰস্টব্য।</p>
+<p>খর্চ্জুরাত চুর্ণ। প্রমেহ, মৃত্রকৃষ্ণ, মৃত্রাঘাত ও অর্খারীরোগে পিতের প্রকোপবশতঃ অত্যধিক দাহ প্রকাশ পাইলে. এই ঔষধ রোগীকে মধ্যে মধ্যে অল্প অল্প মাত্রায় সেবন করিতে দিবে।</p>
+<p>থৰ্জ্ৱাগ্য চৃর্ণ। প্রস্তুত্বিধি ৪৭৮ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>কুশাদ্য তৈল। প্রমেহ, মুত্রকুদ্ধ, মুত্রাঘাত ও অশ্মরীরোপে পিতের প্রকোপবশতঃ অত্যস্ত দাহ উপস্থিত হইলে, এই তৈল রোগীর সর্বাঙ্গে, বিশেষতঃ উদরে মালিসের ব্যবস্থা করিবে।</p>
+<p>কুশান্ত তৈল। এক্ততবিধি ৪৭৮ পৃষ্ঠায় ক্লইব্য।</p>
+<p>মেহরোগে—দাহ-চিকিৎসা।</p>
+<p>কাশ্মর্য্যাদি পানীয়। মেহ, মধুমেহ, মৃত্র্যাত, মৃত্রক্লছ ও অশ্বরী-</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>202 রোগে পিত্তের প্রকোপ বশতঃ পুনঃপুনঃ পিপাসা উপস্থিত হইলে এবং তৎসঙ্গে ঘুষ ঘুৰে জর, দাহ, কাস ও কোষ্ঠকাঠিত প্রভৃতি উপদ্রব থাকিলে, জলের পরিবর্ত্তে এই পানীয় অল্প অল্প মাত্রায় রোগীকে পান করিতে দিবে। ইহাতে মধ্যেহ রোগে দ্রাক্ষাজাতীয় শর্করা-নির্গমন রোধ হয়। মেহ হইতে ক্ষযকাদের লক্ষণ উপস্থিত হইলে, ইহা অত্যস্ত উপকারী। কাশ্যযানি পানীর। প্রস্তৃতবিধি ৪৮০ পৃষ্ঠায় জ্লষ্টব্য।</p>
+<p>তৃণপঞ্চমূল পানীয়। মেহ, মৃত্রকচ্ছ, মৃত্রাঘাত, অধ্যরী বা মধুমেহ- রোগে অত্যধিক পিপাদা প্রকাশ পাইলে, জলের পরিবর্ত্তে এই পানীয় বোগীকে পান কবিতে দিবে।</p>
+<p>তৃণপঞ্চমূল পানায়। এক্সতবিধি ৪৮৪ পৃঠায় দ্রষ্টব্য।</p>
+<p>লাজোদক। এহ, মুত্তকন্দ্র, মুত্রাখাত ও অশ্মরী প্রভৃতি রোগে কোষ্ঠকাঠিন্ত ও বমন উপস্থিত হইলে, এই পানীয় অৱ অন্ন পরিমাণে পান করিতে দিবে। লাজোদক। এস্ত চৰিধি ৪৮০ পৃষ্ঠায় জুইবা।</p>
+<p>মেহরোগে-উদরাময় ও গ্রহণী-চিকিৎসা।</p>
+<p>রুহু পূর্ণচন্দ্রদ। মেহ বা মধুমেহরোগে রোগীর দাহ, হাত পা জালা, হংশূল, পার্ধশূল, কটিশূল ও তৎসঙ্গে আমসংযুক্ত পাতলা দান্ত এবং শর্রার নিতাস্ত রুশ, চুর্বল ও বায়ুপিত্তপ্রধান হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে । অরুপান—ভাঙ্গা জীরা চুর্ণ ও মধু। বৃহৎ পূর্ণচন্দ্রন। এস্তেত-বিধি ৩০৯ পৃষ্ঠায় ডাইব্য।</p>
+<p>মহারাজ নুপতিবল্লত। মধুমেহরোগে প্রবল উদরাময় বা গ্রহণীর লক্ষণ প্রকাশ পাইলে, অথবা পুনঃপুনঃ পাতলা বা আমমিখ্রিত দান্ত উদরে- বেদনা, কাস, খাস, পার্শ্ব ও মন্তকে বেদনা, কাসে অত্যধিক বক্ত বা শ্লেশ- নির্গমন, অরুচি ও দাহ প্রভৃতি উপদর্গ প্রকাশ পাইলে, এই ঔষধ রোগী ক সেবন করিতে দিবে। অন্থপান—ভাজা জীরা চর্ণ ও মধু।</p>
+<p>মহারাজ নৃপতিবল্লত। এইতবিধি ২৬০ পুঠায় জটব্য।</p>
+<p>আয়র্কেন-শিক্ষা। 256</p>
+<p>মেহরোগে-খাস ও ক্ষয়-চিকিৎসা।</p>
+<p>রহৎ বসন্ততিলক। মধুমেহরোগে ক্ষয়ের লক্ষণ উপস্থিত হইলে. এবং তৎসঙ্গে অল্প জ্বর, কাস, খাস প্রভৃতি উপসর্গ থাকিলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। ইহা শারীরিক বল ও পুষ্টি বিধানার্থ এবং রসরক্তাদি ক্ষয়িত ধাতুর পরণার্ধ প্রয়োগ করা কর্ত্তব্য। অনুপান-পিপুল- চূর্ণ ও মধু বা ছাগীছন্ধ। বৃহৎ বসস্তুতিলক। প্রস্তুতবিধি ২০২ পৃষ্ঠায় দ্রষ্ঠব্য।</p>
+<p>ব্রহৎ কাঞ্চনাত্র। মেহরোগে ক্ষয়ের বা খাসের লক্ষণ প্রকাশ পাইলে ও তৎসঙ্গে জ্বর, পিপানা, দাহ এবং অরুচি প্রভৃত্তি থাকিলে, এই ঔষধ দেবন করাইবে। রসরক্তাদি ক্ষয়িত ধাহুর পুষ্টি বিধানার্ধ ইহা অতি উপকারী। অহুপান—ছাগীহন্ধ। বৃহৎ কাঞ্চনাত্র। প্রস্তুতবিধি ২০০ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>মেহরোগে---উদাবর্ত্ত-চিকিৎসা।</p>
+<p>ছিঙ্গাদ্যাবর্তি। মেহরোগে উদাবর্ত্তের লক্ষণ প্রকাশ পাইলে ও তজ্জর মলরোধ, কটিশূল, পৃষ্ঠশূল, হৃৎশূল ও বস্তিশূল প্রভৃতি উপদর্গ উপস্থিত হইলে, এই বর্ত্তি রোগীর গুহুদেশে প্রয়োগ করিবে। दिम् ाम्रावर्डि । अञ्चलविषि ७० गुर्श्वाय अष्टेवा ।</p>
+<p>বটপত্রী প্রলেপ। মেহরোগে রোগীর প্রস্রাব বন্ধ ও বস্তিদেশ ক্ষীত হুইলে, এই প্রলেপ বন্তিদেশে প্রয়োগ করিবে। ৰটপত্রী প্রলেশ। প্রস্তুত্রবিধি ৬০ পৃষ্ঠায় ত্রষ্টব্য।</p>
+<p>বিন্দিকাদ্য প্রলেপ। মেহরোগে রোগীর প্রস্রাব বন্ধ ও বন্তিদেশ স্ফীত হইলে. এই ঔষধ বন্তিদেশে লাগাইবে। বিশিকাদ্য এলেপ। একতবিধি ৬০ পুঠায় ত্রষ্টবা।</p>
+<p>চতুন্মু থরস। মেহরোগে রোগীর উদরাগ্যান বা আমাশয়, পর্কাশয় ও ৰন্তিদেশ স্থীত এবং তজ্জ মলমুত্ররোধ হইলে, এই উষধ রোগীকে সেবন</p>
+<p>প্রমেষ্টরোগ-চিকিৎসা।</p>
+<p>200 করিতে দিবে। ইহা মেইনাশক এবং তচ্জনিত মলমুররোধক ও মৃত্রকুক্ষুতা নাশক। বিবিধ বায়ুপিন্ডদন্ত বিকার ইহার দারা বিনষ্ট হয়। অন্থপান--- চাউলধোয়া জল। চতর্শ্বধরস। প্রস্তুতবিধি ৫৯ পৃষ্ঠায় জ্লষ্টব্য।</p>
+<p>প্রমেহরোগে-ধাতুদোর্ব্বল্য-চিকিৎসা।</p>
+<p>বৃহৎ অশ্বগন্ধান্নত। মেহরোগে রগরক্তাদি ধাতুক্ষয় বশতঃ ক্ষয়ের লক্ষণ প্রকাশ পাইলে এবং তচ্জন্ত রোগীর শরীর অত্যস্ত রুশ ও দুর্বনল হইলে, তাহার বল ও পুষ্টিবিধানার্ধ এই দ্বত প্রয়োগ করিবে। ইহা যেখন ক্ষণতা ও ভূৰ্ব্বলতা নাশক, তেমনি মেহ ও তজ্জনিত বাতনাশক। . মধুমেহের অবস্থায়ও অত্যন্ত উপকারী, কিন্তু উদ্বাময়, শোগ বা অগ্নিমান্দ্য থাকিলে, প্রয়োগ নিধে। অরপান-উষণ্ডয়। বৃতৎ আদবগৰামুক্ত। ২০০ পৃষ্ঠায় দ্ৰষ্টবা।</p>
+<p>অমৃতপ্রশি ঘুত। মেহরোগে রসরক্তাদি ধাতৃক্ষয় বশতঃ ক্ষয়ের লক্ষণ প্রকাশ পাইলে এবং তজ্জ্ঞ রোগীর শরীর অত্যস্ত রুশ ও চুর্বল হইলে, এই মৃত প্রয়োগে আশ্চর্য্য ফল পাওয়া যায়। ইহা যেমন পুষ্টি ও বলকারক, ডেমনি মেহ, মধুমেহ ও তজ্জনিত নানাবিধ বাতনাশক; কিন্তু উদরাময়, জ্বর বা শোধ থাকিলে প্রয়োগ করিবে না। অরুপান-উঞ্চন্ধ। অমৃত প্রাশমুক্ত। প্রস্তুত্বিধি ৬৯০ পৃষ্ঠায় জ্রষ্টব্য।</p>
+<p>প্রমেহ-পিডকা---চিকিৎসা-বিধি।</p>
+<p>যেমন সশকর মেহ বা বহুমুত্ররোগ, শর্করাশুন্ত মেহ বা বছমুত্ররোগে কিন্ধা শর্করাশুক্তমেহ বা বছমুত্ররোগ সশর্করমেহ বা বছমুত্রে পরিণত হুইতে পারে, তেমনি উভয়রোগ হইতেই পিড়কার উৎপত্তি হইতে পারে, স্থতরাং মেহরোগের প্রথম অবস্থায়ই পিড়কা উৎপন্ন হইতে না পারে, তল্জক একটি ফলপ্রদ ঔষধ পৃথক প্রয়োগ করা উচিত। এই কারণেই ভারোধাদি- চুর্ণ ব্যবস্থা করা হইয়াছে। ইহা যেমন মেহ ও বছমুত্র বিনাশক, তেমনি পিড়কার প্রতিষেধক। প্রথেহ পিড়কা দশ প্রকার, তন্মধ্যে নয় প্রকার</p>
+<p>আয়র্ক্বেদ-শিক্ষা। ৯৩৪ অসাধ্য না হইলেও কণ্টসাধ্য বা কণ্টে আরোগ্য হয়, কিন্তু বিদ্রধি নামক পিড়কা অসাধ্য বলিলেও অত্যুক্তি হয় না। বক্ষ্যমাণ বিদ্রধি নামক রোগে তাহার লক্ষণ ও চিকিৎসা পৃথক বর্ণিত হটবে। পিড়কা বহির্গত হইলে, সোমরাজীলেপ, বা উড়ম্বর লেপ তত্বপরি প্রয়োগ করিবে ও শারিবাদি ৰুখি সৰুলে এবং তাগ্ৰোধান্চিৰ্ণ বৈকালে সেবন করিতে দিবে। এই সকল ঔষধেই সাধারণতঃ পিড়কা বিনষ্ট হয়, কিন্তু উহাদ্বারা স্থায়ী ফললাভ না হইলে, রহৎ আমান্বত বা পঞ্চতিক্রন্বতণ্ড গুরু ব্যবস্থা করা যাইতে পারে। এই হুইটি ত্বত যেমন প্রমেহাদি রোগনাশক, তেমনি পিড়কানাশক, বক্তহুষ্টি- নাশক, কোষ্ঠলোধক ও স্থায়ী ফললাভের উৎক্ঠ ঔষধ। প্রমেহরোগে যেসকল ধাতুখটিত ঔষধ ব্যবস্থা তরা হইয়াছে, সেই সকল ঔষধেরও পিড়কা ও রক্তহুষ্টি প্রভৃতি নাশ করিবার শক্তি অসাধারণ।</p>
+<p>কার্ববঙ্গল ও বযেল।</p>
+<p>ডাক্তারেরা বলেন,—ডায়াবিটিন হইতে হুই প্রকার স্ফোটকের উৎপত্তি হয়। ১। কার্লিকল। ২। বয়েল।</p>
+<p>কার্ব্বস্কলের লক্ষণ। কার্ব্বস্কল ত্রণ-শোপের তায় উৎপন্ন হয়, অনস্তর ক্রমশঃ উহার নিমন্ত ত্বকে প্রদাহ বিস্তৃত হয় এবং সেই পীড়িতস্থান কঠিন, বেদনাযুক্ত ও সটান হয়। পরে ত্বক্ ক্রমশঃ ক্ষীত এবং উচ্চ ও ধূমবর্ণ হইয়া উঠে। ত্রণ গলিত হইলে, উহা হইতে অত্যল্প পৃষ নির্গত হয় ও কতকগুলি ছিত্ত দেখা যায় এবং ঐ ছিত্তের মধ্যেও ত্রণের উপরে পচ্লা সঞ্চিত থাকে। কোন কোন কাৰ্বৰুল কতকস্থানে বিস্তৃত হইয়া স্থপিত থাকে, আবার কোন কোনটি ক্রমশঃ চতুর্দ্দিকে বিস্থৃত হয় এবং তাহার মাংদাদি কোমল অংশসকল বিগলিত হইতে থাকে। এই অবস্থা হইতে নালীখাও হইতে পারে। ইহা শরীরের মাংসলস্থানে উৎপন্ন হইতে পারে , কিন্তু সচরাচর পৃষ্ঠে, গ্রীবায় ও নিতম্বে উৎপন্ন হইতে দেখা যায়। পৃষ্ঠদেশে হইলে বাঙ্গলায় তাহাকে পঠত্রণ এবং গ্রীবার হইলে মাড়মাওড়া কহে। মুখমণ্ডলে হইলে, অত্যস্ত মারাত্মক হইয়া পডে।</p>
+<p>বয়েল। ইহা এক প্রকার স্ফোটক, দেখিতে ধুম্রবর্ণ ও প্রশন্ত, কিন্ত</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>206 ৰধনও কখনও রথের চূড়ার তান্ন তীক্ষাগ্র দৃষ্ট হয়। ইহাতে বেদনার আধিক্য ধাকে এবং অল্প অল্প করিয়া পৃষ উৎপন্ন হয়। উহা উৎপন্ন হইলে শীঘ আরোগ্য হয় না; পরস্তু উহা ৬৯ হইতে না হইতে আবার কয়েকটি নুতন উলাত হইয়া থাকে। এই ক্ষোটকের আরম্ভে উহার উপরে একটি লোম দৃষ্ট হইয়া থাকে, তাহা উৎপাটন করিলে অনেক সময়ে বেশ উপকার হয়। ইহা সচরাচর স্বয়ং বিদীর্ণ ৼইয়া যায়। রক্তপ্রধান শরীরে বা যুবকদিগের শরীরে ইহার প্রাবল্য দৃষ্ট হয়। গ্রীশ্বকাল প্রায়শঃ ইহার উৎপত্তির সময়।</p>
+<p>কখনও কখনও ইহা সংক্রামক হইয়া উঠে। ইহাকে কেহ কেহ ম্যাঙ্গোবয়েল অর্থাৎ আমফোডা নায়ে অভিতিত করেন।</p>
+<p>আয়ুর্ব্বেদোক্ত দশবিধ পিড়কার মধ্যে কোন কোন্টির সহিত কার্ব্বক্ষল ও বয়েগ নামক স্ফোটকের সাদৃশ্য আছে, তাহার নির্দেশ করা হুরহ। বল্লীক- নামক স্ফোটকের সহিত কার্ব্বস্থলের অনেক সাদগ্র থাকিলেও কিঞ্চিৎ বিভিন্নতা আছে। বল্মীক বিদর্শের ভায় চলিয়া বেড়ায় আয়ুর্ব্বেদে এইরপ কথিত হইয়াছে, কিন্তু কাৰ্ব্যঙ্গল চহুৰ্দ্দিকে বিস্তৃত হইলেও অন্সত্ৰ গমন করে না। বিদর্পের গতি চই প্রকার। ১। কোন একটি স্থানে স্ফোটক হইলে. তাহা ক্রমশঃ চতুর্দ্ধিকে বিস্তুত হওয়া। ২। কোন একটি স্থানে স্ফোটক হইলে, অবিলম্বে তৎলক্ষণ ও আরুতিবিশিষ্ট ক্ষোটকের অন্তান্সস্থানে উৎপত্তি। কার্ব- ঙ্কল প্রথম প্রকারের গতিবিশিষ্ট। বল্গীক যদি কার্বস্কলের ন্যায় গতিবিশিষ্ট হয়, তাহা হইলে, উভয় একই ব্যাধি।</p>
+<p>• পিড়কারোগে—ঔষধ।</p>
+<p>সোমরাজীলেপ। মেহরোগে ক্ষুদ্র ক্ষুদ্র পিড়কা উৎপন্ন হটলে, এই লেপ বোগীব বোগ স্থানে লাগাইবে। সোমরাজী লেপ। সোমরাজী বীজ গোমত্রসহ বাটিয়া লাগাইবে।</p>
+<p>শারিবাদি কাথ। মহরোগে পিড়কা উৎপন্ন হইলে, এই কাধ প্রত্যহ প্রাতে রোগীকে পান করিতে দিবে। শারিবাদি কাথ। গ্রামালতা, অনন্তমুল, কিস্মিসৃ, তেউড়ী, সোণামুখী, কটুকী, হরীভকী, বাসকহাল, নিমহাল, হর্দ্রিলা, দারুহরিলা ও গোক্ষুর; এই সকল জব্য সমভাগে মিলিত ২ তোলা, জল ৩২ তোলা, শেষ ৮ তোলা।</p>
+<p>আয়র্কেদ-শিক্ষা। ৯৩৬</p>
+<p>মুদ্যাপর্ণ্যাদি কাথ। মেহরোগে পিড়কা উৎপন্ন হইলে, এই কাধ বোগীকে সেবন করিতে দিবে। युकापर्यापि कांध। युगांधी, यांगांगी, ट्रिडेडी यून, त्यांचान, मंडी, विखांत्रक्वीव, नीन- বুক্ষের ৰূল, এলাইচ, হরীতকী, শ্যামালতা, অনস্তমূল ও লবল ; ইহারা সমভাগে মিলিত ২ তোলা. জল ০২ তোলা. শেষ ৮ তোলা।</p>
+<p>বৃহৎ শ্যামান্নত। মেহরোগে পিড়কা উৎপন্ন হইলে, এই গ্নত রোগীকে সেবন করিতে দিবে। ইহাগারা যেমন পিড়কা বিনষ্ট হয়, তেমনই নানাবিধ মেহ, মধ্যেহ, বাতরক্ত,শুক্রক্ষয়, প্রস্রাবের সহিত রক্ত নির্গত হওয়া, ছদ্রোগ এবং ব্লুসরক্তাদি ধাতুক্ষয় প্রভৃতি উপসর্গও প্রশমিত হুইয়াথাকে। অন্থপান- উষ্ণহয়। বৃহৎ শ্যামান্মত। গ্ৰামুত /৪ সের। কল্কদ্রবা-শ্যামালতা, হরীতকী, আমলকী, বহেড়া, বেড়েলা, পল্মকাষ্ঠ, ভূমিকুমাও, নীলোৎপল, জীবক, ঋষভক, মেদ, মহামেদ: কাকোলী, ক্ষারকাকোলী, ঋদ্ধি, বৃদ্ধি, যষ্টিমধু, অখগন্ধা, শতমূলী, বন্যমানী, ছরিছা, দারু- হরিদ্রা, মঞ্জিষ্ঠা, খেতচন্দন, রক্তচন্দন, কিস্মিস্, গান্ধাইল, উঠ ও কট কা; ইহাদের প্রত্যেকে ২ তোলা। কাথ্যদ্রব্য-শ্যামালতা /২ সের, জল ১৬ সের, শেষ /৪ সের। শত- মলীর রস /৪ সের, ইক্ষরস /৪ সের ও ভূমিকুর্মাণ্ডের রস /৪ সের। ছাগদ্রর /৪ সের। যথা- নিয়মে মৃত পাক করিয়া ছাকিয়া লইবে। মাত্রা—অর্দ্ধতোলা হইতে ছই তোলা।</p>
+<p>মেহরোগে এতদ্তির আরও উপদর্গ উপস্থিত হয়, কিন্তু তাহা বিবল, সরচরাচর দৃষ্ট হয় না। মেহরোগে মুত্রকুদ্ধতা প্রায়শঃ উপস্থিত হয়, যে সকল ঔষণ বর্ণিত হইল, তাহাতেই মৃত্রকচ্ছতা বিনষ্ট হইতে পারে, কিন্তু যদি পৃথক চিকিৎসার আবশ্যকতা হয়, তবে বক্ষ্যমাণ মৃত্রকুজ্বরোগের ন্যায়, চিকিৎসা করিবে। মুচ্ছা উপস্থিত হইলে, মুচ্ছারোগ চিকিৎসার তায় ঔষধ ব্যবস্থা এবং রোগীর চৈতন্ত সম্পাদন করিবে। মেহযোগে যে সকল উপসর্গের চিকিৎসা পৃথক বার্ণিত হইবে, সেই সকল উপসর্গ প্রায়শঃ সর্বাদা উপস্থিত হইয়া থাকে।</p>
+<p>মেহ, মধুমেহ ও পিড়কারোগে-পথ্যাপথ্য।</p>
+<p>পথ্য। পুরাতন শালিতগুলের অন্ন, কুলথকলায়,মুগ, অড়হর ও ছোলার ড়াইল, তিলের বড়া, চড় ই, পায়রা, শশক, ডিতির, লাব, ময়ুর, এণ, বর্ত্তক</p>
+<p>প্রমেহরোগ-চিকিৎসা।</p>
+<p>209 প্রভৃতির মাংস্যুষ, শব্দিনা, পটোল, করলা, উচ্ছে, কাঁকুড়, ডুমুর, কাচকলা, মোচা প্রস্কৃতির তরকারী, থৈ, পুরাতন মন্ত্র, যবমণ্ড, ঘোল, তাল, রহতীফল, কয়েৎ বেল, কেন্ডর, পানিফল, খেজুর, জাম, বেদানা, দাড়িম, আঙ্গুর, পেন্তা, পৰুকদলী ও গাব প্ৰভৃতি ফল মেহ, মধুমেহ ও পিডুকারোগে স্থপথ্য। এতদ্তির হরীতকী, আমলকী, বহেড়া, শতমূলী, আমলকী প্রভৃতি সিদ্ধ করিয়া চিনির রদের পরিবর্ত্তে মধুর রসে ভিজাইয়া মোরন্বা করিয়া খাওয়া যায়। ভিক্ত কথায়রস্বিশিষ্ঠ সমস্ত দ্রব্য, অত্যধিক ভ্রমণ ও ব্যায়াম বা শারীরিক পরিশ্রম এই রোগে স্থপথ্য।</p>
+<p>চিস্তাশীল ব্যক্তিদিগের পক্ষে শারীয়িক পরিশ্রম অধিক উপযোগী। কেবল বসিয়া থাকা বা অলসভাবে কালযাপন অনেকস্থলে এই রোগের উৎপত্তির কারণ, স্নুতরাং রোগের নিদান পরিবজ্জন স্কাগ্রে আবশ্যক। এ দেশের কত চিন্তাশীল স্থসন্তান যে শারীরিক পরিশ্রমের অভাবে মধুমেহ রোগে আক্রান্ত হইয়া অকালে মৃত্যুমুখে পতিত হইয়াছেন, তাহার ইয়ন্তা করা যায় না। এই রোগে হুন্ধ উপকারী নহে, তবে মাখনতোলা হুন্ধ বা খোল ব্যবস্থা করা যায়। পাঠা ও মুরগী প্রভৃতির মাংদের যুষ এ রোগে অত্যধিক উপকারী। মাংস ভোজন করিলে, শর্করার পরিমাণ শীঘ্র কমিয়া যায়। মধু এই রোগে একটি সর্বশ্রেষ্ঠ পথ্য, কিন্তু পুরাতন হইলেই ভাল হয়, তদভাবে নৃতনও দেবন করা যায়। ডাফ্টারেরা মধুমেহ রোগে মধুর- দ্রব্য বা খেতসারবিশিষ্ট দ্রব্য মাত্রেই এমন কি ভাত, আটা, ময়দা, স্থজি পৰ্য্যন্ত কুপথ্য বলিয়া নিৰ্দেশ করেন, আয়ুর্ব্বেদের মত ঠিক ডদ্রণ নহে। আয়ুর্ব্বেদ-মতে মধু বা পুপজাতীয় শর্করা সন্বলা অপকারী নহে। এই রোগের পথ্যাপথ্য ও সোমরোগের পথ্যাপথ্য একই। বিস্তারিত পথ্যাপথ্য সোমরোগে ডঙ্গা।</p>
+<p>অপথ্য। নৃতন তঙ্লের অল্ল, হৃধ, দৰি, মৈথুন, তৈল বা তৈল দারা সম্ভলিত দ্রব্য, ম্বত, গুড়, চিনি, ইক্ষু, বিরুদ্ধ ভোজন, রোহিত ও মাগুর- ব্যতীত অন্তান্ত মৎস্ত, চুৰিত জন এবং মধু, পাকাকলা, মধুর ও অন্নরস<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">2</a></sup></p>
+<p>আয়র্কেন-শিক্ষা। 2010 কুপথ্য। সর্বদা বসিয়া থাকা, পরিশ্রম না করা ও দিবা-নিদ্রা এই রোগে বৰ্জন করা সর্বতোন্ডাবে কর্ত্ববা।</p>
+<p>গনোরিয়া বা ওপ্রপদর্গিক মেহরোগ—</p>
+<p>চিকিৎস। ।</p>
+<p>গনোরিয়া এবং মেহরোগের সাধর্ম্মা ও বৈধর্ম্মা।</p>
+<p>গনোরিয়া আধুনিক ব্যাধি। চরক ও স্থশ্রুত সংহিতায় এ রোগের উল্লেখ নাই। সিফিলিসের ত্যায়, ইহাও সবিষ ও সংক্রামক, পরস্ত পুণ্যভূমি ভারতবর্ষের রোগ নহে, ইয়রোপে উৎপন্ন ও তদ্দেশাগত ব্যাধি। আয়ুর্ব্বেদে বিংশতিপ্রকার মেহরোগের উল্লেখ আছে এবং তাহার নিদান ও চিকিৎসা বর্ণিত হইয়াছে, কিন্তু গনোরিয়ার উল্লেখ নাই। চরক স্কুশ্রতাদি মুনিগণের প্রাত্বভাবকালে, ভারতবর্ষে এই রোগের অন্তিত্ব থাকিলে, সন্তবতঃ তাঁহারা গনোরিয়ার লক্ষণের উল্লেখ করিয়া একবিংশতি প্রকার মেহরোগের সংখ্যা নির্দ্দেশ করিতেন। কেহ কেহ এই রোগকে পিত্তদ্ধ মেহরোগ নামে অভিহিত করেন, কিন্তু গনোরিয়া পিত্তক মেহ নহে। কেবল পিত্তক মেহরোগের সহিত গনোরিয়ার উপদর্গের অর্থাৎ দাহ প্রভৃতির কিঞ্চিৎ সাদশ্য আছে মাত্র।</p>
+<p>মিহধাতু,-ক্ষরণে এই অর্ধে মৃত্রনালীর ক্ষরণধর্মযুক্ত ব্যাধিমাত্রই মেহ- রোগ-মধ্যে পরিগণিত, স্থতরাং গনোরিয়াও মুত্রনালীর ক্ষরণধর্মযুক্তব্যাধি, এই জক্ত উহাকে মেহ-মধ্যে নিবেশ করা যায়, কিন্তু তথাপি গনোরিয়া যে সম্পূর্ণ পৃথকব্যাধি, ইহা স্বরণ রাখা উচিত। অতিরিক্ত শুক্রাদিক্ষর প্রভৃতি নানা কারণে মেহ উৎপন্ন হয়, কিন্তু এই রোগের উৎপত্তির কারণ ক্রসংসর্গ। মেহ নির্স্নিষ, কিন্তু ইহা সবিষ ও সংক্রামক। তদ্বাতীত গনোরিয়া ও মেহ এই উভয় রোগের নিদান ও লক্ষণাদি সম্পুর্ণ স্বতন্ত্র, মেহ অপেক্ষা সিফিলিদের সহিত বরং ইহার ষথেষ্ট সোসাদৃত্র বর্ত্তমান, এমন কি -- উভর প্রায় একই জাতীয় ব্যাধি বলিলেও অত্যুক্তি হয় না, কারণ গণোরিয়াও সবিব ও সংক্রামক এবং সিফিলিসও সবিষ ও সংক্রামক। সিফিলিগও দুবিত সহবাসের ফলে</p>
+<p><em>Scan pages 39–72 of the <a href="https://archive.org/details/20260811_20260811_1947">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p63-1">
+<p>ভূমুরচুর্ণ ও মধু বা মোচার ফুলের কাথ। कालपूर्वाटखत्रम । (नोश, राष्ट्र, खा ७ त्रमत्रिकृत अर्डारक &gt; (डाना धरः आमिः ।• खाना, আফিং জলে ডিজাইয়া তদ্ধারা মন্দন করিয়া ১ রতি বটী করিবে।&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>বিশিষ্ট ফল ব্যতীত অন্তান্ত মিষ্টদ্রব্য বিশেষতঃ গুড় ও চিনি মারা প্রস্তুত ম্তৰা এবং লবণৱসবিশিষ্ঠ দ্ৰীবা ও অভিযান্দি বা পিতত-বস্থক দ্ৰব্য এই রোগে&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: আয়ুর্বেদ-শিক্ষা চতুর্থ খণ্ড">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+আয়ুর্বেদ-শিক্ষা চতুর্থ খণ্ড
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. গনোরিয়া বা ঔপসর্গিক মেহরোগ-চিকিৎসা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. গনোরিয়া বা ঔপসর্গিক মেহরোগ-চিকিৎসা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

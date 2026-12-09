@@ -1,0 +1,998 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-20260811-20260811-1947-text/chapter-35.html">
+<link rel="prev" href="chapter-34.html">
+<link rel="next" href="chapter-36.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>32. স্ত্রীরোগ-চিকিৎসা - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#321-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+32. স্ত্রীরোগ-চিকিৎসা
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্বেদ শিক্ষা (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-শিক্ষা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-শিক্ষা চতুর্থ খণ্ড
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রমেহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. গনোরিয়া বা ঔপসর্গিক মেহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. সোমরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. মূত্রকুচ্ছরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. মূত্রাঘাত-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. অশ্মরীরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ব্রণ-শোথ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ত্রণরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. বিদ্রধি-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. বিসর্প-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. স্নায়ুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বিস্ফোটক-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. পিউকা-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ত্বকরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. মসূরিকা-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. রসন্থামসুরি-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. রোমান্দ্রী-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. কুষ্ঠরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. পিত্তরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. কফরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. শিরোরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. চক্ষুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. কর্ণরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. নাসারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. ওষ্ঠরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. দন্তরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. দন্ত-বেষ্টরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. জিহ্বারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. তালুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. গলরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. সর্ব্বসররোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+32. স্ত্রীরোগ-চিকিৎসা
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-35.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+32. স্ত্রীরোগ-চিকিৎসা
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#321-" class="md-nav__link">
+<span class="md-ellipsis">
+32.1 স্ত্রীরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. সূতিকারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. শিশুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. শয্যামূত্র-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. বিষ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. রসায়ন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. বাজীকরণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. বীর্য্যন্তন্ত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ধাতুদোর্ব্বল্য-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. কামোন্মাদ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. ক্লীবতা বা ধ্বজভঙ্গ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#321-" class="md-nav__link">
+<span class="md-ellipsis">
+32.1 স্ত্রীরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-32-">Chapter 32: স্ত্রীরোগ-চিকিৎসা<a class="headerlink" href="#chapter-32-" title="Permanent link">&para;</a></h1>
+<h2 id="321-">32.1 স্ত্রীরোগ-চিকিৎসা<a class="headerlink" href="#321-" title="Permanent link">&para;</a></h2>
+<p>স্ত্রীরোগ-চিকিৎসা</p>
+<p>2209 করিতে দিবে। আহর থাকিলে নবজ্ঞরের ক্রায় পথ্য দিবে। দাঁত নড়িলে কিন্থা দন্তরোগ বা দন্তবেষ্টরোগে গরমজল পান করিতে দিবে, অন্তাত মুখ- রোগে ঠান্ডা জলে কপূর্র মিশ্রিত করিয়া তাহা পানের ব্যবস্থা করিবে।</p>
+<p>অপথা। অমদ্রব্য, মাগুর ব্যতীত অন্ত মৎস্য, সক্ষলভূমিজাত প্রাণীর भारत, मधि, 5%, ७७, भाषकनारे, क्रक, कठिन अतर (मंध-तर्कक जता (छाकन ও দিবানিদ্রা প্রভৃতি কারণে মুখরোগ উৎপন্ন হয়, স্নতরাং রোগোৎপাদক এই সকল কারণ পরিবজন করা অবগ্রই কর্ত্তব্য, নচেৎ রোগোপশমের আশা করা রথা। মুখ-রোগে ন্নান এবং দস্ত ও দন্তবেষ্টরোগে দাঁতনকাঠী দ্বারা দস্ত-মার্জনা করা এবং মাংসের যুষ ব্যতীত মাংসাহার ও কঠিন দ্রব্য চর্বাণ কর্ত্বব্য নহে।</p>
+<p>স্ত্রীরোগ-চিকিৎসা।</p>
+<p>( স্ত্রীজননেন্দ্রিয়।)</p>
+<p>কামাদ্রি, ভগ, ভগদ্বার, ভগাক্বর, ভগোষ্ঠ, যোনি, যোনিমুখ, মৃত্র-মলী, ন্ধরায় ও ডিম্বাশর, এই কয়েকটির সমষ্টিতে স্ত্রীঙ্গননেন্দ্রিয়ের অবয়ব গঠিত। স্ত্রীধননেন্দ্রিয়ের অবস্থান, আরুতি ও ক্রিয়া প্রভৃতি বুঝাইবার নিমিত্ত উহাকে ছই অংশে বিভক্ত ও হুই নামে অভিহিত করা হয় ;---বহির্ভাগ বাহুজননেক্রিয় ও অন্তর্ভাগ অন্তর্জননেল্রিয়।</p>
+<p>বাহ্জননেন্দ্রিয়। কামাদ্রি, ভগ, ভগাছুর, ব্বহৎ ওষ্ঠধয়, মৃত্র-ননী, সতীচ্ছদ ও যোনি ইহারা বাহু-জননেন্স্রিয় নামে অভিহিত।</p>
+<p>অন্তর্জননেনিদ্রা। ডিম্বাশয়, জরায়ু এবং জরায়ুর উদ্ধাংশে অবস্থিত নালীৰয় অন্তৰ্জননেন্দ্ৰিয় নামে অভিহিত।</p>
+<p>কামাদ্রি। ভগদারের উর্দ্ধাংশ কামাদ্রি নামে অভিহিত। ইহা পশ্চাৎ দিকে বিস্তৃত, এইস্থানে যৌবনকালে লোম উপত হয়।</p>
+<p>যোনি। বাহু ল্লী-চিহ্ন বা তগ হইতে জ্বায়ু পৰ্য্যস্ত ক্ৰমপ্ৰদেৱণশীল- ছিত্র যোনি নামে অভিহিত। এই ছিত্রের বহির্ণারকে ভগবার বা যোনি- ষার কহে।</p>
+<p>้รุง</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 7502</p>
+<p>বৃহৎ ওঠ্ঠদ্বয়। ইহা ভগদারের ছই পার্খে অবস্থিত। ভগের চুই ধার দিয়া যে হুইটি চর্ম্বের ভাব্ব গিয়াছে তাহাই বৃহৎ ওষ্ঠম্বয় নামে অভিহিত। ইহার উপরে অৱ লোম উঠে। সুস্থকায়া যুবতীদিগের বৃহৎ ওষ্টদয় বৃঢ় কিন্তু ব্ৰদ্ধাও ক্ষীণা জ্রীদিগের শিখিল।</p>
+<p>ক্ষুদ্র ওষ্ঠবয়। ক্ষুদ্র ওষ্ঠদন্ন শৈলিক ঝিল্লীর ভাজ দারা নির্শ্বিত ও বৃহৎ ওৰ্চদয়ের অন্যন্তর ভাগে অবস্থিত। তুইদিকের ক্ষুদ্র ওষ্ঠদ্বয় যোনিলিঙ্গ অর্থাৎ ভগান্ধরের সম্মধে আসিয়া মিলিত হইয়াছে। বাল্যকালে ক্ষুদ্র ওষ্ঠবয় বৃহৎ ওষ্ঠদ্বয় অতিক্রম করিয়া বাহির হইয়া পডে।</p>
+<p>ভগাস্কর সম্ব বৃহৎ ওষ্ঠবয় যেন্থলে মিলিত হইয়াছে, তাহার সনি- কটে ভগান্ধুর বা যোনিলিঙ্গ অবস্থিত। ইহা দেখিতে কিয়দংশে পুংজননে- লিদ্যের কায়।</p>
+<p>মত্র-মলী। যোনিমুখের কিঞ্চিৎ উর্দ্ধে একটি রজ্জুর ভায় মৃত্রনালী অবস্থিত। মৃত্রনালীর নিয়ে যোনিদ্বার বা যোনিমুখ।</p>
+<p>যোনিপটহ বা স্ত্রীচ্ছদ। বাল্যকালে যোনিমুখ একটি পাতলা আবেরণ হারা আরত থাকে, ইহাকে যোনিপটহ বা সঙীচ্চদ কহে। সচরাচর পুরুষ-সংসর্গ ছারা ইহা ছিল হয় এবং প্রসবের পর ধ্বংস হইয়া যায়, কিন্তু কাহারও কাহারও উহা কাটিয়া দিতে হয়, নচেৎ পুরুষ সহবাস করিতে পারে না ৷</p>
+<p>জরায়। ইহাই গর্ভাশয়। ইহা পেয়ারা বা পেপের ক্তায় আরুতি- বিশিষ্ট এবং বন্তিদেশে মৃত্রাশয় অর্থাৎ ব্লাডার ও সরলান্ত্রের মধ্যস্থলে অবস্থিত। • পুরুষের শুরু ও স্ত্রীলোকের আর্ত্তবদংযোগে এই যন্ত্রের মধ্যে জ্রনের উৎপত্তি ও ব্লিছিয়।</p>
+<p>ডিন্থাশয় বা অণ্ডাশয়। জরায়ুর ছই পার্শ্বে ছইটি অণ্ডাশয় অবস্থিত, ইহারা দেখিতে ডিম্বের ক্রায়। ঝতুকালে ইহার আকার বর্দ্ধিত হয়, পরস্তু গৰ্বাবস্থায় প্ৰায় বিগুণ বাডে।</p>
+<p>যোনি ও ভগ। যোনিপটহ বা সভীক্ষণ যে স্থানে অবস্থিত,</p>
+<p>স্ত্রীরোগ-চিকিৎসা</p>
+<p>3200 তাহাই যোনিমুখ, উহার উর্দ্ধাংশ যোনিদার বা ভগষার নামে অভিহিত। যোনিপটহ বা সতীচ্ছদ ছিল্ল হইলে, যোনিমুখ, ও ভগন্বার বা যোনিন্বার মিলিত হ'ইবা যায়।</p>
+<p>স্ত্রীজননেন্দ্রিয়ের রোগ।</p>
+<p>উদাবর্ত্তার লক্ষণ। যোনি হইতে ফেনাবিশিষ্ট রক্ত অতিশয় কণ্টের পহিত নির্গত হইলে, তাহাকে উদাবর্ত্তা কহে। ১।</p>
+<p>বন্ধার লক্ষণ। আর্ত্তি নষ্ট হইলে, সম্ভান উৎপন্ন হয় না, ইহার নাম বস্কাগ । ২ ।</p>
+<p>বিপ্লৃতার লক্ষণ। যোনিতে সর্বদা বেদনা থাকিলে, তাহাকে বিপ্লতা কহে। ৩।</p>
+<p>পরিপ্ন তার লক্ষণ। সৈথুন-কালে যোনিতে বেদনা হইলে, তাহাকে পরিপ্লতা কহে। : ।</p>
+<p>বাতলার লক্ষণ। এই রোগে যোনি কর্কণ, স্তর এবং যোনিতে শূল ও স্টিবিদ্ধবৎ ৫বদনা হয়। উক্ত চারি প্রকার যোনিরোগেও যোনিতে বেদনা হয়, কিন্তু এই রোগে বেদনা বেশী হইয়া থাকে।৫।</p>
+<p>লো হিতক্ষয়ার লক্ষণ। এই রোগে যোনি হইতে আলার সহিত বক্ষ নির্গত হয়।৬।</p>
+<p>প্রস্রংসিনীর লক্ষণ। এই রোগে যোনি স্বস্থান ভষ্ট হইয়া পতিত ও সঞ্চালিত হয় বলিয়া ব্যোগিণী অতি কন্টে সন্তান প্রসব করে। ৭।</p>
+<p>বামিনীর লক্ষণ। এই রোগে যোনি হইতে বায়ুর সহিত রক্ত মিশ্রিত ওক্র নির্গত হয় ৮।</p>
+<p>পুত্রেত্মীর লক্ষণ। এই রোগে গর্ভদঞ্চার হয়, কিন্তু রক্তজ্ঞাব হইয়া তাহা পাত হয়।</p>
+<p>পিত্তলার লক্ষণ। এই যোনিতে অত্যন্ত দাহ হয় ও যোনি পাকে এবং রোগিণীর অত্যস্ত জ্বর,হইয়া থাকে। উক্ত গোহিতক্ষয়াদি চাঁরি- ধ্বকার যোনিরোগও পৈত্তিক লক্ষণ যুক্ত।</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। 3220</p>
+<p>অত্যানন্দার লক্ষণ। এই রোগে আক্রান্ধা রমণী মৈথুনে সম্ভোষ- লাভ করে না।</p>
+<p>কর্ণিনীর লক্ষণ। শেলার প্রকোপ ও রক্তদোষ বশতঃ যোনিতে মাংস- গ্রন্থি জন্মিলে, তাহাকে কর্ণিনী কহে।</p>
+<p>অচরণার লক্ষণ। বৈথুনের সময়ে পুরুষের শুক্র পতনের পূর্ব্বে স্ত্রীর রজো নির্গত হইলে, তাহাকে অচরণা যোনি হহে। এই যোনি বীজ বা শুক্র গ্ৰহণে অসমৰ্থা।</p>
+<p>অতিচরণার লক্ষণ। এই রোগে যোনিতে শ্রেত্বনিত কণ্ড উৎপন্ন হয় বলিয়া স্ত্রী অতিশয় মৈথুনপ্রিয়া হইয়া থাকে।</p>
+<p>শ্লেম্মলার লক্ষণ। এই রোগে যোনি পিচ্ছিল, কণ্ড যুক্ত ও শীতল হয়। অন্ত্যানন্দা হুইতে অন্তিচরণা পর্য্যস্ত চারি প্রকার যোনিরোগেও শ্লেমার প্রকোপ বর্ত্তমান থাকে।</p>
+<p>ষঞ্জীর লক্ষণ। এই রোগে আক্রান্তা স্ত্রীর ঋতু হয় না, তুন অক্ল উদ্যাত হয়, এবং মৈখুন-কালে যোনি কর্কশ বোধ হয়।</p>
+<p>অঞ্জিনীব লক্ষণ। বালিকার হুন্দ্রছিদ্র যোনির মধ্যে অপেক্ষাক্লত ন্থলশিশ প্রবিষ্ট করাইলে, এই রোগ জন্মে। এই রোগে যোনি অণ্ডের তায় লম্বমানা হয় বলিয়া ইহাকে অণ্ডিনী কহে ।</p>
+<p>বিরতার লক্ষণ। রুংৎ ছিদ্রবিশিষ্ট বোনিকে বিরুতা কংহ।</p>
+<p>সুচিবক্তার লক্ষণ। হুল্ম ছিদ্রবিশিষ্ট যোনিকে হুচিবক্তা কছে।</p>
+<p>সান্নিপাতিক যোনিরোগের লক্ষণ। এই যোনিরোগ ত্রিদোষের প্রকোপ হইতে উদ্ভত ও ত্রিদোবের লক্ষণ বিশিষ্ট হয়।</p>
+<p>ষণ্ডী হইতে হুচিবক্তা গঁপৰ্য্যন্ত চারি প্রকার যোনিরোগেও ত্রিদোষের প্রকোপ-লক্ষণ প্রকাশ পায়।</p>
+<p>বোনিরোগের অসাধ্য লক্ষণ। ষ্ণ্ডী হইতে সান্নিপাতিক পর্যন্ত পাঁচ প্রকার যোনিরোগ অসাধ্য।</p>
+<p>স্বীরোগ-চিকিৎসা।</p>
+<p>2522</p>
+<p>যোনিকন্দ।</p>
+<p>वाछिक (यानिकत्मत लुक्ष) । रामिक यानिकम क्रम, विवर्ग अवः ফাটা ফটিা দন্ত হয়।</p>
+<p>পৈত্তিক যোনিকন্দের লক্ষণ। পৈতিক যোনিকন্দ রক্তবর্ণ ও দাহ- বিশিষ্ট হয় ও ব্যোগিণীর জ্বর হইয়া থাকে।</p>
+<p>শ্লৈপ্মিক যোনিকন্দের লক্ষণ। দৈশ্বিক যোনিকন্দ তিল বা অতসী- পুল্পের তায় দৃষ্ট হয় এবং উহাতে কণ্ডু উৎপন্ন হইয়া থাকে।</p>
+<p>সান্নিপাতিক যোনিকন্দের লক্ষণ। ত্রিদোষোৎপন্ন যোনিকন্দে ত্রি- দোষের লক্ষণ মিলিতভাবে প্রকাশ পায়।</p>
+<p>প্রদার।</p>
+<p>প্রদরের সামান্য লক্ষণ। সর্বপ্রকার প্রদররোগেই শরীরে ব্যথা হয় এবং বেদনার সহিত ধোনি-দ্বার হইতে রক্তস্রাব হইয়া থাকে।</p>
+<p>বাত্তিকপ্রদরের লক্ষণ। বাতিকপ্রদরে হচিবিদ্ধবৎ বেদনার সহিত রুক্ষ, লোহিতবর্ণ এবং মাংসধীত জলের তায় অথচ অল্প ফেণ্যুক্ত রক্ত- ন্দ্রার হয়।</p>
+<p>পৈত্তিক প্রদরের লক্ষণ। পৈত্তিক প্রদরে পীতবর্ণ, নীলবর্ণ ও রুষ্ণ বর্ণবিশিষ্ট উষ্ণ রক্ত, দাহ প্রভৃতি উপসর্গ ও পৈত্তিক বেদনার সহিত পুন: পুন: আব হয়।</p>
+<p>শৈষ্মিক প্রদরের লক্ষণ। শৈষিক প্রদরে পিন্ছিল, ঈষৎ পাগুবর্ণ ও ধান্ত-ধৌত জলের ক্রায় অথচ অপকরসযুক্ত রক্ত স্রাব হয়।</p>
+<p>সান্নিপাতিক প্রদরের লক্ষণ। সান্নিপাতিক প্রদরে মধু, দ্বত, হরি- তাল অথবা মজ্জার ত্যায় বর্ণবিশিষ্ট অর্থাৎ নানাবর্ণের অথচ শবগন্ধি ও লেহ- যুক্ত রক্ত আব হয়। এই রোগ অসাধ্য।</p>
+<p>প্রদরের অসাধ্য লক্ষণ। প্রদর রোগাক্রান্তা স্ত্রীর সর্বদা রক্তজাব হইলে এবং তৎসঙ্গে পিপাসা, দাহ, মুল্ছা, জর, চুর্বনতা ও রক্ত-হীনতা প্রভৃতি উপদর্গ থাকিলে, তাহার রোগ°অসাধ্য।</p>
+<p>আগ্রর্ক্বেদ-শিক্ষা।</p>
+<p>শ্বেতপ্রদর বা লিউকোরিয়া।</p>
+<p>খেতপ্রদর খতন্ত্র রোগ নহে, রক্তপ্রদর দীর্ঘকাল হায়ী হইলে, , স্তুর্জননে- ন্দ্রিয়ের যন্ত্র সকলের সৈল্লিক ঝিল্লী বা আবরণের কোন অংশ হইতে শ্লেলা, রস বা পৃষসংযুক্ত ক্লেদ যোনিদ্বার হইতে বহির্গত হয়, খেত বা শুক্লবর্ণ স্রাব নির্গত হয় বলিয়া ইহাকে খেতপ্রদর কহে। ইহা যোনিরোগমধ্যে পরিগণিত, অর্ধাৎ ভগ, যোনি, জরায়ু ও ডিম্বাশয়ের পীড়ার লক্ষণরপে প্রকাশ পায়, ঐ সকল যন্ত্রের শ্বৈষ্মিক ঝিল্লী বা আবরক পর্দ্দায় ক্ষত হইলে, তাহা হইতে এই রোগের উৎপত্তি হয়। নানা কারণে খেতপ্রদের উৎপন্ন হইতে পারে ;---রঙ্গঃ দূষিত হইলে যেমন রক্ত প্রদর জন্মে, ইহাও তদ্দপ র জোগ্লষ্টি হইতে উৎপন্ন হইতে পারে, আবার রঞ্জোছটির কারণ হইতে এই রোগ প্রকাশ পায়, তম্বাতীত গর্ভপাত, জননেঞ্জিয় ধৌত বা পরিষ্কার পরিচ্ছন না করা, ঋতৃকালে সঙ্গম, সাধ্যাতীত সঙ্গম, রক্তদোষ, গনোরিয়া, বিরুদ্ধ আহার বিহার বা স্বাস্থ্যতঙ্গ প্রভৃতি নানাকারণে এই রোগ জন্মে। কাহারও বা প্রথমতঃ রক্তপ্রদর হইয়া ঐসকল যন্ত্রে ক্ষত হয় এবং তাহা হইতে পুষের ন্যায় স্রাব হয়, আবার কাহারওবা স্বাস্থ্য-ভঙ্গ হেতু ঐরপ লক্ষণ প্রকাশ পায়। কিন্তু রোগ নান। কারণে উৎপন্ন হইলেও তুইটি বিষয়ের উপর লক্ষ্য রাখিলেই চিকিৎসা চলিতে পারে; স্থানিক অর্থাৎ ক্ষতস্থানের চিকিৎসা ও রজোছটির টিকিৎসা। রঙ্গ দৃষিত হইয়া ক্ষত হইলে, আর্ত্তব শুদ্ধিকর ঔষধ ও যোনিরন্ধে পিচ্কারী প্রয়োগ করিলেই রোগ প্রশমিত হয়। স্বাস্থ্যভঙ্গহেতু বা পিতামাতার গনো- রিয়া সস্তানে সংক্রামিত হইলে. বালিকাদিগেরও কখন কখন এই রোগ জন্মিয়া ধাকে। শ্লৈত্বিক প্রদরও খেতপ্রদর নামে অভিহিত হয়, কারণ খেতবর্ণ স্রাব শ্লৈত্বিকপ্ৰদৱেও হইয়া থাকে।</p>
+<p>বাধক।</p>
+<p>রক্তমান্রী বাধকের লক্ষণ। এই রোগাক্রান্তা স্ত্রীর কোমরে, নাভির নিয়ে ও জনম্বয়ে বেদনা হয় এবং একমাদ বা ভুইমান অস্তর ঋতু হইয়া থাকে পবন্ধ ঐ রমণীর গর্ড-সঞ্চার হয় না।</p>
+<p>স্ত্রীরোগ-চিকিৎসা।</p>
+<p>2220</p>
+<p>ষষ্ঠী বাধকের লক্ষণ। এই রোগে আক্রান্তা রমণীর চক্ষু ও হাত পা বিশেষতঃ যোনিতে জ্বালা উপস্থিত হয় এবং মাদে হুইবার করিয়া ঋতু হয়, পরস্ত ঐ স্রাব লালামিশ্রিত অথচ মলিন দৃষ্ট হইয়া থাকে।</p>
+<p>আল্কর বাধকের লক্ষণ। এই রোগে আক্রান্তা রমণীর দেহের গুরুতা অর্থাৎ ভারবোধ, অধিক রক্তস্রাব ও তচ্ছত গ্রানি বোধ, নাভির নিয়ে বেদনা এবং হাতে পায়ে জ্ঞালা ও শরীর রুশ হয়, পরস্তু ডিন চারি মাস পর্য্যস্ত ঋতু বন্ধ থাকে।</p>
+<p>জলকুমারক বাধকের লক্ষণ। এই রোগাক্রান্ধা রমণীর গর্ভ সঞ্চার হয় কিন্তু গর্ভাবস্থায় উদরে বেদনা, দেহ শীর্ণ ও রক্তহীন হয় এবং গর্ভপাত হয়, পরস্ক রোগিণীর রশ শরীর ও শুনষয় স্থল, ভারবিশিষ্টও বহুকাল পরে ঋতু হয় এবং ঋতুকালে অল্প স্রাব হইয়া থাকে।</p>
+<p>বাধকের কারণ ও সামান্য লক্ষণ। গর্ভপাত এবং ধাতুক্ষয়াদি নানাকারণে বাধক জন্মে, বাধক রোগাক্রান্তা রমণীর গর্ভসঞ্চার হয় না অথবা কচিৎ হইলেও গর্ভপাত হইয়া থাকে, বাধকের ইহাই প্রধান লক্ষণ।</p>
+<p>স্কীরোগ-চিকিৎসা-বিধি।</p>
+<p>ন্ত্রী পুরুষ উভয়জাতির আকারগত অনেক সৌদাদুগু সন্থেও কোন কোন বিষয়ে প্রভেদ বিশ্বমান, তজ্জন্য এমন কতকগুলি রোগ আছে, যাহা কেবল- মাত্র পুরুষেরই হয়, স্ত্রীলোকের হয় না এবং যাহা কেবল স্ত্রীলোকেরই হয়, পুরুষের হয় না। জ্রীজননেজিয়ের রোগ জ্রীদিগেরই হয়, পুরুষের হয় না; আবার পুংজননেন্দ্রিরে রোগ পুরুষেরই হয়, জ্রীদিগের হয় না। জ্রী পুরুষ উভয়েরই স্তন আছে, কিন্তু পুরুষের স্তনরোগ হয় না। স্ত্রীদিগের প্রত্যেক মাদে ঋতুস্রাব হয় বলিয়া মেহ হয় না, তৎসহংশ্রী খেতপ্রদার হয় কিন্তু বিষাক্তমেহ স্ত্রীপুরুষ উভয়েরই হইয়া থাকে। স্ত্রী ও পুরুষের এই প্রকার প্রভেদ বনতঃ স্ত্রীরোগ ও তাহার চিকিৎসা স্বতন্ত্র।</p>
+<p>আর্দ্রির। গুক্র পুরুষের বীজ এবং আর্ত্তব স্ত্রীলোকের বীজ, এই উভয়- বীজ মিলিত হইলে, সন্তান জারা। পুরুষের জ্ঞে যেমন জীবাণু কেতমান</p>
+<p>আয়র্কেদ-শিক্ষা। 32.38 ধাকে, স্ত্রীলোকের আর্ত্তবেও তদ্ধপ জীবাণু ধাকে। ' শুক্র 'এবং আর্ত্তব দূষিত না হইলে, তন্মধ্যস্থ জীবাণু স্বাভাবিক ও বলিষ্ঠ থাকে, সুতরাং তদ্বারা বলবান্ ও সুস্ত সন্তান জন্মে, কিন্তু কোন একটি অসুস্থ, পীড়িত বা নিশ্বেধ হইলে, তদ্ধাৱা জাত সন্ধানও পীড়িত বা নিস্তেজ হয়, এই জন্মই কুঠ, ফিরঙ্গ ও বিষাক্ত মেহ প্রভৃতি কতকগুলি রোগ পিতা মাতার বীজ্ঞদোষ হইতে সম্ভানে সংক্রামিত হইয়াথাকে। বীজের জন্স যেমন ধান্সাদি শস্সসমূহ উৎকৃষ্ট ও সতেজ হওয়া আবেশ্রক, অন্তথা তাল ফদল পাওয়া যায় না, গর্ভধানের জন্তও তদ্রপ সর্ব্বোৎরুষ্ট বীজের আবেশ্রক, বীজ উৎরুষ্ট ও সতেজ না হইলে, বলিষ্ঠ ও স্বস্থ সন্তান জন্মে না, পরন্ত শুক্র ও আর্ত্তব একবারে জীবনীশক্তিহীন হাইলে. তদ্দারা গর্ভসঞ্চার পর্য্যন্তও হয় না, এই জন্স শুক্র ও রঙ্কঃ দুষিত হইলে, তাহা সংশোধিত এবং তন্মধ্যস্থ জীবাণুগুলি অস্থস্থ বা মৃত হইলে, তাহা স্থস্থ বা পুন- জীবিত করা প্রয়োজন। বন্ধ্যা প্রভৃতি বিংশতি প্রকার যোনিরোগ, রক্তপ্রদর, খেতপ্রদর, রক্ষোহলতা, কণ্টরজঃ ও রক্ষোহধিকরোগ এবং বাধক প্রভৃতি স্ত্রীজননেন্দ্রিয়ের সমস্ত রোগ এই আর্ত্তবছটিবশতঃ উৎপন্ন হইয়া থাকে। ল্লীজননেন্দ্রিয়ের ঐ সকল রোগ, যে যে কারণে জন্মে, সেই সেই কারণেই আর্ত্তব দুধিত হয়। প্রথমত: আর্ত্তব দূষিত হইয়া পশ্চাৎ ঐ সকল রোগ জন্ম, স্থতরাং কেবলমাত্র আর্ত্তবছষ্টির চিকিৎসা দ্বারা ঐ সমস্ত রোগই আরোগ্য হইতে পারে। পক্ষান্তরে আর্ত্তর দূষিত হইলেই যোনিরোগ, প্রদর অথবা বাধকের লক্ষণ প্রকাশ পায়, স্থতরাং ঐ সকল রোগের চিকিৎসা করিলে আর্ত্তবন্ধষ্টির চিকিৎসা না করিলেও চলিতে পারে। আহার বিহারাদির অনিয়মে স্বাস্থ্যতথ হইলেও দোষ প্রকুপিত হইয়া আন্তব দুষিত করে এবং পিতামাতার বীৰুদোষ অর্ধাৎ বিষাক্তমেহ ও ফিরঙ্গাদি নানাপ্রকার রক্তদোষ- জনিত রোগ হইতেও আর্ত্তব দুধিত হয়। প্রথমপ্রকারের আর্ত্তবদোষ, আহার- বিহারাদির স্থব্যবস্থাদ্বারা অনায়াসে আরোগ্য হইতে পারে, কিন্তু রক্তদোষ প্রভৃতি কারণে সঞ্চাত আর্ত্তবহৃষ্টি সহজে আরোগ্য হয় না। আর্ত্তব, পুষ্প, রজঃ ও ঋতু প্রভৃতি শব্দ একার্থবোধক। যেমন বায়, পিন্ত ও কফ প্রকুপিত হইয়া অন্তান্ত রোগ উৎপাদন করে, .তন্ধপ উহারা প্রকুপিত হইয়া আবর্ত্তবকে দুষিত করে।</p>
+<p>স্ত্রীরোগ-চিকিৎসা।</p>
+<p>2220</p>
+<p>রজ্বোত্রস্তির লক্ষণ। বায়ুর প্রকোপে আর্ত্তব দূষিত হইলে, তাহা পাকা জামের জায় নীলবর্ণ বা কৃষ্ণবর্ণ দৃষ্ট হয় এবং অবিকালে যোনি ও কোমরে কেনা হইয়া থাকে। পিত্তের প্রকোপবশতঃ পুন্স দূষিত হইলে, তাহা জবাফুল বা•কুস্থম কুলের ভায় রক্তবর্ণ দৃষ্ট হয় 'এবং আর্ত্তব নির্গমনকালে জননেন্দ্রিদ্বে দাহ ও পুনঃ পুনঃ মৃত্রত্যাগ এই সকল লক্ষণ প্রকাশ পাইয়া ধাকে। শ্লেমার প্রকোপে আর্ত্তব দূষিত হইলে, গাঢ অখচ পিচ্ছিল স্রাব অধিক পরিমাণে নির্গত হয় এবং রোগিণীর দেহের জড়তা মূত্ররোধ, আলস্ত, তন্ত্রা ও নিন্দ্রালুতা এই সকল লক্ষণ প্রকাশ পায়।</p>
+<p>শুদ্ধ রজঃ বা আর্ত্তবের লক্ষণ। মাসান্তে একবার ঋতু বা রক্ত- স্রাব হইয়া ক্রমাগত পাঁচ দিন পর্য্যন্ত বর্ত্তমান থাকিলে, রক্তস্রাবে জ্ঞালা যন্ত্রণা না থাকিলে, রক্ত অত্যধিক বা অত্যল্প প্রাব না হইয়া যথাসন্তব আব হইলে এবং ঐ ব্রক্ত পিচ্ছিল ও বিবর্ণ না হইয়া অপিচ্ছিল ও শশকের ব্রক্ত বা লাক্ষার বর্ণের ন্সায় দৃষ্ট হইলে, তাহাকে বিশুদ্ধার্ত্তব বলা যায়। পঞ্চ রাত্রি পর্য্যস্ত ঋতু- স্রাব হওয়া সাধারণ নিয়ম, কিন্তু কাহারও কাহারও যোলদিন যাবৎ অল্প অল্প স্রাব হয়। যে আর্ত্তব ঐরপ লক্ষণযুক্ত হয় এবং কাপড়ে লাগিলে, সেই কাপড় জলে ধৌত করিলে, সহজে দাগ উঠি ও জল নির্মাল রক্তবর্ণ হয়, তাহাই বিশুদ্ধ আর্ত্তব । আর্ত্তবছষ্টির চিকিৎসা করিতে হইলে, বায়ু, পিত্ত ও শ্লেমা ইহাদের মধ্যে কোন দোষ প্রকুপিত হইয়া আর্ত্তব দুষিত করিয়াছে, অগ্রে তাহাই নিরু- পণ করিবে । আর্ত্তব-পরীক্ষার বিধান শাস্তে থাকিলেও পরীক্ষা করিবার নিয়ম আৰু কাল প্ৰচলিত নাই, স্থতরাং অধিকাংশস্থলেই অন্ত উপায়ে বাতাদি- দোষ নির্ণন্ন করিয়া চিকিৎসা করিতে হয়। বেদনা বায়ুর প্রকোপে হয় এবং পিতের প্রকোপেও হয়, কিন্তু উভয়ের লক্ষণ স্বতন্ত্র। বায়ুর প্রকোপে শলানি. দপ দপানি, কনুকনানি, অঙ্গ মোচড়ানি বা ভাঙ্গিয়া যাওয়ার মত ব্যধা হয়। আর্ত্তবচ্নষ্ঠির প্রথম অবস্থায় এরপ বেদনা যোনি ও কটিতে উপস্থিত হয়, কিন্তু রোগ ষতই পুরাতন হইতে থাকে, ততই ক্রমশঃ সর্বাঙ্গে বিস্তৃত হইতে থাকে, পরস্ত অতি পুরাতন হইলে, ঐ অবস্থাতে বাতজনিত নানাপ্রকার ব্যাধি অর্থাৎ বাতব্যাধি উপস্থিত হয়। এই জন্মই প্রদররোগ সাধারণতঃ বাতাধিক ও বাতব্যাধি পরিণামী। ফলতা বায়ুকরু আর্ত্তবহুষ্টিতে এরপ বেদনা এবং আবের</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 2236 অল্পতা ও রক্ষবর্ণতা বা নীলবর্ণতা, এই সকল লক্ষণ প্রায়নঃ বর্ত্তমান থাকে। আর্ত্রব পিওছট হইলে, শোষ ও প্রদাহ এই ছইটি লক্ষণ থাকিবেই: ইহাতে বাতহুষ্ট আৰ্ত্তৰ অপেক্ষা স্ৰাব কিঞ্চিৎ বেশী হয়, কিন্তু চোহা জ্বা- ফুলের ত্যায় রক্তবর্ণ দৃষ্ট হয়। প্রথম অবস্থায় প্রদাহ প্রায়ই, যোনিতে ধাকে, কিন্তু ক্রমশঃ সর্ব্বাঙ্গে বিস্তৃত হয়। আবার শ্লেষ্ণ্রন্থ আর্ত্তবে স্রাব সর্বাপেক্ষা বেশী হয় এবং ঐ স্রাব গাঢ় ও পিক্ছিল হয়, পরস্ত রোগি- ণীর তন্তা, দেহের গুরুতা ও নিদ্রাধিক্য প্রকাশ পায়। এই নিয়মে বায়, পিন্ত ও শ্লেমা এই দোষত্রয়ের কোনটির প্রকোপে আর্ত্তব দূষিত হইয়াছে, তাহা নির্ণয় করিয়া যোনিরোগ, প্রদর ও বাধকের চিকিৎসায় প্রবন্ত হটবে।</p>
+<p>আর্ত্তবছষ্টি রোগে স্বতন্ত্র ঔষধ প্রয়োগ না করিলেও চলে, কারণ আর্ত্তব- দৃষিত হইলে বোনি ও প্রদরাদি রোগ উৎপন্ন হয়, সুতরাং আর্ত্তব দুষিত হইলে, যোনি ও প্রদর রোগোক্ত ঔষধ অবস্থাভেদে প্রয়োগ করিবে। বাতিক, পৈত্তিক ও স্নৈগ্নিক আর্ত্তবন্থষ্টি রোগে নষ্টপুপ্পান্তক রস এবং বৃহৎ শতাবরী- দ্বত বা ফলকল্যাণন্থত প্রয়োগ করিবে। উদরাময় না থাকিলে, ফলকল্যাণ- ন্নত. অশোকন্মত বা কুমারকল্পদ্রমত বাত, পিত ও কফ যে কোন দোষ- জন্স আর্ত্তবহুষ্টিতে প্রয়োগ করা যায়। এতদ্যতীত প্রদর ও যোনিরোগোক্ত নানাবিধ যোগ ব্যবস্থা করা বাইতে পারে। প্রদররোগে যে সকল যোগ ব্যবস্থা করা হইয়াছে, তাহা আর্ত্তবহুষ্টিতে প্রয়োগ করা যায়। রক্তস্রাব বেশী হইলে, তাহা বন্ধ করিবার জ্ব্য রক্তাতীসার, রক্তপ্রবাহিকা, রক্তার্শ ও অধ্যে- গত বক্ষপিতোক্ত যে কোন ঔষধ প্রয়োগ করা যায়, ঐ সকল ঔষধ কেবল রক্তন্দ্রাবরোধক নহে, পরস্ত রক্তশোধক।</p>
+<p>যোনিরোগ। স্ত্রীখননেন্দ্রিয়ের রোগ বিংশতিপ্রকার। উদাবর্তা, বন্ধ্যা, বিপ্লতা, পরিপ্লতা, বাতলা, লোহিতক্ষ্মা, প্রস্থানী, বামিনী, পুত্রত্নী, পিত্তলা. অত্যানন্দা, কর্ণিনী, অচরণা, অতিচরণা, শ্লেগ্নলা, ষণ্ডী, অণ্ডিনী, মহতী, হুচিবক্তা ও ত্রিদোষিণী।</p>
+<p>ইহাদের মধ্যে উদাবর্ত্তা হইতে বাতলা পর্য্যস্ত পাঁচটি বাতলা, লোহিতক্ষয়া হইতে পিন্তলা পৰ্যান্ত পাঁচটি পিন্তল, অত্যানন্দা হইতে লেমলা পৰ্যান্ত পাঁচটি</p>
+<p>ন্ত্রীরোগ-চিকিৎসা।</p>
+<p>1259 कण्ड बतः रखी-रहेटा 'विमारिगी शर्याख शांठां विमायक। वाठां क्रियाव- ভেদে ইহাদের চিকিৎসা করিবে।</p>
+<p>আৰার বিহারাদির অনিয়মে বায়ু, পিন্ত ও শ্বেমা প্রকুপিত হইয়া আর্ত্তবকে • দুখিত করিলে অথব। পিতামাতার নীজদোষ বা রক্তদোষ হুইছে আর্ত্তর দূষিত হইলে,যোনিরোগ জন্মে। ফলতঃ যেকারণেই হউক আর্ত্তর দৃষিত হইলে, এই রোগ উৎপন্ন হয়, তবে আহারাদির অনিয়মে রোগ জন্মিলে, তাদুশ কঠিন হয় না। পরস্ত নিয়মিত আহারবিহারাদির কল্পনা বা স্থব্যবস্থা করিলে, অনায়াসে ঐ রোগ সারে। আহারাদির অনিয়মে রোগ জন্মিলে, কোন-কোন- ঞ্চল আর্ত্তবদ্বষ্টির লক্ষণ সম্যক প্রকাশ না পাইতেও পারে ; কিন্তু পিতামাতার বীজদোষ বা বক্তদোষবশতঃ অথবা বিষাক্তমেহ ও ফিরঙ্গাদিরোগ হইতে যে যোনিরোগ জন্ম, তাহা অত্যস্ত কঠিন, যাবৎ রক্তহুষ্টি নিবারিত এবং আর্ত্তব সংশোধিত না হয়, তাবৎ রোগ সারে না; পরস্ত পুনঃ পুনঃ আক্রমণ করে। (यानिरवार्ग मार्थावनण्डः अप्रथाव ७ बज्जमः लांधक छेग्धव वावजा कविति । আহাবের অনিয়মে রোগ উৎপন্ন হইলে, পুষ্টি ও বলকারক আহারের ব্যবস্থা করিবে। বিষাক্তমেহ বা ফিরঙ্গরোগবশতঃ ঐ রোগ উৎপন্ন হইলে, এবং ওঁহোদের লক্ষণ সম্যক্রপে প্রকাশ পাইলে, সেই সেই রোগনাশক ঔষধ ব্যবস্থা করিবে, কিন্তু উহাদের বিযের লক্ষণ সম্যক্ প্রকাশ না পাইলে, অধচ পরীক্ষারদ্বারা আর্ত্তব-দোষ প্রমাণিত হইলে, ধোনিরোগের উষধ প্রয়োগ করিবে। যোনিরোগ সাধারণতঃ বাতাধিক, স্থতরাং বায়ু-নাশক ঔষধ প্রয়োগ করা উচিত। বায়ু-শান্তিকারক ঔষধ অর্থাৎ ন্বত, কাথ ও বটিকা- দেবন, যোনিতে প্রলেপ, কাথ সেচন ও তৈলসিক্ত বন্ত্রখণ্ড বা তুলাধারণ প্রভৃতি নানাপ্রকার ঔষধ প্রয়োগ করা যায়; কিন্তু আজকাল যোনিতে প্রলেপ, কাথ সেচন ও তৈলসিক্ত তুলা প্রভৃতি প্রয়োগ করা হয় না, কেবল- মাত্র দেবনের জন্ম কাণ, বটিকা ও হাত ব্যবস্থা এবং কচিৎ বস্তি-প্রয়োগ করা হয়। মেহরোগোক্ত বন্তিযোগের প্রণালীমত ত্রিফলার কাথধারা বন্তি- প্রয়োগ করিবে। বাতব্যাধিরোগোক্ত ছাগাদিশ্বত, ব্লহৎ ছাগাদিশ্বত, অমৃত- প্রান দ্বত এবং ৰাতনাশক নানাবিধ বটিকা এই রোগে উপকারী। •এত- ষ্যতীত নষ্টপুলাস্তকরস, ফলত্ত, ফলকল্যাণগ্বত বা কুমারকলপ্রজমগ্বত ব্যবস্থা.</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 3336 করা যাইতে পারে। প্রয়োজন হইলে, যোনিশূল নিবারণের জন্ত বাতশ্লের- নাশক দশমূলকাথ ও যোনিপ্রদাহ বিনাশের জন্ত দাহরোগোক্ত কোন কাথ ষারা যোনিপ্রক্ষালনের ব্যবস্থা এবং সেবনের জন্ত প্রদররোগের সিঙকল্যাণ- ন্বত বা বৃহৎ শতাবরীন্নত ও বটিকা প্রভৃতি অবস্থাভেদে প্রয়োগ করা যায়। যোনি স্থানচ্যত বা বহির্গত হইলে, করলারমূল বাটিয়া যোনিতে প্রলেপ দিবে অগধৰা ম্বত, চৰ্বি কিম্বা ইন্দুরের বসা মর্দন করিয়া স্বস্থানে আন্তে আন্তে প্রবেশ করাইবে।</p>
+<p>বন্ধা। গর্ত্তাহণে অক্ষমতাকে বন্ধ্যা কহে।</p>
+<p>নানাকারণে দ্রীলোকেরা বন্ধ্যা হইয়া থাকে পুরুষের শুক্র ও স্ত্রীর আর্তব মিলিত হইলে, গর্ত্তগঞ্চার হয়, যে কোন কারণে তাহার ব্যাঘাত ঘটিলে, गर्डगक्षांत्र इर्ग ना, पुरुषित अल्क कोवल कोठाव विष्ठमान ना शकिल वरः পংজননেন্দ্রিয় যোনিমধ্যে সম্যক প্রবিষ্ট না হইলে অথবা স্ত্রাদিগের নানা- প্রকার পীড়াবশতঃ আর্ত্তব দূষিত হুইলে গর্ত্তবঞ্চার হয় না। ইদানীং বিলাস- বাসনা পরিতৃপ্তির জন্ত কেহ কেহ যোনিরন্ধে তুলা বা বন্ত্রখণ্ড স্থাপন করিয়া মৈথুনে প্রবৃত্ত হয়, স্থতরাং তাহাও গর্ত্তগঞ্চার না হওয়ার একটি কারণ।</p>
+<p>চিকিৎসা। আর্ত্তব দূষিত হইয়া বন্ধ্যা হইলে, আর্ত্তবশোধক নষ্ট- পুষ্পান্তক রস, ফলন্বত, ফলকল্যাণন্বত বা কুমারকল্পদ্রুত প্রয়োগ করিবে। খেতবেডেলা, যষ্টিমধু, রক্তবেডেলা, কাকডাশুলী ও নাগেঁশ্বর, ইহাদের চর্ণ সমন্তাগে লইয়া মিশ্রিত করিবে, এই চর্ণ ছগ্ধ, মধু ও দ্বতসহ ধাইলে, গর্ত্ত- স্ঞার হয়। ধাতুক্ষীণা ও হর্বলা স্ত্রীদিগের পক্ষে এই যোগটি প্রশস্ত। আর্ত্তবের জীবাণু দূষিত বা বিনষ্ট হইলে, ইহাদ্বারা পুনর্ব্বার তাহারা স্বস্তু ও বলবান হয়।</p>
+<p>রজোহল্লতা, রজোলোপ, কন্টরজঃ ও রজোহধিকরোগ।</p>
+<p>মানে মানে জ্রীদিগের যে রক্ষ প্রবর্ত্তিত হয়, তাহা যথোপযুক্ত পরিমাণে স্রাব না ছইয়া অলপরিমাণে স্রাব হইলে, তাহাকে অল্পরন্ধ: কহে এবং ঐ রক্ষোজ্রাব বন্ধ হইলে, তাহাকে রক্ষোলোপ কহে। ঋতুকালে বা ঋতুর পূর্ব্বে তা পরে জতান্ত বেদনা বা কণ্টের সহিত রজঃ নির্গত হইলে তাহাকে কটরজঃ</p>
+<p>স্ত্রীরোগ-চিকিৎসা ।</p>
+<p>5572 কহে। ঋতুকালে বা হুইটি ঋতুর মধ্যবর্ত্তী সময়ে অধিক পরিমাণে রক্তস্রাব হইলে. তাহাকে রন্ধো২ধিকরোগ কহে। রন্ধোহলতা বা রন্ধোলোপ নানা- কারণে হয়, এযানিমার্গের ও জরায়ুর অবরোধ, জরায়ুর নানাবিধ পীড়া এবং নানারোগে স্ত্রীদিগের রক্তহীনতা বশতঃ অল্প রন্ধঃ'নির্গত বা রল্পোলোপ হয়, কিন্তু গর্ত্তাবস্থায় যে রজঃ বিলুপ্ত হয়, তাহা রোগ নহে। অত্যধিক পরিশ্রম, তলপেটে আখাত, মলত্যাগকালে সজোৱে কুহুন, শরীরে বা পদন্বয়ে ঠাণ্ডা- লাগান বা অধিক শৈত্যক্রিয়া, শ্লৈগ্নিক ঝিল্লীর ক্ষত এবং রক্তাধিক্য প্রভৃতি নানা-কারণে অধিক রক্তস্রাব হয়। রক্তাধিক্যবশতঃ রজোস্রাব হইবার পূর্ব্বে মন্তকে ও কোমরে বেদনা, উত্তাপবোধ, তলপেট ভার, দপ্ দপানি, দাহ, শোধ এবং মুখমণ্ডলের আরক্তিমভাব প্রভৃতি লক্ষণ প্রকাশ পায়। হর্ব্বলতা- বশতঃ অধিক রক্তশ্রাব হইলে, নাড়ীক্ষাণ, মুখমগুল রক্তহীন, খাসপ্রখাস গ্রুণস্থায়ী অথচ দ্রুতবেগে প্রবাহিত হয়, এবং পৃষ্ঠ ও কোমরে বেদনা প্রস্তৃতি লক্ষণ প্রকাশ পাইয়া থাকে ) বাতপ্রকৃতি স্ত্রীদিগের বল্পাকৃচ্দ্রতা হয়, অর্থাৎ বায়ু প্রতিলোম বা উন্নার্গগামী হইয়া আর্ত্তবকে আকর্ষণ করিয়া ব্রাধিলে, যথোচিত স্রাব হয় না, তদ্যতীত সহসা মানসিক উদ্বেগ বা হৃশ্চিস্তা, জুরায়ু- মধ্যে রক্তসঞ্চর, ঝতুর প্রাক্কালে পুরুষ-সহবাস, কোর্ষ-কাঠিন্ত, গাত্রে অধিক ঠাণ্ডালাগান ও অধিক শৈত্যক্রিয়া প্রভৃতি বিবিধ কারণে রঙ্গকল্পত। বা কষ্টরঙ্কঃ প্রকাশ পায়ন। রজঃ যথোচিত পরিমাণে নির্গত না হইলে, কটি ও বস্তিতে বেদনা ও গা ব্যধা প্রস্তুতি নানা প্রকার উপসর্গ উপস্থিত হয়, কিন্তু রঙ্গুঃ নির্গত হইতে আরম্ভ করিলে ঐ সকল উপসর্গ কমিতে থাকে। রজোহল্লতা, রজোলোপ, কন্টরজঃ ও রজোহধিক রোগ চিকিৎসা।</p>
+<p>এই সকল পৃথক রোগ নহে। প্রদর, বাধক বা যোনিরোগেও এইরপ লক্ষণ প্রকাশ পায়। রক্ষোহরতা, রলোলোপ ও কষ্টরঙ্গ এই তিন অবস্থায় একই প্রকার উষধ প্রদ্বোগ করিলেই চলে। সাধারণতঃ যোনিরোগোক্ত নষ্টপুষ্পান্তক রস কিন্ধা বাতব্যাধি রোগোক্ত চিন্তামণি চতুর্গ্ন খ, যোগেন্দ্ররস, রহৎ বাতচিন্তা- মণি ও মহাবাতচিস্তামণি প্রভৃতি বার্নাশক ঔষধ জ্বাফুলের কলি রগড়াইয়া তৎসহ কিন্ধা কাঁজি সহ লতাফট্ৰীর পাতা দ্বতে ভালিয়া বা হর্কাখান '৪ পাতপ সমভাগে বাটিয়া ধাইলৈ রজ্ঞাব হয়। রজ্ঞ প্রবর্ত্তিনী বটা প্রয়োগেও</p>
+<p>আয়র্কেদ-শিক্ষা। 522 উদ্দেশ্রসিদ্ধ হইয়া থাকে। রক্ষোহধিকরোগে প্রদররোগোক্ত পুষ্যাহগচর্ণ চন্দনাদিচর্ণ, প্রদরারিলোহ, প্রদরান্তকলোহ ও অশোকন্থত প্রভৃতি অবস্থা- ভেদে ব্যবস্থা করিবে।</p>
+<p>যোনিকন্দ। দিবাঁনিদ্রা, অত্যস্ত ক্রোধ, অতিশয় পরিএম ও অধিক মৈথুন করিলে এবং নথ বা দস্তের আখাতাদি লাগিয়া যোনিতে ক্ষত হুইলে, বাতাদি দোষ প্রকৃপিত হইয়া এই রোগ উৎপাদন করে। ইহা দেখিতে ডহুয়া বা মাদার ফলের আক্ততি ও মিশ্রিত পূযরক্তের বর্ণেরন্তায় আভাবিশিষ্ট। এই রোগে গেরিমাটী, আমের আঠির শাস, বিড়ঙ্গ, হরিদ্রা, রসাঞ্জন ও কটফল এই সকলের চর্ণ সমভাগে মিলিত করিবে; অনস্তর ত্রিফলা অর্থাৎ হরীতকী, আমলকী ও বহেড়াদারা কাথ প্রস্তুত করিয়া সেই কাথললের সহিত ঐ চর্ণ অর্দ্ধ তোলা মিশ্রিত করিয়া তদ্ধারা যোনিপ্রক্ষালন করিবে। রক্ত বা আর্ত্তব- শোধক যোনিরোগোন্ড একটি ন্নত ব্যবস্থা করিলে আরও ভাল হয়।</p>
+<p>প্রদার। মিথ্যা আহার বিহার যেমন অনাত্ত রোগের কারণ, প্রদার- রোগের কারণও তাহাই। বিরুদ্ধ আহার অর্থাৎ মৎস্থ, মাংগ ও হন্ধাদি একত্র ভোজন, আহার বিহারাদির অনিয়ম, মত্তপান, ভুক্তদ্রব্য জীর্ণ, না হইতেই পুনর্ব্বার ভোজন, অজীর্ণ, গর্ভপাত বা গর্ভজাব, অতিরিক্ত পুরুষসংস্র্গ- সাধ্যাতীত মৈথ্ন, অশ্বাদি যান বহনে বা পদত্রফ্রে অধিক-ত্রমণ, শোক, উপবাদ প্রভৃতি কারণে ধাতুক্ষয় এবং ভারবহন, আঘাতপ্রপ্তি ও দিবানিস্তা, এই সকল কারণে প্রদর রোগ উৎপন্ন হয়। প্রদররোগ চারিপ্রকার, বাতিক, পৈত্তিক, শ্লৈখিক ও সান্নিপাতিক। সর্ব্বপ্রকার প্রদররোগেই অঙ্গ-বেদনার সহিত সাব হইয়া থাকে। ' যেমন প্রমেহাদি কতকগুলি রোগ পুরুষের শরীরে উৎপন্ন হয়, তদ্ধপ প্রদরাদি কতকগুলি রোগ কেবলমাত্র স্রীদিগের শরীরেই উৎপন্ন হইয়া থাকে। প্রদর স্ত্রীদিগের একটি কঠিন ও মারাত্মক ব্যাধি। প্রথমাবস্তায় অবশ্রষ্ট ঐ রোগ ছশ্চিকিৎস্ত বা মারাত্মক নহে, কিন্তু অধিকাংশস্থলে রমণীগণ প্রথম অবস্থায় লজ্জা বশতঃ বা তুচ্ছতাচ্ছিল্য করিয়া রোগের বিষয় গোপনকরে পুতরাং রোগ দীর্ঘকাল স্থায়ী হইয়া ক্রমশঃ বদ্ধমূল ও মারাত্মক হইয়া পড়ে। , এঁদর রোগে অভিশয় রন্তস্যাব হইলে, রোগিণীর অত্যস্ত ছব্বলতা, ভ্রম,</p>
+<p>স্নীরোগ-চিকিৎসা।</p>
+<p>2223 মুর্চ্ছা ( ইন্দ্রিয়মোহ ), মোহ ( মনোমোহ ), তল্লা, প্রলাপ, পিপাসা, সর্বাঙ্গে দাহ, রক্তহীনতা ও শরীরের পাণ্ডুতা এবং বাতব্যাধির লক্ষণ সকল প্রকাশ পাঁধ।</p>
+<p>যোনিরোঁগ, রঞ্জোহরতা ও কষ্টরঙ্ক: প্রভৃতি রোগ যেমন আর্ত্তব দূষিত হইলে. উৎপন্ন হয়, প্রদররোগও তদ্ধপ আর্ত্তব দোষ হইতে জন্মে, স্থতরাং যাবৎ প্রদররোগের লক্ষণ ও উপদ্রব সমূহ বিনষ্ট না হয় এবং শুদ্ধার্ত্তবের লক্ষণ প্রকাশ না পায়, তাবৎ চিকিৎসা করা কর্ত্তব্য। কারণ রোগ একবার শরীরে বদ্ধমূল হইতে পারিলে, অসাধ্য হইয়া পড়ে। প্রদররোগের সমস্ত ঔষধই আন্তব- শোধক, স্মৃতরাং আর্ত্তবন্তজির জন্ম স্বতন্ত্র ঔষধ প্রয়োগ না করিলেও চলে, তবে নিতান্ত প্রয়োজন হইলে, বক্ষামান আর্ত্তবছটিরোগের ঔষধ প্রয়োগ করিবে। লাল গাঁাদা ফুল ও অ্বশোক ফুল একত্র বাটিয়া সেবন করাইলে কিম্বা অশোকছালের রস পান করাইলে, রক্তপ্রদের বিনষ্ট হয়। অত্যধিক রক্তস্রাব হইলে, নিয়ের যোগগুলি অতি ফলপ্রদ। আমলকী, শোধিত- রসাঞ্জন ও হরীতকীচর্ণ সমভাগে মিশ্রিত করিবে এবং আতপচাউলের জলসহ প্রয়োগ করিবে, তন্তির রসাঞ্জনচূর্ণ-লাল নটের মূলের রস বা আনতপ চাউলের জল সহ, যষ্টিমধু ও রসাঞ্জনচর্ণ----আতপ চাউলের জলসহ, যজ্ঞডুমুরের রদ মধুসহ, বাাকছালের রদ – মধুসহ এবং কুশমূল—আতপচাউলের জলসহ বা কেবল মাত্র কুড়চীর ছালের রদ, ইহার যে কোন একটি বা হুইটি হুইবেলা দেবন করিতে দিবে। বেদনাও রক্তস্রাব বন্ধ করিবার জন্স কাঁঠালগাছের শিকড় ভাতের জল বা কাঁজিদারা বাটিয়া থাইতে দিবে। এতধ্যতীত প্রদরের রক্তমাব বন্ধ করিবার জন্ম রক্তাতীসার, রক্তার্শ, রক্তামাশয় ও অংধাগত রক্তপিত রোগের সমস্ত ঔষধ প্রয়োগ করা যায়। কুটজাষ্টক ও কুটজাবলেহ রক্তপ্রদরে প্রদ্বোগ করিলে অতিশীঘ্র রক্তপ্রাব বন্ধ হয়। এই রোগে পুষ্যাত্মগ- हर्ष ७ ठन्मनाकिहर्ण উৎकृष्टे अवस । देश त्रक्र व्यकत, (चंडव्यकत, (चानि ता ज्ञी- জননেল্রিয়ের কত এবং ক্লেদযুক্ত ও বেদনাযুক্ত স্রাব নিবারণে অত্যন্ত শক্তি- শালী এবং ব্রক্তপিত, রক্তামাশয়, রক্তাতীসার ও রক্তার্শে বিশেষ উপকারী। রক্তপ্রদরে বা রেদযুক্তস্রাবে ,কিষা বোনিতে আলাও স্রাবকালীন অধিক বেদনা থাকিলে অথবা ঋতুকালে অধিক বেদনার সহিত বেশী রক্তলাব</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। 22.25 হইলে, দার্ক্যাদি কাণ, প্রদরাস্তকচুর্ণ, অশোককাণ, প্রদরাদির লোহ এবং জর না থাকিলে, অশোকণ্মত ব্যবছা করিবে। বেশী রক্তশ্রাব না থাকিলে. প্রদরাস্তক লৌহ, প্রদরাস্তক রস, পুছরলেহ, সিতকল্যাণত্বত বা রহং শতাবরী- ন্নত প্রস্তৃতি প্রয়োগ করা ৰায়। যোনিরোগোক্ত নষ্টপুষ্পান্তক রস, ফলন্নত, ফলকল্যাণমুত ও কুমারকল্যাণমুত ঐ অবস্থায় মহোপকারী।</p>
+<p>প্রদরের বর্দ্ধিতাবস্থায় বাতব্যাধির লক্ষণ বা বাতরোগ অর্থাৎ মুর্চ্বাও লাক্ষেপ প্রভৃতি উপস্থিত হইতে পারে, এই অবস্থায় বাতরোগোক্ত মৃদ্দ্র্যি ও আকেপের ভায় চিকিৎসা করিবে। মৃচ্ছতিঙ্গের জন্ত নস্থ, মর্দনের জন্ত তৈল এবং সেবনের জত্ত ব্রহৎ বাতচিস্তামণি প্রভৃতি প্রয়োগ করিবে। শ্লৈত্বিক- প্রদরে সাধারগতঃ অত্যধিক রক্তস্রাব হয়, বেশী রক্তস্রাব হুইলে তাহা হুইতে ক্রমশঃ রক্তহীনতা, পাণ্ড এবং শোধ প্রকাশ পায়, তথন সাধারণ 🛛 ঔষধে ক্রিয়া করে না,কান্ডেই লবণ জল বন্ধ করিয়া পর্পটী বা স্বর্ণপর্বটী অবস্থা ভেদে ব্যবস্থা করিবে। শোধ ব্যতীত কেবল পাণ্ডু বা কামলার লক্ষণ প্রকাশ পাইলে পাণ্ড ও কামলা রোগের তায় চিকিৎসা করিবে। দাহ প্রকাশ পাইলে, দাহ- রোগোক্ত নানাবিধ যোগ ও মৃচ্ছা প্রকাশ পাইলে, মৃচ্ছারোগোক্ত তৈল মর্দ্ধনের ব্যবস্থা করিবে।</p>
+<p>গিলবোটা চারি আনা ও গব্যন্থত চারি আনা একত্র খাওয়াইলে, বাধক- বেদনা ও রক্তস্রাব কমে।</p>
+<p>শ্বেতপ্রদার। এই রোগে আর্ত্তবশুদ্ধিকর ঔষধ এবং জননেলিয়ে ক্ষত ধাকিলে অথবা পৃযমিশ্রিত স্রাব হইলে, মেহরোগোক্ত বন্তিযোগ প্রশ্নোগ করিবে। কত থাকিলে, উক্ত বন্তিযোগ প্রয়োগ নিতান্ত কর্ত্তব্য। কিন্তু কন্ত না থাকিলে অথচ যোনিতে প্রদাহ থাকিলে তন্নিবারণার্থ ত্রিফলার কাথের পিচকারী প্রয়োগ করিলে, প্রদাহ অতিশীঘ্র প্রশমিত হয়। নিয়ের কল্পেকটি যোগ খেতপ্রদরে অত্যস্ত উপকারী। রয়নারক্ষের মূলের ছাল চুর্ণ করিয়া বা জলে বাটিয়া মধুসহ, আমলকীবীজের শাসবাটা ও মধু, ধাইফুলবাটা ও মধু, আমলকীবাটা ও মধু এবং কার্পাগরকের ম্লবাটা ও মধু; ইহাদের अकठी ना इहोड़ि इहेराना (मनन कत्रिरा मिलन, (चंज्र भन्न निनडे दन्न। अठ-</p>
+<p>স্বীরোগ-চিকিৎসা।</p>
+<p>2550 षाञीञ उज्ज्यमतीक मार्क्सामि काथ, ठमनामिहर्ग, शूक्षत्रल्वर, मधुकान्नरलह, প্রদরারি লৌহ, প্রদরান্তক লৌহ, রত্নপ্রভা বটিকা, অশোকত্বত এবং যোনি- রোগোব্দ লষ্টপুষ্পান্তক রস, ফলকল্যাণন্থত ও কুমারকল্পদ্রুমন্বত প্রভৃতি অবন্থাভেদে প্রয়োগ করা যায়।</p>
+<p>বাধক। বাধকরোগাক্রান্তা রমণীর গর্ভসঞ্চার বা সন্তানোৎপন্তি হয় না। যোনিরোগ, প্রদর ও বাধক প্রভৃতি রোগের কারণ আন্তব্যষ্টি। আর্ত্তব সংশোধিত হইলেই রোগও সারে, শরীরও স্বস্থ হয়। বাধক চারিপ্রকার. রক্তমান্ত্রী, বন্ধী, অঙ্গুর ও জলকুমারক। যে সকল কারণে আর্ত্তব দূষিত হয় এবং প্রদরাদি আর্ত্তবচষ্টিজনিত রোগ জন্মে, সেই সকল কারণেই আর্ত্তব দুযিত হইয়া বাধক জন্ম, সন্তানোৎপাদনে বাধা জন্মায় বলিয়া ইহাকে বাধক বলা যায়। আর্ত্তবঙল্টির লক্ষণারুষায়ী চারিপ্রকার বাধকের মধ্যে কোনটি কোন দোষোন্থত, তাহা শ্বির করিয়া চিকিৎসায় প্রবৃত্ত হইবে। রক্তমান্ত্রী বাণক বাতিক লক্ষণান্বিত, ষষ্ঠী বাধক পৈত্তিক লক্ষণযুক্ত, অন্ধুৱবাধক শ্লৈষিক লক্ষণ- বিশিষ্ট এবং জলকুমারক বাধক বাতর্শ্নৈত্বিক লক্ষণান্বিত। এইরপ বাতিক ও গ্রৈত্মিক বাধকে যোনিরোগোক্ত নষ্টপুম্পান্তক রস, পৈন্তিক বাধকে ও শ্লৈত্মিক বাধকে প্রদররোগোক্ত প্রদরারি লৌহ এবং বাতিক, পৈত্তিক ও শ্লৈত্বিক ত্রিবিধ দোষের প্রকোপ থাকিলে, প্রদররোগোক্ত রত্নপ্রভাবটিকা প্রয়োগ করিবে। অশোকগৃত ও কুমারকল্পড়মগৃত, সর্ব্বাবস্থায় প্রয়োজ্য। কল্যাণ- গ্নত ও ব্লহৎ শতাবরীদ্মত পৈত্তিক বাধকে অতি উপকারী।</p>
+<p>ন্তনরোগ।</p>
+<p>দৃষিত বায়, পিত ও শ্লেমা হগ্নহীন বা হগ্নবিশিষ্ট স্তনের মাংস ও রক্তকে আশ্র করিয়া যে রোগ উৎপাদন করে, তাহাকে স্তনরোগ কহে। স্তনরোগ কেবলমাত্র গর্ভিণী ও প্রস্ততানারীরই হয়, বালিকাদিগের হয় না, কারণ গর্ত্তিণী ও প্রস্তানারীর জনাশ্রিত ধমনীপমূহের মুখ স্বভাবতই বিস্তৃত থাকে বলিয়া দোষসঞ্চরণ করিয়া রোগ উৎপাদন করে, কিন্তু বালিকাগণের স্তনা- শিত ধমনীর মুখ সন্ধুচিত থাকে বলিয়া দোষ সঞ্চরণ করিয়াও রোগ উৎপাদন</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। 2228 করিতে পারে না, স্মতরাং হুগ্নহীন স্তনশব্দে গর্ত্তিশীর স্তর্ন এবং হুগ্ধবিশিষ্ট স্তনশব্দে প্রস্তির শুন বুঝায়।</p>
+<p>ন্তনরোগ পাঁচ প্রকার, বাতিক, পৈত্তিক, শ্লৈল্লিক, সায়িপাতিক ও আগর্ক। এই ন্তনরোগকৈ স্তন-বিদ্রধি কহে। ইহাদের লগ্প বিদ্রধি- রোগোক্ত বাতিক, পৈত্তিক, শ্রৈল্লিক, সান্নিপাতিক ও আগস্তুক বিদ্র- ধিব কাযে।</p>
+<p>সনবোগ-চিকিৎসা।</p>
+<p>স্তনে স্তন-বিদ্রধি ও নানাবিধ অর্ক্র জন্মে, অর্ক্র জনিলে, অর্ক্র- রোগের তায় চিকিৎসা করিবে। স্তন-বিদ্রধিনামক স্তনরোগ সচরাচর শিশুর স্তমপানহেতু প্রস্থতির জন্মিয়া থাকে, ইহার সংস্কৃত নাম স্তন-বিদ্রধি এবং চলিতনাম ঠনকো। এই রোগে স্তন স্ফীত, আরক্তিম, বেদনাবিশিষ্ট, উত্তপ্ত ও কঠিন হয়। ইহাও ব্রশ্যেধ্য পরিগণিত। ইংব্রাজিতে ইহাকে মিন্ধ য়্যাব সেদ্ বলা হয়। শোধ প্রকাশ পাইবামাত্র যবচুর্ণ, কাচামুগেরচুর্ণ ও ময়দা সমভাগে মিশ্রিত করিয়াশোথের উপরে প্রবেপ দিবে। দিবসে ২।০ বার প্রলেপ দিলেই ৩।৪ দিবদের মধ্যে শোধ বদিয়াযায়। পাকি- বার উপক্রম হাইলে, পাকাইবে এবং পাকিলে ফাটিবার উষ্ণ লাগাইবে, অনন্তর ক্ষত প্রকাশ পাইলে, ত্রণরোগের তায় চিকিংসা করিবে। বিভাধ- রোগোক্ত কজ্জগীযোগ, শন্ধিনার ছালের রস ও মধুসহ এবং পুনর্ণবাদি কাথ প্রযোগ করা যায়। স্তনে বেদনা হইলে ধৃতুরাপাতা ও আদা সমতাগে বাটিয়া প্রলেপ দিবে, কিস্বা রাখালশশার মূল বাটিয়া প্রলেপ দিবে। ন্তনরোগ হইলে, সময়ে সময়ে হুদ্ধ দোহন করিয়া ফেলিবে, নচেৎ রোগিণীর অতান্ত কর হয়।<sup id="fnref:p358-1"><a class="footnote-ref" href="#fn:p358-1">1</a></sup></p>
+<p>স্ত্রীরোগ-চিকিৎসা।</p>
+<p>2556</p>
+<p>ন্তন্য-দ্রন্টি</p>
+<p>স্তনভূগ্ধ দুষিত হইলে, তাহাকে স্তত্ত-হৃষ্টিরোগ কহে। গুরুপাকদ্রব্য ভক্ষণে বায়ু, পিত্রুও কফ প্রকুপিত হইয়া স্তনহন্ধ দূষিত করে। এ দূষিত ভনহন্ধ পান করিলে শিশুদিগের নানা প্রকার রোগ জন্ম।</p>
+<p>বায়ুদ্বারা স্তনহন্ধ দুষিত হাইলে, ঐদুগ্ধ কৰায়রস্বিশিষ্ট হয় এবং জলে নিঃকেপ করিলে লণুষপ্রুক্ত তাপমান থাকে। পিতথারা স্তনহন্ধ দুষিত হইলে, উহা কটু ও অমরদবিশিষ্ট এবং পীতবর্ণ রেখাবুক্ত দৃষ্ট হয়, পরস্ত জলে নিঃক্ষেপ করিলেও পীতবর্ণ লক্ষিত হইয়া থাকে।</p>
+<p>শেমাধারা দ্যিত জনচ্র গাঢ় ও পিচ্ছিল দৃষ্ট হয়, এবং জলে নিঃক্ষেপ করিলে, ভুবিয়া যায়।</p>
+<p>দিদোষদারা ন্তন্ত দূষিত হইলে, মিলিত ছইটি দোষের প্রকোপ লক্ষণ এবং ত্রিদোষদ্বারা দূষিত হইলে, মিলিত তিনটিদোষের প্রকোপ-লক্ষণ মিলিত- ভাবে প্রকাশ পায়।</p>
+<p>স্তন্য-পরীক্ষা। তুনহন্ধ বিশুদ্ধ কিনা তাহার পর্বাক্ষা করিতে হইলে, কিঞ্চিং ভূখ স্তন হইতে গালিয়া পরিষার জলে ফেলিয়া দিবে, যদি ঐ ভূগ্ধ স্ববিশন্দে জলের সহিত মিশ্রিত হয় এবং তন্ত্রর মত না হইয়া শুরুবর্ণ অথচ তরণ দৃষ্ট হয়, তাহা হইলে উহা বিশুর বলিয়া জানিতে পারিবে। এইরপ বিশুদ্ধ জ্ঞত-পানে শিশুদিগের কোন রোগ জন্মে না ; স্থতরাং শিশুসন্থানের কোন রোগ হইলে এবং তাহা ঔষধাদি দেবনে আরোগ্য হইতে বিলম্ব ঘটিলে ন্তন-তথ্য পরীক্ষা করা সর্বতোভাবে কর্ত্তব্য।</p>
+<p>স্তন্যচুষ্টি-চিকিৎদা।</p>
+<p>স্তনহৃগ্ধ শিশুর জীবন-স্বরূপ, স্থতরাং তাহা দূষিত হইলে, পান করিয়া শিশু অবিলম্বে পীড়িত হয়, তজ্জন্য স্তনহন্ধ শোধন করা প্রয়োজন। স্তনহন্ধ দুষিত হইয়াছে কিনা, মধ্যে মধ্যে তাহা পরীক্ষা করা কর্ত্তব্য। কিন্তু এই- ‘ সকল অবশ্র করণীয় কার্য্যের প্রতি আজকাল কাহারও দৃষ্টি নাই, মানব সতত আত্ম-স্থখে রত, তাই শিশুর মৃত্যুসংখ্যা দিন দিন রন্ধি পাইতেছে। পুর্ব্বোক্ত প্রণালী অঞ্সারে' তুনহুগ্ধ জলে ফেলিয়া পরীক্ষা করিবে । বীয়ুর</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। 3220 প্রকোপে দূষিত হইলে, জ্বররোগোক্ত দশমূলকাথ, পিতের প্রকোপে দূষিত হইলে, গুড় চ্যাদি ৰাথ এবং শেল্পার প্রকোপে দূষিত হইলে, ভার্ন্যাদিৰাথ শিশুর মাতাকে বা ন্তন্তদায়িনী ধাত্রীকে সেবন করিতে দিবে। এই অবস্থায় গুরুদায়িনীর পথ্যের প্রতি ত্রিক্লদটি রাখিবে, কারণ স্তর্জদায়িনী কুথথ্য দেবন করিলে, শিশুর রোগ কথনই আরোগ্য হয় না। ছর্ব্বলতা ও ক্ষীণতা বশতঃ বা অন্ত কোন কারণে প্রস্থতির স্তনছগ্ধ হ্রাস পাইলে, শিশুও দিন দিন হুর্রল ও ক্ষীণ হাঁইতে থাকে, এ অবস্থায় অবিলম্বে তুন্তু-বন্ধক নানাবিধ মুষ্টিযোগ প্রযোগ করিবে ।</p>
+<p>ন্তন্যছন্তিরোগে--ঔষধ।</p>
+<p>দশমূলকাথ। বায়ুদারা স্তনহুগ্ধ দূষিত হওয়ার লক্ষণ প্রকাশ পাইলে, এই কাথ প্রস্তিকে সেবন করাইবে। উহার কিঞ্চিং কাথ মধুসহ শিশুকেও পান করান যায়। ঝিন্থুকে করিয়া অথবা পরিষ্ঠার নেকডার পলিতা কাথে ভিজাইয়া শিশুকে পান করাইবে। বায়ু, পিত্ত বা শ্লেমা কোন্ দোষের প্রকোপে গুন হন্ধ দূষিত হইয়াছে, তাহা স্থির করিতে না পারিলেও ক্ষতি নাই, কারণ দশমূল ত্রিদোষ-নাশক। পক্ষান্তরে স্বল্পপঞ্চল বায়ু ও পিত্তনাশক এবং রুহৎ পঞ্চমূল বায়ু ও শেলানাশক; স্নতরাং বায়ু ও পিত্তের প্রকোপে দুষিত হইলে, স্বল্প পশ্যলকাথ এবং বাতলেমার প্রকোপে দূষিত হইলে, বৃহৎ পঞ্চন কাথ প্রয়োগ করা যায়। বিশ্বাদি আছা পাঁচটি বৃহৎ ও শালপাণী হইতে পাঁচটি স্বর-পঞ্চমুল।</p>
+<p>দশমুল কাথ। প্রস্ততবিধি ৬৫ পৃষ্ঠায় জ্রষ্টব্য।</p>
+<p>গুড়ুচ্যাদি কাথ। পিতৰারা ততনহয় ছযিত হওয়ার লক্ষণ প্রকাশ পাইলে, এই ৰাথ প্ৰস্তুতি ও শিশুকে পান করিতে দিবে। গুড়চ্যাদিকাথ। ওলঞ্চ, শতমূল, পল্তা, নিম্ছাল ও রক্তচন্দন; প্রত্যেকে সমভাগে , মিলিত ২ তোলা, জল ০২ তোলা, শেষ ৮ তোলা।</p>
+<p>ভার্গ্যাদিকাথ। শেমাধারা স্তনছগ্ধ দুষিত হইলে, এই কাথ শিশু ভ ভাহার গুরুদায়িনীকে পান করিতে দিবে।</p>
+<p>ঙাগ্যাদি কাথ। বামনহাটী, হরীতকী, আমলকী, বহেতা, মুথা, চিরতা, কটুকী, দেব-</p>
+<p>স্কারোগ-চিকিৎসা।</p>
+<p>2229 দাক, বচ, আকনাদি ও আভইন, প্রত্যেকে সমভাগে মিলিত ২ তোলা, জল ৩২ তোলা, শেষ ৮ তোলা ।</p>
+<p>স্কর্যাহদ্ধিক যোগ। কার্পাদের মূল ও ইক্ষুমূল সমভাগে লইয়া কাঁজির ষারা বাটিয়া ভক্ষণ করিলে, অথবা ভূঁইকুমড়ার চুর্ণ হুগ্ধ ও ইক্ষুচিনি সহ খাইলে, গুত্তদায়িনীর স্তনহগ্ধ বৃদ্ধি পায়। সহ্ত হইলে কেবলমাত্র হগ্ধ বেশী পরিমাণে পান করিলেও চলে। সাধারণতঃ ভূমিকুমাওচুর্ণ ও হুগ্ধ এই যোগটি সর্ব্বদা ব্যবহার্য্য ও অতি উপকারী। ইহা প্রয়োগ করিলে, অন্ত যোগ প্রয়োগের প্রযোজন হয় না।</p>
+<p>আর্ত্রবছুষ্টি, যোনিরোগ, রক্তপ্রদর, শ্বেতপ্রদর ও</p>
+<p>বাধকরোগে— ঔষধ।</p>
+<p>রজোরোধক যোগ। ইহা আর্ত্তবছষ্টি, বাধক ও প্রদরে অত্যধিক রক্তস্রাব হইলে, প্রয়োগ করিবে, কিন্তু রক্তবন্ধ হইলে ইহা আর প্রয়োগ করিবে না, যেহেতু ইহা বেশীদিন প্রয়োগ করিলে, রজোলোপ হয়, স্মতরাং গর্ভগঞ্জার হইতে পারে না। অন্ত্রপান---আতপ চাউলের জল। রজোরোধকথোগ। হরীতকী, আমলকী ও গ্রসাঞ্জন, উহাদের চুর্ণ সমভাগে মিলিত করিবে। খাত্রা—এক হ্রানা হইতে দ্রই আনা।</p>
+<p>রজঃপ্রবর্ত্তিনী বটী। স্বল্পরঞ্জঃ, রজোলোপ, কষ্টরজঃ এবং বাতিক- আর্ত্তবদৃষ্টি ও বান্ডিক রক্তপ্রদরে অল্প রক্তস্রাব হইলে এবং তজ্জন্স যোনিদেশে ও তলপেটে বেদনাথাকিলে. এই বটিকা সেবন করিতে দিবে। কিন্তু গন্ধা- বস্থায় প্রয়োগ করিবে না। গর্ভাবস্থায়ও ঋতুবন্ধ হয়, স্মৃতরাং রোগ কিন্ধা গৰ্ভসঞ্চারহেতু রজোজাব বন্ধ হইয়াছে, অনগ্রে তাহা পরীক্ষা করিবে। ইহা জরায়ুর উপর ক্রিয়া করে, স্নতরাং গর্ভাবস্থায় প্রয়োগ করিলে গর্ভস্রাব হুইতে পারে। প্রসববেদনা হইলে অথচ প্রসবে বিলম্ব হইলে, ইহা প্রয়োগে শীঘ্র সস্তান প্রস্ত হয়। অন্থূপান—লাল জবাফুলের কলিবাটা ও মধু। জলস্হ গিলিয়াও খাওয়া যায়। রজঃপ্রবর্তিনী বটা। বিশুদ্ধ হিং, মুছব্বের ও ওঁঠচুর্ণ প্রত্যেকে সমভাগ। বটা ১ রতি।</p>
+<p>আয়ুৰ্ব্বেদ-শিক্ষা। 2225</p>
+<p>বস্তিযোগ। খেতপ্রদরে জননেন্দ্রিয়ে ক্ষত'ও আলোযন্ত্রণা থাকিলে এবং ঐ ক্ষত হাইতে পৃথমিশ্রিত স্রাব কিম্বা কেবলমাত্র পৃথ নির্গত হাইলে, এই বস্তিযোগৰাৱা জননেন্দ্ৰিয়ে পিচ্কাৱী দিবে। ইহাতে ক্ষত ও জ্ঞাৰাক্ষণা সৃত্য প্রশমিত হয়। ক্ষত ও পুয় খাঁব না থাকিলে, যোনি ও প্রদাররোগে প্রদাহ ও যোনিশোধনার্থ কেবলমাত্র ত্রিফলার কাথধারা পিচ্কারী দিবে।</p>
+<p>ৰন্তিযোগ। প্ৰস্তুত্ৰিখি ৯২৯ পৃষ্ঠায় জুষ্ঠব্য।</p>
+<p>দার্বব্যাদি কাথ। শৈশ্বিক আর্ত্তবছাষ্ট ও প্রদররোগে এবং অন্তর- বাধকে অধিক রক্তস্রাব হুইলে, এই কাথ রোগিণীকে প্রত্যহ প্রাতে সেবন করিতে দিবে। ইহা অধিক রক্তরোধক. পরন্ত আর্ত্তবশোধক ও খেতপ্রদরের ক্ষত বিনাশক। অন্তান্ত বাধক, আর্ত্তবদ্বষ্টি এবং প্রদররোগেও ইহা প্রয়োগ করা যায়। এই ঔষধটি বহুপরীক্ষিত ও সন্ধালা ব্যবহার্য্য। অধিক রক্তস্তাব হইলে, প্রথমতঃ অশোককাথ প্রয়োগ করিবে এবং তাহাতে রক্তবন্ধ না হইলে, ইহা প্রয়োগ করিবে।</p>
+<p>দার্ব্যাদি কাথ। দারুহরিছা, বিশুদ্ধ রসাঞ্জন, বাসক, মুখা, চিরতা, বেল শুঠ ও রক্ত চন্দন, সমভাগে মিলিত ২ তেলো, জল ০২ তোলা, শেব ৮ তোলা। অগ্রে, মন্তাতা দ্রব্যধারা কাথ করিয়া পশ্চাৎ রসাঞ্জনচুর্ণ প্রক্ষেপ দিবে।</p>
+<p>আশোককাথ। শৈগিক আতবহৃষ্টি ও বক্তপ্রদেররোগে এবং অন্থব- वांधरक बठाधिक ब्रक्त्याव इहेला, हेहां अक्षांग कर्दा यात्र। हेहां ब्रक्तद्वांधक স্নতরাং ঐ সকল রোগে অধিক রক্তস্রাব হইলে, সন্দাগ্রে ইহা প্রয়োজ্য। ইহা প্রযোগে রক্তস্রাব বন্ধ না হইলে, দার্ক্যাদি কাথ প্রয়োগ করিবে।</p>
+<p>অশোককাথ। অশোকছাল২ তোলা, জল ৬৪ তোলা, দুগ্ধ ১৬ তোলা, একত্র আল দিয়া ভগ্ধাৰশেষ থাকিতে নামাইয়া ছাকিয়া লইবে। অত্যৰিক বক্তস্তাবে কেহ কেহ ছাগ্ডগ্ধবারা জ্ঞাল দিয়া রসাপ্সনচর্ণ প্রকেপ দিয়া থাকেন। আবার কেহ কেহ হয় ৮ তোলা ও জল ২৪ তোলা দিয়া জ্ঞাল দেওয়ার ব্যবহাও দিয়া থাকেন। এই নিয়মে কাথ করিতে হুইলে, ৮ ভোলা থাকিতে নামাইতে হয়।</p>
+<p>অনন্তাদি কাথ। বাতিক ও পৈতিক আর্ত্তবহুটি এবং প্রদররোগে ও बुक्तमान्ती এবং बजीवांधरक अन्न आंव रहेल, आर्छव अन्न, विरम्बरुः বাতিক, পৈতিহ ও শ্লৈক যোনিরোগে যোনি ও রঙ্গোশুদ্ধির নিমিত ইহা</p>
+<p>ন্ত্রীরোগ-চিকিৎসা।</p>
+<p>১২২৯ প্রযোগ করিবে।’ বেশী ব্রক্তস্তাব না হইলে অথচ যোনিরোগ ও আর্ত্তবদ্বষ্টি থাকিলে, বিশেষতঃ খেতপ্রদরে ইহা অত্যস্ত উপকারী। স্বর্গীয় গঙ্গাপ্রদাদ দেন ঐ অবস্থায়। ইহা প্রয়োগ করিতেন। আর্ত্তবশুদ্ধির লক্ষণ প্রকাশ পাইলে, রুখি সেবনীবন্ধ করিবে। অনস্তাদি কাথ। অনস্তমূল, আমালতা, গষ্টমপু ও বামনহাটী সমভাগে মিলিত ২ তোলা, জল ২২ তোলা, শেষ ৮ তোলা।</p>
+<p>চন্দনাদি চুর্ণ। বাতিক, পৈত্তিক ও সারিপাতিক প্রদরে বিশেষতঃ শৈষ্মিকপ্রদরে, রন্ধো&gt;ধিকরোগে ও জলকুমারক বাধকে অত্যধিক স্রাব নিবা- রণার্শ্ব ইহা প্রয়োগ করিবে। ইহা যেমন আবরোধক, তেমনি গাত্রদাহ এবং যোনি-প্রদাহ নিবারক ও আর্দ্রবশোধক। ইহা খেতপ্রদেরে যোনিক্ষত এবং ক্লেদ ও পৃষরক স্রাবে প্রয়োগ করা যায়। রক্তাতীদারে, রক্তপিত্তে ও রক্তার্শে অত্যধিক রক্তস্রাবনিবারণে ইহার শক্তি অসাধারণ। অশোককাথ ও দার্ব্যাদি- কাথে রক্ত স্রাব বন্ধ না হইলে, ইহা প্রথোজ্য। অবস্থাতেদে অনুপান কল্পনা করিবে। রক্তস্রাব নিবারণের জন্ত ডালিমপাতার রস, কুকৃশিম বা কুকুর- শোঁকার রস, কুড়চী ছালের রস বা রজনটের মূলের রসসহ প্রাক্স। সাধা- রণ অন্থুপান---আতপত ভূলের জল বা শীতল জল। ठन्मनाषिष्ठ्र । ब्रेक्टन्सन, खठायांश्मी, लाथ, दिगावयून, भग्नाद्रभाव, नाश्यव, दनन्छ ठे, ন।গরমুথা, চিনি, বালা, আকনাদি, ইঞ্রথব, কুড়টীরছাল, ওঁঠ, আতইব, ধাইফুল, রসাঞ্জন, আমের আঠীর শাস, জামের আঠীর শাস, মোচরস, নীলোৎপল, বরাহক্রান্তা, ছোটএলাচি ও দাভিমের খোসা ; ইহাদের প্রত্যেকের চুর্ণ সমভাগ । মাত্রা---চারি আনা ।</p>
+<p>পুষ্যানুগচূর্ণ। ইহাও চন্দনাদি চূর্ণের ত্যায় প্রবল রক্তরোধক। চন্দনাদি চুর্ণ যে যে অবস্থায় প্রয়োগ করা যায়, ইহাও সেই সেই অবস্থায় প্রযোজ্য, বিশেষতঃ অত্যধিক ব্রক্তর্রাবহেতু হৃদ্রোগের লক্ষণ প্রকাশ পাইলে, ইহা সমধিক উপকারী। খেতপ্রদরে যোনিতে ক্ষত হইলে এবং সেই ক্ষত হইতে পৃষ বা ক্লেদযুক্ত স্রাব হইলে, প্রয়োগ করিবে। ইহা আর্ত্তবশোধক। অমুপান-চলনাদিচুর্বের তায়। পুষ্যাত্মপৃচ্ণ। আকনাদি, জামের আঠার শাস, আমের আঠার শাস, পাথরতুটি, রসাঞ্জন, অখষ্ঠা ( ইহার অভাবে আকনাদি বা অশোকছাল প্রযোগ করা যায় ), মোচরস,</p>
+<p>আয়ুৰ্ব্বেদ-শিক্ষা। 2200 বরাহক্রাস্তা, পল্লকেশর, কুন্ধুম, আতইষ, মুথা, বেল ৬ ঠ, লোগ, গেরিমাটী, কটকল, মরিচ, ওঁঠ, কিসমিস, রক্তচন্দন, শোণাছাল, ইন্দ্রখব, অনন্তমূল, ধাইফুল, ৰষ্টমধু ও অন্তু নিছাল, প্রত্যেকে সমভাগ। মাত্রা—চারি আনা।</p>
+<p>প্রক্ষরলেহ। রক্তপ্রদর, বাধক ও আর্ত্তবহুষ্টিরোগে অশোক কাথ. দার্ক্যাদিকাথ, চন্দনাদিচূর্ণ বা পুষ্যারুগচূর্ণ প্রয়োগদ্বারা প্রবল রক্তজাব বন্ধ হইলে এবং ঐ অবস্থায় কোষ্ঠকাঠিন্স থাকিলে, বিশেষতঃ ধাতৃক্ষয়ের লক্ষণ প্রকাশ পাইলে, ইহা অন্তের তায় উপকারী। অন্তাত অবস্থায়ও আর্ত্তব- শুদ্ধির জন্ম প্রয়োগ করা যায়। অন্দ্রপান— চন্ধ ও মধ। পদ্ধরলেহ। রসাঞ্জন, বংশলোচন, কাকডাশঙ্গী, চিতামল, যষ্টিমধ, ধনে, তালীশপত্ত, ধয়ের,জীরা, রুঞ্চজীরা, তেউড়ী, বেড়েলা, দন্তীমূল ও 😴 ঠ, পিপুল, মরিচ; ইহাদের প্রত্যেকে<sup id="fnref:p364-1"><a class="footnote-ref" href="#fn:p364-1">2</a></sup></p>
+<p>স্ত্রীরোগ-চিকিৎসা।</p>
+<p>১২৩১ নামাইবে। এই কাথ ছাকিয়াঁ পাক করিতে থাকিবে এবং গাঢ় ২ইয়া আসিলে, পাত্র নামাইরা উহাতে বরাৎক্রাস্তা, মোচরদ, আকনাদি, বেলগু ঠ, মুণা, ধাইফুল, আতইন এবং অভ্রু লৌহ প্রত্যেকের চূর্ণ ৮ তোলা প্রকেপ দিয়া মিখ্রিত করিবে। মাজা--- অর্জতোলা।</p>
+<p>নষ্টপুপ্পান্তক রদ। বাতিক ও দৈলিক আত্তবহুটি, বাধক ও প্রদর রোগে ইহা মহোপকারী। পৈত্তিক রঙ্গোগ্রষ্টি, বাধক এবং প্রদরে বিশেষতঃ সান্নিপাতিক প্রদরে উপকারী। যে কোন কারণে আর্ত্তব দূষিত হইলে ইহা প্রধাগ করা যায়। সর্র প্রকার যোনিরোগে বিশেষতঃ যোনিশুল, ঋতুকালে- শল এবং ধোনি হইতে নানাবিধ ক্লেদ নির্গত হইলে, ইহা প্রযোগে শীঘ্র রোগ বিনষ্ট হয়। অন্তপান---আতপচাউলের জল।</p>
+<p>নষ্টপুষ্পান্তকরস। পারদ ও গন্ধক প্রত্যেকের ৮ তোলা লইয়া কজ্জলী করিবে, অনস্তর নৌহ, বঙ্গ, সোহাগার গৈ, রৌপা, অভ্র ও তামতত্ম, ইহাদের প্রত্যেকের ৮ তোলা উহার সহিত মিত্রিত করিয়া গুলঞ্চ, জিফলা, দন্তীমূল, শেফালিকাপাতা, কণ্টকারী, দেবদারু, দৈদ্ধবলবণ, কুড়, বৃহতা, কাকমাচী, তপ্রপাদুকা, তালীশপত্র, বেতাগ্র, গোছুর, বাসক- ছাল ও বেডেলা; উহাদের রস বা কাথখারা পুথক পুথক তিনবার করিয়া ভাবনা দিবে। ওংপর জীবন্তী, ব্রষ্টমনু, দন্তামুল, লবঙ্গ, বংশলোচন, রাম্বা ও গোক্ষুর ; উহাদের প্রতোদেব চুৰ্ণ অৰ্দ্ধতোলা করিয়া উৎাৱ সহিত শিশিত করিয়া পুনর্শ্বার জয়ন্তীপাতার বসহারা মর্দন করিয়ালইবে। বটী হরতি।</p>
+<p>প্রদরাক্তক রস। বাতিক, পৈত্তিক, ধৈত্মিক ও সানিপাতিক প্রদরে এই ঔষধ প্রয়োগ করা যায়। প্রদরের সহিত যুস্যুসে আহর ও দাহ প্রভতি উপসর্গ থাকিলে, ইহাতে বেশ উপকার হয়। অহপান---যজডুযুরের রস মধ । প্রদায়তকরস। পারদ, পদ্ধক, বঙ্গ, রপা, খপর ও কড়িতম প্রত্যে আর্কতোলা এবং লৌ২ তিন ডোলা, খুডকুমারীরসে একদিন মর্দন করিবে। বটী ২ রতি।</p>
+<p>চল্লাংশুরস। যে কোন প্রকার জরায়ু দোষ, বাধক, যোনিরোগ. যোনিশল, যোনিক ;, যোনিবিক্ষেপ, খেতপ্রদর ও রক্তপ্রদরে ইহা প্রয়োগ করা যায়। ইহা লাল জবাফুল অন্থপানের সহিত প্রয়োগ করিলে কষ্টরঙ্গ ও বল্পবৃদ্ধঃ প্রভৃতি রোগে রক্তশ্রাব হয়। সাধারণ অন্থপান-জীরার কাথ। হতিকারোগেও ইহা প্রয়োগে উপকার হয়।</p>
+<p>আয়ুর্ক্ষেদ-শিক্ষা। 22.02 চন্দ্রাংখ্রম। পারদ, গন্ধক, অভ, লোহ ও বঙ্গ প্রত্যে সমন্ত্রীগ, মৃতকুমারীর রগে হদন। বটী ২ রতি।</p>
+<p>আশোকব্নত। ইহা রক্তপ্রদরে সমধিক উপকারী। অত্যধিকণ্রক্তস্তাব হাইলে, ইহা প্রয়োগে প্রবল রক্তস্থাব বন্ধ হয়, তবে স্থাবের প্রথম অবস্থায় অশোককাথ, পুষ্যাহুগচর্ণ বা প্রদরারিলোহ প্রভৃতি প্রয়োগ করিয়া রোগ একটু পুরাতন হইলে, প্রয়োগ করা উচিত। ঘুত প্রথম অবস্থার ঔষধ নহে এবং জ্ঞার বা উদরাময়স্বত্বেও প্রয়োগ করা কর্ত্রবা নহে। ইহাই গুত প্রয়োগের সাধারণ নিয়ম, তবে অশোকন্মত মন্দাগ্নিতেও প্রয়োগ করা চলে। রক্তস্তাব বন্ধ করিয়া রোগিণীর দেহ স্থন্থ করিতে ইহার শক্তি অসাধারণ। খেত, নীল, ক্লম্ব ও পীতবর্ণের স্রাব হইলে, তাহাতেও উপকারী। স্রাবকালীন বেদনা, কুক্ষিবেদনা, যোনিশূল, রশতা, পাণ্ডতা, রক্তহীনতা, মন্দাগ্নি, অরুচি ও কামলা প্রভৃতি প্রদরের বিবিধ উপসর্গ ইহা প্রয়োগে বিনষ্ট হয়। ফলতঃ অতিশয় স্রাব, দূষিত স্রাব ও বেদনাযুক্ত নানাপ্রকার স্রাবে ইহা উপকারী। কেহ কেহ ঋতুবন্ধ হাইলে ঋতুস্রাবের জন্ম ইহা ব্যবস্থা করেন, কিন্তু রজো- নিঃদারণ করিবার শক্তি অশোক স্নতের নাই। ইহা পষ্টি ও বলকর।</p>
+<p>অশোকমৃত। গৰাগৃত/৪ সের। নথাবিধি মৃচ্ছাপাক করিবে। কাথ্যস্তা-অশোক- মুলের ছাল /২ সের, জল ১৬ সের, শেষ /৪ সের। জীরা /২ সের, জাল ়১৬ সের, শেষ /৪ পের। ৩ খুল জল /৪ সের ( একসের আ ওপচাউল কুটিয়া চারি সের জলে ভিজাইরা রাগিলে ড গুল জল প্রস্ত হয়) ছাগৃহন /৪ সের ও কে ওযোর রস /৪ সের। ফল্ল মধ্য---জীরক, খ্ৰম্ভক, মেদ, মহামেদ, কাকোলী, ক্ষীরকাকোলী, ক্ষরি, বুদ্ধি, মুগাণী, মাধাণী, জাবন্তী, যষ্টিমধু, পিয়ালবীজ, পরনফল, রসাঞ্জন, যষ্টমধু, অংশাকমুলের ছাল, কিস্থিস্, শতমূলী ও লাল নটের শিকড, ইহাদের প্রত্যেকে ৪ তোলা। পাকাস্তে শীতল হটলে, ইক্ষুচিনি এক- দেৱ মিশাইবে। চিনি মিন্ত্রিত না করিলেও কোন ক্ষৃতি নাই। ভক্ষণ করিবার সময় চিনি মিলিজ করিলেই চলে।</p>
+<p>ফলকল্যাণ্যুত বন্ধ্যা ও মৃতবৎসা, সন্ধ প্রকার জরায়্বিকৃতি, আছব- ছষ্টি, বাধক, প্রদর, গর্ভস্রাব, গর্ভপাত ও যোনিরোগে ইহা প্রয়োগ করা যায়। যোনি হইতে অতি স্রাব বা ক্লেম্বুক্ত স্রাব, যোনিশূল, কটিশূল ও রক্তহীনতা প্লভৃতি অবস্থায় ইহা মহোপকারী। যে সকল নারীর গর্ভস্রাব বা গন্ত্রপাত হয় কিস্বান্মত সন্তান ভূমিষ্ঠ হয় বা সন্তান ভূমিষ্ঠ হইবামাত্রই প্রাণত্যাগ করে অথবা</p>
+<p>স্ত্রীরোগ-চিকিৎসা।</p>
+<p>১২৩৩ तभी पिन नां रि ना किया के व कर्तन महान करना, जाहाराव भरक अहे গ্রত অমৃতবৎ উপকারী। ইহা যথারীতি সেবন করিলে, কন্তার পরিবর্ত্তে পুত্র পত্তান. জরে। অরুপান--- উষ্ণ হয়। ফলকল্যাণ্চমুত। পৰ্যমূনত /৪ সের। যথাৰিখি মুচ্ছাপাক করিবে। জীৰিভবৎসা অথচ একবর্ণা গান্ডীর হল্ধ হইতে প্রস্তুত লওয়ার বিধান। শতমূলীরেরস ১৬ সের, হল্ধ- ১৬ সের। কক্ষেব্য—মঞ্জিঠা, যাইমধু, কুড়, হরীতকী, আমলকী, বডে্ডা, চিনি, বেডেলার মূল, মেদ, ক্ষীরবিদারী, ক্ষীরকাকোলী, অধপন্ধামূল, যমানী, হরিজা, দারহুরিজা, হিং, को की, नी(लांश्यल, कृष्फ, लाका, का(काली, एकन &amp; ब्रह्मएकन: उहा(एव अर्जा(कब ২ তোলা গ্রহণপূর্বক বথাৰিদি মুত পাক করিয়া ছাকিয়া লটবে।— মাতা অন্ধতোলা হইতে এক তোলা।</p>
+<p>রহৎ শতাবরীঘৃত। বাতিক ও পৈত্তিক আর্ত্রবঙ্ষি, প্রদর, বাধক ও যোনিরোগে ইহা প্রয়োগ করিবে। অন্ধূপান – গরমত্ব। বৃহৎ শতাবরীমুত। গব্যমূত / ১ দের। বথাবিশি মুদ্র্চাপাক করিবে। শতমূলী রদ /8 (मत्र, इक्ष /৮ (मत्र। कक्षम्ता-कोत्क, अगडक, (अन, बडा(अन, का(कालो, क्षीत- কাকোলী, মুপাণী, মাৰাণী, যস্টমধু, পল্লকাঠ, রব্রুডক্ষন, গোক্ষুর, শুকশিষী, বেড়েলা. গোরক্ষচাকুলে, শগলপাণী, চাকুলে, ভুইকুমডা, খনন্তমূল, ভামালতা, চিনি ও গান্তারীফল ইহাদের প্রত্যেকের ২ তোলা। বথাবিগি পাক করিয়া ছাকিয়া ল'ইবে। মারা— স্বর্দ্ধতোলা হইতে : তোলা</p>
+<p>সিতকলাণেত্নত। রুহৎ শতাবরীন্মত যে যে অবস্থায় প্রযোজ্ঞা, ইহাও সেই সেই অবস্থান্ন প্রযোজ্য। ইহা প্রয়োগে বন্ধ্যা স্বী গর্বতী হয় এবং যোনি- বোগ, প্রদর ও বাধক প্রভৃতি আরোগ্য হইয়া থাকে। অঞ্পান -- উষ্ণ চন্ধ।</p>
+<p>সিতকল্যাণমুত। প্ৰাযুত /৪ সের। মুচ্ছাপাক করিবে। প্ৰায়ক্ষ ১৬ সের। কল্ক- ঞ্চব্য---কুমুদপুষ্প, পল্লকাঠ, বেণারমূল, গম, শালিতঙ্ল, (দাদগানি বা আমন তঙল) ब्गानी, बावानी, कोत्रकांकांनी, गांडांतीयल, बढेर्थ्य, त्वाउंजांत ब्ल, त्यांतकठांकूलत बल. নীলোৎপল বা নীলওঁদি, তালের মাথী, ভুইকুমড়া, শতমূলী, শালপাণী জীরা, হরীতকী, আখলকী, বহেড়া, কাকুড়বীজ ও কাঁচাকলা, ইহাদের প্রত্যেকের ৪ ডোলা এবং পাকার্থ জল ১৬ সের। যথাৰিধি ভৃতপাক করিয়া ছাকিয়া লটবে। মাত্রা---আংকতোলা হইতে ১ এক তোলা।</p>
+<p>কুমারকল্পদ্রুময়ত। ইহা সর্বপ্রকার স্ত্রীরোগের মহৌষধ। জ্রা-</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। 22.08 রোগোক্ত ন্নতের মধ্যে ইহাই সর্বশ্রেষ্ঠ। আর্ত্তবর্ত্বষ্টিজনিত বন্ধ্যা, জন্মবন্ধ্যা, বাতিক, পৈত্তিক ও শ্লৈত্মিক প্রভৃতি সর্ব্ধপ্রকার আর্ত্তবচ্চষ্টি, যোনিরোগ, প্রদর ও বাধক একট পুরাতন হইলে ইহা প্রয়োগ করা যায়। যে সকর স্রীলোকের ঋত-স্রাব বন্ধ থাকে বা অল্প পরিমাণে স্রাব হয়, কিম্বা বেদনা বা কট্টের সহিত স্ত্রাব হয়, তাহাদের পক্ষে মহোপকারী। বেশী স্ত্রাব হইলে, যেখন আশোক মৃত প্রয়োজ্য, তদ্রণ অল্প আলু স্রাবে ইহা প্রয়োজ্য 👘 যাহাদের গর্তপাত বা স্রাব হয় অথবা সন্তান ভূমিষ্ঠ হইয়াই মার। যায় কিস্বাদীর্ঘঞ্জীবী হয় না অথবা অন্তান্ত ঔষধ প্রয়োগেও যাহাদের ঐসকল অবস্থার প্রতীকার হয় না. তাহাদিগের পক্ষে ইহা অমতের ন্যায় উপকারী। ইহা গর্ভাবস্থায়ও প্রযোগ করা যায়। অনুপান-উষ্ণ ছাগহন্ধ বা গব্যহন্ধ। কুমারকল্পজনময়ত। গ্রায়ত /৮ সের। যথাবিধি যুদ্র্ছাপাক করিবে। কাথ্য চবা--- ছাগমাংস /৬া• সের ও দশমূল সমভাগে মিলিত /৬া• সের, জল একশত সের, শেস- পঁচিশ সের। গোড়কা /৮ সের, শতম্বীররস /৮ সের। কক্ষদ্রব্য-কুড শটী, বেদ, মহা- মেদ, জীবক, ঋষভক, প্রিয়ঙ্গ, হরীতকী, আমলকী, বহেডা, দেবদারু, তেঙ্গপাতা, এলাচি, শতমূলী, গান্তারীদল, যষ্টিমধ, ক্ষারকাকোলী, মথা, নীলশ দি, জীবন্তী, রক্তচন্দন, কাংকালী, ষ্ঠামালতা, অনস্তমল, খেতবেডেলা, শরপুঝা, ভূমিকুমাও ও কৃষ্ণবর্ণ ভূমিকুমাও, মল্লিঠা, চাকুলে, শালপাণী, নাপেখর, দারুহরিজা, রেণুক, লতাফট্কী, শঙ্গপুষ্পী, নীলবৃক্ষের মূল, ৰচ, অগুরু, দাকচিনি, লবঙ্গ ও কুল্পম; উহাদের প্রত্যেচের ২ ত্রোলা; পাকান্তে ছাকিবে এবং শীতল হইলে, কজ্জলী ৪ তোলাও অভ ২ তোলা প্রফেপ দিবে। মাত্রা--- অর্দ্নতোলা চইতে এক তোলা।</p>
+<p>প্রদর, বাধক ও যোনিরোগে-পথ্যাপথ্য।</p>
+<p>প্রদরে বেশী রক্তস্তাব হইলে, পদত্রব্ধে বা যানবাহনে ভ্রমণ একবারে পরিত্যাব্র্য। রোগিণীকে সম্পর্ণ বিশ্রাম করিতে দিবে। পুরাতন শালিতগুলের অল্ল, মহুর, মুগা, ছোলা ও অভ্তর দাইল, মাগুর, ছোট রুই, চেঙ্গ ও বেলে- মাছের ঝোল, ন্থতে সাঁতলান পটোল, মান, কাচকলা, বেগুণ, থোড়, মোচা, চালকমডা ও মূলা প্রন্থতির ব্যপ্তন, মেষ, ছাগল ও কুকড়া প্রভাতের মাংস, উল্লে, করলা, বেতাগ্র, হিঞ্চে ও পল্তা প্রস্তৃতির শুক্ত উপকারী। দুগ্ধ সহুমত দিবে। আদর থাকিলে খের মণ্ড ও হয় বা চুধবালি পথ্য দিবে। স্নান সহ-</p>
+<p>স্বীরোগ-চিকিৎসা।</p>
+<p>32.00 মত। ভ্রমণ, মেথুন, রৌদ্র বা অগ্নির তাপ, এবং মাধকলাই, তিল, দধি, সর্ধপ, বদোন, অন্নদ্রব্য ও বেশী লবণ ভক্ষণ ; এই সকল সর্ব্বথা পরিত্যাজ্য।</p>
+<p>গর্ভিণীরোগ-চিকিৎসা।</p>
+<p>স্ত্রী পুরুষের মিলনেই স্টি,—দ্বী-পুরুষ লইয়াই জীবজগৎ। স্ত্রীপুরুষ- বাহীত স্থ ইকাৰ্য্য চলিতে বা বিশ্বস্থাও থাকিতে পাৱে না। জীবজন্তর তো কথাই নাই, উদ্ভিদের উৎপণ্ডিও স্ত্রী-পুরুষ-মিলন সাপেক্ষ। স্বজন-কার্য্যে পুরুষ জনক ও জীজননী।</p>
+<p>(योरन्। योरत गानतत अन्न अठान गांधातगठः "क्रहेश्रहे, तकिंड এবং মানসিক ব্ৰত্তিসমূহ ক্ষুত্তিপ্ৰাপ্ত ও তৎসঙ্গে কামেচ্ছা স্বভাবতই বলবতী হইয়া থাকে। পুরুষের নানাস্থানে লোম উদ্গত হয়, কিন্তু স্ত্রীলোকের ন্তনোদ্গম. যোনি বুদ্ধিপ্রাপ্ত এবং যোনি ও বস্তিদেশে লোম উদ্গত হয়. পরৱ ওন ক্রমশ: পীনোরত হইতে থাকে। বালিকা যৌবনাবস্থা প্রাপ্ত হইলে, বালিকা-স্থলভন্নভাব এবং পুরুণের সংস্রব ত্যাগ করে ও লজ্জাশীলা হয়।</p>
+<p>খাতু বা স্ত্রীধর্ম্ম। প্রথম রজোস্রাবকে, ঋতুদর্শন বা পুষ্পদর্শন কহে। রজঃ, আর্ত্তিব, পুষ্পাও খাতু একার্থবোধক। এই রজঃ জরায়কোষ হইতে নির্গত হয়।</p>
+<p>প্রথম ঋতুদর্শনের কাল। দেশ, কালও শরীরাবয়বের তারতম্য- বশতঃ ঋতুদর্শনের সময়ের তারতম্য ঘটিয়া থাকে। শীত প্রধান দেশ অপেক্ষা গ্রীম্প্রধান দেশের স্নীদিগের অল্প বয়সে প্রথম ঋতুদর্শন হয়। এতকেশের বালিকাগণের প্রায় ১১ হইতে ১৪ বৎসরের মধ্যে ঋতু প্রকাশ পায়। ভোগ- বিলাসিনী বালিকাদিগের কিন্ধা বলিষ্ঠা ও স্থলকায়াগণের ইহা অপেক্ষাও অল্প বয়সে ঋতুপ্রকাশ পায়। এতদপেক্ষা গ্রীল্পপ্রধান দেশে আরও অল্প বয়সে এবং শীতপ্রধান দেশে অধিক বিলম্বে ঋতুপ্রকাশ পাইয়া থাকে । প্রথম রঙ্গ প্রবৃত্তিত হইবার পর প্রায় চল্লিশ পঞ্চাশ বৎসর পর্য্যস্ত প্রতিমাদে একবার করিয়া স্রাব হয় ও,তাহার পর বন্ধ হইয়া যায়। মাসিক ঋতুর প্রারন্তে 205 বস্তিদেশে ভারবোধ ও রতিসম্ভোগেচ্ছা বলবতী হয়।’ কিন্তু কাহারও বা ঋতুর সময় কোন প্রকার অস্থখই বোধ হয় না এবং কাছারও বা কমবেশী যন্ত্রণা হইয়া থাকে। সাধারণতঃ ২০ ৷ ২১ দিন হইতে ২৭ ৷ ২৮ দিনে স্বস্থের গতন্রাব হয়। এই আর্ত্রি ও উক্রবারা গর্ত্তসঞ্চার হয়। গর্ত্তাবস্থায় ত্রাব হয়- না কারণ আর্ত্তববাহিনী নাড়ী গর্ন্থবারা আরত থাকে। ঋতুদর্শনের দিন হইতে ক্রমাগত যোলদিল পর্যান্ত জরায় বা গর্ভাশয়ের মুখ বিস্তৃত থাকে এবং ঐ সময়ের মধ্যেই গর্ত্তগঞ্চার হয়, কিন্তু যোল দিন পরে জ্বরায়ুর মুখ সক্ষচিত হুইয়া যায় বলিয়া তৎকালে মৈথুন করিলেও গর্ত্ত্রদঞ্চার হয় না।</p>
+<p>গর্ভসঞ্চার ও তঙ্জনিত উপসর্গ। যেমন দিবাভাগে পদ্ম প্রক্ষটিত হয় এবং দিবা অবসানে অর্থাৎ সন্ধ্যা হইলে, আবার মুদিত হয়, তদ্রপ ঋতৃ- দর্শনের প্রথম দিবস হইতে যোলদিবস পর্যান্ত জরায় অর্থাৎ গর্ভাশয়ের মধ বিস্তত থাকে ও তৎপরে আবার সঙ্কুচিত হয়। স্নুতরাং ঐ যোলদিবদ পর্যাস্ত গর্ভাধানের সময়। পুরুষেরও শুক্র স্বলিত হইয়া গর্ভাশয়ের মুখে পতিত হইলে, আর্দ্রবের সহিত মিলিত হটয়া গর্ত্রপণার হয়। গর্ত্রপণার হইলে ঋতৃস্রাব- বন্ধ. বিনাশ্রমে শাস্তিবোধ, উরুদেশের অবসরতা, পিপাসা এবং শরীরের গ্নানি ও যোনিক্তরিত হওয়া, এই সকল লক্ষ্ণ প্রকাশ পাইয়া থাকে। অনস্তর ক্রমশ: স্তনাগ্রতাগের রক্ষাণ্রি, অক্ষিপল্লবদ্বয়ের নিষীলন, স্থান্ত ভক্ষণেও বমনভাব বা বমন, স্থগন্ধগ্রহণে উদ্বেগ, মুখ হইতে জল উঠা ও শরীরের অব- সন্তা এই সকল লকণ প্রকাশ পায়।</p>
+<p>ক্লীজননেন্দ্রিয়ের আরুতি, শঙ্খনাভির আরুতির ক্লায়, তিনটি আবের্দ্ব ( পাঁাচ ) বিশিষ্ঠ, ইহার শেষ অর্থাৎ তৃতীয় আবর্ত্তে জরায়ু বা গার্হ্যাশয় অবস্থিত। গন্ত্র্যাশন্নের আফতি রোহিতমৎস্তের মুখের স্থায়। রোহিত মৎস্ত যেরপ জলে অবস্থান করে, তদ্রপ পিতাশয় ও পর্কাশয়ের মধ্যে জরায়ু অর্থাৎ গর্ত্তকোষ অবন্ধিতি করে এবং রোহিতমৎস্তের মুখের বহির্ভাগ যেমন অক্স চিদ্রবিশিষ্ট অধচ মুধের অন্তান্তর অধিক বিস্তৃত, তদ্রুপ গর্ত্তাশয়ের মুধ ক্ষুদ্র, কিন্তু মধ্যের বিস্তুতি অধিক। , স্তর্ক ও আর্ত্তব গর্ত্তাশয়ে যেরপ তরনভাবে,পতিত হয়, প্রথম মানে সেই- রপই থাকে কোন পরিবর্ত্তন সাধিত হয় না। 19-1-201</p>
+<p>স্ত্রীরোগ-চিকিৎসা।</p>
+<p>33.09</p>
+<p>ধিতীয় মাদে সেই শুক্র ও শোণিত বায়ু, পিত্ত ও শেল্পান্বারা পচ্যমান হইয়া গাঢ অর্থাৎ খন হয়।</p>
+<p>তৃতীয় মাদে হস্তদ্বয়, পদদ্বয় ও মস্তক এই পাঁচটি অবয়বে পাঁচটি স্থল পিগু জন্মে এবং তাহাতে অঙ্গের অবয়বসকল স্থ্রভাবে অবস্থান করে।</p>
+<p>চতুর্থমাসে সমস্ত অঙ্গপ্রত্যঙ্গ পরিফুট হয় এবং হৃদয় জন্মেওচেতনা- সঞ্চার হয়।</p>
+<p>পঞ্চমমাদে মন ও ষ্ঠমাদে বুদ্ধি জ্বয়ে। সপ্তমমাদে অঙ্গপ্ৰত্যঙ্গ সমূহ স্পষ্ঠ রপে প্রকাশ পায়। অষ্টমমাদে জ্রণ-দেহে ওকোধাতু জন্মে। অষ্টমমাদের পর অর্থাৎ নবমমাস হটতে প্রসবের কাল।</p>
+<p>গার্ত্তণীর রসবাহিনী নাড়ী গর্ত্তস্থ সন্তানের নাভিনাডীর সহিত সংলগ্ন থাকে. একারণ গর্ত্তিণী মাতার আহারাদি অর্থাৎ ভোজন, নিঃশ্বাসপ্রশ্বাস, ভ্রমণ ও নিদ্রা প্রভৃতি ধারা গর্ন্তু সন্তানের আহারাদি কার্য্য সম্পন্ন হয় ও তাহাতেই সন্তান জীবন ধারণ করে এবং হৃষ্টপুষ্ট, বলিষ্ঠ ও ব্লিপ্রাপ্ত হয়।</p>
+<p>সতর্কতা।</p>
+<p>গভাবস্থার সতর্কভাবে পরিশ্রম ব৷ জমণাদি নিষিদ্ধ নহে, কিন্তু অসতর্ক ভাবে ভ্রমণ এবং ভারবহন প্রভৃতি নিষিদ্ধ। ভ্রমণ, শয়ন বা উপবেশনকালে যাহাতে পদঙ্খলন প্রভৃতি না হয় এবং তজ্জত গন্তাশয়ে আঘাতাদি না লাগে. দে বিষয়ে থব সতক হওয়া উচিত। আরণ রাখা উচিত যে কি স্ত্রী, কি পুরুষ অঞ্চ-চালনা বা°পরিশ্রম না করিলে, শারীরিক যন্ত্রাদি ক্রমশঃ শিথিল ও অকমণ্য হইয়াপড়ে, ভুক্তদ্রব্য স্থচারুরপে জার্ণ হয় নাও তজ্জ্য নানাবিধ ব্যাধি উপস্থিত হয়।</p>
+<p>শরীর, মন ও পরিশ্রম। গরাবস্থায় গরিণীর শরীর স্বস্থ এবং মন যাহাতে প্রকুল থাকে, তৎপ্রতি এবং আহার বিহারাদির প্রতি তার দৃষ্টি রাখা উচিত। মিষ্ট অথচ নিগ্ন প্রীতিপ্রদ, তরল, লণুণাক ও অগ্নিবস্কক পানভোজন গর্ত্তিণীর পক্ষে উপকারী। অধিক শ্রমঞ্জনক কথা করা কিম্বা এককালে বসিয়া থাকা উভয়ই দোষের। একবারে পরিশ্রম না করিলে, মন প্রফুল থাকে না, পরস্তু নানাপ্রকার কুচিন্তা উপস্থিত হয়, তবে যাহাতে</p>
+<p>আয়ুর্ক্ষেদ-শিক্ষা। 32 06- পদস্খলন না হয় এবং গৰ্ৱে আখাত না লাগে, তদ্রপভাবে গর্ত্তিণীর কায়কর্ম ও ভ্রমণ করা কর্ত্তরা। যাঁহারা গর্ত্তিণীকে একেবারে বসিয়া থাকিতে পরামর্শ দেন, তাঁহারা নিশ্চয়ই মিত্ররূপী শক্র। অলসভাবে বসিয়া থাকির্লে. প্রসব- বেদনায় গর্ত্তিণীকে অভিভূতা হইতে হয়। ইহার প্রত্যক্ষ প্রমাণের জন্ম বেশী প্রয়াস পাইতে হুইবে না, যে সকল গন্তিণী যত অধিক বিলাসিতায় কালহরণ করেন, তাঁহারাই প্রসবে তত অধিক কণ্ট পাইয়া থাকেন, পক্ষাস্তরে শ্রম- জীবি-সম্প্রদায়ের স্ত্রীলোকেরা আসরপ্রসব অবস্থায়ও যথায়ীতি দৈনিক কর্ম্বে লিপ্ত হইয়াথাকে। এমনও অনেক দেখাযায়, হয়ত চুই চারিক্রোশ ব্যব- ধানে কর্মান্থল, কর্মান্থলে যাওয়ার পূর্ব্বে প্রসবের কোনও লক্ষণ উপস্থিত হয়- নাই, গর্ত্তিণী হথারীতি কম্মস্থলে গিয়া স্বীয়কার্য্য পূর্বাবৎ করিতেছে, কিন্তু দেখিতে দেখিতে প্রসব-বেদনা উপস্থিত ও সঙ্গে সঙ্গে প্রসব করিয়াছে। এই সকল ঘটনা দেখিয়া গৰ্ত্তাবস্তায় বসিয়া থাকা উচিত কিনা বেশ বঝা যায়।</p>
+<p>অকবণীয়। গর্ত্তাবস্থায় অতিরিক্ত বা অস্তর্কতাবে পরিশ্রম, উপবাস, পুরুষ-সহবাস, ব্লাত্রি-জাগরণ, শোক, হস্তী ও অধ্যদি যানে আরোহণ, মল- মত্রাদির বেগ-ধারণ, বিপরীতভাবে শয়ন, উপবেশন, ভ্রমণ এবং উচ্চৈঃম্বরে কথা বলা বা চীৎকার করা, অধিক তৈল মর্দন, কঠিন শয্যায় কিম্বা উচ্চপ্তানে শযন প্রভতি পরিত্যাগ করা সর্বতোভাবে কর্ত্রবা।</p>
+<p>পীড়া। গন্তাবস্থায় নানা প্রকার রোগ উপস্থিত হয়। সময় সময় ঐ সকল রোগ এতই প্রবল হয় যে, গাঁবুণীর জীবন-নাশের আশকা উপস্থিত বা মতা হটয়া থাকে। বনন, গরণল, দত্তশুল, দত্তকত, লালা 'নিঃসরণ, জ্বর, উদরাময়, খাসকষ্ট, শিরঃপীড়া, গ্রহণী, অতীসার, রক্তাতীসার, অগ্নিমান্দ্য, আলস্য, তুর্নলতা, আমাশয় ও রক্তামাশয়, শোগ, আক্ষেপ, দাহ, মৃত্রকণ্ড, কোষ্ঠকাঠিত, যোনিশূল, যোনিপ্রদাহ, যোনিকণ্ড, পিপাসা, গর্থাব বা গর্রপাত প্রভৃতি কতকগুলি রোগ আহারবিহারাদির অনিয়মে প্রকাশ পাইয়া থাকে; শ্বভাবতঃ বমনাদি যে সকল লক্ষণ প্রকাশ পায়,তাহা গন্থ সঞ্চার বশতঃ শরীর ও মনের অবগুন্তাবী পরিবর্তনের ফল অর্থাৎ ঐসকল উপসর্গ গিত্ত সঞ্চারের লক্ষণর পে প্রকাশ পাইয়া থাকে। স্বভাবতঃ স্ত্রীলোকের মাসে মাসে ঋতু স্রাব হয়, কিন্তু গর্তু-সঞ্চার হইলে, আব বন্ধ হয় এবং জাঁব বন্ধ হইলে, বিনা পরি-</p>
+<p>স্ত্রীরোগ-চিকিৎসা ।</p>
+<p>2202 শ্রমে শ্রমবোধ, উক্ন ও শরীরের অবসরতা, পিপাসা, শরীরের প্লানি, বোনি- দ্দরণ, মুধ হইতে জল বা লালা-নিঃসরণ, সুখাত্ত বা সুগন্ধ গ্রহণেও বমনভাব বা বমন এবং অত্যধিক অলসতা প্রভৃতি লহ্মণগুলি ক্রমণ: প্রকাশ পায়, কিন্তু তাহা হইলেও এই সকল লক্ষণ প্রবলভাবে প্রকাশ পাইলে, যধারীতি চিকিৎসা করিতে হয়, না করিলে, গর্ভস্রাব হইতে পারে। বমনের আধিক্য বশতঃ গৰ্ভস্ৰাব হওয়া সমধিক সম্ভাবনা। এতদ্যতীত অতিরিক্ত মৈথন ও অধিক পরিশ্রম, অসতর্কভাবে বা দ্রুতবেগে ভ্রমণ এবং আহারাদির অনিয়মেও নানাপ্রকার লক্ষণ উপস্থিত বা গর্ভস্রাব হইতে পারে।</p>
+<p>গর্ভপাতের কারণ। গর্ভাবস্থায় অতিরিষ্ণ মৈথুন, ভ্রমণ, জতগামী- যানে বিচরণ, পরিশ্রম, পীড়ন ( টেপাটিপি ), জর, উপবাস, উচ্চস্থান হইতে পতন, আম্বাত, অজীর্ণ, দ্রুতবেগে গমন, বমন, বিরেচন, কুন্থন (কোঁথ- দেওয়া), যাহাতে গর্ভস্রাব হইতে পারে এরপ দ্রব্য ভক্ষণ বা যোনিরদ্ধে প্রবেশ করান, মল মত্রাদির বেগ ধারণ, উৎকট বা বিষমভাবে উপবেশন বা শয়ন এবং তীক্ষ ও রুক্ষগুণবিশিষ্ঠ বা উষ্ণবীৰ্য্য এবং কটু ও তিক্তরস্যুক্ত দ্রব্য অধিক ভোজন; এই সকল কারণে গর্ভপাত বা গর্ভস্রাব হয়। এতদ্ব- তীত ফিরঙ্গ বা বিষাক্ত মেহ থাকিলেও গর্ভস্রাব হয়। পরস্ত আক্ষকাল যেন অধিকাংশ স্থলৈ ঐ হুই কারণেই গর্ভস্রাব হইয়া থাকে।</p>
+<p>গৰ্ভপাতের পূৰ্ব্বলক্ষণ। গৰ্ভপাত হইবার পূৰ্ব্বে যোনিমার হইতে বেদনার সহিত রক্ত নির্গত হয়।</p>
+<p>গর্ভস্রাবের কাল। গর্ভসঞ্চারের সময় হইতে চারি মাস অবধি (পর্যান্ত) রক্ত তরল অবস্থায় থাকে, স্থতরাৎ চারি মাসের মধ্যে স্রাব হুইলে. রক্তই স্রাব হয়, এম্বর্র উহাকে গর্ভস্রাব কহে, কিন্তু চতুর্থ মাদের পর গর্ভ ষ্টিরভাবাপন্ন ও অঙ্গপ্রত্যঙ্গাদি বিশিষ্ট হয় বলিয়া পঞ্চম, ষষ্ঠ বা তদধিক মাসে পতিত হইলে, তাহাকে গর্ভপাত বলে।</p>
+<p>গর্ভপাতের উদাহরণ। থেমন পাকা ফল আঘাতাদিপ্রাপ্ত হইলে. রন্ধচ্যত হইয়া বন্ধ হইতে পতিও হয়, তদ্রণ তলপেটে কোন প্রকার আঁঘাত. বিষমভাবে উপবেশন অথবা পীড়নাদি দারা গর্ভপাত হইয়া থাকে ।</p>
+<p>আয়ুর্ক্বেদ-শিক্ষা। 280</p>
+<p>গর্ভপাতের উপদেব। গর্ত্রণাত হইলে, রোগিণীর দহি, পার্শ্বল, পৃষ্ঠ- বেদনা, প্রদর, আনাহ এবং মুত্র-রোধ প্রভৃতি উপদর্গ প্রকাশ পায়। গর্ত্ত কোন কারণে স্বস্থানন্দ্র হইয়া স্থানাগুরিত হইলে, আমাশয় ও পির্কাশয়ের ক্ষরতা এবং উক্ত পার্শবাদি উপসর্গ প্রকাশ পায়।</p>
+<p>অকাল প্রসবের লক্ষণ। সপ্তম মাসে গর্ত্তন্ত ক্রণ চেতনাশক্তি প্রাপ্ত হয়, তংকালে গর্ত্তিনী কোন প্রকার আগাত বা ভয়প্রাপ্ত হইয়া সন্তান প্রদর করিলে, তাহাকে অকাল প্রসব কহে।</p>
+<p>নাগোদর গর্ত্তের লক্ষণ। বায়ুর অত্যধিক প্রকোপবশতঃ গর্ভাশয়স্থ জন ক্রমশঃ শুকাইয়া কঠিন হইলে, তাহাকে নাগোদর গর্ত্ত কহে। এই রোগে গর্ত্তিণীর আশ্বাদ প্রকাশ পায়।</p>
+<p>গর্রিণীরোগ-চিকিৎসা-বিধি।</p>
+<p>গর্ত্তিণীর বমনেচ্ছা বা বমন প্রকাশ পাইলে, প্রথমতঃ নানাবিধ মৃষ্টিযোগ প্রয়োগ করা কর্ত্তব্য। প্রথম অবস্থায় প্রাণবল্লভরস অতি উপকারী। ইহা কেবল ৰমনের ঔষধ নহে, বাতপিত্তাধিক সমস্ত রোগে অন্থপানভেদে প্রয়োগ করা যায়। ইহাতে উপকার না হইলে জ্বরোগোক্ত চন্দ্রকান্তিরস প্রয়োগ कत्रित्त । এই সকল खेर्येश गर्डिगोत खत्र मत्व तमन इटेलि अक्षांग कत्रा यात्र । তঞ্চায় খনে ও মৌরী ভিজান জলসহ দিবে। বমনের সহিত কোষ্ঠকাঠিত. জ্বর, কাস, খাস ও হিরা থাকিলে, বাসার্কাথ এক বেলা দিবে।</p>
+<p>এই চই প্রকার ঔষণে বমনেচ্ছা বা বমন প্রশমিত না হইলে, বমনরোগোঁক্ত পিঞ্চন্যাত্ত- লৌহ ব্যবস্থা করিবে। জ্বর, খাস, কাস, অরুচি, দাহ, কোষ্ঠকাঠিত প্রভৃতিও ইহাতে বিনষ্ট হইয়া থাকে।</p>
+<p>গর্ত্তিণীকে ঔষধ প্রয়োগ করিতে কয়েকটি বিষয় স্মরণ রাখা কর্ত্তব্য। ঔষধটি উৎকট ভিক্ত বা বিস্থাদ না হয়, কারণ ঐরপ ঔষধ প্রয়োগে গর্ত্তসাব হুইতে পারে। গর্ত্তিণীর যে কোন রোগে খাদও হিক্বা প্রকাশ পাইলে, শৃঙ্গ্যাদিচুর্ণ ও অষ্টাঙ্গাবলেহ প্রয়োগ করিবে। , উৎঁরষ্ট শ্বর্ণসিন্দুর একরতি বা হুইরতি মার্কায় অহুপান-ডেদে প্রস্থতির বে- কোন্রোগের প্রথম অবস্থার প্রয়োগ করা যায়। বনিতে, পটোলের রস, বেদা-</p>
+<p>স্বীরোগ-চিকিৎসা।</p>
+<p>\:285 নার রস কিম্বা ডালিমের রস ও মধু বা শশার বীচির শাস বাচা ও গুনহুগ্ণসহ, ৰমি ও কোষ্ঠকাঠিত্ৰে ডাবের জলে ধৈ ভিজাইয়া সেই জল সহ, তৃষ্ণায় বেদানার রস বা ধনে মোরীর জলসহ, মাথা ঘুরিলে, আমলকী ভিজ্ঞান জলসহ বা শতমূলীর রস সহ. ধাত্রদাহ ও যোনিপ্রদাহে গুলঞ্চের রস বা নালিতা অথবা পাটপাতা- ভিজ্ঞান জলসহ কিন্ধা পলতার রসসহ দিবে। কোষ্ঠকাঠিন্তে তীব্র বিরেচন কদাপি প্রয়োজ্য নহে। প্রথমে গোলাপফুল ও কিস্মিস্ বাটা প্রয়োগ করা উচিত, তদভাবে বা তাহাতে উপকার না হইলে, ক্যাষ্টরম্বয়েল প্রয়োগ করা যায়। জ্বররোগোক্ত বিরেচনযোগ প্রয়োগ করিলেও চলে। মন্দায়ি বা বাতাজীর্ণে রহৎ অগ্নিকুমার বা ভুবনেশ্বর উষ্ণ জলসহ দিবে। অতীসার বা প্রবাহিকান্ন অতীসারোক্ত লবঙ্গাদি বা রহৎ লবঙ্গাদি, জাতীফলরস অথবা জ্বরচিকিৎসোক্ত সর্বাঙ্গস্থলর বা মহাগন্ধক মুথার রস ও'মধুসহ অথবা লবঙ্গাদিচূর্ণ প্রয়োগ করিবে। জন্নাতীসারে জন্নাতীসারোক্ত অমৃতার্ণব মুথার রস ও পিপুলচর্ণসহ দিবে। রক্তাতীসার ও রক্তপ্রবাহিকায় অতিসারোক্ত কুটজাবলেহ বা কুটজান্টক ছাগহন্ধ সহ দিবে। অতীসার বা আমাশয়ে অল্প রস্ত নির্গত হইলে, সর্বাঙ্গস্থন্দর বা মহাগন্ধক লালনটের মূল বা কুড়চীর ছালের রস সহ প্রয়োগ করিলেও চলে। প্রবল অতীসার বা গ্রহণীতে জীরকাদি মোদক, বৃহৎ জীরকাদি মোদক বা মুন্তকাদিমোদক ব্যবহার করা যায়। এতন্থতীও অবস্থা-ভেদে ঐ সকল রোগোক্ত নানাবিধ কাথও প্রয়োগ করাযায়। • প্রবল অরুচি হইলেও অন্তান্ত অন্ন খাইতে দিবে না। অতি পুরাতন তেঁতুল ও আমরুল শাকের টক্ দিবে। জ্বরোগোস্ত আমলাদ্য- ধোগ ব্যবস্থা করা যায়। অন্নপিতের লক্ষণ প্রকাশ পাইলে অন্নারি বা খেতচুর্ণ প্রয়োগ করিবে। জ্ঞার এবং তৎসঙ্গে কাস, খাস ও বক্ষঃ- হলে বেদনা প্রকাশ পাইলে, জররোগোক্ত দশমূলকাথ দিবে। জরে বা ঠাঙা লাগিয়া বক্ষস্থলে শ্লেয়া আবেদ্ধ অথবা বক্ষংস্থল শেলাছারা আহত হইলে, মধু ও সৈন্ধব লবণ একত্র করিয়া তাহা অঙ্গুলিতে মাধাইয়া সেই " মঙ্গুলি মারী রোগিণীর জিহনা আন্তে আন্তে মর্বণ করিবে, ইহাতে শেল্লা বাহির হইবে এবং দশবৎসরের পুরাতন ঘৃত পানে মাথাইয়া সেই পান গরম করিয়া বক্ষান্থলে পুনঃ পুনঃ স্বেদ দিবে ও তিসি বা মসিনার পুল্টিস্ প্রযোগ</p>
+<p>আয়র্কেদ-শিক্ষা। 5282 করিবে কিন্তু কখনও বমন করাইবে না, গর্ত্তাবস্থায় বমনের ঔষধ প্রয়োগ করিলে, গর্ত্তরাব হুইতে পারে। শিরংপীড়া, মুখ হুইতে লালা নিংসরণ বা সর্বদাথথ ফেলা, দস্তশল, দাঁতের মাঢ়ীর ক্ষীতিও দস্তকত প্রভৃত্যি প্রকাশ পাইলে, কফরোগোক্ত কয়চিন্তামণি, জরচিকিৎসোক্ত স্বল্পশ্নীবিলাস বা বাতব্যাধিরোগোক্ত নারদীয় মহালন্মীবিলাস, রহৎ নারদীয় লন্মীবিলাস বা নন্দ্রীবিনাস ব্যবস্থা করিবে। শিরোরোগের সহিত জ্বর এবং অন্সান্স বাত- শ্রৈন্থিক উপদর্গ কিন্ধা জ্বরের দহিত শিরংপীড়া থাকিলে, তাহাও 👌 সকল ঔষধে দুৱীভূত হয়। দন্তশূল ও দন্তফীতিতে আদার রসের কুলি প্রশন্ত।</p>
+<p>গর্ত্তাবস্থায় শোথ একটি প্রধান উপদর্গ, শোধের জন্ম শোধরোগোক্ত পুনর্ণবাষ্টক কাথ ও পুনর্ণবাদিচর্ণ ব্যবস্থা করিবে। শোথের সহিত জ্বর, পাণ্ডু, এবং কোষ্ঠকাষ্ঠিন্স থাকিলে, তাহাও উহাতে বিনষ্ট হয়। শোধের সহিত পাণ্ড ও কামলার লক্ষণ প্রকাশ পাইলে, দার্ক্যাদিলেই প্রয়োগ করিবে। এই অবস্থায় নবায়সলোহ অতি উপকারী, কিন্তু উহা রক্তচিতা সংযুক্ত বলিয়া সকলে ব্যবস্থা করেন না। রক্তচিতা জ্বরায়র উপর ক্রিয়া করে, স্থতরাং উহা প্রয়োগে যদিই বা গর্ত্তরাব হয়, ইহাই তাঁহাদের আশঙ্কা। আবার কেহ কেহ প্রয়োগও করেন, তাঁহারা বলেন ফেবলমাত্র রক্তচিতার প্রয়োগই শ্বনিষ্টকর, কিন্তু এতগুলি ঔষধসংযুক্ত রক্তচিতা কোনও শ্বনিষ্ঠ করিতে পারে- না, বাস্তবিক প্রয়োগ করিয়া কুত্রাপি অনিষ্ঠ সংঘটিত হইতে দেখা যায় নাই। শোথ প্রবল হইলে এবং তৎসঙ্গে জ্বর, পাণ্ডু, কামলা ও উদরাময় থাকিলে এবং অন্তান্ত ঔষধে উপকার না হাইলে, পর্ণচী প্রয়োগ করিবে। পাঞ্জ, কামলা, শোধ ও উদরাময়ে পাণ্ডু ও কামলারোগোক্ত লৌহপর্পটী বা পঞ্চা- মৃত পৰ্ণটী কিম্বা ঐ সকল লক্ষণের সহিত উদ্বরী ধাকিলে উদ্বরোগোক্ত স্বর্ণ- পর্ণটী প্রয়োজ্য। অরবিকারে অররোগোক্ত কন্ত,রীভূষণ, কন্ত,রীভৈরব বা ব্বহৎ কন্তরীভৈরব প্রভৃতি অবস্থাভেদে ব্যবস্থা করিবে।</p>
+<p>যকৃৎ থাকিলে, যকুদরিলোহ এবং লীহা থাকিলে গুড়পিপ্ললী ব্যবস্থা করিবে। রক্তপিত্তের লক্ষণ প্রকাশ পাইলে, রক্তপিত্তরোগোক্ত এলদিগুড়িকা ও অন্তাক্ত যোগ প্রয়োগ করিবে।</p>
+<p>্' গর্ভশূল ও রক্তত্রাব। গর্ভগুল গর্ত্তাব একটি প্রধান উপসর্গ।</p>
+<p>স্নীরোগ-চিকিৎসা ।</p>
+<p>5280 গৰ্ভাৱ গৰ্ভণল প্ৰকাশ পায়, তাহা সকলেৱই জানা আছে, কিন্তু প্ৰতিমাদে এরণ বেদনা কেন হয়, তাহা অনেকেরই জানা না ধাকিতেও পারে। স্ত্রী- দিগের মান্দ্রে মানে একবার করিয়া ঋতু স্রাব হয়, ইহা স্বাভাবিক। ঋতুস্রাবের সময় হইলে, জ্বাযুর খার প্রসারিত হয়, আবার বোলদিন পরে সস্থচিত হইয়া যায়। স্নতরাং গর্ভাবস্থায় ঋতুস্রাব বন্ধ এবং জরায়ুর দার সন্ধু চিত থাকিলেও যাহার যতদিন পরে ঋতুস্রাব হওয়ার নিয়ম, সেই সময় উপস্থিত হইলেই, ঞ্চরায়ু বা গর্ত্তাশয়ে বেদনা উপস্থিত হয়, পরম্ভ গর্ত্তগঞ্চারের পঞ্জ ঋতুস্রাব বন্ধ হওয়া স্বাভাবিক নিয়মের অন্তর্ভুক্ত হইলেও, প্রকৃতিগত সন্ধোচন ও প্রসা- রণের ভাব এককালে দুরীভূত হয় না, স্থতরাং কাহারও কাহারও অল্প ঋতু স্রাব হইতে দেখা যায়, তবে উহা অবগ্রই শুভ লক্ষণ নহে, এবং তজ্জন্তই মানে মানে আবের আশকা নিবারণের জন্ত মানে মানে ঔষধ প্রয়োগের বিধি আছে। কারণ অল্প আল আব কিছু দিন হইতে ধাকিলে, অকস্থাৎ বেশী আব হইয়া গর্ত্ত নষ্ট হইতেও পারে; যেহেতু যোনিষার হইতে রক্তস্থাব গর্ত্ত- পাতের পূর্ববঙ্গশণ।</p>
+<p>গর্ত্গল উপস্থিত হইলে, তরিণারণের জন্ত কুশম্ল, কেশে মূল, তেরেণ্ডার মূল ও গোক্ষুর ইহাদের কাধ অধিবা ওঁঠ, ষষ্টিমধুও দেবদারুর কাধ পান করিতে দিবে।, মৃত্রক্ষড্র বা মৃত্ররোধ, দাহ, পিপাসা ও রক্তস্রাব হইলে, কিম্বা গর্ত্ত স্থানচ্যত হ'ইলে, তৃণপঞ্চমূলক্ষীর পান করিতে দিবে। জরায়ু হাইতে রক্তস্রাব পূর্ব্বোক্ত কারণেও হয়, আবার সন্তান অপেক্ষাকৃত শীঘ্র বর্দ্ধিত হুইলে কিন্ধা ২। ৩টি সন্তান একবারে জন্মিলে, জরায়ুতে অধিক চাপ লাগিয়া তাহার গাত্রাবরণ বিদীর্ণ হইলেও হয়। রক্তস্রাব হইলে, উৎপলাদিকাথ সেবন করাইবে। গর্ত্ত স্থানচ্যত হ'ইলে এবং তজ্জ্ঞ দাহ, রক্তস্রাব ও বেদনা প্রকাশ পাইলে, হ্রাবেরাদিকাথ বা রহৎ হ্রীবেরাদিকাথ ব্যবস্থা করিবে।</p>
+<p>গর্ত্তিগীর অবর হইলে, এরণ্ডাদিকাথ অথবা অবরোগোস্ত স্বল্লপঞ্চমূলকাথ বা দশমূল কাথ প্রভৃতি বাতাদি দোবভেদে প্রয়োগ করিবে। জ্বরের প্রথম অবস্থায় কফরোগোক্ত কফচিস্তামণি উৎকৃষ্ট ঔষধ। ইহা সর্বদা ব্যবহার্য্য, স্তরাং নির্ক্ষিচারে প্রশ্নোগ করা যায়। তাহাতে উপকার না হইলে, গর্তু- বিনোদ রস বা গর্তুচিস্তামণি প্রয়োগ করিবে। ঐ ঔষধে বিশেষ উপত্তার</p>
+<p>আয়ুর্কেন-শিক্ষা। کڑ 88 না হইলে, অধচ জ্বর পুরাতন ও ধাতুগত হইলে, স্বল্প গর্তুচিস্তামণি, রহৎ গৰ্ভচিন্তামণি বা গৰ্ত্তপীযুষবল্লী প্ৰভৃতি অথবা জ্বররোগোস্ত জয়মঙ্গল রস প্রভৃতি জ্বরনাশক ঔষধসকল অবস্থাভেদে ব্যবস্থা করিবে।</p>
+<p>গর্ত্ত সঞ্চার হাইলে, অন্ততঃ একটি ঔষধ রীতিমত প্রত্যাহ সেবন করান কর্ত্তব্য, তাহা হইলে প্রায়শঃ কোন উপসর্গ উপস্থিত হয় না, তবে যাহারা নীরোগ ও স্থস্থ, তাহারা দেবন না করিলেও ক্ষতি নাই, কিন্তু যাহাদের গর্ত্ত সঞ্চার হইলেই নানা উপসর্গ উপস্থিত বা গর্ত্তপাত হয়, তাহাদের পক্ষে এরপ একটি ঔষধ ব্যবহার নিতাস্ত কর্ত্তবা। বিশেষতঃ গর্ত্তাবস্থায় বাতপ্রধান- শরীরে বায়ু, পিততপ্রধান শরীরে পিতৃও শ্লেমপ্রধান শরীরে শ্লেমার প্রকোপ সমধিক প্রকাশ পায়, ইহাই স্বাভাবিক, স্থতরাং তাহা নিবারণের জ্ব্যও ঔষধ- প্রয়োগ কর্ত্ব্য। বাতপ্রধান শরীরে আক্ষেপ, পিত্তপ্রধান শরীরে দাহ, পাণ্ডুতা, শেমপ্রধান শরীরে গাত্র-গুরুতা ও শোথ এই সকল লক্ষণ প্রকাশ পাইবেই ; স্থতরাং ঔষধ প্রয়োগ ব্যতীত গর্ত্তিণীর স্থন্থ শরীরে থাকা অসন্তব। বায়ু, পিন্তু বা শেষার প্রকোপে সাধারণতঃ দশমূলকাথ প্রয়োগ করিলেই চলে। বাতশ্নেশ্বার প্রকোপে গাত্রবেদনা প্রভৃতি প্রকাশ পাইলে বাতব্যাধি- রোগের রহৎ বাতগঙ্গান্থশ, পিতাশ্রিত বাতে অর্থাৎ বায়ুর রুঞ্চাবস্থায় চিস্তা- মণিচতুমুর্ , পিতাধিক শরীরে অমপিতরোগোক্ত গুড়চ্যাদিলোহ প্রভৃতি প্রয়োগ করা যায়। বাতলেমার আধিক্যে শিরংপীড়া হইলে কিম্বা লেমার আধিক্য বশতঃ মুখ-প্রদেক ও গাত্রগুরুতা প্রভৃতি প্রকাশ পাইলে, বাতব্যাধি- রোগোক্ত নাবদীয় লক্ষীবিলাস বা কফচিস্তামণি প্রয়োজ্য।</p>
+<p>ৰায়প্ৰধান শত্ৰীৱে অথবা বায়ুবৰ্দ্ধক আহার দারা গৰ্ত্ত শুরু না হয়, তৎ- প্রতি সর্ব্বদা লক্ষ্য রাখা কর্ত্তব্য। কোন কোন গর্ত্তিণীর গর্ত্ত এইরপে অসাব- ধানতাবশত: গুকাইয়া কঠিন হয় এবং তাহাতে জীব সঞ্চার হয় না, পরন্ধ বায়ুর অত্যধিক প্রকোপ বশতঃ কখনও কখনও প্রবল আগ্রান উপস্থিত হয়, আবার কখনও কখনও বায়ুর প্রকোপ হাস পাইলে, আগ্রান স্বতই হ্রাস পায়। ইহাকে নাগোদর গর্ত্ত কহে। এই অবস্থায় কোন কোন স্থলে জনরব প্রচারিত হয় হৈ, ভূতে সন্থান অপহরণ করিয়াছে ৷ ইহাতে বাতব্যাধি-রোগোক্ত বায়ুন্দলক মাযবলাদি কাথ ও চিন্তামণিচতুমুৰ্খ এবং তৎসকে পুষ্টিফর খান্ত</p>
+<p>ন্ত্রীরোগ-চিকিৎসা।</p>
+<p>2886 ব্যবস্থা করিবে। মুখ হইতে অধিক লাল নির্গত হইলে, ভাঁঠ, পিপুল ও মরিচের কাথের কুলি করিতে দিবে, এই অবস্থায় রহৎ গর্তুচিন্তামণি অসাধারণ উপ- কারী। নাঁসোদর গর্ত্তের চিকিৎসা করিতে হইলে, অগ্রে পরীক্ষা করা আবগুক। চতুর্থ মাস্টেই জ্রণের চেতনা জন্মে, স্থতরাং জ্রণ সচেতন কি অচেতন তাহা ম্বাভাবিক অঙ্গ চালনা দ্বারা পঞ্চম মাস হইতেই বিলক্ষণ অঞ্চভব করা যায়। যদি নিতান্তই সন্দেহ উপস্থিত হয়, শিক্ষিতা ধাত্রী দ্বারাপরীক্ষাকরাইয়া নিঃদন্দেহে চিকিৎসায় প্রের্ত্ত হওয়া যায়। নবম বা দশম মাদ সাধারণতঃ প্রদবের কাল, স্নতরাং ঐ সময়ের মধ্যে প্রদব না করিলে, পরীক্ষা করিবে। শুষ্ক গৰ্ব্ত নিষ্কাশনের জন্ম যোনিরোগোক্ত রঙ্গপ্রবর্ত্তিনীবটী স্থানিক প্রয়োগ করিবে। এই সকল ঔষধ প্রযোগে শুষ্ক গন্তু কোমল হইলে, গর্ত্ত পাতকারক উষধ প্রয়োগ করিবে।</p>
+<p>এই অবস্থায় বিশেষ বিবেচনার সহিত ঔষধ প্রয়োগ করা কর্ত্তব্য। কতক- গুলি ঔষধ সাধারণতঃ অত্যধিক উগ্র, স্নতরাং তাহা প্রযোগ করিলে রোগি- ণীর যন্ত্রণার সীমা থাকে না, পরস্ত অধিকাংশ স্থলে মারাত্মক বিষের লক্ষণ প্রকাশ পায়, রাংচিতা, করবীর বীজ প্রভৃতি ঐ শ্রেণীর। উহা প্রয়োগ নিতান্ত্রই নির্বোধের কার্য্য। আর কতকগুলি উষধ তাদৃশ উগ্র নহে, স্থতরাং তাহা প্রয়োগ করা যাইতে পারে। হিং জলে গুলিয়া লইবে, পরে একটি কাপদ্দের ছারা বাতির ত্যায় প্রস্তুত করিয়া তাহার অগ্রভাগে উপযু পিরি কয়েক- বার উহা মাধাইবে ও রৌদ্রে শুকাইবে। এই বাতি যোনিরন্ধে প্রবিষ্ট করা- ইবে ও যাহাতে জ্বায়ুর দার পর্য্যন্ত পৌছায় তদ্রপন্তাবে হাপন করিবে। এই রপে একদিন বা একদিন একরাত্রি স্থাপন করিয়া রাখিলে গর্ত্ত নিঙ্কাশিত হয়। এতদ্বাতীত নানা প্রকার প্রলেপ প্রয়োগ করা যায়। অগ্রে প্রলেপের ব্যবস্থা করাই ভাল। আকনাদি, আপাং, ঈশ্লাঙ্গলিয়ার মূল কিম্বা বাসকম্লের ছাল, ইহাদের কোন একটি জলগহ বাটিয়া নাগোদর গর্ত্তিণীর নাভি ও বস্তিতে প্রলেপ দিবে। প্রলেপের ক্রিয়া মৃতু স্থতরাং প্রলেপ এবং হিঙ্গের প্রয়োগই সর্ব্বোৎক্লষ্ট। কোন প্রকার মূল যোনিতে প্রবেশ করান কর্ত্তব্য নহে, কারণ তাহাতে যোনির অভ্যস্তর ক্ষতবিক্ষত হইতে পারে,। ফলতঃ অশিক্ষিত লোকের পরামর্শ মত কখনই ঐ কার্য্যে প্রহন্ত হওয়া উচিত নয়, এ কথা স্বরণ রাধা কর্তব্য। \:285</p>
+<p>গর্রিণী-রোগে- ঔষধ।</p>
+<p>অফ্টাঙ্গাবলেহ ৷ গর্ত্তিণীর যে কোন অবহায় খাস ও হিরা প্রকাশ পাইলে, এই ঔষধ সেবন করিতে দিবে। শৃঙ্গ্যাদিচর্ণ ও এই ইয়ধ প্রয়োগ করিলে. আর কোন ঔষধের প্রয়োজন হয় না। কাস, অরুচি, বমি ও কণ্ঠ- রোগ প্রভৃতি ধাকিলে, তাহাও এই ঔষধে বিনষ্ট হইয়া থাকে। অন্ধূপান--- আদার রস ও মধু</p>
+<p>অষ্টাকাবলেহ। এখেতেবিধি ১০১০ পৃষ্ঠায় জট্টব্য।</p>
+<p>হীবেরাদি কাথ। গর্ডাশয় বস্থানচ্যত হইলে এবং তজ্জন্য আমাশয় ও পর্কাশয়ের ক্ষুরতা, দাহ, পার্থবেদনা, পৃষ্ঠ-বেদনা ও প্রদর বা রক্তস্রাব এই সকল লক্ষণ প্রকাশ পাইলে, এই ঔষধ সেবন করিতে দিবে। উদরাগ্বান বা মলবোধ ধাকিলে. এই কাথে সোন্দালের শাস অর্দ্ধ তোলা প্রক্ষেপ দিবে। গৰ্বসাৰ বা গৰ্বপাত হইলেও এই কাৰ্থ বাবস্থা কৰা যায়।</p>
+<p>হীবেরাদি হাগে। বালা, আওটব, মুথা, মোচরস ও ইন্দ্রগব, ইহারা সমভাগে মিলিত ২ ডোলা, জল ৩২ তোলা, শেষ ৮ তোলা।</p>
+<p>ব্লহৎ হ্রীবেরাদি কাথ। হীবেরাঁদি ৰাণ যে যে অবস্থায় প্রয়োগ করা যায়, ইহাও দেই সেই অবস্থায় প্রয়োজ্য। ব্রীবেরাদি, কাথ প্রয়োগ করিয়া কোন উপকার না হইলে, বিশেষতঃ অত্যধিক রক্তস্রাব হইলে ও অত্যন্ত প্রদাহ থাকিলে, ইহা প্রয়োগ করিবে।</p>
+<p>वहर होदियांनि कार्थ। वांना, त्मांनांतव हान, प्रक्तमन, त्वाफुन, श्वल, खनक, युथा, বেশারমূল, গুরালডা, কেতপাপড়া ও আতইষ; প্রত্যেকে সমভাগে মিলিত ২ তোলা, জল ৩২ তোলা, শেৰ ৮ তোলা।</p>
+<p>উৎপলাদি কাথ। গর্ত্তাবস্থায় মাসিক ঋতুর সময় উপস্থিত হইলে, ঋতুস্রাব হুইলে এবং সন্তান অপেক্ষাকৃত বর্দ্ধিতায়তন বা একেবারে ২০০ট সন্তান হইলে, জরায়তে চাপ পড়ে বলিয়া জরায়ু বিদীর্ণ হইয়া রক্তস্রাব হয়। জরায়ু হইতে যে কোন কারণে পুনঃ পুনঃ রক্তত্রাৰ হইলে এবং এ কারণে হেদনা এবং অত্যধিক দাহ ও পিপাস৷ প্রভূত্তি পৈত্তিক লক্ষণ প্রকাশ পাইলে এই কাথ সেবন করিতে দিবে।</p>
+<p>স্ত্রীরোগ-চিকিৎসা</p>
+<p>&gt;289</p>
+<p>উৎপলাদি কার্থ। নীলোৎপল ( লীলফু দি ), কহ্লার ( খেতহ'দি ), কুমুদ, ( রক্তপন্ন ), শ্বেতপদ্ম এবং যষ্টমধু প্রত্যেকে সমভাগে মিলিত ২ তোলা, জল ০২ তোলা, শেষ ৮ তোলা।</p>
+<p>এঁর গু'দি কাথ। গণ্ডিণীর বাতপিতাদি যে কোন প্রকার জ্বরের প্রথম অবস্থায় জরনাশের জন্ত এই কাথ প্রযোগ করা যায়। ইহা সাধারণ জরেই প্রয়োজ্য, জরবিকারে প্রয়োজ্য নহে।</p>
+<p>এরণ্ডাদি কাথ। ভেরেণ্ডারমূল, গুলঞ্চ, মঞ্জিঠা, রক্তচন্দন, দেবদারু ও পন্মকাষ্ঠ প্রত্যেকে সমভাগে মিলিত ২ তোলা, জল ৩২ তোলা, শেষ ৮ তোলা।</p>
+<p>শৃঙ্গ্যাদি চুর্ণ। গর্ত্তিগীর যে কোন অবস্থায় খাদ ও হিরু। প্রকাশ পাইলে এই ঔষধ প্রয়োগ করিবে।</p>
+<p>শৃঙ্গাদিচুর্ণ। প্রস্তুতবিধি ৪৭ পৃষ্ঠায় জষ্টবা।</p>
+<p>বাসাকাথ। ঠাণ্ডা লাগিয়া বা শৈত্যক্রিয়া বশতঃ গর্ভিণীর বুকে শ্লেমা সঞ্চিত হইলে ও তজ্জ্য খাস-কণ্ঠ, হিকা বা উদরাগ্রান প্রকাশ পাইলে. এই কাথ পানের বাবস্থা করিবে, ইহাতে শ্লেমা অতি শীঘ্র তরল হয় এবং খাস-কষ্ট ও কাদ প্রভৃতি উপদর্গ প্রশমিত হয়। হুতিকারোগে ঐরপ লক্ষণ প্রকাশ পাইলেও ইহা মহোপকারী।</p>
+<p>বাদাকাথ। এস্ততবিধি ১১৮০ পৃষ্ঠায় জঠব।।</p>
+<p>ব্নংৎ অগ্নিকুমার। গর্ভাবস্থায় মন্দাগ্নি, কোষ্ঠকাঠিত বা অজ্ঞীর্ণের লক্ষণ প্রকাশ পাইলে, ইহা প্রয়োগে উপকার হয়। স্থতিকা এবং অন্তান্ত রোগেও এরণ লক্ষণ প্রকাশ পাইলে প্রয়োজ্য। অত্থপান-- উষ্ণজল। বৃহৎ অগ্লিকুমার। হরীতকী ৪ তোলা, যমানী ২ তোলা, লবঙ্গ ২ তোলা ও সৈত্কবল্বণ ॥• তোলা, জলে মদ্দন। বটী ৩ রতি।</p>
+<p>ভূবনেশ্বর। রৃহৎ অগ্নিকুমার যে অবস্থায় প্রয়োজ্য, ইহাও সেই অব- স্থায় প্রয়োগ করা যায়। অন্মপান--- গরম জল। ভূবনেশ্বর। হরীতকী, আমলকী, বহেড়া, যমানী, (দৈশাব ও গৃহধুম ( ঝুল বা আন্দু), প্রভ্যেকে সমভাগ, জলে মর্দন। বটী ০ রতি।</p>
+<p>খেতচুর্ণ। গর্ভাবস্থায় মৃত্রকৃদ্ধ, মৃত্ররোধ, কোষ্ঠকাঠিত, উদর-(বুদুনা,</p>
+<p>আয়ুর্ক্লেদ-শিক্ষা। 2284 শোগ ও অন্নপিতের লক্ষণ প্রকাশ পাইলে, ইহা মহোপকারী। নানাপ্রকার অবস্থায় বিবিধ অমুপানে ইহা প্রয়োগ করা যায়। খেতচুর্ণ। সোরা ৪ তোলা, ফিটুকারী ২ তোলাও দৈরব ১ তোলা/ চুর্ণ করিয়া লইবে। সৈত্ববের পরিবর্তে বিট্লবণ প্রয়োগ করিলে, শূল ও অমপিত্তের ৫বদনা এবং আমাশয়ের বেদনা অচিরে 'দুরীভূত হয়।</p>
+<p>অমারি ( সাদা চটি )। ইহা সাধারণতঃ অজ্ঞীর্ণেও অমরোগে--- প্রয়োজ্য। বিষ্টকান্দীর্ণে (বাতাজীর্ণে), বিদয়াজীর্ণে ও অগ্রপিত্তের প্রথম অবস্থায় বেশ উপকারী, কিন্তু আমান্ধীর্ণে উপকারী নহে। প্রধানতঃ বায়ু ও পিতত্বনিত অনেক রোগে অন্থপানভেদে প্রয়োগ করা যায় ও উপকার হয়। খেতচুর্ণ যে যে রোগে যে যে অবস্থায় যে অরুপানে প্রয়োগ করা যায়, ইহাও সেই সেই রোগে সেই সেই অবস্থায় সেই অন্নপানে প্রয়োগ করা যায়। জ্ঞরে ধর্ম্মকারক ও মৃত্রকারক হইয়া উপকার করে। ইহা বহু পরীক্ষিত। স্বর্গীয় গঙ্গাপ্রদাদ, অৱদাপ্রদাদ, আমকিশোর, কালী প্রসন্ন, কৈলাসচত্র, ম্বারকানাথ ও পঞ্চানন কবিরাঙ্গ প্রভৃতি মহোদয়গণ প্রয়োগ করিতেন, এখনও তাঁহাদের শিষ্যান্থশিষ্যেরা প্রয়োগ করিয়া থাকেন। এতদ্বাতীত গণোরিয়া বা বিষাক্ত মেহরোঁগের প্রথম অবস্থায়, বমি রোগে, কামলা রোগে, অকম্বাৎ কোন কারণে মৃত্রবন্ধ বা অল্প হইলে, ইহা প্রয়োগ করিলে উপকার হয়। অহপোন—গণোরিয়ার প্রথম অঁবস্থায় জ্ঞালা ও পৃষ পড়া থাকিলে মসিনা বা তিদি ভিজান জল অথবাগাঁদ ভিজান জল, বমি হইলে থৈ ভিজান জল, কামলারোগে কাঁচা হরিদ্রার রদ ও মধু, পিপাদায়- (मोत्रीजिक्सान कन, मुनद्रारा जारतत कन, जिल कपूर्वतत कन, शौरा ७ यहरठ মনসা পাতা আগুণে গরম করিয়া মোচড়াইয়া তাহার রস এবং বালক ও শিশুর অজীর্ণ, অন্ন ও লীহা যকৃতে পেপের আঠা সহ প্রয়োগ করিবে।</p>
+<p>অক্লারি (সাদাচটী)। সোরা ৪ তোলা, ফিট্কারী &gt; তোলাও নিশাদল অর্দ্ধতোলা<sup id="fnref:p382-1"><a class="footnote-ref" href="#fn:p382-1">3</a></sup></p>
+<p>স্ত্রীরোগ-চিকিৎসা।</p>
+<p>2582</p>
+<p>লবঙ্গাদি দূর্ণ। গর্ভিণীর প্রবল উদ্বাময় বা তরল ভেদ, রক্ত দান্ত, আমাশর, পেটে বেদনা, গ্রহণী, দাহ, প্রদর ও শোধ থাকিলে, এই ঔষধ প্রয়োগ করা যায়। হুতিকারোগে ঐ সকল লক্ষণ থাকিলেও ইহা অতি উপ- কারী। •অরুপান-ছাগ-ছগ্ন। লবক্ষদিচর্ণ। লবল, সোহাগার থৈ, মুথা, খাইফুল, বেলগু ঠ, ধনে, জাতীফল, খেত- ধনা, গুলুষ্ণা, ডালিমের থোসা, জীরা, সৈন্ধব, মোচরস, নীলস্নন্দির মূল, রসাঞ্জন, জ্বভ্র, বঙ্গ, বরাহাব্রান্তা, যুক্তচন্দন, গুঁঠ, আতইব, কাকড়াশঙ্গী, খয়ের ও বালা ; প্রত্যেকের চুর্ণ সমভাগ একত্র করিবে। মাত্রা—ছই আনা বা চারি আনা।</p>
+<p>প্রাণবল্লভ রদ। গর্ভিণীর বমনেছা বা বমন প্রকাশ পাইলে, এই ঔষধ প্রয়োগ করিবে। ইহা অন্ধূপানভেদে বাতপিত জ্বনিত সর্বরোগে প্রযোগ করা যায়। অন্থপান—ডালিমের রস, বেদানার রস বা পটোলের রস ও মধু। প্রাণবল্লভরস। উৎকৃষ্ট রসশিন্দুর মৃত হুমারীর রসে বাটিয়া লইবে। বটী ২ রতি।</p>
+<p>গর্ত্রবিনোদ রস। গর্ভিণীর জ্ঞরের প্রথম অবস্থায় ইহা অতি উপকারী। যথাদময়ে প্রযোগ করিলে, এই ঔষধেই জর বিনষ্ট হয়। জ্ঞরের সহিত হাত পা ও গা-বাধা এবং পাতলা দাস্ত বা উদরাময় থাকিলে. তাহাও বিনষ্ট হয়। অন্থূপান— তুলসীপাতার রস ও মধু। গওৰিনোদরস। ওঁঠ, শিপুল ও মরিচ প্রত্যেকে ২ তোলা, বিশুদ্ধ হিল্পল ৮ তোলা, ষয়িত্রী ও লবকু প্রত্যেকে ১৬ তোলা এবং ঝর্ণমাক্ষিক ভক্ষ ৪ ডোলা, জলে মর্দন। বটী-বুটপ্রমাণ। গর্ভচিন্তামণি। গর্ভবিনোদ যে যে অবস্থায় প্রয়োগ করা যায়, ইহাও সেই সেই অবস্থায় প্রয়োজ্য। অন্থপান-তুলসীপাতার রস ও মধু। গভচিন্তামণি। জায়ফল, সোহাগার থৈ, শুঠ, পিপুল, মরিচ ও বিশুদ্ধ হিল্পল প্রত্যেকে স্মভাগ। জামীর বা গোড়ালেবুর রসে মর্দন। বটী ২ রস্তি।</p>
+<p>স্বল্লগন্ডচিন্তামণি। গর্ভবিনোদ বা গর্ভচিন্তামণি প্রয়োগে জব হাব না পাইলে অথচ গর্ভিণীর জর পুরাতন হইলে, ইহা প্রয়োগ করিবে । অন্ত- পান—তুলসীপাতার রস ও মধু।</p>
+<p>আয়র্ক্রেদ-শিক্ষা। 2200 ম্বরগর্ডচিন্তাৰণি। পারদ ১ তোলা ও গন্ধক ১ তোলা কক্ষলী করিয়া তাহার সহিত শ্বপিন্দ্র ১ তোলা মিশাইবে। অনস্তর ওঁঠ, পিপুল ও মরিচের কাথবারা তিনবার ভাবনা দিয়া লটবে। ৰটী ০ র্জি।</p>
+<p>বৃহৎ গর্ভচিন্তামণি। গর্ভিণীর জব পুরাতন ও ধাতৃগত হঁইলে এবং তৎসঙ্গে দাহ, পিপাসা, রক্তত্রাব, বমনেচ্ছা, বমি, অরুচি, গর্ডশল, জুরায়ুর বিরুতি, চর্বলতা, উদরাগ্নান, মলমুত্র রোধ এবং বাতপিত্তাধিক অন্তান্ত লক্ষণ প্রকাশ পাইলে কিম্বা বায়ুর আধিক্যে গর্ভ শুদ্ধ হইলে, এই ঔষধ প্রয়োগ করিবে। জ্বর ব্যতীত ঐ সকল লক্ষণ উপস্থিত হইলেও ইহা প্রয়োগ করা যায়। অরুপান-পটোলের রস ও মধু। रहर शर्छिष्ठांभणि। भारत, शक्षक, घर्ग, लोह, (त्रोग), चर्गशाकिक, इत्रिजान, तज्ञ उम ও জ্বত্র; প্রত্যেকে সমন্তাগ। ত্রান্সীশাকের রস, বাদকের রুগথ, ক্ষেৎপাপড়া এবং দশমূলের ৰাথধারা ষতন্ত্র মতন্ত্র সাতটি করিয়া ভাবনা দিবে। বটা ১ রতি ।</p>
+<p>মূচগর্ভ বা অস্বাভাবিক প্রদব। মুচগর্তের কারণ ও লক্ষণ। বায় প্রকৃপিত হইয়া গর্তিণীর প্রস্রাব বন্ধ এবং তৎসঙ্গে যোনিতে ও উদরে শূলবেদনা উৎপাদন করিয়া সন্তানপ্রসবে বাধাপ্রদান করিলে, সন্তান যোনিমুখে অংসিয়া যথারীতি বহির্গত হইতে পারে না, পরস্তু নানাপ্রকার বিকৃতি অবস্থা প্রাপ্ত হইয়া বহির্গমনে বাধা প্রাপ্ত হয় অর্থাৎ আটকাইয়া যায়, ইহাকে মৃঢ়গর্ভ কহে।</p>
+<p>মৃতৃগর্ভের সংখ্যা। মৃতৃগর্ত্ত নানাপ্রকার।</p>
+<p>১। শিশু হস্তৰয় ও পদৰয় সহ মস্তক উর্দ্ধনিকে রাখিয়া যোনিমুখে আসিয়া কীলক অর্থাৎ গোঁজের তায় যোনিমুথ অবরুদ্ধ করে, কিন্তু বহির্গত - চটতে পারে না।</p>
+<p>২। শিশুর একটি হস্ত ও একটি পদ বহির্গত হয়, কিন্তু অন্সান্স অঙ্গ যোনিমুখে অবরুদ্ধ হইয়া থাকে।</p>
+<p>৩। গর্ভস্থ শিশু হস্তদ্বয়ের মধ্যে মন্তক রাখিয়া যোনিমুখে উপনীত হয়, কিন্তু বহিৰ্গত হইতে না পাবিয়া অবরুদ্ধ থাকে।</p>
+<p>৪ ৷ গর্ভস্থ শিশু মারের অর্গলবৎ যোনিমুখ আর্ত করিয়া থাকে, কিন্তু বহির্গত হইতে পারে না।</p>
+<p>স্ত্রীরোগ-চিকিৎসা। ১২৫১</p>
+<p>৫। কখনও কখনও গর্ভস্থ সন্থান রহৎ মন্তক বিশিষ্ট হইলে, এবং মন্তক স্কাগ্রে যোনিমুখে উপস্থিত হইলে, তদ্যারা যোনিষার রুদ্ধ হয়।</p>
+<p>৬ িকখন কখন ত্রুণ সরলভাবে না আদিয়া বিপরীতভাবে অর্ধাৎ পাশা- পাশিভাবৈ আসিলে যোনিম্বার অবরুদ্ধ হয়।</p>
+<p>৭। কথন কখন ভ্রূণের শরীর পরিবর্ত্তন হয় এবং তাহার কুজাকৃতি পঠদ্বারা যোনিদ্বার রুদ্ধ হয়।</p>
+<p>৮। কখন কখন শিশু বক্রভাবে যোনিদ্বারে আইসে এবং তাহার এক- হস্ত বহির্গত হয় ও অন্সান্স অঙ্গ যোনিতে সংলগ্ন হইয়া থাকে।</p>
+<p>৯। কখন কখন শিশুর দুই হস্ত বহির্গত হয়, কিন্তু অন্তান্ত অবয়ব যোনিতে বক্ৰভাবে সংলগ্ন হইয়া থাকে।</p>
+<p>১০। কখন কখন শিশু অন্তপ্রকারে বক্রভাবে আসিয়। যোনিদ্বারে সংলগ্ন হয়।</p>
+<p>১১। কখন কখন শিশুর গ্রীবা-তঙ্গহেডু মুখ অগ্রসর হইয়া যোনিদ্বারে সংলগ্র হয়।</p>
+<p>১২। কখন কখন পাৰ্শতঙ্গহেতু জণ বক্ৰভাবে আদিয়া যোনিতে সংলগ্ন হইয়া থাকে।</p>
+<p>১৩। কখন কখন জ্রণ সক্থিসহ অগ্রসর হইয়া যোনিষারে সংলগ্ন ও রুদ্ধ হয়।</p>
+<p>১৪। কথন কখন ক্রণ এক সকৃথি অন্ত সকথির সহিত বক্রভাবে আসিয়া যোনিতে সংলগ্ন ও কন্ধ হয়।</p>
+<p>১৫। কখন কখন ভ্রুণ সৃক্থি কুঞ্চিত করিয়া বক্রভাবে যোনিতে সংলগ্র হয়।</p>
+<p>১৬। কখন কখন জ্রণের উদর, পার্শ্ব বা পৃষ্ঠ ইহার কোন একটি অগ্রসর হইয়া যোনিদ্বার রুদ্ধ করে।</p>
+<p>১৭। কখন কখন ভ্রুণ একদিকে মন্তক নত করিয়া যোনিযুধে সংলগ্ন হইয়া থাকে।</p>
+<p>১৮। কখন কখন মন্তক-ভগ্নের সহিত হুই হন্ত অগ্রসর হয় ও যোনিষ্ণার অবরুদ্ধ হইয়া থাকে।</p>
+<p>আয়র্ক্সেদ-শিক্ষা। 2056</p>
+<p>১৯। কখন কখন শরীরের মধ্যভাগ বক্রভাবাপন্ন হয় বলিয়া হন্ত, পদ ও মন্তক যোনিষাৱে অবরুদ্ধ হয়।</p>
+<p>২০। কখন কখন মলম্বার অগ্রগামী হইয়া যোনিম্বারে সংলগ্নহয়’।</p>
+<p>মৃচগৱের অসাধ্য লক্ষণ। গর্ত্তিণীর কুক্ষিদেশে নীলবর্ধের শিরা উদ্গত, মন্তক ভগ্নবৎ অবনত, শরীর শীতল এবং লজাহীনতা দন্ত হইলে. তাহার গর্ব্বস্থ শিশুর প্রাণ বিনষ্ট হইয়া থাকে।</p>
+<p>গর্ত্তিণীর অপর অসাধ্য লক্ষণ। গর্ত্তিণীর যোনিসম্বরণ নামক রোগ ৰা কুক্ষিদেশে ( কোখে ) গৰ্ত্ত সংলগ্ন হইলে কিম্বা স্থতিকারোগোক্ত মক্তন্ন নামক রোগ উপস্থিত হইলে এবং তাহাতে কাস, খাস ও আক্ষেপ প্রস্তুতি উপসর্গ ৰৰ্ত্তমান থাকিলে, তাহার মৃত্যু হয়। মক্ষলরোগ কেবল প্রস্তা স্ত্রীদিগেরই হয় এমন নহে. আসনপ্রসবা স্ত্রীদিগেরও হইয়া থাকে।</p>
+<p>গর্ব্র স্থানবিন ষ্টের কারণ। গর্ত্তিণীর মানসিক হুঃখ, উদরে আখাত অথবা রোগের আক্রমণ বশতঃ গর্ত্তু সন্তান বিনষ্ট হয়।</p>
+<p>মৃতগৱের লক্ষণ। গর্রাশয়ে শিশুর মৃত্যু হইলে, গর্ত্তের স্পন্দন ও প্রস্ববেদনা থাকে না এবং গর্ত্তিণীর শরীর শোংযুক্ত, পাণ্ডুবর্ণ, নিশ্বাসে দুর্গন্ধ অনুভব ও মৃত সম্ভানের ক্ষীততাহেতু বেদনা হয়, কিন্তু মুত্রত্যাগ ও শ্রেন্থার প্রস্তুতি প্রসবের লক্ষণ প্রকাশ পায় না।</p>
+<p>যোনিসম্বরণ রোগের লক্ষণ। গর্ত্তিণী রমণী অত্যস্ত বায়বর্দ্ধক অন্ন ও পানীয় সেবন, অধিক পুরুষ সহবাস এবং অত্যস্ত রাত্রিজ্ঞাগরণ করিলে. বায় প্রকুপিত হইয়া যোনিকে আশ্রয়পূর্ব্বক যোনির দারকে আরত করে এবং উর্দ্ধগামী হইয়া অভ্যস্তরে প্রবেশপূর্ব্বক গর্ভাশয়ের দ্বার অবরুদ্ধ করিয়া গর্ভকে পীড়ন করে, এই অবস্থায় গর্ভিণীর বাক্শক্তি ও খাসরোধ হয়, স্থতরাং খাসরোধবশতঃ রোগিণী ও গর্ভস্থ সস্তান উভয়ই মৃত্যুয়েং পতিত হইয়া থাকে। ইহার নাম যোনিসম্বরণ।</p>
+<p>মূঢ়গৰ্ত্ত-চিকিৎসা।</p>
+<p>সধািরণতঃ নবম বা দশম মাস প্রসবের সময়, ঐ সময়ের পরে বা একাদশ ঘাদশ মাসেও কেহ কেহ সন্তান প্রসব করিয়া থাকে। গর্ভসঞ্চার হুইতে</p>
+<p>স্বীরোগ-চিকিৎসা</p>
+<p>3200 আরম্ভ করিয়া মাবৎ গীর্ত্তিণী সন্তান প্রসব না করে, তাবৎ নিশ্চিন্ত হওয়া যায় না। কোন সময়ে গর্ত্তিণীর কি অস্থ হয়, কোন সময়ে কোন রোগ উপস্থিত হয়, গর্ত্তরক্ষা হইবে কি না, এইরপ বিবিধ ছশ্চিস্তায় কাল-যাপন করিতে হয়। আবার যদিও গর্ত্তর্রাব বা গর্ত্তপাতের আতঙ্ক দুরীভূত হয়, তথাপি প্রদব-কাল উপস্থিত হইলে, প্রদবের আতঙ্ক উপস্থিত হয়। কারণ প্রদবকালেও বাধা বিদ্ন কম নহে। এই বাধা বিদ্নের নাম মৃঢ়গর্ত্ত। মৃঢ়গর্ত্তে জুরায় হুইতে সন্তান যথারীতি বহির্গত হুইতে পারে না, নানাপ্রকার বিষ্ণৃত অবস্থা প্রাপ্ত হইয়া জরায়ুও যোনির মধ্যপ্রদেশে আবদ্ধ থাকে। ইহাকে অস্বাভাবিক প্রদাব বলা যায়। সর্কাগ্রে মন্তক, পরে হন্তবয়ও অন্তান্ত অঙ্গ এবং সর্ব্বশেষে পদম্ব বহির্গত হওয়াই স্বাভাবিক, কিস্তু মৃঢ়গর্ত্তে এই নিয়মের বাতিক্রম ঘটে। কখনও একটি বা ছইটি হস্ত অগ্রে বহির্গত •হয়, কখও বা একটি বা হুইটি পদ, কখনও বা জান্ম অগ্রে নির্গত হয়, এইরূপে মৃঢ়গর্ত্ত অর্থাৎ অস্বাভাবিক প্রসবের লক্ষণ বহুবিধ। নানাপ্রকারে শিশুর হস্তপদ উণ্টাইয়া যাইতে পারে এবং নানাপ্রকারে তাহার গতি বক্র হইতে পারে। প্রসববেদনার পরেই মৃঢ়গর্ত্তের লক্ষণ প্রকাশ পায়, স্থতরাং প্রস্ববেদনা উপস্থিত হইলে, অবগু করণীয় যে সকল কার্য্য জাহা অগ্রে সম্পন্ন করিবে। ঐসকল কার্য্য সম্পন্ন হইলেও যদি প্ৰদবে বিলম্ব ঘটে, তাহা হ'ইলে, তাহার কারণ অঞ্চদ্ধান করিবে। যদি বুরিতে পারা যায় যে, সম্ভান অস্বাতাবিকরণে বহির্গত হইতেছে. তথন সন্তব হইলে, গর্ত্তিণীকে হস্ত ধরিয়া তুলিবে ও দাঁড় করাইয়া একটু টলাইবে,। এই প্রণালী উৎকণ্ঠ, ইহাতেই অধিকাংশশ্বলে, স্বাভাবিক- রপে সন্তান নির্গত হয়, কিন্তু যদি অত্যধিক হর্ব্বলতাবশতঃ গর্ত্তিণী উঠিতে বা দাঁড়াইতে না পারে অথবা মুচ্ছিতা হয় বা তাহার সংজ্ঞালোপের সন্তাবনা বুঝা যায়, তাহা হইলে, উঠাইবার চেষ্টা করিবে না, মাটীতে হুইহন্ত ভর দিয়া হাট গাড়িয়া বসাইবে, এই নিয়মেও বক্র হন্ডাদি সোজা হয়, কিন্তু তাহাতে সোজা না হইলে, অবগ্রই হন্ত প্রবেশ করাইয়া সোজা করিবার চেষ্টা করিবে। এই কার্য্যে অভিজ্ঞ লোকেরই প্রয়োজন, অজ্ঞলোক নিযুক্ত করিলে, মাতা ও<sup id="fnref:p387-1"><a class="footnote-ref" href="#fn:p387-1">4</a></sup></p>
+<p>আয়র্ক্বেদ-শিক্ষা। 1208 পরিত্যাগ করিয়া গর্ত্তিণীর জীবন রক্ষার জন্ম অন্ত্র-প্রয়োগ অনিবার্য্য হটয়া উঠে। ঐ অবস্থায় প্রসবে যতই বিলম্ব ঘটে, গর্ত্ত্রিণার ততই সাজ্যাতিক লক্ষণ প্রকাশ পাইতে থাকে । সন্তান মৃত হইলে, মৃতগর্ত্তের লক্ষণ প্রকাশ পায়, স্তৃর্াং তখন হস্তম্বারা পরীক্ষা করিবে এবং মৃত হইলে, হস্তম্বারাই হটক বাঁ,হস্ত মারা বাহির করা অসন্তব হইলে, অন্ত্রদারা খণ্ড খণ্ড করিয়া বাহির করিবে। সন্তানকে উরূপ কুটিল বা বক্রভাবাপর করা প্রকুপিত বায়ুর কার্য্য, স্থতরাং ক্রমশঃ বাতজত লক্ষণ অর্থাৎ যোনিশূল, উদারাগ্রান, উদরশূল ও মলমুত্ররোধ প্রভৃতি উপদর্গ প্রকাশ পায়। এই অবস্থায় নাগোদর বা শুষ্কগর্ত্বের চিকিৎদাক্রম অবলম্বন করিবে। যোনিসম্বরণ, নাগোদর ও মৃচগব্রের চিকিৎসা একই अकांत्र ; विज्तित्रा धरे;--- नागांगरतत हिकिश्मा शौरत शौरत कतिलंध हल, কিন্তু মৃঢ়গর্ব্বে চিকিৎসা ক্ষিপ্রহন্তে করিতে হয়। যোনিসম্বরণের চিকিৎসা করিবার অবসরই অধিকাংশস্থলে পাওয়া যায় না, কারণ ঐ অবস্থায় গন্ত্রিনীর শ্বাস প্রশ্বান রুদ্ধ হইয়া মৃত্যু হইয়া থাকে।</p>
+<p>স্বাভাবিক প্রসব।</p>
+<p>সৃতিকাগৃহ। হুতিকাগৃহ অর্থাৎ যে ঘরে সম্ভান প্রস্থত,হয়, সেই ঘর পরিকার পরিচ্ছন ও শুষ হওয়া প্রয়োজন। অরুধা ঠাণ্ডা লাগিয়া মাতাও ৰিশু উভয়ই পীডিত হইতে পারে। এতন্তির প্রধান্তে স্তিকাণ্টহে ধুমহীন জ্ঞলন্ত আক্ষার রাখিবে, ইহাদারা সেক তাপের কার্য্য চলিবৈ আব্বেচ ঘর গরম থাকিবে, পরস্ত জ্বলন্ত অঙ্গার হইতে ধুম উণ্ডিত অথবা তাহ। হইতে অনিষ্ঠ হইবার আশঙ্কা থাকে না। ধুম উথিত হইলে, প্রস্তি এবং শিশু উতয়ের শ্বাস্-কষ্ট উপস্থিত বা মৃত্যু হইতে পারে।</p>
+<p>ভূমিষ্ঠ সন্তান পরীক্ষা। সম্ভান ভূমিষ্ঠ হইবামাত্র রোগন করিলে, নিশ্চিন্ত হওয়া যায়, কালিয়া উঠা শুভলকণ; কিন্তু যদি নীরবে ভূমিষ্ঠ হয়, তাহা হইলে, কেন কাঁলিতেছে না. মৃত অবস্থায় ভূমিষ্ঠ হইয়াছে কিম্বা জীবিত অবস্থাম্ব অবসন্নভাবে ভূমিষ্ঠ হইয়াছে, অবিলম্বে পরীক্ষা করিবে। অনেকস্থলে শিশুর মুখ ও নাগাভ্যস্তরে গ্লেমা সঞ্চিত থাকে ও তজ্জন্য শিশু রোদন করিতে পারে না, আবার অনেকস্থলে গর্ত্তিণীর কোন রোগ থাকিলে, শিশু নিন্তেজ</p>
+<p>ন্ত্রীরোগ-চিকিৎসা।</p>
+<p>2200 ও অবসন্ন অবস্থায় অথবা মৃতবৎ ভূমিষ্ঠ হয়। শীতকালে শীতের প্রাবন্য- বশতঃ কখন কখন ঐরপভাবে ভূমিষ্ঠ হইয়া থাকে।</p>
+<p>প্রস্ব কাল। নবম হইতে দাদশমাস পগ্যন্ত প্রস্বকাল, কিন্তু নবম বা দশমমাসেই অধিকাংশ গর্ত্তিণী সন্তান প্রসব করিয়া থাকে, স্থতরাং নবম মাদের পূর্ব্বেই প্রদবগৃহের বন্দোবস্ত করা কর্ত্তব্য।</p>
+<p>আসমপ্রসব। স্ত্রীর লক্ষণ। গর্ভবতীর কুক্ষি দেশ শিধিল ও ভার. হৃদয়ের বন্ধন বিমুক্ত, জ্বনে অর্থাৎ নিতম্বের সমূর্থে বেদনা এবং কোমরে ও পৃষ্ঠে পুনঃ পুনঃ বেদনার সহিত মলমৃত্রের বেগ উপস্থিত হইলে, বুঝিবে প্রসবের আর বিলম্ব নাই। তখন গরম হুগ্ধসহ য়ত মিশাইয়া খাওয়াইবে এবং অবিলম্বে স্থতিকাগৃহে কোমল শয্যা রচনা করিয়া বালিশ পাতিয়া গর্ত্তিণীকে তদ্বপরি শয়ন করাইবে। অনস্তর ঐসকল লক্ষণের সহিত যেমন কুন্থনের বেগ বেশী হইবে, তেমনি সজোরে কুন্থন করিতে বলিবে। কিন্তু কন্থনের বেগ না থাকিলে, কুন্থন করা নিতাস্তই দোষাবহ। কারণ প্রস্ব- বেদনা অবর্ত্তমানে কুহুন করিলে, শিশু বোবা, বধির, কুন্জ এবং কাস, খাস বা ক্ষযুৱোগগ্ৰস্ত হুইতে পারে। কুছনের বেগ অতিশয় প্রবল হুইলে কিন্ধা যখন বুঝিবে প্রদবের আর বিলম্ব নাই, জরায়ুর মুথ বিস্তৃত হইয়া সস্তান প্রসব-পথে বহির্গত হইতেঁছে, তখন মৃহুর্ত্ত বিলম্ব না করিয়া গর্ত্তিণীকে চিৎ করিয়া তাহার উরুন্বর প্রসারিত করিবে এবং যোনিরন্ধে তৈল মাথাইবে, তদনস্তর শিশুর মন্তক বহির্গত হুইলে এবং হন্তবারা প্রসব করান সম্ভবপর বিবেচিত হইলে হন্ত প্রবিষ্ট করাইয়া সন্তান বহির্গত করিবে।</p>
+<p>ইহাই হইল স্বাভাবিক প্রদব, কিন্তু স্বাভাবিক প্রসবেও কাহারও কাহারও কম কণ্ঠ হয় এবং কাহারও কাহারও বা বেশী কণ্ট হয় ;-- কেহ হই এক ঘণ্টা বেদনা ভোগ করিয়াই প্রদব করে, কেহবা ক্রমাগত বার, বোল, কুড়ি বা চক্সিশ ঘণ্টা বেদনা ভোগ করিয়া প্রসব করে, স্থতরাং ইহা স্বাভাবিক প্রসব মনে করিয়াও নিশ্চিস্ত থাকা যায় না ;-প্রহতির যন্ত্রণা-লাঘব ও সত্তর প্রদ্বের জন্ম নানাপ্রকার ঔষধ প্রয়োগ করিতে হয়। ঔষধ প্রয়োগ্র্কালে বিশেষ সতর্কতা আবগুক ; স্পরীক্ষিত ঔষধ ব্যতীত অপরীক্ষিত বা তীব্র ওবধ অথবাউৎকট তিত্ত কিয়া বিশ্বাদ ঔষধ প্রয়োগ করা কর্তব্য আহে।</p>
+<p>আয়র্ক্ষেদ-শিক্ষা। 2269 কিল্প ইহাও মহণ রাখা উচিত, অনেকস্তলে ঔষধ প্রয়োগব্যতীত কোশলেই কাৰ্য্যসিদ্ধি হয়।</p>
+<p>ত্বতমিশ্রিত গরম হগা যেমন পান করাইবে, তেমনি সঙ্গে সঙ্গে ৰচ ৩ পিপুল জলসহ বাটিয়া রেডীর তৈলের সহিত মিশাইয়া নাভিতে মালিং করিবে, ইহাতে বেদনা বাড়ে এবং প্রসবকার্য্যে বিশেষ সহায়তা করে। এই কার্য্যের পরেই যোনিরন্ধে তিলতৈল, রেডীতৈল, অথবা মৃত মাথা- কর্ত্তব্য, সরিষার তৈল প্রয়োগ করিবে না। কেবল তৈল বা ঘৃত মাখাইলেও চলে : কিন্তু পুইলতার মূল বাটিয়া তৎগহ তৈল বা দ্বত মিশাইয়া মাধাইলে অধিক ফল হয়। ফলতঃ বায়ু প্রতিলোম বা উর্দ্ধগামী হইয়া গর্ভকে আকর্ষণ করে বলিয়া প্রসবে বিলম্ব ঘটে, কিন্তু ঐসমন্ত বায়ুনাশক ক্রিয়াদ্বারা বায় অহলোম হয়; স্নতরাং সন্তান সহজেই নির্গত হইয়া থাকে। তবে এরপ প্রক্রিয়াতেও উদ্বেগু-সিদ্ধি না হইলে, যোনিরোগোক্ত রঞ্জঃপ্রবর্ত্তিনী বটী কিন্ধা হিং ২৷৩ রতি ও সৈন্ধব ২৷৩ রতি অথবা ঐ পরিমাণে ফল না হইলে, বেশী পরিমাণে সেবন করাইবে। এতম্যতীত আকনাদি লতা, বাসকের ছাল, ঈশলাঙ্গলিয়া এবং আপাঙ্গ এই চারিটার মধ্যে কোন একটি বাটিয়া গর্ত্তিণীর নাভি, বস্তি ও যোনিতে প্রলেপ দিবে। ইহাতেও যদি প্রসবে বিলম্ব ঘটে, তাহা হইলে, বিলম্বের কারণ অন্যুসন্ধানের জন্ত যোলিব মধ্যে হন্ত প্রবেশ করাইবে এবং শিশুর হন্তপদাদি স্বাভাবিক বহির্গত হইতেচে কিনা তাহা নির্ণয় করিবে, যদি কোন অঙ্গ বক্র বা কুটিল ভাবাপন্ন হইয়াথাকে তাহা অতি সতর্কতাবে সোজা করিয়া দিবে, কিন্তু সোদ্ধাঁ করিতে গেলে জননেন্দ্রিয়ে অত্যধিক আখাত লাগিবেও তজ্জন্ম গর্ত্তিনীর বা শিশুর অনিষ্ঠ খটিবে, এরূপ আশকা হইলে, ঐরূপ সঙ্কর পরিত্যাগ করিয়া হস্ত বাহির করিবে। ফলতঃ শিশুর অঙ্গ বক্রভাবাপর হইলে, তাহা যতক্ষণে স্বাভাবিক বা সোজা না হইবে, ততক্ষণে হস্তদারা প্রসব করাইবার স্কল্প পরিত্যাগ করাই কর্ত্তব্য। স্মরণ রাখা উচিত যে প্রদাব করান ক্লোরের কার্য্য নহে। সাধারণতঃ ছই প্রকারে প্রস্ব করান হয়। গর্ত্তিণীকে শয়ন ক্রাইয়া এবং বদ্যাইয়া। তন্মধ্যে শয়ন করাইয়া প্রদব করান নিরুষ্ট এবং বদাইয়া প্রদব করারু উৎকৃষ্ট। চিৎ হইয়া শয়ন করিয়া রহিলে, প্রসবে বিশন্ধ ঘটে, কিন্তু</p>
+<p>স্নীরোগ-চিকিৎসা।</p>
+<p>5269 গুইহাতে মাটী ভর করিয়া হাটু গাড়িয়া বসিলে, স্বভাবতঃ সম্ভানের বহির্গমন সহজ হইয়া আইদে। এই প্রক্রিয়াতেও প্রসবে বিলম্ব ঘটিলে বা শিশুর হঁন্ত পদাদি বক্রভাবাপন হইলে, গর্ত্তিণীকে হাতধরিয়া দাঁড করাইলে ও হাটাইলে প্রসব সহজ হইয়া আইদে। শয়ন করিয়া সন্তান প্রসব করা যাহাদের অভ্যাস, তাহাদিগকেও উক্ত প্রণালীতে বসাইয়া সহজে প্রসব করিতে দেখা গিয়াছে।</p>
+<p>ধাত্রীর কর্ত্তর্ব্য। সন্তান ভূমিষ্ঠ হইবামাত্র অঞ্চলিম্বারা শিশুর জিল্পা ও মুখ গহুৱস্থ আঠাবৎ পদার্থ কাখিয়া বাহির করিবে, অনস্তর গোলমরিচের চর্ণ ও মধু একত্র করিয়া অন্ধূলিতে মাখাইয়া শিশুর জিহ্বায় লাগাইবে ও অঙ্গুলিম্বারা সমগ্র শ্লেম্বা টানিয়া আনিবে।</p>
+<p>নাভিরজ্জ-ছেদন। এক কথায় বলিতেগেলে নাভি রজ্জ্বারাই শিশুর জীবন-রক্ষাহয়। নাভিরজ্জুর মধ্য দিয়া অনবরত রক্ত প্রবাহিত ও শ্বাস- প্রশ্বাস সঞ্চালিত হয় বলিয়াই ভ্রুণ জীবিত থাকে ও বর্দ্ধিত হয় এবং মাতার আহার বিহারাদিতে ভ্রনের আহার বিহারাদি কার্য্য সম্পন্ন হয়। শিশু ভূমিষ্ঠ হইলে কিছুক্ষণ পৰ্য্যস্ত নাভিরজ্জূ হন্তের নাড়ীর তায় স্পন্দিত হয় অর্থাৎ দপ দপ করে, এই ম্পন্দন থামিলে নাভিরর্জ্জু কর্ত্তন করিবে। অগ্রে নাভিকুণ্ড হইতে দেড় বা হুই ইঞ্চি দুৱে একগাছি হুতাদারা বান্ধিয়া গ্রন্থি দিবে এবং ঐ হুতার হুই মুখ কাটিয়া ফেলিঁবে। অনন্তর উক্ত বন্ধনীর এক ইঞ্চি দূরে আবার হতা দ্বারা বান্ধিয়া ঐরপ গ্রন্থি দিবে। পরে একথানি স্থতীক্ষ ছুরি বা কাঁচি দ্বারা উভয় বন্ধনীর মধ্যভাগ ছেদন করিবে এবং ছেদন করা হইলে, শিশুকে পৃথক করিয়া প্রস্থতির নাড়ী হাত দিয়া ধরিয়া রাখিবে।</p>
+<p>অমরা বা ফল। প্রস্তির ফুল উক্ত নাভিরজ্জুর সহিত সংলগ্ন থাকে, ফুল কাহারও প্রস্বাপ্তেই পতিত হয়, কাহারও বা কিছু বিলম্বে এবং কাহারও বা অনেক বিলম্বে পতিত হয়। যাবৎ ফুল না পড়ে, তাবৎ নিশ্চিপ্ত হওয়া যায় না এবং নাভিরজ্জু হাত দিয়া ধরিয়া রাখিতে হয়, উদ্দেগ্য রঞ্জু উদরে প্রবিষ্ট হইতে না পারে। আবার এরপ কোমলভাবে ও সতর্কতার সহিত ধরা উচিত যেন ছিড়িয়। না যায়, কারণ ছিড়িয়া গেলে, রজ্জ্পমেত ফুল বস্থান হইতে উর্দ্ধগামী হয় এবং প্রস্থতির জীবন সঙ্কটাপন্ন হইয়া পড়ে। ফুল পতিত</p>
+<p>আয়ুর্বেন-শিক্ষা। 2501 হুইতে বিলম্ব হুইলে, ধাত্রী প্রস্থতির চুল স্বীয় হন্তে বেষ্টন করিয়া তাহার কটি- দেশে খৰ্ষণ করিবে, কিম্বা মুখে প্রবিষ্ট করাইবে, ইহাতে বমির উদ্রেক হয় বলিয়া কুন্থনের বেগ বাড়েও শীঘ্র ফুল পড়িয়া যায়। ফুল পতিত না হইলে শৰ ও উদ্বাগ্মান উপস্থিত হয়, স্নতরাং বেশী বিলম্ব হইলে, হস্তে ঘ্বত মাথাইয়া ঐ হন্ত যোনিতে প্রবিষ্ট করাইয়া ফুল বাহির করিবে।</p>
+<p>গাতে-ধাবন। নাতিরজ্জু ছেদনের পরে গরম জলে কাপড়ের টুকরা ভিজাইয়া শিশুর সর্ব্বাঙ্গ ধৌত করা কর্ত্তব্য। ক্ষিপ্রহন্তে গাত্র ধৌত করা কর্ত্তব্য, কারণ বিলম্বে গায়ে জল বসিয়া শিশুর পীড়া জন্মিতে পারে। ঠাণ্ডা জলে কিম্ব সাবান বা তৈল মাথাইয়া সান করান কর্ত্তব্য নহে। সাবান মাথাইলে, শিশুর চক্ষে উহা লাগিয়া চক্ষু অস্ক হইতে পারে। কোন কোন দেশে তৈল মাখাইয়া স্থান করাইবার রীতি আছে, কিন্তু না করাইলেও ক্ষতি নাই, বরং তৈদ মৰ্চনে শৰীৰ স্লিয় হটযা হঠাৎ ঠাণ্ডা লাগিবাৰ আশস্কা থাকে ।</p>
+<p>সেকতাপ । অতঃপর শিশু ও প্রহৃতি উভয়ের সেকতাপ এবং হুতিকা- গহ গরম রাখার প্রতি মনোযোগ করা কর্ত্তব্য। পূর্ব্বে এদেশে সেকতাপ বিশিষ্টরপে প্রচলিত ছিল, কিন্তু একণে কালের প্রভাবে তাহা বিলুপ্তপ্রায় হইয়াছে, সেকতাপের পরিবর্ত্তে তলপেটে খ্যাণ্ডেজ বান্ধিবার রীতি প্রচলিত হইয়াছে, ফলে সেকতাপ অভাবে ঠাণ্ডা লাগিয়া শিশু হঠাৎ পীড়িত হয় এবং প্রস্তির দুষিত রক্ত যথোচিত নির্গত হইতে না পারিয়া শরীরে আবদ্ধ ধায়া যায় ও হুতিকাগৃহেই অকেনক শিশু সন্তান এবং প্রস্তুতি মানবলীলা সম্বরণ করে। শিশু মাতৃগর্ভে যেরপ সন্থাপে রক্ষিত হয়, বহিবর্যু তদপেক্ষ: শীতল. এই কারণে শিশুর তাপ রক্ষার্থ সেকতাপের বিশেষ প্রয়োজন। আর প্রস্তির শন্বীর প্রস্বান্তে শ্লেমাধিক হয় বলিয়া তাহার তাপ রক্ষার্থ বিশেষতঃ ছুষ্ট বুক্ত বহির্গত হইবার জন্স উদরে, তলপেটে এবং সর্বাঙ্গে সেকতাপ দেওয় অত্যাবশ্রুক। শিশুর নাভিতে সেক দিতে কখনও বিশ্বত হইবে না, কারণ সেকতাপের অভাবে নাভি পাকিতে পারে। নাভি পাকের চিকিৎসা শিশু- রোগে দ্রুষ্টব্য।</p>
+<p>ারক্তআব। শিশুর নাভিমুধ হইতে, রক্ত নির্গত হইলে, নাভিকুণ্ডের নিকটে আর একটি বান্ধন দিবে।</p>
+<p>স্বীরোগ-চিকিৎসা।</p>
+<p>2569</p>
+<p>শিশু ও প্রসূতির পানাহার। প্রস্বান্তে তিন চারি দিন গত না হইলে প্রায়ই প্রস্তির স্তনে হৃগ্ণের সঞ্চার হয় না অথবা হইলেও এত অল্প সঞ্চার• হয় যে, তদ্ধারা শিশুর উদর পূর্ণ হয় না, স্নত্যাং অন্ত হন্ধের প্রয়োজন, বিশেষতঃ অসময়ে প্রস্ত হইলে, গাভীর হয়ও পাওয়া যায় না, এ অবস্থায় অন্ত নারীর স্তন্ত পান করাইবে, আর যদি গোহুম্ব পাওয়া যায়, তাহা হইলে পরিষ্কার কাপড়ের পলিতা হয়ে ভিজাইয়া শিশুর জিহ্বার উপরে ধরিলে. শিশু হুগ্ধ চৃষিয়া পান করিবে। প্রস্বাস্তে প্রস্থতির জলসাগু কিন্ধা জলবালি পথ্য করা কর্ত্তব্য। হুইবেলা হুইবার রুষ্ণজীরাবাটা সৈন্ধব ও ত্বত সৃহযোগে খাইতে দিবে, ইহা প্রস্থতির পক্ষে মহৌষণ। ইহাতে গায়ের ব্যথা প্লানি ও গায়ের ভার প্রভৃতি বিনষ্ট হইয়া অগ্নিপ্রদীপ্ত হয়। এই অবস্থায় পানের রস ও মধু সহ বাতগজাত্মশ মহোপকারী। গ্লানি, গাত্রগুরুতা ও গাত্রবেদনা যাবৎ দুরীভূত নাহইবে, তাবৎ অন্ন বা হগ্ধ পথ্য দিবে না। অনেকে এই অবস্থায় অবসাদ লাম্বরে জন্স ব্রাণ্ডি ব্যবস্থা করেন, এইরূপ ব্যবস্থা স্বব্যবস্থা নহে, বরুং উহাদ্বারা অপকার হয়। এই ব্যবস্থার পরিবর্ত্তে বরং বাতগঙ্গাঙ্গশ. কফচিন্তা- মণি বা লক্ষীবিলাস প্রয়োগ করা কর্ত্তব্য।</p>
+<p>স্তন্য পান-বিধি। তুনাগ্রভাগ ধৌত করিয়া অগ্রে কিঞ্চিৎ হুধ গালিয়া ফেলিবে, পশ্চাৎ শিশুকে ক্রোড়ে করিয়া ধীরে ধীরে স্তন্ত-পান করাইবে। ন্ধর পান করাইবার পূর্ব্বে যদি কিঞ্চিৎ গালিয়া ফেলিয়া দেওয়া না হয়, তাহা হইলে, বালকের মুখের মধ্যে একেবারে অধিক হৃগ্ধ পতিত হয় ও তজ্জন্ত শিশুর গল-নালী প্লাবিত হইয়া বমি, কাস ও খাস উপস্থিত হইতে পারে।</p>
+<p>ন্তন্যাভাবে অন্য চুগ্নের ব্যবস্থা। ত্তন-ছম্বের অভাবে শিগুদিগকে ছাগছর বা গোছর পান করান যাইতে পারে। স্তত্ত ইি হইলে, স্তত শোধন কবিষা লইবে।</p>
+<p>মকলগল নামক রোগ কেবল প্রস্তা নারীর হয়, এমন নহে, অসমপ্রস্বা নারীরও হইয়া থাকে। এক্ষণে প্রশ্ন এই ;- প্রসবের পর ষধারীতি রক্তস্রাব না হইলে, নানা প্রকার বায়ুবর্দ্ধক দ্রব্য সেবন বা ক্রিয়া ছারা বায়ু অত্যস্তা বর্দ্ধিত হটয়া ঐ রক্তকে শুদ্ধ করিয়া গ্রন্থির ক্সায় উৎপাদন করে, কিন্তু গর্ভা- বস্থায় যখন রজ্ঞাব বন্ধ হয়, তখন গ্রন্থি উৎপন্ন হওয়ার সন্তাবনা কোথায় ?</p>
+<p>আয়ুর্ক্বেদ-শিক্ষা। 3260 তছত্তরে বক্তব্য এই-সর্বত্র রঙ্গাস্রাব বন্ধ হয় না, কোন কোন গর্ভিণীর প্রতিমাদে অল্প অল্প রক্তস্রাব হইতে দেখা যায়, স্থতরাং গর্ভাবস্থায় রজ- স্রাব এবং বায়ু কুপিত হইলেও কোন কোন স্থলে মকল্লরোগ 'উৎপল্ল হইতে পারে।</p>
+<p>প্রসবের পর প্রস্থতির গাত্রে সেকতাপ দেওয়া, যাহাতে ঠাণ্ডা লাগিতে না পারে, তদ্রপ ব্যবস্থা করা, শৈত্যদ্রব্য ভোজন করিতে না দেওয়া এই সকল বিষয়ের উপর দৃষ্টি রাখিলে, মরুলশূল এবং হুতিকারোগ উপস্থিত হইতে পারে- না। প্রস্বাস্তে কালীজীরা বাটা গব্য হত ও দৈদ্ধবস্থ অবগ্যই ভক্ষণ করিতে দিবে। প্রস্বাপ্তে সেকতাপ ও আহারাদির বন্দোবন্ত করিতে বলা হইয়াছে, তাহা করিবে।</p>
+<p>প্রস্বাস্তে, ঋতুস্রাবাস্তে, গর্ভস্রাবের পর এবং প্রদররোগে যতদিন পর্য্যন্ত রক্তস্রাব বন্ধ না হয়, ততদিন ভ্রমণ একেবারে পরিত্যাগ করিয়া সম্পূর্ণ বিশ্রাম করা কর্ত্তব্য। রক্তস্রাব বন্ধ হইলেও শরীর স্বস্থ এবং সবল না হওয়া পর্য্যস্ত কদ্বাপি বেশী ভ্রমণ করা কর্ত্তব্য নহে। অশিক্ষিত লোকের কথা ধর্ত্তব্য নহে. যাঁহারা শিক্ষিত বলিয়া গর্ব্ব করেন, তাঁহাদের মধ্যেও কেহ২ রক্তস্রাব বর্ত্তমানে ভ্রমণ করিবার পরামর্শ দিয়া থাকেন, ইহা নিঠান্তই পরিতাপের বিষয়।</p>
+<p>গর্ভিণীরোগে-পথ্য।</p>
+<p>গর্ভিণীর পথ্য বিশেষ বিবেচন। পূর্ব্বক ব্যবস্থা করিতে হয়। সর্ব্বদা একদ্রব্য ভক্ষণের ব্যবস্থা করা কর্ত্তব্য নহে। কারণ বায়বদ্ধক, পিতত্বদ্ধক বা লেম্ববন্ধক দ্রব্য ক্রমাগত ভক্ষণ গর্ভের পক্ষে অনিষ্টকর, বিশেষতঃ গর্ভাবস্থায় অরুচি একটি প্রধান উপসর্গ, সুতরাং একদ্রব্য ভক্ষণে অরুচি ষ্মারও বর্দ্ধিত হইতে পারে। এই সকল কারণে প্রত্যহ বা হুই চারি দিন অস্তর পথ্য পরিবর্ত্তন করা নিতাস্ত কর্ত্তব্য, অধিকন্থ যে সকল পথ্য<sup id="fnref:p394-1"><a class="footnote-ref" href="#fn:p394-1">5</a></sup></p>
+<p>স্ত্রীরোগ-চিকিৎসা।</p>
+<p>2262 তৎস্থল যথাসন্তব অল্পবিমাণে পুরাতন তেঁতুল, লেবু, আমরুলশাকের টক্ বা শুষ্ক কুল, আমসী বা আমসত্ত দেওয়া যাইতে পারে। ঐ অবস্থায় প্রায়ই মৎস্য ও মাংদৈ অরুচি হয়, তৎপরিবর্ত্তে ডাইল, ডালনা, শুক্ত, ভাজা, ঝাল চচ্চড়ি প্রভৃতি পথ্য কল্পনা করিবে। রুই, মাগুর, কাঁৎলা, শিঙ্গী, বেলে, পাব দা, ছিলিন্দা, বাইন, কই ও ধলিশামাছ, মুগাঁ, পাঠা ও ভেড়ার মাংস, মান, ওল, পটোল, আলু, ডুমুর, কুমড়া, কাচকলা, বেগুণ, ধৃন্দূল, ঝিঙ্গে, শশা, লাউ. শজিনার ধাড়া ও ফুল, ডাঁটা, থোড়, মোচা, উচ্ছে, করলা, বেতাগ্র ও হিঞ্চে প্রভতি ডিক্তদ্রব্য, মুশ্তরী, মুগ, অড্হর ও ছোলার দাইল, হয়, ত্বত ও মাধন. চিনিও মিশ্রী প্রভৃতি অবস্থা-ভেদে ব্যবস্থা করিবে। গর্ভিণীর কোষ্ঠকাঠিত্ত হইলে, দুগ্ধ ও কিস্মিস্ সিদ্ধ করিয়া খাইতে দিলে, দাজ্ঞ পরিষ্কার হয়। কোনও অস্থধ না থাকিলে, আমসর, পুরাতন তেঁতুল, আম্সী, লেবু ও আমডা ইহার কোনও একটি মারা পুদিনাসংযোগে চাটনী করিয়া খাইতে দিবে। জ্বর প্রন্তুতি রোগসত্ত্বেও অত্যন্ত অরুচি হুইলে, আমরুল শাক ও পুলিনা বাটিয়া খাইতে দেওয়া যায়। উপযুর্গেরি বমন হইলে, অরপথ্য বন্ধ করিয়া থৈ-চধ ব্যবন্থা করিরে।</p>
+<p>কিসমিস ও মিশ্রীসহ হুজির পায়দ্দেওয়া যায়। ডালিম, বেদানা, আঙ্গুর, পেণ্ডা, বাদাম, স্থপক আম, কাঁচাল, নারিকেল, পিণ্ড খেজুর, আতা, পেপে এবং অন্তান্ত ফল খাইতে দেওয়া যায়।</p>
+<p>অপথা। বায়ুবর্দ্ধক দ্রব্য, পিত্তবর্দ্ধক দ্রব্য, কিম্বা তিক্ত, ক্ষয়, লবণ ও কষায়রস্বিশিষ্ঠ দ্রব্য অধিক পরিমাণে বা প্রত্যহ সেবন করা কর্ত্তব্য নহে। বায়বন্ধক দ্রব্য অধিক সেবনে সন্তান কুজ, অন্ধ, জড় কিম্বা বামন হয়. পিতত্তবৰ্দ্ধক দ্ৰব্য অধিক সেবনে সস্তান ইন্দ্ৰলুপ্ত বা টাক রোগগ্ৰস্ত ও কপিলবৰ্ণ- বিশিষ্ট হয় এবং শ্লেমবর্দ্ধক দ্রব্য অধিক সেবনে সস্তান খিত্র ও পাণ্ডরোগগ্রস্ত হইতে পারে।</p>
+<p>গৰ্ভাবস্থায় সাধারণতঃ মৈথুন পরিত্যাগ করাই কর্ত্তব্য।</p>
+<p>মৈথুন। আয়র্বেদে যদিও সপ্তম মাস পর্য্যস্ত মৈথুনের ব্যবস্থা আছে, তথাপি উহা সকলের পক্ষে বা সর্ব্বাবস্থায়. উপযোগী নহে। গর্ভিণীর গর্ভস্থ জন শীঘ্র বর্দ্ধিত হইলে এবং পুরুষের জননেন্দ্রিয় বৃহৎ হইলে, তদবস্থায় সৈথুন পরিত্যাগ</p>
+<p><em>Scan pages 341–395 of the <a href="https://archive.org/details/20260811_20260811_1947">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p358-1">
+<p>স্তনরোগে-পথাপেথ।</p>
+<p>জন-বিদ্রধিতে বিদ্রধিরোগের বা ত্রণশোথের তায় এবং ভনার্ব্ব দে অর্ব্ব দ- ধ্বোগের ক্তায় পথ্যাপথ্য কল্পনা করিবে ।&#160;<a class="footnote-backref" href="#fnref:p358-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-1">
+<p>তোলা, উৎকৃষ্ট মধু ৩২ তোলা এবং গ্রিত্রী, লবঙ্গ, কাকলা, কিস্মিস, দারুচিনি, তেজ- পত্র, এলাচি, নাগেশ্বর, পিগুপেণ্ডর, ইংদের প্রত্যেকের ২ তোলা : সমস্থ একত্র করিয়া ঘুত- ভাণ্ডে রাখিবে। মধু উৎকুষ্ট না ২ইলে, কিছুদিন পরে পচিয়া যায়।</p>
+<p>आग्राक्तक (लोह। देश ब्रब्ल्थमब, स्वेट्यमब, नीनवर्ग खांव, भौठ- বর্ণ স্রাব, ক্লেদ বা পৃষরক্ত স্রাব, যোনিপ্রদাহ, ঋতুকালীন বেদনা ও কুক্ষিশৃল প্রভৃতি থাকিলে, প্রয়োগ করা যায়। সাধারণতঃ বাতিক, পৈত্রিক ও শ্লৈমিক সর্বাবন্তায়ই উপকারী। পরস্ত ইহা অত্যন্ত পুষ্টি ও বলকারক। , অন্থপান--- চন্দনাদি চর্ণেরতায়।</p>
+<p>প্রদরাস্তক লোহ। লোহ, তামতম, বিশুদ্ধ হরিতাল, বঙ্গ, অনু, কড়িতম, 🤊 ঠ, পিপুল, মরিচ, চিতামূল, বিভুঙ্গ, বিট, দৈল্কব, কর্কচ, সান্ধার, স্চল্লবণ, চৈ, পিপুল, শশ্বভন্ম, বচ, খনে, কুড়, শঠী, আকনাদি, দেবদারু, এলাচি ও বিস্তারক বীজ, ইহাদের প্রত্যে- কের চর্ণসমভাগ, জালে মর্দন। বটী ৬ রতি।</p>
+<p>अनुताति (लोश। देशत अर्थागअगानी हलनापि हर्णत काय। हल- ় নাদি চুর্ণ বা পুষ্যান্থগ চুর্ণ প্রয়োগে উপকার না হইলে, ইহা প্রয়োজ্য। ইহাতে লোহ ও অন্দ্র আছে বলিয়া কাথ ও চুর্ণ অপেক্ষা সমধিক উপকারী। প্রবল রক্তর্রাব বন্ধ করিতে ইহার শক্তি অতুলনীয়। অঞ্চপান – চন্দনাদি- চরের আয়। পদরারি লোহ। কুড়টার ছাল ১২॥• সের, ৬৪ সের জলে সিদ্ধ করিরা ১৬ সের থাকিতে&#160;<a class="footnote-backref" href="#fnref:p364-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-1">
+<p>উক্তমরূপে স্থলচর্ণ করিবে। পরে লোহ-পাত্রে রাখিয়া অগ্নির উত্তাপ দিবে, যখন গলিয়া ফেণার স্থায় হইবে, তথন ক্ষিগ্রহন্তে উহার উপরের মাৎ ফেলিয়া দিয়া কাঁসার পাত্রে ঢালিয়া ঠাসার বাটী বা থালাম্বারা চাপিয়া ধরিবে। নিয়মিত্ব পাক হইলে, চটাগুলি খুব শক্ত হয়। কৈহ একহ ক্ষিট কারী না দিয়া কেবল নিশাদল ও সোরাঘাঁরা চটী প্রস্তুত করিয়া থাকেন।&#160;<a class="footnote-backref" href="#fnref:p382-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-1">
+<p>শিত উত্তব্বেই মৃত্যুমুথে পতিত হইতে পারে। এ অবস্থায় নানাবিধ ঔষধ প্রয়োগ করা যায়, কিন্তু হস্ত বা ঔষণ বাঁরা সন্তান বহির্গত না হইলে, সন্তানের খায়া&#160;<a class="footnote-backref" href="#fnref:p387-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p394-1">
+<p>ব্যবস্থা করা হইবে, তাহা গর্ভিণীর অভিল্যবিত কি না তাহা জিজ্ঞাসা করিবে, তবে সকল সময়ই যে, তাহার মতামতের উপর সম্পূর্ণ নির্ভর করিতে হুইবে, এমন নছে, কারণ গর্ত্তিণী যদি অতিরিক্ত অমদ্রব্য ভক্ষণ করিতে ইচ্ছা প্রকাশ করে, তাহা হইলে, ডাহার ঐরপ অসঙ্গত অভিলাঁষ পূরণ করা অসন্তব, তবে&#160;<a class="footnote-backref" href="#fnref:p394-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-34.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 31. সর্ব্বসররোগ-চিকিৎসা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+31. সর্ব্বসররোগ-চিকিৎসা
+</div>
+</div>
+</a>
+<a href="chapter-36.html" class="md-footer__link md-footer__link--next" aria-label="Next: 33. সূতিকারোগ-চিকিৎসা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+33. সূতিকারোগ-চিকিৎসা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,619 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-ashtanga-hridaya-of-vagbhata-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>द्वितीयावृत्तिप्रस्तावना - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+द्वितीयावृत्तिप्रस्तावना
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ashtanga Hridaya of Vagbhata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-astangahridaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ASTĀNGAHRIDAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीमद्वाग्भटविरचितम् / अष्टाङ्गहृदयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्रन्थालोकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टाङ्गहृद्यस्य षष्ठावृत्तेः प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+वाग्भटविमर्शः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+सूचिपत्रं प्रथमम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+द्वितीयावृत्तिप्रस्तावना
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+द्वितीयावृत्तिप्रस्तावना
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+द्वितीयावृत्तिप्रस्तावना
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टाङ्गहृदयस्य विषयानुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अष्टाङ्गहृदयं सूत्रस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अध्यायः १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. दिनचर्या
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+द्वितीयावृत्तिप्रस्तावना
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">द्वितीयावृत्तिप्रस्तावना<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">द्वितीयावृत्तिप्रस्तावना<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>ग्रन्थेषु यद्विस्तरेणानेकविषयाणा वर्णन कृतमस्ति तत्सार निष्कास्य सुप्रसिद्धमिद यदनुमिला दशशारद पूर्वमय ग्रन्थोऽस्माभिर्मुद्रित</p>
+<p>निर्मितोऽस्ति । उक्त च तेरेव-“ते+योऽतिविप्रकीर्णे+य प्राय आसीदिति । समाप्तानि च तदानीन्तनाङ्कितान्यखिलानि पुस्त-</p>
+<p>सारतरोच्चय । कियतेऽष्टाङ्गहृदय नातिसङ्घपविस्तरम् ॥” आ- कानि । अतोऽस्य प्रन्थस्य जिद्दक्षणा सम्प्रत्युद्भृत दौर्लभ्यमालोन्य</p>
+<p>युर्वेदस्तु लोके यथावन्नोपयुज्यते । सप्रति तस्य प्ररत्तेरपि हास- मन्मित्रैर्निर्णयसागराख्यमुद्रणालयाधिपतिभि श्रीमद्भि जावजी</p>
+<p>श्वलति । अपिच कतिचिद्तिरायुर्वेदस्य मर्मज्ञातारो लोका नष्टा दादाजीति प्रसिद्धैरस्य ग्रन्थस्य पुनर्भुद्रणविषयेऽह याचित । तदानी</p>
+<p>भवेयुरिखनुमीयते । एतस्य कारणान्यनेकानि सन्ति । तेषु तथेत्यूरीकृत्य सूचित च तेभ्यो मया यदस्मिन् प्रन्थे प्रथमाइनस-</p>
+<p>मुख्यमन्माक दौर्भाग्यम् । अपिच तेनैव दुदैवेनासाक पराधी- मयेऽवशिष्टदोषद्रीकरणेन पुन शोवनमपि करवाणि । कि त्वस्य</p>
+<p>नताऽऽपतिता । नहि केवलमिय पराधीनता राष्ट्रसत्ताका सामान्या मङ्ग्राहकाणा खल्पमूत्येन लब्धिर्भूयादिति । तैरपि तथेति सादर मत्सूचनामङ्गीकृत्येय द्वितीयावृत्तिर्लोकोपयोगार्थमङ्किताऽस्ति ।</p>
+<p>विद्यते, किन्तु तया न सर्वं सबाह्याभ्यन्तर व्याप्तमासीत् । अपिच</p>
+<p>तयैव प्रबलतरे मोहान्धकूपे पातितानामत एव परवशानाम- कि नामायुर्वेद 2 येन खस्थाना खास्थ्यरक्षणमातुराणा च</p>
+<p>स्माक यत्स्वनिकटवर्ति स्वीय रोचनाईं वस्तुजात तत्सर्वमपि नैव रोगान्मुक्ततेति प्रकारद्वय यया विद्यया भवति सैवायुर्वेद ।</p>
+<p>रोचते । परेषा तु सर्वमपि रोचत एवेति कृत्वाऽनेन हेतुना अस्माकमस्मिन्देशे पूर्व महानुभावा विद्वासोऽभवन् येषा चार्या.</p>
+<p>यन्मानुषजात्युन्नतिनिसर्गविहित मुख्यकारण देशाभिमानाख्य वर्तवहिर्गतैलेंके साक सम्प्रति यथाऽस्माकमितरराष्ट्रे सम्बन्धो</p>
+<p>ततु लय जिगमिषति । न ज्ञायते इत पर खल्पैरहोभिर्यन विद्यते तथा नाभवत् । तदानीमायुर्वेदेति सज्ञा कस्यचिदपि</p>
+<p>प्राचीनवैभवस्य केवल नामावशेषता स्यात् । तथा भरतवर्षस्या- ऋषिप्रणीतग्रन्थस्याभवदित्ससाक न भाति । सस्थातुरपरायणा-</p>
+<p>भिधानान्तरमपि स्यात् । अस्तु । ख्यो यो वेद सोऽप्यन्यवेदवदपोरुषेय एवेति तेषा सिद्धान्त आ- सीत् । सम्प्रति च ये य उपलब्वा सुश्रुतचरकादयश्विकित्साग्र-</p>
+<p>चिकित्साशास्त्रप्रक्रियाज्ञानायान्यशास्त्रव्युत्पत्तिरपेक्षिता न्धास्तेषा यद्यप्यपभ्रशेन लोकेष्वायुर्वेदसज्ञया व्यवहारो भवति,</p>
+<p>अन्य शास्त्रेश्विकित्सकस्यैकवाक्यता त्वतितरामीप्सिता । सा न तथाऽपि ते सुश्रुतादयो ग्रन्था कथमभवन्निति तत्प्रादुर्भोव-</p>
+<p>साचेत्तर्हि यदि केचन भिषज शास्त्रैकीभवनमन्तरा वैद्यकमुपर्यु- मूलकारणे तत्त्वदृष्ट्या विचारिते सति इत्थ निर्णय खान्त</p>
+<p>पर्यवलोकयन्ति, तदाऽस्य शास्त्रस्य कथमपि निर्णयो न स्यात । आपतेदेव । वन्वन्तरेयें छात्रा यैश्व प्रन्था रचितास्तेषु</p>
+<p>अत एवैतत्प्रमेय ज्ञापयितुमेक सिद्धान्तो विवियते । स चेत्यम् । सुश्रुतप्रणीतो ग्रन्थ समीचीन । तथा भारद्वाजस्य येऽन्तेवा-</p>
+<p>“वायु पित्त कफश्चेति त्रयो दोषा समासत । विकृताविकृता देह सिनो ग्रन्थप्रणेतारोऽभवस्तेषा ग्रन्थेषु चाग्निवेशविरचितश्वरकप्र-</p>
+<p>झन्ति ते वर्तयन्ति च ॥'' इत्थ यश्चिकित्साशास्त्रस्यादिसिद्धान्तो तिसंस्कृताख्य प्रबन्ध उत्तम । तद्यथा (सुश्चत सू अ ४१९)-</p>
+<p>विद्यते तस्य प्रक्रियामनवगम्य केषाचिद्विपरीतोऽन्त करणपरिणा- ‘‘औपधेनवमौरञ्च सौश्रुत पौष्कलावतम् । रोषाणा शल्यतन्त्राणा</p>
+<p>मो जात । स चेत्थम् । वातो नाम लोके य स्पर्शानुमेयो भौतिको मूलान्येतानि निर्दिशेत् ॥” तथैव (चरक सू अ १)-“अथ</p>
+<p>बाह्य सम्चारी वात । पित्त नाम यकृदुद्भूत पीतवर्ण किमपि मैत्रीपर पुण्यमायुर्वेद पुनर्वसु । शिष्येभ्यो दत्तवानू षड्भ्य सर्व-</p>
+<p>प्रवाहि द्रव्यम् । तथा कफो नाम श्रेष्मरूप फुस्फुसाद्यन्तर्गतं भूतानुकम्पया ॥ अभिवेशश्व मेलश्व जातूकर्ण पराश्र । हारीत</p>
+<p>किमपि श्ठेष्माख्य द्रव्यम् । इमे एव त्रिधातव इति ते मन्वते । क्षारपाणिश्व जग्रहुस्तन्मुनेर्वच ॥ बुद्धविंशेषस्तत्रासीन्नोपदेशा-</p>
+<p>परन्तु ते आन्ता एव । एतद्विषयविवेचनेनास्यैव विस्तरस्य प्रस्ता- न्तर मुने । तन्त्रप्रणेता प्रथममग्निवेशो यतोऽभवत् ॥ अतो</p>
+<p>वनाया निवेश कार्य इति नास्माक हेतु । तथाऽपि चरकसुथ्र- मेलादयश्वकु ख ख तन्त्र क्वतानि च।” एतत्प्रामाण्यात् “आ-</p>
+<p>तवाग्भटैर्यद्वातस्य खरूप वर्णित तदुङ्लेखेन तस्य तथ्य खरूप सर्वेषा युर्वेदो नाम यदुपाङ्गमथवेवेदस्य’’ इति सुप्रसिद्धं वचनमनेकेषु प्र</p>
+<p>लक्ष्यमापतेदेव। (च सू अ १२)-“वायुस्तम्त्रयम्त्रधर प्राणोदान- न्येषूपलभ्यते,तसाच साक्षादायुर्वेदो ऋग्वेदादिवदपौरुषेयोऽस्ति,</p>
+<p>समानव्यानापानात्मा, प्रवर्तकश्वेष्टानासुचावचानाम्, नियन्ता स लोकेषु नैवोपलभ्यत इति निर्विवादम् । अपि चास्मिन्प्राची-</p>
+<p>प्रणेताच मनस ,सवैन्द्रियाणामुद्योतक ,सवैन्द्रियार्थानामभिवोढा. नतन्त्रे ये कचित्कचिन्मतमेदा दग्विषयीभवन्ति तेभ्यश्व केषा-</p>
+<p>सर्वशरीरधातुव्यूहकर, सन्धानकर शरीरस, प्रवर्तको वाच, चिज्जनानामायुर्वेदस्यापि वैकल्यनिर्देशे स्थललाभो भवति,तस्यापि</p>
+<p>प्रकृति स्पर्शशब्दयो , श्रोत्रस्पर्शनयोर्मूलम्, हर्षोत्साहयोर्योनि, कारण स्पष्ट दृश्यते । य कोऽपि सर्वज्ञ सर्वज्ञक्तिमान् यश्चे-</p>
+<p>समीरणोऽमे ,दोषसशोषण , क्षेप्ता बहिर्मलानाम्,स्थूलाणुस्रोतसा न्द्रियमनोबुद्धावगोचरस्तस्य निश्वासभूत आयुर्वेदे मतमेदाना</p>
+<p>मेत्ता, कर्ता गर्भाक्वतीनाम्, आयुषोऽनुवृत्तिप्रखयभूतो भवख- सिद्धान्तमेदाना च स्थलमेव नास्ति ।</p>
+<p>कुपित । कुपितस्तु खछ शरीरे शरीर नानाविधैर्विकारैरुपतपति चिकित्सिते श्रीमद्वाग्भटैर्महत् प्रन्थद्वय प्रणीतम्, तत्रैकोऽष्टा</p>
+<p>बलवर्णसुखायुषामुपघाताय, मनो व्याहर्षयति, सर्वेन्द्रियाण्युपह- इहृद्यमपरोऽर्षाङ्गसङ्ग्रहश्च । तत्राष्टाङ्गहृद्यप्रन्थ आचार्येस्तत्र</p>
+<p>न्ति,विनिहन्ति गर्भान्विकृतिमापादयखतिकालं धारयति.भयशो-</p>
+<p>कमोहदैन्यातिप्रलापान् जनगति,प्राणाश्चोपरुणदि ॥ प्रकृतिभूतस्य तत्र विवायमानानि स्थलानि वर्जयित्वा महत्स ऋषिप्रणीत-</p>
+<p>सुमारे दहा वर्षापूर्वी या प्रथाची प्रथमावृत्ति आम्ही खल्वस्य लोके चरत कर्माणीमानि भवन्ति।” इत्थमेतत्रिदोषवि- षये प्राचीनग्रन्थान्तर्गतानि वचनानि पुरत स्थापितानि चेत्तेभ्यो</p>
+<p>छापिली होती, ती आवृत्ति आज बरेच दिवस सपून गेल्या- दोषाणा खरूप स्थान लक्षण कार्यमित्येतेषा सिद्धता दग्विषयी-</p>
+<p>कारणाने हा प्रथ प्राहकास दुर्मिळ झालेला पाहून आमचे मित्र</p>
+<p>निर्णयसागर छापखान्याचे मालक रा रा जावजी दादाजी भूयात् ।</p>
+<p>यानी याची दुसरी आवृत्ति छापण्याची परवानगी मागितली. सम्प्रखपर एक सिद्धान्तो विद्यते । सचेत्थम् । यस्मिन्विषय</p>
+<p>ला वेळी आम्हीं लास ती देऊन असे सुचविठ कीं, पहिल्या आप्तवाक्ययुत्त्यनुभवानामेकवाक्यता भवति स विषय सामा-</p>
+<p>आवृत्तीम व्ये राहिलेले दोष यथामति आम्हीं काढून टाकून प्रुफेही न्यत सिद्ध इत्युरीकर्तव्यम् । अनादिकालादार+य वाग्भटाववि</p>
+<p>तपासून देऊ, परंतु सर्व लोकास घेता येण्याजोगी याची किमत योऽनियमित कालो गतस्तस्मिन् वातपित्तकफाना तत्प्रकृति-</p>
+<p>खल्प ठेवावी ती सूचना खानी मोठ्या आनदाने मान्य करून विक्रतिविषये च कदाऽपि विवादो नाजनि । तदनुरोधेन सवेषा</p>
+<p>ही दुसरी आवृत्ति लोकोपयोगार्थं छापिली आहे खास्थ्यरक्षणं चाभूत् । येषा प्रकृतिज्ञानेन विकृतिलक्षणज्ञानेन</p>
+<p>आयुर्वेद म्हणजे काय १ जेणेकरून खस्थाचे खास्थ्यरक्षण चाद्यावधि व्याधीना हासोऽभवत् तेषामिदानीमेवातिदौबोध्य-</p>
+<p>होते व आतुराची व्याधीपासून मुक्तता होते, हे दोन प्रकार ज्या मासीदितीय महाश्वर्यवाती ।</p>
+<p>विद्येने होतात तो आयुर्वेद</p>
+<p>आमच्या देशात पुरातनकाळी</p>
+<p>जे महान् महान् विद्वान् होऊन गेले, ज्याचा आर्यावर्ताच्या श्रीमद्वाग्भटैरष्टाङ्गहृदयाख्यो ग्रन्थोऽतिसुलभ प्रणीतोऽस्ति ।</p>
+<p>बाहेरील लोकाशी जसा आता आमचा सबव इतर राष्ट्राशी तस्य सूत्रस्थाने खास्थ्यरक्षणव्याविनिवारणयोर्मूलतत्त्वानि प्र-</p>
+<p>पउला आहे तसा पडला नव्हता, ला वेळेस आयुर्वेद ही सज्ञा तिपादितानि सन्ति । यदि चेत्केषाचिदित्थ भासते, द्रव्यज्ञानार्थ</p>
+<p>कोणच्याही ऋषिप्रणीत प्रथाला होती असें आम्हास वाटत भूगर्भशास्त्रमुद्धिद्वा रसायनादिशास्त्राणि चेखेतेषा ज्ञानमव-</p>
+<p>खस्थातुरपरायण हा वेद इतर वेदाप्रमाणे अपौरुषेय</p>
+<p>नाहीं इयमपेक्षितम् । कुतस्तत्तज्ज्ञानमार्थवैद्यकप्रन्थेषु १ कापि नोपल-</p>
+<p>असा खाचा सिद्धात होता</p>
+<p>सध्या जे उपलब्ब सुश्रत, चर- भ्यते। तथैव शारीरादिशास्त्राणामङ्ग्रत्यङ्गविनिश्चय शरीरेन्द्रिय-</p>
+<p>कादि आयुर्वेदयय याना जरी अपभ्रशाने आयुर्वेद म्हणतात, विज्ञान शरीरेन्द्रियविक्रतिविज्ञानमिति च शास्त्राणि तथा ताद-</p>
+<p>तथापि हेच प्रथ कसे निर्माण झाले हे पाहिलें असता असे ल- शान्यन्यान्यपि शास्त्राणि येषा चिकित्साशास्त्रेण सार्ध निख सा</p>
+<p>क्षात येईल की, वन्वतरीचे जे अनेक शिष्य, व ज्यानी प्रबव क्षात्सम्बन्धो विद्यते तेषा विचार कापि न दग्गोचरीभवति ।</p>
+<p>रचले लापैकी सुश्रताचा प्रथ उत्तम आणि भारद्वाजाजवळ जे अतस्तत्सम्बन्धेनेत्थ विचार कार्य । यत्र चिकित्साया प्रावान्य</p>
+<p>अनेक शिष्य शिकले लापैकीं अग्निवेशकृत व चरकप्रतिसंस्कृत विद्यते तत्रान्येषा शास्त्राणा विवेचनाय नावकाश । तथैवेदानीत-</p>
+<p>हा प्रबव चागला (सुश्रुत सू० अ० ४।९)-‘‘औपधेनवमौरअ नाड्ग्लचिकित्साशास्त्रेऽप्युद्भिदादिशास्त्राणा समावेशो विद्यते वा १</p>
+<p>सौश्रुत पौष्कलावतम् । शेषाणा शत्यतन्त्राणा मूलान्येतानि इत्थमेताद्दकुतकेँरार्यवैद्यकस्याङ्गवैकल्यनिष्कासनेन ये केचनात्मीय</p>
+<p>निर्दिशेत् ॥” समाधान कुर्वन्ति तान्प्रखस्मिन्विषये सुश्रुतप्रतिपादितमेवो-</p>
+<p>तसेच (चर सू अ १)-‘‘अथ मैत्रीपर, पुण्यमायुर्वेद पुन- त्तरम्। (सु सू अ ४।६)-‘‘अन्यशास्त्रोपपन्नाना चार्थानामिहो-</p>
+<p>र्वसु । शिष्येभ्यो दत्तवान् षड्भ्य सर्बभूतानुकम्पया ॥ अग्नि- पनिपतितानामर्थवशात्तेषा तद्विद्येन्ध्य एव व्याख्यानमनुश्रोतव्यम्। कस्मात् १ न ह्येकस्मिन् शास्त्रे शक्य सर्वशास्त्राणामवरोध कर्तुम् ।</p>
+<p>वेशश्व भेलश्व जातू कर्ण पराशर । हारीत क्षारपाणिश्व जगृ-,</p>
+<p>हुस्तन्मुनेर्वच ॥बुद्धेर्विशेषस्तत्रासीन्नोपदेशान्तर मुने । तन्त्रप्रणेता एक शास्त्रमधीयानो न विद्याच्छास्त्रनिश्चयम् । तस्माद्वहुश्रुत शास्त्र विजानीयाचिकित्सक ॥'' तस्मादार्यवैद्यकविषये खान्ते पूज्य-</p>
+<p>प्रथममग्निवेशो यतोऽभवत् ॥ अतो मेलादयश्चक्त ख ख तन्त्रं</p>
+<p>कृतानि च।” यावरून व “आयुर्वेदो नाम यदुपाक्तमथर्ववेदस्य” बुद्धिमाश्रित्य आचार्यैर्यथा चिकित्साशास्त्र प्रतिपादित तत्तथैव</p>
+<p>असें वाक्य जें अनेक प्रथात उपलब्ध आहे लावरून, साक्षात्, देशकालमनुसुत्य सम्यगुपयोजित चेत्तर्हि कल्याणमेव स्यादिति</p>
+<p>आयुर्वेद जो ऋग्वेदादिकाप्रमाणे अपौरुषेय आहे, तो उपलब्ब, भाति । अतो यावद्भुद्ध्युदयमिम प्रन्थ सशो॰य यथा शुद्धो जात- स्तथा विद्वज्जनपुरत संप्रति निहितोऽस्ति । अनेन प्रन्थेन सर्वे</p>
+<p>नाही असें म्हणावे लागते व या प्राचीन तत्रामध्ये जे कोठे लाभभाज सुखिनश्च भूयासुरिति जगन्नियन्तारमीश्वरं प्रति</p>
+<p>कोठे मतमेद दृष्टीस पडतात व खावरून आयुर्वेदास नाव ठेव-</p>
+<p>ण्यास जी जागा किलेक गृहस्थास मिळते, लांचे कारण स्पष्ट प्रार्थयते ।</p>
+<p>होते सर्वज्ञ शक्तिमान् असा जो कोणी एक, जो इद्रियमनो-</p>
+<p>कुण्टे 'इत्युपाहः, হাকাত্বা</p>
+<p>बुद्धादिकाना अगोचर लाचा निश्वास जो आयुर्वेद लात</p>
+<p>9693</p>
+<p>मतमेद किवा सिद्धातमेद याना जागाच रहात नाहीं सनाब्दा.</p>
+<p>अनन्तरामो.</p>
+<p>9689</p>
+<p>श्रीमद्वाग्भटानी वैद्यशास्त्रावर दोन मोठे प्रथ केले आहेत,</p>
+<p>लाचीं नावें अष्टागहृदय व अष्टागसप्रह अशीं आहेत अष्टाग्र--</p>
+<p>हृदय हा प्रथ-आनार्यांनी नादविवादानी साले नुर्ज्य कहन</p>
+<p>मानि भवन्ति ।" याप्रमाणे तिहींविषयी अनेक प्राचीन प्रथातून मोठमोठ्या ऋषिप्रणीत प्रथात जे विस्ताराने अनेकविषयाचे</p>
+<p>वेचे देता येतील व लावरून या तिहीचे खरूपज्ञान, स्थान, लक्षण, विवेचन जाहलें आहे, लाचा सार काहून निर्माण केला आहे</p>
+<p>कार्य, याची सिद्धता करून दाखविता येईल ते म्हणतातच-“तेभ्योऽतिविप्रकीर्णेभ्य प्राय सारतरोचय । कियतेऽष्टाङ्गहृदय नातिसङ्खेपविस्तरम् ॥” आयुर्वेद जसा वापरला</p>
+<p>आता असा एक दुसरा सिद्धात आहे की, ज्या गोष्टीवि- जावा तसा वापरला जात नाहीं लाच्या प्रवृत्तीचा ऱ्हास होत</p>
+<p>षयी आप्तवाक्य, युक्ति व अनुभव याची एकवाक्यता होते, चालला आहे व काहीं दिवसानी असेही होईल की, आयु-</p>
+<p>ती गोष्ट साधारण सिद्ध असें समजले पाहिजे</p>
+<p>अनादिवेदा-</p>
+<p>पासून तो वाग्भटापर्यत जो अनियमित काल गेला, त्या कालात वेंदाचीं खरीं मर्में जाणणारे मनुष्य नाहींतसे होतील</p>
+<p>याची</p>
+<p>ज्या वातपित्तकफाविषयी, लाच्या प्रकृतीविषयी, लाच्या वि-</p>
+<p>खात प्रमुख आमचे दुर्दैव व खाच कारणें अनेक आहेत</p>
+<p>कृतीविषयी, कधीच तटा झाला नाही, ज्याच्या अनुरोधाने दुदैवामुळे आमचा पराधीनपणा होय हा पराधीनपणा केवळ</p>
+<p>स्वास्थ्य रक्षण होत असे, ज्याच्या प्रकृतिज्ञानाने व विकृति- नुसता राज्यसत्तेचाच आहे असें नाही, तर या पराधीनतेने आमचे अतर्बाह्य सबै व्यापून टाकलें आहे व असा प्रबल</p>
+<p>लक्षणावरून व्याधीचे निवारण होत आले आहे, ते आजच मोह उत्पन्न केला आहे कीं, आमचे खकीय जे आम्हाला सर्व-</p>
+<p>समजण्यास कसे कठीण झाठे ही मोठी आश्वर्याची गोष्ट आहे प्रकारें आवडावे ते न आवडता दुसऱ्याचे तेच चांगले वाटते</p>
+<p>वाग्भटानी अष्टागहृदय हा मोठा सुलभ प्रय केला आहे व तेणेकरून देशाभिमान म्हणून जे मनुष्यजातीच्या उत्कर्षांस</p>
+<p>याच्या सूत्रस्थानात स्वास्थ्यरक्षण व व्याधिनिवारण याची मुख्य कारण ते नाहीसे होत चालले आहे कोण जाणे ! यानतर</p>
+<p>मूलतत्वे प्रतिपादन केली आहेत किसेक लोकास असे वाटते जे सर्व आमचे प्राचीन वैभव होते, ते अगदी नाहीसें होऊन</p>
+<p>की, द्रव्यज्ञान होण्याकरिता भूगर्भशास्त्र, उद्भिद्विद्या, रसाय- या भरतवर्षास नाव देखील अन्य मिळेल ! असो</p>
+<p>ती आर्यवैद्यक</p>
+<p>नादि शास्त्रे याची माहिती असली पाहिजे</p>
+<p>प्रथात कोठे सापडत नाही तसेंच शारीरादि शास्त्राचे अगप्रख- हिदु वैद्यशास्त्राची प्रक्रिया समजण्यास अन्यशास्त्राचीं व्यु- त्पत्ति पाहिजे ला इतर शास्त्राची एकवाक्यता या शास्त्राशी</p>
+<p>गविभाग, शारीरेद्रियविज्ञान, शारीरेद्रियविक्वतिज्ञान, हीं व अशा</p>
+<p>तऱ्हेचीं दुसरीं शास्त्रे, ज्याचा साक्षात् चिकित्सेशीं सबध आहे, जाहली पाहिजे. तसें न झाल्यास जर वरवर कोणी वैद्यशास्त्र</p>
+<p>लाचा विचार आढळत नाही तर लासबंधाने इतकाच विचार अवलोन करू लागेल, तर या शास्त्रापैकीं कोणसाही प्रकारचा</p>
+<p>करावा की, ज्या ठिकाणी चिकित्सा ही प्रमुख आहे, त्यात उलगडा होणार नाही, ही गोष्ट समजून देण्याकरिता एकच</p>
+<p>दुसऱ्या शास्त्राचे विवेचन करण्यास सवड नसते अलीकडील सिद्धात स्पष्ट करून पाहूया - “वायु पित्त कफश्चेति त्रयो दोषा समासत । विकृताविकृता देह झन्ति ते वर्तयन्ति च ॥” हा जो</p>
+<p>इम्रजी चिकित्साशास्त्राचे पुस्तक पाहिले असता उद्भिदादि</p>
+<p>शास्त्राचा समावेश केलेला असतो काय? अशा तऱ्हेचे कुतर्क वैद्यशास्त्राचा आदिसिद्धात आहे, लाची खरी मोडणी ज्यानात न</p>
+<p>काहून जे किखेक आर्यवैद्यकाचें न्यून दाखवून आपळें समा- येऊन किल्वेकाचे ग्रह विलक्षण झाले आहेत ते असे -वायु म्हणजे वारा, पित्त म्हणजे जें यक्वतापासून होणारें पिवळे प्रवाही काहीं</p>
+<p>धान करून घेतात खाना यासबधाने जें सुश्रुतानी लिहिलें आहे</p>
+<p>तेच उत्तर ----(सु सू अ ४१६) ‘‘अन्यशास्त्रोपपन्नाना चार्थाना एक इव्य ते, आणि कफ म्हणजे श्ठेष्मरूपी फुप्फुसादिकात अ- सणारें एक दुसरें द्रव्य, हेच त्रिधातु असें ते लोक समजतात,</p>
+<p>इहोपनिपतिताना अर्थवशात् तेषा तद्विधेभ्य एव व्याख्यान-</p>
+<p>मनुश्रोतव्यम् । कसात् १ न हि एकसिन् शाले शक्य सर्व- परंत ही खाची मोठी चूक आहे या विषयाचे थोडक्यात विवे-</p>
+<p>शास्त्राणामवरोध कर्तुम् । एक शास्त्रमधीयानो न विद्याच्छास्त्र∽ चन करून प्रस्तावनेत लाचा सम्रह करण्याचा आमचा हेतु नाहीं, परतु चरक, सुश्रुत व वाग्भट यानीं जें वाताचे खरूप</p>
+<p>निश्वयम्। तस्माद्वहश्रुत शास्त्र विजानीयाचिकित्सक ॥” तेव्हां</p>
+<p>आर्यवैद्यकाविषयीं पूज्यबुद्धि मनात ठेऊन आचार्यांनीं उया वर्णन केलें आहे, सावरून लक्षात येईल (च सू अ १२)- ‘‘बायुस्तंष्प्रयन्त्र वर प्राणोपानसमानव्यानापानात्मा, प्रवर्तकश्चे-</p>
+<p>रीतीने चिकित्साशास्त्राचे प्रतिपादन केलें आहे, ते यथार्थ ष्टानासुचावचानाम् , नियन्ता प्रणेता च मनस , सर्वेन्द्रियाणामु-</p>
+<p>देशकालाला अनुसरून जर उपयोगात आणलें, तर कल्याण स्रोतक सर्वेन्द्रियार्थानामभिवोढा, सर्वशरीरधातुव्यूहकर, सन्धा-</p>
+<p>होईल असें आम्हास वाटते म्हणून मेहनत करून आमच्या नकर शरीरस, प्रवर्तको वाच-, प्रकृति स्पर्शशब्दयो , श्रोत्र-</p>
+<p>बुद्धीने हा प्रथ जितका शुद्ध झाला तितका शुद्ध करून स्पर्शनयोर्मूलम्, हर्षोत्साहयोयौनि , समीरणोऽन्ने , दोषसशोषण,</p>
+<p>विद्वज्जनापुढे आम्हीं ठेविला आहे व खापासून सर्वास लाभ क्षेप्ता बहिर्मलानाम् , स्थूलाणुस्रोतसा मेत्ता, कर्ता गर्भाकृतीनाम्,</p>
+<p>व्हावा हीच आमची ईश्वराजवळ प्रार्थना आहे आयुषोऽनुवृत्तिप्रखयभूतो भवखकुपित । कुपितस्तु खलु शरीरे शरीरं नानाविधैर्विकारेरुपतपति बलवर्णसुखायुषामुपघाताय, मनो</p>
+<p>शके १८१३, व्याहर्षयति, सर्वेन्द्रियाण्युपहन्ति, विनिंहन्ति गर्भान्विकृतिमापा-</p>
+<p>अण्णा मोरेश्वर क्रुंटे.</p>
+<p>सन् १८९१ दयस्वतिकाल धारयति, भयशोकमोह्रदैन्यातिप्रलापान् जनयति,</p>
+<p>बी.ए एम बी. प्राणाबोपरणदि ॥ प्रकृतिमृतस्य खल्वस्य लोके चरत कर्माणी-</p>
+<p>अधर्मेण प्रजा वर्तयन्ति तढाऽऽश्रितोपाश्रिता पौरजानपदा समुल्लसति चेदमधाङ्गहृदय श्रीमद्वाग्भटविरचित श्रीमदरण-</p>
+<p>व्यवहारोपजीविनश्व तमधर्ममभिवर्वयन्ति, तत दत्तविरचितया सर्वाइसुन्दराव्याख्यया सवलित के वासिभि</p>
+<p>सोऽधर्म</p>
+<p>प्रसभ धर्ममन्तर्धत्ते, ततस्तेऽन्तर्हितधर्माणो देवताभिरपि ख- बी ए एम् डी इत्युपपद्धारिभि कुण्टे इत्युपाह्वे अनन्तज्ञ-</p>
+<p>ज्यन्ते, तेषा तथाऽन्तहितधर्माणामधर्मप्रधानानामपकान्तदेव र्मभि सशोधित निर्णयसागरमुद्रणालयाधिपतिभि मुद्रित चेति।</p>
+<p>ताना ऋतवो व्यापद्यन्ते, तेन नापो यथाकाल देवो वर्षति, न तानि च पुस्तकानि समाप्तानीति ज्ञात्वा निर्णयसागरमुद्रणाल-</p>
+<p>वा वर्षति, विक्रुत वा वर्षति, वाता न सम्यगभिवान्ति, याधिपतिभि रा रा तुकाराम जावजी इति प्रसिद्धै</p>
+<p>क्षितिर्व्यापयते, सलिलान्युपशुष्यन्ति, ओषधय खभाव परि- पुनर्मुद्रणसमये शोधनार्थमह पृष्ट । तदानी पूर्वमुद्रणसमये अव-</p>
+<p>हाय आपयन्ते विकृतिम् । तत उद्भसन्ते जनपदा ।” इलादि शिष्टाना दोषाणा यथामति निष्कासनेन शोधनमङ्गीकृत मया। तदनन्तरं तृतीयावृत्तिर्लोकोपयोगार्थ मुद्रितेय वरीवर्ति । आयु-</p>
+<p>उक्त्वा पुनराह— र्वदस्य उपोद्घात-स्वरूपकथनादिक प्रथमावृत्ति-द्वितीयावृत्ति-</p>
+<p>“इहामिवेश भूतानामायुर्युक्तिमपेक्षते । प्रस्तावनासमये कैलासवासिभि कुण्टे इत्युपाहैविंरचितमासीत् ।</p>
+<p>दैवे पुरुषकारे च स्थित ह्यस्य बलाबलम् ॥ किन्तु तदन्त पाखेव यत्किञ्चिदुच्यते,-आयुर्वेदश्व इतरवेदवत्</p>
+<p>दैवमात्मकृत विद्यात् कर्म यत्पू(त्पौ) वेदैहिकम् । अपौरुषेय एव अष्टाङ्गहृदयाद्वगम्यते । तथाच अष्टाङ्गहृदये</p>
+<p>स्मृत पुरुषकारखु कियते यदिहापरम् ॥ प्रथमाध्याये वाग्भट ,-‘‘ब्रह्मा स्मृत्वाऽऽयुषो वेदं प्रजापति-</p>
+<p>बलाबलविशेषोऽस्ति तयोरपि च कर्मणो ।” मजिन्नहत् । सोऽश्विनौ तौ सहस्राक्ष सोऽत्रिपुत्रादिकान् सु-</p>
+<p>तथा- नीन् ॥ तेऽग्निवेशादिकास्ते तु पृथक् तन्त्राणि तेनिरे ।” अस्मात्</p>
+<p>“दैव पुरुषकारेण दुर्बल ह्युपहन्यते । वचनात् ब्रह्मण सकाशात् शिष्यप्रशिष्यपरपरया अग्निवेशा-</p>
+<p>देवेन चेतरत्कर्म विशिष्टेनोपहन्यते ॥ दिमुनिपर्येन्तमायुर्वेद समायात इति स्पष्टमेव प्रतीयते, तेन</p>
+<p>दृष्ट्वा यदेके मन्यन्ते नियत मानमायुष । यथा श्रुतिवचनानुसारेण मन्वादिभि स्मृतिशास्त्राण्युपनिबद्धानि</p>
+<p>कर्म किश्चित् कचित् काले विपाके नियत महत्॥ तथैव अग्निवेशादिभि पृथक् तन्त्राणि विरचितानि । अर्थात्</p>
+<p>किश्चिन्न(ल)कालनियत प्रखयै प्रतिबोध्यते । अमिवेशादिविरचिततन्त्रेषु आयुर्वेदशब्द औपचारिक</p>
+<p>इति</p>
+<p>तसादुभयदृष्टलादेकान्तप्रहणमसाधु।” सिध्यति । तदेव द्वितीयावृत्तिप्रस्तावनाया प्रकटीकृतमस्ति ।</p>
+<p>अर्थात् दैव पुरुषकारश्वेत्युभयमपि आयुष स्थितिहेतुरिति खस्थाना खास्थ्यरक्षणमातुराणा व्याधिनिवृत्तिश्च यया</p>
+<p>सिद्धम् । जायते सा विद्या आयुर्वेद इति आयुर्वेदखरूपनिर्वचन च कृतम् ।</p>
+<p>व्यक्तिविशेषापचारकृतेषु कारणेषु सप्रति बाल्यादारभ्य तस्या मूलतत्त्वानि अस्मिन् प्रन्थे प्रतिपादितानि सन्ति ।</p>
+<p>खजीविकाविषये चिन्तादारिद्यादिक शरीरे प्रादुर्भूतानां सा- आधुनिकजनाना खल्पायुष्ट्वस्य बहूनि कारणानि भवन्ति ।</p>
+<p>मव्याधीना बलानिईरणादिकं चेत्युभयमपि अधुना दग्विषयम- तेषु मध्ये जनपदोद्धसकररोगविशेष मुख्य सर्वसाधारण का-</p>
+<p>वतिष्ठते । रणम्, इतराणि च तत्तवक्तिविशेषापचारकृतानि । तन्न प्रथ-</p>
+<p>यद्यपि आमय शीघ्र चिकित्स्य, यथाऽऽह कुछनिदाने ममाह चरकसहिताया विमानस्थाने भगवानात्रेय ----</p>
+<p>चरक -''यथा खल्पेन यलेन छिद्यते तरुणस्तरु । स एवाति-</p>
+<p>‘'वैगुण्यमुपपन्नाना देशकालानिलाम्भसाम् ।</p>
+<p>प्रवृद्धस्तु न सुच्छेदतमो भवेत् (छिद्यतेऽतिप्रयलत )॥ एव-</p>
+<p>गरीयस्त्व विशेषेण हेतुमत्सप्रवक्ष्यते ॥</p>
+<p>मेव विकारोऽपि तरुण साध्यते सुखम् । विदृद्ध साध्यते</p>
+<p>वाताजल जलाद्देशं देशात्कालं खभावत ।</p>
+<p>कृच्छादसाध्यो वाऽपि जायते ॥'' तथाऽपि पाचनादिकिययैव</p>
+<p>विद्यादपरिहार्यत्वाद्ररीयस्तरमर्थव(वि)त् ॥ इलादि,</p>
+<p>अनुक्रमेण व्याधिनिर्हरणे यत कर्तव्य, न तु यथातथा इति जनपदोद्धसने कारणानि श्रुत्वा अग्निवेश उवाच-अथ</p>
+<p>व्याधिर्निर्हरणीय । खछ भगवन् कुतो मूलमेषा वाय्वादीना वैगुण्यमुत्पद्यते १</p>
+<p>यथाह दोषोपक्रमणीयाध्याये वाग्भट ---भ्रपस्मारनिदाने येनोपपचा जनपदमुद्धसयन्तीति । तमुवाच भगवानात्रेय - सर्वेषाम[प्य]भिवेश वाय्वादीना यद्वैगुण्यमुत्पद्यते तस्य मूलम-</p>
+<p>चरकथ- धर्म , तन्मूल चा(वाऽ)सत्कर्म पूर्वक्रुत, तयोर्योनि· प्रज्ञापराध</p>
+<p>“प्रायस्तिर्यग्गता दोषा क्वेशयन्तातुराश्चिरम् । एव । तद्यथा--यदा देशनगरनिगमजनपदप्रधाना धर्ममुरकम्य</p>
+<p>कुर्याज तेषु लरया देहामिगलवित् कियाम् ॥</p>
+<p>रीतमाचरन्तो दृश्यन्ते । एतच सर्व खकीयशास्त्राज्ञानमूलक शमयेत्तान् प्रयोगेण सुख वा कोष्ठमानयेत् । ज्ञात्वा कोष्ठप्रपन्नाश्व यथासन विनिर्हरेत् ॥”</p>
+<p>पारतद्वयाधीन चेति भाति। अपिच ये प्रयोगा शीघ्रगुणदायका</p>
+<p>दर्यन्ते ते व्यापत्करा अस्थायिगुणाश्व भवन्ति । ये तु चिराद्रुण- तथा वाग्भट ----</p>
+<p>करास्ते अव्यापत्करा स्थायिगुणाश्व जायन्ते । यथाऽऽह अन्न- ‘‘सर्वदेहप्रविस्तान् सामान् दोषान्न निर्हरेत् ।</p>
+<p>रक्षाध्याये वाग्भट --- ‘‘कमेणापचिता दोषा कमेणोपचिता लीनान् धातुष्वनुत्क्रिष्टान् फलादामाद्रसानिव ॥</p>
+<p>गुणा । नामुवन्ति (सन्तो यान्त्य) पुनर्भावमप्रकम्प्या भवन्ति आश्रयस्य हि नाशाय ते स्युर्दुर्निर्हरलत ।”</p>
+<p>च ॥” इत्यादि सर्वमार्यवैद्यकचिकित्सातत्त्वमवलोक्य विचार्य</p>
+<p>च तदनुरोधेन आचरित चेच्छुभमेव भवेदिति शम् । इत्यादि शास्त्रसिद्धान्तो वर्तते, तमज्ञाला आधुनिका विप-</p>
+<p>नवरे इत्युपाभिधः कृष्णशर्मा.</p>
+<p><em>Scan pages 119–123 of the <a href="https://archive.org/details/Ashtanga.Hridaya.of.Vagbhata">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: उपोद्धात">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+उपोद्धात
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: अष्टाङ्गहृदयस्य विषयानुक्रमणिका">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+अष्टाङ्गहृदयस्य विषयानुक्रमणिका
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

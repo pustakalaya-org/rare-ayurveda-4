@@ -1,0 +1,731 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-20260811-20260811-1947-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. মূত্রাঘাত-চিকিৎসা - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. মূত্রাঘাত-চিকিৎসা
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্বেদ শিক্ষা (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-শিক্ষা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-শিক্ষা চতুর্থ খণ্ড
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রমেহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. গনোরিয়া বা ঔপসর্গিক মেহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. সোমরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. মূত্রকুচ্ছরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. মূত্রাঘাত-চিকিৎসা
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. মূত্রাঘাত-চিকিৎসা
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 মূত্রাঘাত-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. অশ্মরীরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ব্রণ-শোথ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ত্রণরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. বিদ্রধি-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. বিসর্প-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. স্নায়ুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বিস্ফোটক-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. পিউকা-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ত্বকরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. মসূরিকা-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. রসন্থামসুরি-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. রোমান্দ্রী-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. কুষ্ঠরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. পিত্তরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. কফরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. শিরোরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. চক্ষুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. কর্ণরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. নাসারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. ওষ্ঠরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. দন্তরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. দন্ত-বেষ্টরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. জিহ্বারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. তালুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. গলরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. সর্ব্বসররোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. স্ত্রীরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. সূতিকারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. শিশুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. শয্যামূত্র-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. বিষ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. রসায়ন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. বাজীকরণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. বীর্য্যন্তন্ত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ধাতুদোর্ব্বল্য-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. কামোন্মাদ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. ক্লীবতা বা ধ্বজভঙ্গ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 মূত্রাঘাত-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-">Chapter 5: মূত্রাঘাত-চিকিৎসা<a class="headerlink" href="#chapter-5-" title="Permanent link">&para;</a></h1>
+<h2 id="51-">5.1 মূত্রাঘাত-চিকিৎসা<a class="headerlink" href="#51-" title="Permanent link">&para;</a></h2>
+<p>মূত্রাঘাত-চিকিৎসা</p>
+<p>বাতকুগুলিকার লক্ষণ। শরীরের রুক্ষতা কিম্বা মলমৃত্রের বেগ- ধারণ বশতঃ বায়ু প্রকুপিত হইয়া মুত্রাশয়ে বেদনা উৎপাদন ও মৃত্রনালী আক্ষাদিত করে এবং বায়ু দারা মৃত্রাশয়ের মৃত্র ঘূর্ণিত হইতে থাকে, স্থতরাং মৃত্র সরলক্ষপে বহির্গত হ’ইতে না পারিয়া অল্প অল্প করিয়া নির্গত হয়। ইহাকে বাতকুণ্ডলিকা মৃত্রাম্বাত কহে। ১।</p>
+<p>অন্ঠীলার লক্ষণ। প্রকৃপিত বায়ুম্বারা মৃত্রাশয় ও মলম্বার অবরুদ্ধ হইলে, আগ্বান উপস্থিত হয় এবং মলমত্র নির্গত হইতে পারে না; পরস্তু ঐ অবস্থায় বাঁতাষ্ঠীলার তায় সঞ্চরণশীল, উন্নত ও তীব্র বেদনাযুক্ত অষ্ঠীলা উৎপন্ন হয়, ইহাকে অষ্ঠাগানামক মৃত্রাঘাত কহে।২।</p>
+<p>বাতবস্তির লক্ষণ। মৃত্রের বেগ-ধারণ বশতঃ বন্তিগত বায়ু কুপিত হইয়া মৃত্রাশয়ের মুখ রুদ্ধ করিলে, মৃত্ররোধ হয় এবং ঐ অবস্থায় মৃত্রাশয় ও কুক্ষিদেশে বেদনা হইয়া থাকে, ইহাকে বাতবন্তি নামক মৃত্রাঘাত কহে। এই রোগ কণ্টসাধ্য। ৩।</p>
+<p>মূত্রাতীত মৃত্রাঘাতের লক্ষণ। বছকণ মৃত্রের বেগ ধারণ করিলে, শীঘ্ৰ মৃত্ৰ নিৰ্গত হয় না, অথবা নিৰ্গত হইলেও অল্পে অল্পে নিৰ্গত হয়, ইহাকে মুত্রাতীত মুত্রাথাত কহে। ৪।</p>
+<p>মূত্রজঠর মৃত্রাঘাতের লক্ষণ। মৃত্রের বেগ ধারণ করিলে, উদাবর্ত- রোগের লক্ষণ উপস্থিত হয়, তথন বায়ু অত্যস্ত প্রবৃদ্ধ হইয়া উদর পরিপূর্ণ ও নাভির অধোভাগে তীব্র বেদনাযুক্ত আগ্রান উৎপাদন এবং মৃত্রাশয়ের অধো- দেশের পথ রোধ করে, ইহাকে মৃত্রজঠর নামক মৃত্রাখাত কহে। ৫।</p>
+<p>মুত্রোৎসঙ্গের লক্ষণ। কুপিত বায়্ছারা মৃত্রাশয়ে, শিল্পে বা শিল্পের অগ্রভাগে মৃত্ররদ্ধ হয় এবং অতিশয় কুন্থনে বারংবার বেদনার সহিত অল অৱ রক্তসংযুক্ত মৃত্র নির্গত হয় বা মৃত্রত্যাগকালে বেদনা হয় না, তাহাকে মুত্রোৎসঙ্গ কহে। ৬।</p>
+<p>মূত্রাঘাতরোগ-চিকিৎসা।</p>
+<p>290</p>
+<p>মৃত্রক্ষয়ের লক্ষণ। সে রোগে রুক্ষ ও রাস্ত ব্যক্তির মৃত্রাশয় স্থিত কুপিত বায়ু ও পিন্ত মৃত্রাশয়ে দাহ, বেদনা ও মৃত্রক্ষয় ( মৃত্রের অল্পতা ) জন্মায়, তাহাকে মৃত্রক্ষা কহে। ৭।</p>
+<p>মৃত্রপ্রতির লক্ষণ। মৃত্রাশয়ের মুখমধ্যে পাধরীর তায় গোলাকার, অচল গ্রন্থি অর্থাৎ গাঁইট সহসা উৎপন্ন হইলে, তাহাকে মৃত্রগ্রন্থি কহে। ৮।</p>
+<p>অশ্মরী ও মৃত্রগ্রন্থির প্রভেদ। অশ্মরী ও মৃত্রগ্রন্থির প্রভেদ এই যে, ক্রমশ: দোষ সঞ্চিত হইলে, অধ্যরী উৎপন্ন হয়, কিন্তু মৃত্রগ্রন্থি সহসা উৎপন্ন হয় এবং কোন প্রকার দোষসঞ্চয়ের অপেক্ষা করে না, বিশেষতঃ অশ্বরী পিন্তাধিক্য ও মৃত্রগ্রন্থিরাগ রক্তাধিক্য। তন্ত্রান্তরে উক্ত হইয়াছে যে, বায়ু ও কফ প্রকুপিত হইয়া মৃত্রাশয়ের দ্বারে অতিশয় কণ্ঠপ্রদ গ্রন্থি উৎপাদন করে এবং ঐ গ্রন্থিছারা মূত্রাশয়ের পথ অবরুদ্ধ হওয়াতে কষ্টের সহিত মত্র নির্গত হয়।</p>
+<p>মৃত্রগুক্রের লক্ষণ। মৃত্রের বেগ ধারণ করিয়া গ্রীসঙ্গম করিলে, বায়্- দারা শুক্র স্বস্থানচ্যত হইয়া উর্দ্ধগানী হয়, তদনগুর প্রস্রাবের অগ্রেই হউক বা পরেই হউক ভন্মমিশ্রিত জলের ন্তায় মৃত্রমার্গ ম্বারা নির্গত হইয়া থাকে, ইহাকে মৃত্রশুক্র কহে। ১।</p>
+<p>উষ্ণবাতের লক্ষণ। ব্যায়াম, পথপর্যটন ও রৌদ্রদেবন প্রভৃতি কারণে প্রকুপিত বায়ু, পিডের সহিত মিলিত হইয়া মৃত্রাশয় আশ্রপুর্ব্বক মৃত্রাশয়, শিশ্ন ও মলম্বারে দাহ জন্মায় এবং ঐ অবস্থায় অতিশয় কষ্টের সহিত হরিদ্রাবর্ণ বা ঈষৎ লোহিতবর্ণ মৃত্র অথবা কেবল রক্তই নির্গত হয়। এই রোগকে উষ্ণবাত কহে। ১০।</p>
+<p>মৃত্রসাদের লক্ষণ। প্রকুপিত বায়্বারা পিত ও কৃষ্ণ এককালীন উভয়ই খনীভূত হইয়া পীত, রক্ত বা খেতবর্ণ গাঢ়মূত্র কপ্টের সহিত নির্গত হইলে, তাহাকে মৃত্রসাদ করে। এতন্তির কেবল পিত্ত ঘনীভূত হইলে, গোরোচনার<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">1</a></sup></p>
+<p>আয়ুর্ক্বেদ-শিক্ষা। 298</p>
+<p>বিড়্ বিঘাতের লক্ষণ। রুক্ষ ও ছর্বন ত্যক্তির মন বায়্বারা পর্কাশয হইতে উর্দ্ধগত হইয়া মৃত্রপথে নীত হইলে, মলসংযুক্ত বা মলের গন্ধযুক্ত মত্র কষ্টের সহিত নির্গত হয়, এই রোগকে বিড়্বিঘাত নামক মৃত্রাঘাত কহে। ১২</p>
+<p>বস্তিকুগুলের লক্ষণ। জিতবেগে পথ পর্য্যটন, পরিশ্রম, আঘাত ও পীড়ন প্রভৃতি কারণে মৃত্রাশয় স্বহান হইতে উর্দ্ধগত হইয়া গর্ভের ভায় গোলাকারে অবস্থান করিলে রোগীর শূলবেদনা, স্পন্দন ও দাহসহ অল্ল২ মৃত্র নিংহত হয়, কিন্তু মূত্রাশয় পীড়ন করিলে (টিপিলে) ধারাবাহিক প্রস্রাব হইয়া ধাকে, এই রোগকে বস্তিকুণ্ডল কহে। ইহা শস্ত্র বিষের ক্রায় মারায়ুক। বন্তিকুগুলরোগে প্রায়ই বায়ুর প্রবলতা থাকে। এই রোগ পিতানিত হইলে দাহ, শূল,ও মৃত্রবিবর্ণ, শ্লেমান্বিত হইলে, শরীরের গুরুতা এবং শোখ হয়, পরস্ত লিগ্ধ, খেতবর্ণও গাঢ় মৃত্র কষ্টে নির্গত হইয়া থাকে। ১০।</p>
+<p>বন্তিক ওলীর সাধ্য ও অসাধ্য লক্ষণ। বন্তিক ওলীরোগে মৃত- শয়ের মুথের ছিন্দ্র শ্লেমাদ্বারা আরত কিন্ধা মৃত্রাশয়ে পিন্ত সঞ্চিত হইলে, ঐ রোগ অসাধ্য এবং মৃত্রাশয়ের মুখরন্ধ কফদ্বারা আর্ড ও মৃত্রাশয়ে বায় কুঙলীভূত না হইলে, সাধ্য। মৃত্রাশয়ের মধ্যে বায় কুঙলীভূত হইলে, রোগীর পিপাসা, খাস ও মোহ উপস্থিত হইয়া থাকে।</p>
+<p>মূত্রাঘাত-চিকিৎসা-বিধি। 🗸.</p>
+<p>মৃত্রক্চচ্দ্র এবং মৃত্রামাত উভয়ই বস্তি ( মৃত্রাশয় ) গত বায়ুর প্রকোপ বশত: উৎপন্ন হয়, কিন্তু বিভিন্নতা এই—মৃত্রকুচ্ছে অত্যধিক যম্ভণার সহিত মুঞ নির্গত হয়, বিবদ্ধতা কম, কিন্তু মূত্রাখাতে মৃত্র নির্গমন কালে যন্ত্রণা কম, কিন্তু বিবদ্ধতা অধিক। মৃত্রকুচ্ড্র ও মৃত্রাঘাত বায়ুবিকার মাত্র। বস্তিগত বায়ু যাবৎ অস্কুলোম বা স্বাভাবিক অবস্থায় থাকে, তাবৎ যথারীতি মলমূত্রাদি নির্গত হয়, শরীর সুস্থ ও স্বচ্ছল থাকে, কিন্তু নানা কারণে বায় প্রকুপিত হুইলেই প্রতিলোম বা উর্দ্ধগামী হয়, স্থতরাং মলমৃত্র রোগ ও নানা উপদর্গ উপস্থিত হয় এবং যাহাতে বায়ু সরল অর্ধাৎ অধোগামী হয় বা মলমুত্র যথারীতি নির্গত হয়, এই সকল রোগে তদ্রণ ক্রিয়া সর্বাগ্রে করা কর্তব্য। মুত্রকৃচ্ছ ও মুত্রাম্বাত বাহ্যদৃষ্টিতে সামাত্ত রোগ বলিয়াই মনে হয়, কিন্তু উহারা অত্যস্ত</p>
+<p>মত্রাঘাতরোগ-চিকিৎসা।</p>
+<p>296 কঠিন রোগ। উভয়ের মধ্যে জ্ঞাবার লক্ষণের দৌসাদুগু এত অধিক যে সহবে রোগ নির্ণয় করাই কঠিন। মূত্রাঘাত রোগে, মৃত্রক্লজ্বের স্থায় নানাপ্রকার ৰায়ুনাশক তৈল মৰ্দন অথবা তৈল ও দ্বত পান, স্বেদ, প্ৰলেপ বিশেষতঃ মলম্বারে ও জননেন্দ্রিয়ে বন্তি অর্থাৎ পিচ কারী প্রয়োগ এবং সিশ্ধ বিয়েচন বা কোষ্ঠগুদ্ধিকারক ঔষধ ব্যবস্থা করা কর্ত্রবা।</p>
+<p>মৃত্রাষ্ঠীলা। বায়ু যদি মৃত্রাশয় ও মলদারকে অবরোধ করে, তাহা হইলে মলমুত্র নির্গত হইতে পারে না, স্থতরাং আগ্যান ও সঞ্চরণশীল অথচ উন্নত ও তীব্ৰ বেদনাযুক্ত অগ্নিনা উৎপন্ন হয়, এই বোগ অত্যন্ত কঠিন। বাত- ব্যাধি রোগোক্ত বাতাঙ্গিলার ত্রায় ইহার চিকিৎসা করা উচিত। রোগের প্রথম অবস্থায় হিঙ্গান্ত চর্প, অগ্নিমুখ চুর্ণ বা বচান্তচর্ণ (মতান্তরে) প্রয়োগ করিবে। অনস্তর তাহাতে উপকার না হইলে বা রোগ কঠিন হইলে. রোগীর উদরে তারপিণ বা অন্তান্ত বায়ুনাশক তৈল মাধাইয়া রোগীকে উষ্ণজলপুর্ণ- পাত্রে বসাইবে। তাহাতেও যদি তীব্র বেদনার লাঘব কিস্বা মলযুত্র নির্গমন না হয়, তবে বাতব্যাধিরোগোক্ত হিঙ্গান্ত চুর্ণ বা গুল্পরোগোক্ত কান্ধায়ন- গুড়িকা রোগীকে সেবন করিতে দিরে অথবা দান্ত ও বায়ুর অন্ধুলোমতার জ্ঞ হিঙ্গান্ধবর্ত্তি বা ত্রিকটুকান্ধাবর্ত্তি, নারাচচুর্ণ বা বৈশ্বানর চুর্ণ প্রয়োগ করিবে। বায়ুনাশক তৈল অথবা উশীরান্স তৈল বা বরুণান্স তৈল রোগীর সর্বাঙ্গে বিশেষত: উদরে মর্দ্দন করিতে দেওয়া উচিত। বায়ুনাশক তৈল বা রেড়ীর তৈল ছারা মলছারে এবং বস্তিযোগ ছারা জননেন্দ্রিয়ে পিচ্কারী দিবে। আগ্মান নিরুত্তির জন্ত দারুষ্টক প্রলেপ বা যবপ্রলেপ ও মৃত্র প্রব- র্ত্তনের জন্স বিষ্কিকান্স প্রলেপ বা বটপত্রী প্রলেপ প্রয়োগ করা যায়। চিন্তামণি, চতুমুখি অথবা যোগেন্দ্র রস প্রভৃতি উষধ এবং রোগের প্রকোপ হ্রান পাইলে, বরুণান্ত দ্বত বা ত্রিকণ্টকান্ত দ্বত ব্যবস্থা করিবে।</p>
+<p>বাতবস্তি। মৃত্রের বেগ ধারণ করিলে, বস্তিগত বায় প্রকুপিত হইয়া মুত্রাশয়ের মুখ অবরুদ্ধ করে, তজ্জন্য মৃত্র নির্গত হয়না; পরস্ত মৃত্রাশয় ও কুক্ষিদেশে বেদনা হয়। এই রোগের প্রথম অবস্থায় মৃত্রনিঃসারক বিবিধ প্রলেপ প্রয়োগ করিবে এবং দশমূলের কাথে 'শিলাজতু ও চিনি প্রক্ষেপ দিয়া পান করিতে দিবে অথবা বরুণাদিকাথ, রুহৎ বরুণাদিকাথ কিন্ধা শুঠ্যাদিকাথ</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 296 রোগীকে পান করিতে দিবে। উশীরান্থ তৈল, শিলোন্ডেদাদি তৈল অধবা খায়নাশক কোন তৈল সর্বাঙ্গে মর্দন করাইয়া রোগীকে লান করাইবে। ঐ সকল তৈল উদরে মর্দন করিলেও যথেষ্ট উপকার হয়। মৃত্রব্বচ্ছোব্রু বরুণান্তলোঁহ বা তারকেশ্বর রুঁগ, কিন্ধা চিন্তামণি, চতুশুঁখ বা যোগেন্দ্র রুগ ব্যবস্থা করিবে। রোগ পুরাতন হইলে ত্রিকণ্টকান্স ন্বত বা বাতব্যাধি- রোগোক্ত কোন দ্বত পান করিতে দিবে। এই রোগ অতিশয় কঠিন, স্থতরাং সয়তে চিকিৎসা কৰা কৰ্মবা।</p>
+<p>মত্রাতীত। দীর্ঘকাল মৃত্রের বেগ ধারণ করিলে শীঘ্র মুত্ত নির্গত হয় না কিন্ধা হুইলেও অতি অল্ল পরিমাণে নির্গত হইয়া থাকে। এই রোগ স্থখগাধ্য, অনেকস্তুলে একটু শৈত্যক্ৰিয়া অৰ্ধাৎ বায়ুনাশকতৈল মৰ্দন কিম্বা স্নান অথবা ডাবের জ্বল বা বেদানাও ডালিম প্রভৃতি ফল ভক্ষণেই রোগ প্রশ্যিত হয়। তাহাতে স্থায়ী উপকার না হইলে, চিম্বামণি, চতুশ্ব প্রভৃতি ঔষধ সেবনের ব্যবস্থা করা যাইতে পারে।</p>
+<p>মৃত্রজঠর। মৃত্র বেগ ধারণ করিলে প্রথমতং মৃত্র বেগরোধ জনিত উলাবর্ত্তের লক্ষণ প্রকাশ পায়, অনস্তর অপান বায়ু অত্যস্ত প্রকুপিত হইয়া উদরকে স্ফীত করে এবং নাভির অধোভাগে অসহু তীব্র বেদনাযুক্ত আগ্মান উৎপাদন করে ও মৃত্রাশয়ের নিয়দেশে বিবন্ধ (মৃত্র রোধ) জন্মায়, ইহাকে মৃত্রন্ধঠর কহে। এই রোগে বাতবন্তি ও মৃত্রনিরোধন্ধনিত উদাবর্ত্তের চিকিৎসাপদ্ধতি অবলম্বন করিবে।</p>
+<p>মৃত্রোৎসঙ্গ। এই রোগে মৃত্রাশয়ে, শির্মনালে কিম্বা শির্ন-গ্রন্থিতে মৃত্র আবদ্ধ থাকে, নির্গত হয় না এবং বেগ দিলে বা কুন্থন করিলে, মৃত্রাশয় বা লিঙ্গনালের গাত্র ভেদ হইয়া বেদনার সহিত কিম্বা বেদনাবিহীন অবস্থায় রক্ত মিশ্রিত মৃত্র অল্প অল্প করিয়া নির্গত হয়। বিগুণ অর্থাৎ প্রতিলোম অথবা উদ্ধিগামী বায়ুছারা এই রোগ জন্মে। এই ধোগে বায়্নাশক কোন তৈল সর্বাঙ্গে ও উদরে মন্দন করিতে দিবে ও ন্নানের ব্যবস্থা করিবে। চিন্তামণি, চতুন্মুৰ বা যোগেন্দ্রেস প্রয়োগ করিকে এবং রক্তের বহির্গমন নিবারণার্থ তুণ- পঞ্চমূলক্ষীর বা কুশাবলেহ প্রয়োগ করিবে।</p>
+<p>মূত্রাথাতরোগ-চিকিৎসা।</p>
+<p>299</p>
+<p>মৃত্রক্ষয়। রুক্ষ ও ক্লান্ত দেহ ব্যক্তির মৃত্রাশয়ন্থিত পিত ও বায়ু প্রকুপিত হইয়া মৃত্র ক্ষয় বা শোষণ করে, স্থতরাং বেদনাও দাহের সহিত ষল্প আৰু মৃত্ৰ নিৰ্গত হাইতে থাকে। এই রোগে বায়ুনাশক চিস্তামণি, চতু- লুখি বা যোগেন্দ্রেন সেবন ও উশীরাদি তৈল বা বরুণান্স তৈল উদরে ও সর্বাঙ্গে মর্দ্মনের ব্যবস্থা করিবে। অনন্তর রোগ প্রশমিত হইলে, ত্রিকটকাত্ত- গুত ব্যবস্থা করিবে ।</p>
+<p>মৃত্রগ্রন্থি। এই রোগে মৃত্রাশয়ের মুধের অভ্যন্তর ভাগে গোলাকার, স্থির অথচ ক্ষুদ্র আমলকীর আরুতি বিশিষ্ট ও অশ্বরীর ভায় বেদনাযুক্ত গ্রন্থি সহসা উৎপন্ন হয়। এ রোগ অল্লকালোন্থত হ'ইলে, ঔষধ প্রয়োগে আরোগ্য হয় না। বরুণাভ লোহ, তৃণপঞ্চমলক্ষীর, কুশাবলেহ ও চিন্তামণি বা চতুন্থ খ প্রভৃতি ঔষধ দেবনের এবং বরুণাদ্যতৈল অথবা উশীরাদ্যতৈল মালিশের জন্য ব্যবস্থা করিবে। প্রলেপাদি দ্বারা এ রোগে তাদৃশ উপকার হয় না।</p>
+<p>মৃত্রপ্তক্র। মৃত্রের বেগ সত্বে স্ত্রী-সঙ্গম করিলে, শুক্র বায়্বারা স্বস্থান হইতে ক্ষরিত ও উর্দ্ধগামী হয়, অনন্তর ভস্বমিশ্রিত জলের তায় প্রস্রাবের অগ্রে বা পশ্চাৎ নির্গত হয়। এই রোগে কদলী-মূলের রসসহ এলাচি-চুর্গ এবং গোক্ষুরাদি কাথ ও ত্রিকণ্টকাদ্যন্বত ব্যবস্থা করিবে। বস্তি-শোধনার্থ তৃণপঞ্চমূল ক্ষীর বা কুশাবলেহ অধবা চিন্তামণি প্রস্তৃতি ঔষধও প্রয়োগ করা যায়।</p>
+<p>উষ্ণবাত। অধিক পরিশ্রম, পথপর্য্যটন ও রৌদ্র সেবন দ্বারা বায়ুর সহিত পিত্ত প্রকুপিত হইয়া মৃত্রাশয় আশ্র করিয়া মৃত্রাশয়, শিশ্ন ও মলবারে দাহ উৎপাদন করে, এবং কষ্টের সহিত পুনঃ পুনঃ ঈষৎ হরিদ্রাবর্ণ, ঈষৎ লোহিতবর্ণ অথবা কেবলমাত্র রক্তবর্ণ মৃত্র নির্গত হয়, ইহাকে উষ্ণবাত কহে। এইরোগে রক্তবর্ণ বা রক্তমিশিত অথবা কেবল মাত্র রক্ত নির্গত হইলে, তুণপঞ্চমূল ক্ষীর বা কুশাবলেহ সেবন করিতে দিবে। চন্দনখনা চাউলের জলসহ ধাওয়াইলে জালাযন্ত্রণা প্রশমিত হয়। এই সকল ঔষধ সেবনে যুত্রাশর বিশোধিত এবং দাহ প্রশমিত হয়, পরস্ত রক্তবর্ণ বা রক্তসংযুক্ত অথবা কেবল রক্তপ্রস্রাবের পরিবর্ত্তে শুত্রবর্ণ স্বাভাবিক মৃত্র নির্ণত হইয়া থাকে।</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 295 এতদ্যতীত শীতলঙ্গ একটী টবে রাখিয়া তন্মধ্যে রোগীকে বদাইয়া তাহার বস্তিবা মুত্রাশয় পর্যান্ত ডুবাইয়া রাখিলেও যথেষ্ট উপকার হয়। অত্যধিক স্ত্রী সংসর্গ হেতু মৃত্রমার্গ দ্বারা ধ্রোণিত নির্গত হইলে, অধ্যোগত রক্তপিত- নাশক ঔষধ অর্ধাৎ ফল্কযোগ, তৃণপঞ্চমুলক্ষীর বা কুশাবলেহ প্রভৃতি কিম্বা দ্রাক্ষাকর সেবন করিতে দিবে, অনস্তর রক্তবন্ধ হইলে, শুক্রবর্দ্ধক ও প্রষ্টি- কারক রহৎ অখগন্ধাত্মত প্রভৃতি ব্যবস্থা করিবে।</p>
+<p>বাতকুগুলিকা। নানাকারণে দেহ রুক্ষতাপ্রাপ্ত হইলে কিম্বা মল- মৃত্রের বেগ ধারণ করিলে, বায়ু অত্যস্ত বর্দ্ধিত হইয়া এই রোগে মৃত্রাশয়ে বেদনা ও মুত্রনিঃসরণে বাধা জন্মায়; স্থতরাং যাহাতে শরীর ক্রমশঃ স্নিশ্ধ ও মলমুত্র যথারীতি নির্গত হয়, তঙ্জন্ত বায়ুনাশক চিন্তামণি, চতুন্দুর্বি, যোগেন্দ্রের অথবা তারকেশ্বর রস ও বরুণাদ্যলোহ প্রস্থৃতি ঔষধ ব্যবস্থা করিবে। উদরে নানা- প্রকার তৈল মর্দন করিয়া উঞ্চজলের সেক দেওয়া বায়। বায়ুনাশক বিষ্ণু- তৈল, মধ্যম-বিষ্ণুতৈল বা উশীরাদ্য তৈল সর্বাঙ্গে, বিশেষতঃ বস্তিদেশে মৰ্দ্দনের এবং বরুণাদ্যন্বত, ত্রিকণ্টকাদ্যন্নত বা রুহৎ ছাগলাদ্যন্নত প্রভৃতি সেবনের ব্যবস্থা করিবে, কিস্তু জ্বরস্থে খ্রত তৈল ব্যবস্থা করিবে না। ৰটপত্ৰী প্ৰলেপ বা বিম্বিকাদ্য প্ৰলেপ বস্তিদেশে প্ৰয়োগ কলা যায়। মৃত্ৰকৃচ্ডু- রোগে যে সকল যোগ ব্যবস্থা করা হইয়াছে, মুত্রাঘাতেও অবস্থাবিশেষে তাহা প্রয়োগ করা যায়। মৃত্রসংজননার্থ শশাবীজ, চালকুমড়াবীজ বা কারুড়- বীজ কিন্ধা আমলা বাটিয়া উদরে প্রলেপ দেওয়া যায়। কাকুড় বীজেরশাস আধ তোলা বাটিয়া কাজির সহিত, ত্রিফলাকত্ত দৈদ্ধবলবণ সহ, এলাচিচুর্ণ ডালি- মের বা বেদানার রসসহ অথবা কুস্কুম জলে গুলিয়া মধু মিশ্রিত করিয়া সেবন করিতে দেওয়া যায়। নল, কুশ, কাশ ও ইক্ষুর শিকড়ের কাথে চিনি মিশা- ইয়া পান করিতে দেওয়া যায় অথবা তৃণপঞ্চমুল ক্ষীর, গোয়ালিয়া লতার কাপ, অশোকবীজ্ঞ পিতল জলসহ কিন্ধা শিবজটার মূল খোলের সহিত বাটিয়া ধাওয়ান যায়। মৃত্র একবারে বন্ধ হইলে সন্ধ কপু রচুর্ণ দুর্ব্বাঘাসের কাণ্ড দ্বারা লিঙ্গ বা যোনির মৃত্রমার্গে প্রথিষ্ট করাইলে সদ্যঃ মৃত্র নির্গত হয়। এই অবস্থায় আরও নানাপ্রকার উষধ মৃত্রনির্গমনের জন্ম প্রয়োগ করা যায়।</p>
+<p>মুত্রসাদ। পিত বা কফ খতন্ত্ররপে কিম্বা উভয়ই বায়ু হারা এককালীন</p>
+<p>মত্রাঘাতরোগ-চিকিৎসা।</p>
+<p>৯৭৯ খনীভূত (গাঢ়) হইলে, খেত, পীত বা লোহিতবর্ণ মৃত্র আরে আরে নির্গত হয়। পিতত্রধান মৃত্রাঘাতে গোরোচনার বর্ণের ভায় অথচ দাহসহ, শ্লেম- প্রধান মুত্রাঘাতে শশ্রচর্ণের ক্লায় এবং সান্নিপাতিক মৃত্রাঘাতে উল্লিখিত সমস্ত বর্গযুক্ত অল্পযুত্ত নির্গত হয়। পিতত প্রধান মৃত্রসালে কুশাবলেহ, তৃণপঞ্চমূল- ক্ষীর বা কাথ, গোক্ষুরান্স কাথ ও চিস্তামণি বা যোগেন্দ্রের প্রভৃতি সেবন করিতে দিবে। উশীরান্স তৈল অথবা বায়নাশক কোন তৈল রোগীর সর্বাঙ্গে বিশেষতঃ বন্তিদেশে মাখিতে দিবে ৷ উত্তর বন্তি প্রয়োগ করিবে ও নানা প্রকার মৃত্রকারক যোগ দেবন করিতে দিবে। শ্লেমপ্রধান মৃত্রদাদে গান্তারী- ৰাথ ও গোক্ষুৱাত্ত ৰাথ বা বৃহৎ বৰুণাত্ত ৰাথ এবং বৰুণাত্ত লোহ, এলাচি- চর্ণ ও চিস্তামণি প্রভৃতি দেবন করিতে দিবে, তৎসঙ্গে উশীরান্স তৈল সর্বাঙ্গে বিশেষতঃ উদরে মালিশ করিতে দিবে। এই অবস্থায় ত্রিকণ্টকান্ত ন্বত অতি উপকারী। সান্নিপাতিক মৃত্রসাদে যে দোষের প্রবলতা দৃষ্ট হইবে, সেই দোষনাক ঔষধ প্রয়োগ করিবে।</p>
+<p>বিড বিঘাত। শরীর অত্যস্ত রুক্ষ ও ছর্বল হইলে, পুরীষ (মল) উর্কগামী হঁইয়া মৃত্রমার্গে উপস্থিত হয়ঁ, তজ্জ্ঞ মলের গন্ধযুক্ত বা মলমিশ্রিত মৃত্র অতি কন্টে নির্গত হইয়া থাকে। এই রোগে পুরীষ যাহাতে স্বপথগামী হয়, তাহার চেষ্টা করিবে। সাধারণতঃ মলবেগ রোধজনিত উদাবর্ত্তরোগের চিকিৎসা-পদ্ধতি অবলম্বন করিলেই রোগ আরোগ্য হইতে পারে। উদরে তৈলাদি মর্দন, বর্ত্তি-প্রয়োগ, দান্ত পরিকারের জন্স বাতাত্বলোমক বৈশ্বানরচর্ণ বা নারাচচর্ণ প্রন্থতি দেবন এবং রেড়ীর তৈলম্বারা বিরেচন প্রয়োগ করিলেও যথেষ্ট উপকার হয়। দাস্ত পরিষ্কার ও মৃত্র সরলরূপে নির্গত হইলে, দেহ শরল ও ন্নিগ্ধ হওয়ার জন্স হাতাদি ব্যবস্থা করিবে।</p>
+<p>বস্তিকুগুল। ত্রুতবেগে পরিভ্রমণ, অতিশয় পরিশ্রম, বস্তি বা মৃত্রাশয়ে কোনপ্রকার আঘাত প্রাপ্তি ও মৃত্রাশয়ের পীড়ন (টেপা টিপি) ধারা মৃত্রাশয় সন্থান হইতে উর্দ্নগামী হইয়া গর্ভের ভায় ছুলাকারে অবস্থান করে এবং রোগী বেদনা, দাহ ও কম্পের সহিত অল্প অল্প মৃত্রত্যাগ করে, কিন্তু নাভির অধ্যোদেশ পীড়ন করিলে, বাভাবিক মৃত্রধারা নির্গত হয়। ইহা অত্যন্ত কঠিন রোগ। এই রোগে প্রথমতঃ বায়ুনাশক তৈল উদরে মর্দমপূর্বক</p>
+<p>আগ্নব্বেদ-শিক্ষা। 200 হস্তম্বারা আন্তে আন্তে বস্তিকে স্বস্থানে আনয়ন করিবার চেষ্টা করিবে এবং বায়প্রশমনের জন্স নানাপ্রকার বাতাব্রুলোমক ক্রিয়া ও ঔষধ প্রয়োগ করিবে। চিস্তামণি বা যোগেন্দ্রের এবং দশমূলের কাথে শিলাঙ্গতু ও চিনি প্রক্ষেপ দিয়া রোগীকে সেবন করিতে দিবে। বায়ুপ্রশমনার্থ বর্ত্তিপ্রয়োগ বা স্নিগ্ধ বিরেচন ব্যবস্থা করিবে। দাহ, শল ও মৃত্রের বিবর্ণতা বিনাশের জন্ত কুশাবলেহ বা বরুণাষ্ঠলোহ ও রহৎ বরুণাদিকাথ ব্যবস্থা করিবে। এই রোগে শ্লেমার প্রবলন্তা থাকিলে, দেহের গুরুতা ও শোথ হয় এবং স্নিগ্ধ, খেতবর্ণ অথচ গাঢ মৃত্র নির্গত হইয়া থাকে। এই অবস্থায় শ্লেপ্রথান মৃত্রসালোক্ত ঔষধ প্রয়োগ করিবে। এই রোগে মৃত্রাশয়ের মুখ-রস্ক শ্লেম্বাদ্বারা আরত কিম্বা মৃত্রাশয়ে পিস্ত সঞ্চিত হ'ইলে, কুশাবলেহ, তৃণপঞ্চমল ক্ষীর, চিন্তামণি বা যোগেন্দ্র রস, ব্লহৎ বরুণাদি ৰূাথ ও উশীরাগ্য তৈল ব্যবস্থা করিবে, কিন্তু তাহাতে উপকার না হইলে বা শেমা বায়ু দারা ৬ক হইয়া অশ্যরীর ভায় হইলে, অন্ত্রপ্রযোগ কবা কর্মবা।</p>
+<p>মূত্রাবাতে-ঔষধ।</p>
+<p>ত্রিফলাকল্প। মৃত্রাণাতে মৃত্রের বিবদ্ধতা থাকিলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। অরুপান--- ত্রিফলার জল বা আতপ চাউলের জল। ত্রিফলাকক। হরীতকী, আমলা ও বহেড়া প্রত্যেকে ১ তোলা ও দৈদ্ধৰ লবণ ১ তোলা একত্র বাটিয়া লইবে। মাত্রা—ছই আনা বা চারি আনা।</p>
+<p>তৃণপঞ্চমূল-ক্ষীর। উষ্ণবাতে ও মৃত্রগ্রন্থিতে পিন্তের প্রকোপ বশতঃ লিঙ্গে বা বস্তিদেশে দাহ বর্ত্তমান থাকিলে কিন্ধা মুত্রমার্গ দারা রক্ত নির্গত হুইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। মৃত্রাঘাতে মৃত্রের বিবদ্ধতা বিনাশের জন্তও ইহা ব্যবহা করা যায়। তণপঞ্চমূল ক্ষীর। প্রস্তুতবিধি ২৭৭ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>গোক্ষরাদি কাথ। ম্ত্রাখাতরোগে ম্ত্রাশয়ে ও লিঙ্গে ভার বোধ শোধ উপন্থিত হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। গেছেরাদি হাথ। এছতবিধি ২০৬ পৃষ্ঠায় ভ্রষ্টব্য।</p>
+<p>মূত্রাঘাতরোগ-চিকিৎসা।</p>
+<p>242</p>
+<p>দশমল কাথ। বাৰুবন্ধি ও বন্ধিকুগুল নামক মৃত্ৰাখাতের লক্ষণ প্রকাশ পাইলে, এই ঔষধে কিঞ্চিৎ শিলাজতু ও চিনি বা যবক্ষার প্রক্ষেপ দিয়া রোগীকে প্রত্যহ প্রাতে পান করিতে দিবে। দশমূল কাথ। প্রস্তুতবিধি ৭৫ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>বরুণাদি কাথ। বাতবন্তি, মৃত্ররুঠর, অগ্রীলা, মৃত্রদাদ, মৃত্রোৎসঙ্গ, মৃত্তগ্রন্থি ও মৃত্রক্ষয় নামক মৃত্রাধাতে এবং শ্লেমপ্রবন্ধ বস্তিকুণ্ডলরোগে বেদনার সহিত অল্পে অল্পে মৃত্র নির্গত হইলে, এই ঔষধ রোগীকে পান ৰুবিতে দিবে। বরুণাদি কাথ। বরুণছাল, শুঁঠ, পাধরকুচি ও গোক্ষুর সমভাগে মিলিত ১ তোলা, জল ২২ তোলা, শেষ ৮ তোলা। প্রক্ষেপ যবক্ষার ৩ রতি।</p>
+<p>রহৎ বরুণাদি ক্রাথ। বাতবস্তি, মৃত্রজঠর, অগ্রীগা, মৃত্রদাদ, মৃত্রোৎ- সঙ্গ, মৃত্রগ্রি ও মৃত্রকর মৃত্রাখাতে এবং শ্লেমপ্রবল বস্তিকুওলরোগে বেদনা ও যন্ত্রণার সহিত মৃত্র নির্গত হইলে, উঞ্চবাতে ও মৃত্রগ্রস্থিতে এবং পিত্ত- প্রবল বস্তিকণ্ডলরোগের পিত্তের প্রকোপ বশতঃ লিঙ্গে বা মৃত্রাশয়ে দাহ- ধাকিলে ও মৃত্রমার্গ দ্বারা রক্ত নির্গত হইলে, এই ঔষধ রোগীকে প্রত্যহ প্রাতে সেবন করিতে দিবে। ইহা অন্সান্ত মৃত্রান্থাতে এবং মৃত্রক্বচ্ছু ও অধ্যরী- বোগেও প্রযোগ করা যায়। বৃহৎ ৰরণাদি কাথ। ৰরণছাল, ভঁঠ, গোক্ষুর, তালমূলী, কুলথকলাই, কুশমূল, কাশ- মূল, শরমূল, উলুখড়ের মূল ও কৃষ্ণ ইক্ষুমূল; সমভাপে মিলিত ২ তোলা, জবল ০২ তোলা, শেষ ৮ ডোলা। প্রক্ষেপ যবক্ষার ০ রতি এবং চিনি।• চারি আনা।</p>
+<p>শুঠ্যাদি কাথ। বাতকুঙল, মুত্রাষ্ঠীলা, বাতবন্তি, মুত্রাতীত, মুত্রদঠর, মুত্রোৎসঙ্গ, মৃত্রক্ষয়, মৃত্রগ্রন্থি, মৃত্রগুক্র, উষ্ণবাত, মৃত্রসাদ, বিড়্বিখাত ও বায়ু প্রবল বস্তিকুণ্ডলরোগে মুত্রের থিবদ্ধতা এবং তজ্জ্য কোষ্ঠ, কটি, উব্ল. মলম্বার, বস্তি ও শিশ্নে বেদনা থাকিলে, এই কাথে হিং, যবক্ষার ও সৈন্ধব- লবণ প্রত্যেকে 🕫 রতি প্রক্ষেপ দিয়া পান করিতে দিবে। ইহা মৃত্রকুচ্ছু ও অশ্মরীরোগেও প্রয়োগ করা যায়। ইহা বায়্ব অন্থলোমক, কোষ্ঠন্তজিকারক ও অশ্বরীভেদক।</p>
+<p>আয়র্কেন-শিক্ষা। 22-26 अर्थाणि कांध। अर्ठ, गणिशांतीहाल, भाषतकूठि, मलिमाहाल, रक्रमहाल, (शाक्तु, हती- ভকী ও সোন্দাল ফলের শাস; ইহাদের প্রত্যেকে সম্ভাগে মিলিত ২ তোলা, জল ০২ তোলা, শেষ ৮ তোলা।</p>
+<p>কুশাবলেহ। মূত্রাঘাতে কণ্টের সহিত মৃত্র নির্গমন, বস্তি বা লিঙ্গনালে- (तहना, मुजानायुत कीछछा ७ हार, मुजमार्गवांता तुरू ता मत्ररू मूजनिर्गमन, অক্লচি ও হুর্বলতা প্রভৃতি লক্ষণ উপস্থিত হইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। অন্থপান-পাণরকুচি পাতার রস বা ত্রিফলার জল। কুশাবলেহ। প্রস্তুতবিধি ৯২১ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>হিঙ্গান্তচুর্ণ। মৃত্রাষ্ঠীলারোগে বায়ুর আধিক্যবশতঃ মলম্ত্ররুদ্ধ, উদরা- শ্বান এবং উন্নত, সঞ্চরণশীল ও তীব্র বেদনাযুক্ত অগ্রীলা উৎপন্ন হইলে, রোগের প্রধম অবস্থায় এই ঔষধ রোগীকে সেবন করিতে দিবে। অন্থপান-- ৰিঙ্গালচুর্ণ। প্রস্ততবিধি ৫৯২ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>বচান্তচূর্ণ (মতান্তরে)। অঞ্চীলারোগের যাবতীয় লক্ষণ প্রকাশ পাইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। অরুপান—উষ্ণজল।</p>
+<p>বচান্নচূর্ণ (মন্ডাস্তরে)। প্রস্তাতবিধি ৫৯৩ পৃষ্ঠায় জ্রষ্টব্য।</p>
+<p>কাঙ্কায়ন-গুড়িকা। অঞ্চলা নামক মুত্রাঘাতে উদরাগ্নান, মলমৃত্র- রোধ ও বেদনা প্রভৃতি প্রকাশ পাইলে, এই ঔষধ রোগীকে সেবন করিতে দিবে। ইহাছারা রোগ সমূলে বিনষ্ট হয়। ইহা কোষ্ঠ জৈ ও মৃত্রকারক। অন্থূপান-ত্রিফলার জল।</p>
+<p>কাঙ্কায়ন গুড়িকা। প্রস্তুত্তবিধি ৭৬৮ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>বরুণাত্তলোহ। মৃত্রাঘাতের যাবতীয় লক্ষণ প্রকাশ পাইলে, অথচ কোষ্ঠকাঠিত ধাকিলে, এই ঔষণ রোগীকে সেবন করিতে দিবে। অত্বপান- ত্রিফলার জল।</p>
+<p>ৰক্লণাত লোহ। প্ৰস্ততবিধি ১৬১ পৃষ্ঠায় জ্ঞৰা।</p>
+<p>তারকেশ্বর রস। মৃত্রাখাতে মৃত্রাশয় ও জননেক্রিয়ের দাহ, আলে</p>
+<p>মূত্রাঘাতরোগ-চিকিৎসা।</p>
+<p>20-0 অল্পে সরুধারায় মৃত্র নির্গমন বিশেষতঃ মৃত্রমার্গ হইতে রক্তস্রাব বা রক্তবর্ণ মৃত্র নির্গত হইলে. এই ঔষধ রোগীকে সেবন করিতে দিবে।</p>
+<p>তারকেশ্বর রস। প্রস্তাবিধি ১০০ পৃষ্ঠায় জ্রষ্টব্য।</p>
+<p>চিন্তামণি। মৃত্রাঘাতে উদরাগ্মান, কোষ্ঠকাঠিন্ত, মৃত্রের বিবন্ধতা, ষ্ত্রাশয় ও জননেন্দ্রিয়ের আলা যমণা প্রভৃতি বিনাশের জন্স, বিশেষতঃ বায়ু ও পিত্তের শমতা উৎপাদন করিয়া শরীর স্বিগ্ধকরণের জন্স এই ঔষধ ব্যবস্থা তবিবে। ইহার ২।১টি বটী প্রয়োগ করিলেই সঙ্গে সঙ্গে ফল পাওয়া যায়। অন্থপান--চাউলধোয়া জল বা ত্রিফলার জল ও মধু।</p>
+<p>চিন্তামণি। প্রস্তৃতবিধি ৬৬ পৃষ্ঠার জ্রষ্টব্য।</p>
+<p>চতন্ম থ। মৃত্রাণাতের যে যে অবস্থায় চিন্তামণি প্রযোগ করা যায়, দেই দেই অবস্থায় চতুৰুৰি প্ৰয়োজ্য। অন্থপান---চাউলধোয়া জল বা ত্রিফলার জল।</p>
+<p>চতুৰ্গুৰ। প্ৰস্তুতবিধি ৫৯ পৃষ্ঠায় মন্ত্ৰীৰা।</p>
+<p>যোগেন্দ্রস। চিন্তামণি বা চতুমুখ প্রযোগে ফল না হইলে কিন্থা রোগ সমূলে বিনাশের জন্ম এই ঔষধ প্রয়োগ করা অতি প্রয়োজন। অন্থপান- চাউলধোয়া জল বা ত্রিফলার জল। रगारशत्म जग। अध्य अविधि ७०२ शृष्ठीय महेवा।</p>
+<p>উশীরাদ্যতৈল। যুত্রাঘাতে বায়ুর রুক্তা বিনাশ করিয়া শরীর সিঞ্ করিতে ইহার অন্তত ক্ষমতা। সর্বাঙ্গে ও উদরে মালিশ করা কর্ত্বেয়। বাত- জনিত বেদনাও পিতত বন্তি, জননেজিয় ও গাত্রদাহে ইহা ব্যবস্থা করা উচিত। এই তৈল যেমন বায়পিত নাশক, তেমনি মৃত্রের বিবন্ধতা বিনাশক অথচ বলপুষ্টিকারক। উনীয়াভ্ৰতৈল। প্ৰস্কৃতবিধি ৯१০ পৃষ্ঠায় ব্ৰষ্টব্য।</p>
+<p>ত্রিকণ্টকান্য দ্নত। যুত্রাণাতে উদরাগ্মান বা অধিমান্দ্য না ধার্কিলে মণচ বায়ুজন্ত ৰস্তি ও জননেজিয়ে বেদনা, কোষ্ঠকাঠিত্ত, মৃত্ৰের বিবন্ধতা, ষ্ত্রনির্গম-কালে ষাতনা, রুক্ষতা, কুক্ষি-বেদনা, পিণ্ডের প্রকোপ বশতঃ</p>
+<p><em>Scan pages 106–117 of the <a href="https://archive.org/details/20260811_20260811_1947">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p107-1">
+<p>ন্তায়, কফ খনীভূত হইলে, শম্চুর্ণের বর্ণের তায় এবং সালিপাতিক মৃত্রসাদে উক্ত সকল প্রকার বর্ণযুক্ত অঁর প্রস্রাব নির্গত হইয়া থাকে। ১১।&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. মূত্রকুচ্ছরোগ-চিকিৎসা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. মূত্রকুচ্ছরোগ-চিকিৎসা
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. অশ্মরীরোগ-চিকিৎসা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. অশ্মরীরোগ-চিকিৎসা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

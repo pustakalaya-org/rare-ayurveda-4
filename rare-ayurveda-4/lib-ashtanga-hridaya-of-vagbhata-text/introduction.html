@@ -1,0 +1,1363 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-ashtanga-hridaya-of-vagbhata-text/introduction.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ashtanga Hridaya of Vagbhata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-astangahridaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ASTĀNGAHRIDAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीमद्वाग्भटविरचितम् / अष्टाङ्गहृदयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्रन्थालोकः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टाङ्गहृद्यस्य षष्ठावृत्तेः प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+वाग्भटविमर्शः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+सूचिपत्रं प्रथमम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+द्वितीयावृत्तिप्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+अष्टाङ्गहृदयस्य विषयानुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अष्टाङ्गहृदयं सूत्रस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अध्यायः १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. दिनचर्या
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>about Vagbhata the author of this popular work on medicine Incidentally I have recorded all possible information in a brief manner about the commentators of this work to enable the leader to understand the work of this author in its proper historical perspective In the preparation of this introduction my outlook has been mainly historical rather than technical as I don't claim any knowledge of the practical side of Indian Medicine as represented in the present work Further, my introduction is intended to indicate the present stage of research connected with the authorship, history and chronology of the author of the Astangahrdaya and his commentators and consequently I have consistently refused to be dogmatic on these matters, some of which are still in an unsettled state With these preliminary remarks about the method adopted by me in the following study I proceed with the subject proper</p>
+<p>I-Aşţāngahrdaya and its Author Vāgbhata The name चाग्भट is very commonly</p>
+<p>वाग्भट the author of the अष्टागहृदयसहिता, met with in the history of 1 Vāgbhata lexicon called वाग्भटकोज is quoted in मेदिनीकर</p>
+<p>Sanskrit literature1 We and his name-</p>
+<p>(7) वाग्भट, author of वाग्भटालकार sakes distin are here concerned with</p>
+<p>There is also a work called वाग्भट्रमटन (on न्याय) guished by नरहरिभट्ट, son of सहदेवभट्ट 1 Aufrecht in his Catalogus Catalogorum</p>
+<p>Part II, p 132-a work called वाग्मटरमृतिसमह 18 records the following names - quoted by अपरार्क on याज्ञवल्क्य Part I, p 559-(1) वारमट father of तीसट (author</p>
+<p>Duff -- Chronology of India (p 136) has the of चिकित्साकलिका), following iemarks about a नागसट who flourished (2) वाग्सट minister of मालवेन्द्र, father of देवेश्वर in A D 1100 -- "The author वाग्भट, जयमगल, (author of क्विकल्पलता)</p>
+<p>author of the कविशिक्षा and श्रीपाल author of वैरोचन- (3) वाग्सट author of glossary of medical words</p>
+<p>पराजय flourished under Jayasınha-Siddharāja, called बाहटनिघण्ट.</p>
+<p>siyne being poet laureate to him and his successor (4) वाग्भट, son of नेमिकुमार, a Jain, author of</p>
+<p>जमारपाङ"-Peterson Report 1, 68, Bhandarkar's works अल्कारतिलक, छदोनुशासन and its commentary,</p>
+<p>Report 1883-84, 155-6, Epigraphia Indica 1, वाग्मटालकार, श्वगारतिलककाव्य,</p>
+<p>295 (5) वाग्सट, son of सिंहगुप्त, grandson of वाग्सट,</p>
+<p>Further on page 201 Vāgbhata is mentioned author of अष्टागहृदयसहिता, वमनकल्प, वाग्भटीय (on in the following entry - medicine)</p>
+<p>"1260 A D-The आयुर्वेदरसायन, a commentary (6) The following works are ascribed to array on a medical work by वाग्सट and a commentary but they may not be by the same author-uciton नोपदेव's मुक्ताफल, a work on Vaishnava doctrines चद्रिका, भावप्रकाश, रसरतसमुचय (Ed by Bapat, are also ascribed to him" 1 e हेमादि, the author Anandashram Press, Poona, 1890 -2nd edition, of the चतुर्वगैचिन्तामणि who was श्रीकरणाधिप (chief 1905) and शास्त्रदर्पण secretary) to महादेव, the Yādava king of Devagiri वृद्धवाग्भट 1s quoted in टोडरानद and सावप्रकाश which Dr Hoernle1 calls (2) वाग्भट I medical men of India and the "compendium of the</p>
+<p>(4) वाग्सट IIand वाग्सट II, his birth, pa his compendium of medior वृद्धवाग्भट</p>
+<p>Essence of the Octopartite rentage, relicine and surgery (the अष्टागscience" and which may be distinguished2 gion, etc.</p>
+<p>हृदय) is widely studied by well-known from the अष्टागसग्रह or the summary, the author of which is another anter somemedical practitioners, yet, not much information is available about his time, times called by the Indian commentators as "againer" or anexe, the elder place and personality Hoernle names बुद्धवाग्भर as वाग्भर I, while</p>
+<p>Some say that he is swarft himself. the author of the अष्टागहृदयसहिता is styled</p>
+<p>He is identified by some with one of by him as वाग्भट II The अष्टाराहृदयसहिता 18 the fourteen gems obtained when the based on the अष्टागसग्रह3 and (3) वाग्भट II ocean was churned. In the आत्रेयसहिता bases his work reproduces it copiously.</p>
+<p>he is described as the great sage of the on that of</p>
+<p>In the latter work वाग्भट I</p>
+<p>Kalıyuga1 Others regard him as the वाग्सट I has tried to gather and amalgamate the incarnation of गौतमबुद्ध There is also a more or less conflicting medical systems story current which describes him as a current in his time, especially those of voluptuous Brahmin given to all sorts of चरक and सुश्चत 4 revelues and lost in love with a low caste</p>
+<p>The medical writers like माधव.</p>
+<p>woman 1 Osteology (Studies in the Medicine of</p>
+<p>ञाईधर, चऋदत्त and भावमिश्र look upon वाग्भट II Ancient India, Part I) Oxford, 1907, p 7 2 Prof Keith in his History of Sanskrit as a great authority2 Literature, p 510 accepts this distinction betw-</p>
+<p>Mr Kunte records the following evieen the two writers of the same name grad dence to prove that anne II was not a 3 अष्टागहृदय, उत्तरस्थान, chapter 40, verse 82 (1st</p>
+<p>Buddha — ed. vol 11, p 826) -</p>
+<p>(1) Though some of the opening “एतत्पठन् सग्रहनोधशक्त- स्वभ्यस्तकर्मा भिषगप्रकृष्य । आकफ्यत्यन्यविशालतत्रकृताभियोगान् यदि तन्न चित्रम् ॥८२॥ salutations to the divisions of the series 4 Dr P C Ray History of Hindu Chemistry,</p>
+<p>हदयसहिता are addressed either to Buddha vol. I Calcutta (1902), Introduction p XIIIor some Buddhistic emblem we need not "Vāgbhata, the epitomiser of Charaka and infer therefrom that anaz II was of Sus'ruta mentions the works of Harita and</p>
+<p>Buddhistic persuasion because three- Bhela, which were probably extant in his days " Burnell's Tanjore Catalogue pt I, pp 63-65 fourths of these opening salutations are contains a full analysis of Bhelasamhria Dr.</p>
+<p>addressed to गजानन.</p>
+<p>"The most superficial com- Burnell remarks parison shows how much Vāgbhata was indebted prized by the general practitioners" to this ancient work" Page xvi-"The Charaka,</p>
+<p>In the Z D M G Vol. 49, p. 184 Roth the Sus'ruta and the Bower MS. and even the observes-"Udoy Chand Dutt in his Mate Astāngahrdaya of Vāgbhata have more or less</p>
+<p>Medica describes the work as a methodical and a common basis or substratum."</p>
+<p>orderly compilation from Charaka and Sus'ruta. Page xviii-"Vägbhata in his Astängahrdaya</p>
+<p>I believe, he is unjust to him, Vägbhata, who, of course, draws upon Sus'ruta more is not so naskes copies extracts both from the Charaka dependent" (trans from German by my friend and the Sus'ruta The latter must, thereforer have existed prior to the 9th century A D ...</p>
+<p>Dr. Hara Datta Sharma, M A. Ph D ) The Väghhata and the Nidāna (of Mādhavakara)</p>
+<p>1 “अतिः कृतयुगे चैव दापरे सुश्रतो मत । are sumply summaries of Charaka and Sus'ruta</p>
+<p>कलो वाग्भटनामा च otc." and were written at a time when the latter had</p>
+<p>2 Astängahrdaya with Arunadstta's Comm become very old and were, therefore, studied by</p>
+<p>Ed by A M. Kunte, Bombay, 1880, Intro. pp. few experts and their abstracts were likely to be aversion to Buddhas and says-"न चैलं</p>
+<p>I was given his name, my father was</p>
+<p>सिंहपुन्न, I was boin in this country of the गच्छेत्", where the meaning of चैल is expl-</p>
+<p>Sindhus." ained by the commentators as "Buddha temple" or the "place of worship of the</p>
+<p>Evidently in assigning the above pare- Buddhas."</p>
+<p>ntage to the author of the अष्टागहृदयसहिता (3) In his precepts for the preserva-</p>
+<p>Mr Kunte has presumed the identity of tion of health areaz II is a thorough the author of the अष्टागसग्रह V12 वाग्भट I, and Vedic Aryan and the HANS he recites are the author of the अष्टागहृदयसहिता VIZ वाग्भट</p>
+<p>This identity is wrong in view of also Vedic For all the foregoing reasons Mr the fact pointed out by Dr Hoernle that Kunte thinks that arws II lived more</p>
+<p>वाग्भट II has based his work (अष्टांगहृद्यunder the Vedic than under Buddhistic</p>
+<p>संहिता) on that of वाग्मट I or वृद्धवाग्मट or Brahmanical polity.</p>
+<p>(अष्टागसग्रह) Then again on p. 8 of his "Though a Vedic Arya, Vāgbhata</p>
+<p>Introduction which contains Marathi was influenced considerably by the teatranslation of his remarks in English chings of Gautama Buddha</p>
+<p>He seems about चाग्भट's parentage he has wrongly to have flourished when Buddhism had substituted the words "अष्टांगहृद्यसहिता" asserted its power while that of the Vedas instead of "अष्टागसंग्रहसहिता" the last chapter had not totally declined "</p>
+<p>of which contains the verse "भिषग्वरो बाग्मट Mr Ganesh Sharma in the उपोद्धात to</p>
+<p>सिंधुपु जातजन्मा" as verified by us</p>
+<p>इत्यभूत्. his edition of the अष्टागसंग्रह of मृद्ववाग्भट (p 1)</p>
+<p>in the reference given by us in the foot-note from the edition of the अष्टागसंग्रह of observes “खुद्धाव तसे बम दस्याचुक्तत्वाद्वाग्भटो बौद्धमतानु-</p>
+<p>No edition of the अष्टागहृदयसहिता</p>
+<ol>
+<li>बाय्यासीदिति केषाचिन्मतम् तसु न सम्यक् यस “अर्च्चये- contains the verse in question. देवगोषिप्रवृद्धवैद्यमृपासिथीम् ॥</li>
+</ol>
+<p>Mr Kunte also quotes the popular</p>
+<p>অথৰ্মবিদ্বিবা হাঁনি त्रसिङ्ख्लग्रहार्यनम् । मातर पितर देवान् वैद्यान्वियान् हर couplet describing Vāgbhata's power and हरि । पूजयेच्छील्येदानदमसत्यदयार्जवान्” ॥ इत्यादि- proficiency - वाग्भटवच्चानुरोधात् नुद्धश्रब्दस्य ज्ञानवानिति अर्थपरत्वाच</p>
+<p>“निदाने माधवः श्रेष्ठ सूत्रस्थाने तु वाग्भटः । वाग्भटो वैदिकधर्मानुयायी बाह्यण आसीच कौद्धमतानु-</p>
+<p>शासीरे सुश्रुतः शोक स्नाकस्तु निकिसिते। याचीलाधिगम्यते ॥”</p>
+<p>As Mr. Kunte has presumed the iden- As regards the parentage of anne II Mr Kunte says it will be found in the tity of the two anatzs he apparently last chapter of the उचरतत्र of the अष्टमासंग्रहmakes the above verse applicable to any सहिता. The pertinent verse reads as the author of the meine quality</p>
+<p>The under .-- couplet, however, is not clear on this point and it is doubtful whether by</p>
+<p>‘‘भिषग्वरो बाग्भट इस्रभून्मे</p>
+<p>"वाग्भट" the couplet means वाग्भट I (or</p>
+<p>पितासहो नामधरोऽसि यत्व ।</p>
+<p>ब्रुद्रवाग्भट) or वाग्भट II who has based his</p>
+<p>सुतोऽभवत्तस च सिंहगुन्नtreatise on that of apar I This question</p>
+<p>स्तसाप्यह सिधुषु जातजन्मा”॥2 can be solved if we can prove the anti-<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">1</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">2</a></sup> misleading as regards the parentage of the in their works"</p>
+<p>For instance the colophon to author</p>
+<p>(2) "बृद्धवाग्भट is son of सिंहगुप्त and the निदानस्थान on p 850 of vol I of Kunte's grandson of बाग्भर and his teacher was the edition of 1880 reads as under -</p>
+<p>Buddhist Avalokita" ‘‘इति श्रीसिहगुप्तसूनुवाग्भटविरचिताया अष्टांगहृटय-</p>
+<p>(3) The work of against was clearly सहिताया तृतीय निदानस्थान समाप्तम् "</p>
+<p>used by the younger writer (author of The "सिंहगृप्तसूनुवाग्भट" is evidently iden</p>
+<p>अष्टागहृदयसहिता) whose Metrical form as tical with बुद्धवाग्भट, the author of the contrasted with the prose mixed with अष्टागसग्रह and not of the अष्टागहृत्यसहिता and verses of his predecessor (वृद्धवाग्भट) conthe copyists in copying the MSS of the firms his later date. two works by authors of the same name</p>
+<p>(4) बृद्धवाग्भट was clearly a Buddhist anne may have indiscriminately added and he may reasonably be identified the expression 'सिहगुससून' to the name of with the man referred to by I-tsing as the वाग्मट II while in fact there is no verse author of a compendium of the eight in the body of the अष्टागहृदयसहिता supportopics of medicine ting this parentage' for बाग्भट II</p>
+<p>(5) बाहट 1s the Prākrta form of वाग्भट Prof Keith, however, makes the and सबगुर 1s the Prākrta form for सिंहगृत. following remarks about these two anazs</p>
+<p>(6) The younger anne was very possibly a descendant of the older (वृद्धवाग्भट) 1 This parentage (सिंहगुप्तसूनु) is also found in though we have no proof for such a the case of the author of the रसरतसमचय which is also ascribed to graz in the Colophons of MSS conjecture beyond the fact that it might of this work (cf India Office MS No 2175explain their confusion Des Cata Part nabla, p 967) In the introductory</p>
+<p>(7) The अष्टागहृदयसहिता was probably verses of this work verse 9 clearly states that the the work of a Buddhist</p>
+<p>It was transauthor of the रसरबसम्बय is the son of Simbalated into Tibetan and it could not be gupta (सिहगुप्तसूनु)</p>
+<p>“रसानामामयव्नाना चिकित्सार्थोपयोगिना । put more than a century after the अष्टाग-</p>
+<p>सुनुना सिंहगुप्तस्य रसरतसमुचय ॥ ९ ॥”</p>
+<p>संग्रह (Vide p 967 of Part V Ind Office Cata)</p>
+<p>(8) Both the anter agree in citing If the above verse is a genuine part of the</p>
+<p>चरक and सुश्रुत text we get three arrays with the same paren-</p>
+<p>Dr P C Ray2 regards Vāgbhata, tage (सिंहगुप्तसून)-a circumstance which in itself the author of the Astāngahrdaya as is highly suspicious and raises doubts about the the highest medical authority next to authenticity of this parentage ascribed to no less than three authors of the same name According</p>
+<p>Caraka and Susruta "In many parts to Sir P C Ray रसरतसमुचय is contemporaneous of the Deccan the very names of with Roger Bacon who died in A D 1294</p>
+<p>Caraka and Susruta were forgotten and (Vide p lvi of History of Hindu Chemistry vol I</p>
+<p>Vāgbhata is looked upon as a revealed Calcutta, 1902) If this view is correct the author and this is one of the reasons author of the रसरतसम्चय cannot he identical with the author of the अष्टागहृदय inspite of the alleged which led Haas to conclude that the identity of name and parentage former succeeded and owed their inspira- Mr Durgashankar Kevalaram Shastri expre tion to the latter "3 sses the same view as above against the tradi</p>
+<p>1 History of Sanskrit Literature, p 510 tionally accepted view about the identity of the three Vāgbhatas (Vide foot note 31 on p 258 of</p>
+<p>2 History of Hindu Chemistry vol I (1902) Prabandha Chintāmani Gujarati Trans Bombay,</p>
+<p>Intro pp xv1-xv11</p>
+<p>3 Z D M G vol 31, p 649. The Astangahrdaya contains little or</p>
+<p>(1196-1218 text{ A } text{ D}) on the authority of nothing that is original</p>
+<p>It is merely an epitome of the Caraka and the Susiuta the Rajatar angunt but this view is untenable as observed by Dr Ray because with some gleanings from the works of</p>
+<p>Kalhana's dates are not always reliable Bhela and Hārita In surgery alone the author introduces certain modifications</p>
+<p>"Csoma de koros was the first to anno-</p>
+<p>Mineral and natural and additions unce that the Thibetan Tanjur contains salts chiefly figure in the prescriptions among others, translations of the Chaalong with vegitable drugs, mercury is raka, the Susruta and the Vāgbhata'' incidentally mentioned but in such a</p>
+<p>"George Huth who has critically perfunctory manner that it would not examined the contents of the Tanjui be safe to conclude that any compounds concludes that the most recent date at</p>
+<p>There are, howthereof are referred to which this Tanjui can be placed is ever, a few metallic preparations recom-</p>
+<p>Sth century A D^2 This is in agreement mended in it which would presuppose an with the fact that the Vagbhata was one advanced knowledge of chemical proceof the medical works translated by order sses ”</p>
+<p>of the Caliphs But no positive infor- Regarding the religious faith of Vāgmation as regards the most distant date bhata Dr Ray observes —"There is a is yet available3 Kunte from internal tradition current among the learned evidence is inclined to place him at least Pandits of Southern India that Vāgas early as the second century before bhata, formerly a Brahmin, was persuchrist " aded by a Buddha priest to adopt his</p>
+<p>According to Dr Hoernle4 Vāgbhata religion which he embraced in the latter</p>
+<p>II or the author of the Astāngahrdaya part of his life 1 belongs to 8th or 9th century A D The internal evidence also fully sup-</p>
+<p>At any rate he is not later than 1060 ports our author's proclivities towards</p>
+<p>A D, the date of Cakiapānidatta Buddhism "</p>
+<p>The grounds on which Dr Hoernle The Chinese pilgrim I'tsing speaks bases his chronology for Vāgbhata II of a compiler of the cight Date of Vagmay be briefly stated as under — bhata II divisions of the Ayur-</p>
+<p>(1) Vāgbhata I, according to Di. veda —"These eight parts formerly exi-</p>
+<p>Hoernle may be assigned to early seventh sted in eight books, but lately a man century or about 625 A D^{5} epitomised them and made them into one bundle "2</p>
+<p>(2) Mādhava, Drdhabala and Vägbhata</p>
+<p>II are all of them posterior to Vbar{a}gbhata I This reference may give us some idea about the date of Vāgbhata, the author</p>
+<p>1 Journal of the Asiatic Society XXXVII, (1835). of the Astāngahrdaya presuming that</p>
+<p>2 Z D M G T lx1x, pp 279-284 I'tsing alludes to Vāgbhata the second</p>
+<p>3 Regarding the bibliography of Vagbhata in the foregoing lines see two short monographs by Dr Palmyr Cordier, Dr P Cordier thinks that Vāgbhata also Julius Jolly, Zur Quellenkunde der Indischen Medizim, I 'Vägbhata,' Zeit Deut Morg,</p>
+<p>Ges, LIV pp 260-74 1 Preface to Vardyakas' abdasindhu p 6 2 I'Tsing</p>
+<p>Records of the Buddhist Religion</p>
+<p>4 Osteology, Oxford, 1907, Intro. p. 16 by Takakusu, p. 128</p>
+<p>5 Ibid, Intro. p. 11.</p>
+<p>on Caraka's compendium.1 (3) Mādhava cites Vāgbhata by name1</p>
+<p>Mādhava 18 anterior to Cakrapāniand also quotes from him anonymously.</p>
+<p>datta as he precedes2 both Drdhabala Drdhabala, though he does not name</p>
+<p>These three authors, and Vāgbhata II Vāgbhata I as his authority, quotes according to Dr Hoerale, must be placed from him very frequently2 somewhere between the 7th and 11th (4) Mādhava, Drdhabala and Vāgcenturies A D bhata II are anterior to Cakrapānidatta</p>
+<p>(5) According to evidence collected by whose date is about 1060 A. D.</p>
+<p>Prof Jolly3 the Arabic sources point to Cakrap bar{a} nidatta names Drdhabala and 3</p>
+<p>7th or 8th century for Mādhava and the quotes him as the author of the last sec-</p>
+<p>Tibetan and other sources point to 8th or</p>
+<p>9th century for Vāgbhata II 4 Drdhabala tion (सिद्धिस्थान) of Caraka's compendium4 takes his place between Mādhava and Vāgbhata II is quoted many times by</p>
+<p>Vägbhata II In any case none of these name in Cakrapānidatta's commentary authors (Mādhava, Drdhabala and Vāg- 1 By name in Siddhayoga 1, 27 Cf Samgraha bhata II) can be later than c 1060 A D vol 11, p. 1, line 8 Quoted in Nidana (ed Jiv)</p>
+<p>the date of Cakrapānidatta 11, 22, 23, cf. Samgraha vol 1, p. 266, lines 25 2 See Osteology Intro p 12, foot-note 2</p>
+<p>1 Ibid, foot note 6 3 See Cakrapānidatta's Comm. in Tubingen</p>
+<p>2 See Osteology, p 13 MS No, 463, fol 534 b</p>
+<p>3 Indian Medicine § 5, 6, pp 7-9</p>
+<p>4 Osteology, Intro. p 16 4 See Osteology, Intro p. 12, foot-note 5</p>
+<p>II-Commentaries on the Astangahrdaya of Vagbhata</p>
+<p>(2) Hemādri's Äyur vedarasāyana 1 The popularity of the Astangahrdaya as a work of highest medical authority</p>
+<p>(3) Commentary by As'ādhara.2 next to Caraka and Susruta found for it</p>
+<p>Uttarasthāna 8-16) many commentators of repute</p>
+<p>Many</p>
+<p>Part III, p 8-BC 12, Th 150 (Uttara MSS of their commentaries are now sthāna) available in several public libraries in</p>
+<p>Aufrecht records the name of the commentary as Sarvängasundarī while in the present edition India and outside. It would, however,</p>
+<p>Pt Paradkar Shastri adopts the name "Sundarā be useful to record here a complete list</p>
+<p>Presumably this reading must have some MS of these commentaries and the MS.</p>
+<p>basis material available with regard to each of</p>
+<p>1 Aufrecht in his Cata Catalogorum records them in the different libraries.</p>
+<p>the following MSS -</p>
+<p>Part I, p 36-W p 280, K 210, Bik 632, (1) Arunadatta's Sarvāngasundarī1</p>
+<p>Radh 32, and p 773 NP 1, 14, Bhr 366, 1 Aufrecht records the following MSS in his</p>
+<p>Oppert 2758, Peters 2, 196, BP 86, 274, 373, Catalogue Catalogorum ----</p>
+<p>Oppert 4092, Part I, 35-36-Comm. on Sütrasthäna I O</p>
+<p>Part II, p. 7-BL 245 (Sütrasthäna), IO 927 985, op S'ärīrasthäna B.4, 218, op Nulāna-</p>
+<p>(-Do) Stein 181 (Sūtrasthāna 1-7) sthāna B. 4, 218, op Cekrisāsthāna B. 4, 218,</p>
+<p>Part III, p 9-Hpr 2, 266, Tb 151 (Sūtraop Kalpasthäna-B. 4. 218 and I O 2445, W p sthīnu) 280, 281, Oxf 303°, K. 222, Bik 629, Badh 32,</p>
+<p>2 Aufrecht makes the following entry in his Burnell 65a, P 15, Taylor 1 254, Oppert I</p>
+<p>Cata Catalogorum re, Ās'ādhara ---- 2730, 8328, II, 6493, Peters 3, 399, I O. 985</p>
+<p>Part I, p. 36-Peters 2, 86-Peterson does Part II, p 7-Stein 181 (adhyāyas 1-30, and not record a MS but only mentions that As'a- (4) Candracandana's</p>
+<p>Podārtha_ candrikā1 harr1 or Nrsımhakavi</p>
+<p>(10) Samketamañjari by Dāmodara* (5) Commentary by Rāmanātha2 (6) Commentary by Todaramalla3</p>
+<p>Of the ten commentaries mentioned (7) A commentary called Pathya4 above we are concerned at present with (8) A commentary called Hrdayathose of Arunadatta and Hemādri prabodhikā.5 which have been printed in this edition along with the text of the Astangahrdhara wrote a commentary called Uddyota on</p>
+<p>Several editions3 of the text have daya Vāgbhata's Astāngahrdaya This commentary is been published but the commentaries on one of the eleven works of As'adhara recorded the same with the exception of that of</p>
+<p>A was a Jain teacher who lived by Peterson in A D 1240 (=Samvat 1296) His native</p>
+<p>Arunadatta have not been published so country was Sapādalakshaya Owing to this faı</p>
+<p>In the present edition Pt Paradkar country being overrun by Mleccha King, A</p>
+<p>Shastri of Akola has included the unpuran for safety to Mālavā and took refuge in blished commentary of Hemādri with Dhārā where he was received with enthusiasm different Readings of the text and both by (the lord of poets) Bilhana, the chref minithe commentaries from 20/25 MSS proster of Vijayavarma, the king of Mālavā</p>
+<p>The foregoing information is recorded in a valuable cured from different places The readings pras'asti to the Dharmāmrta of Ās'ādhara, 2 MSS of the text (Astangahrdayasamhita) of which are available in the Govt MSS library have been carefully checked and verified at the BOR Institute Peterson calls As'ā by him with reference to the text of the dhara as "Jain Admirable Crichton."</p>
+<p>Caraka Samhitā, Sus'ruta Samhitā As As'ādhara was a very learned commentator and was apparently a senior contemporary of and Astangasamgraha The text of Hemādri (about 1260 A D) his commentary</p>
+<p>Hemādri's commentary on the Nídāon the Astangahrdaya must have been a valuable nasthana and the Cikitsathana of the</p>
+<p>Aufrecht, however, records no MSS of this one</p>
+<p>Astāngahrdaya has been based only on commentary. If any MSS are found they will a single rare MS procured with great diprove a valuable addition to the commentara rial literature on the Astāngahrdaya</p>
+<p>1 Cata Catalogorum Part III, p 8-Vaghbata 1 See Aufrecht Cata Catalo Part III, p 9.</p>
+<p>-Khandana-mandana by Bhatta Naraharı or The correct name of this commentator is</p>
+<p>Nrsınhakavı, son of Bhatta S'ıvadeva (Cordier in चद्रनदन (see Cordier in Journ Asia 1901, p 185)</p>
+<p>Journal Asiatique, 1901, p 187) Aufrecht records the following MSS in his</p>
+<p>2 Cata Catalogorum, Part I, p</p>
+<p>773–W Cata Catalogorum --- p 281 (fr.) Part I, p 36-K. 214, Peters 1. 113</p>
+<p>3 The following editions of the Astangahrdaya 2 Cata Catalogorum Part I, p. 36-I. O. 985.</p>
+<p>have been published so far -- NW 584</p>
+<p>(1) By Pandut Jivänanda Vidyüsägara, Cal- 3 Todaramalla was the Hindu financier of cutta, Sarasvatı Press, 1882 Emperor Akbar (1556-1605)-See Imp Gaze</p>
+<p>(11) -Do-2nd edution, 1890. (1928-New Edition) vol II, p, 399</p>
+<p>(111) By Ganesh Sakharam S'arma, Bombay Cata Catalogorum, Part II, p 7-Nidānas</p>
+<p>1889, (Ganpat Krishnaji Press) thana and comm by Todaramalla Peters 3, 39.</p>
+<p>(iv) By Shankar Days Shastry Pade, N.S. 4 See Cata. Catalogorum. Part III, p. 8-BC</p>
+<p>Press, 1900, Bombay 395</p>
+<p>(v) By Anna Moreshwar Kunte-text with 5 See Cata Catalogorum. Part III, p 8-BC comm of Arunadatta,-2 vels Ganpat Krishnaji 279 (mc) Part I, p. 36-The Bālaprabodhskā</p>
+<p>Press, Bombay 1880 and Hrdayaprabodhikā commentaries are men-</p>
+<p>(v1) Fourth Edition, 1st vol-Bombay, 1912 tioned- Burnell 65ª.</p>
+<p>N S. Press fficulty by Pt Paradkar Shastri. A close vasva commentary on the same by Sarstudent of the present edition will also vānanda-Vandyaghatīya (1159 A D), find in the elaborate footnotes, extracts from the MSS of the unpublished combut whether he is not different from the mentaries of the Astangahrdaya like physician Arunadatta is very defficult to the Padārthacandrikā of Candianandivine at present One of the theories of dana, the commentary by Todarmalla etc the latter, however, regarding the structure of the eye is contioverted by Pt Paradkai Shastii has tiled his</p>
+<p>Vijaya-Raksita (c 1240 A D) whence best to make the present edition as much</p>
+<p>Dr Hoeinle assigns him to about 1220 scholarly as possible</p>
+<p>All students of</p>
+<p>A D (Hoernle Studies in the Medicine the history of Indian Medicine should, of Ancient India, Part I (Osteology) therefore, be grateful to him and the p 17)” N S Press for bunging out the present edition involving much scholarly labour</p>
+<p>Aufrecht1 records the following nameand expense.</p>
+<p>sakes of Arunadatta —</p>
+<p>"अरुणदत्त—lexicographer and gramma-</p>
+<p>Arunadatta rian Quoted by Ujjvaladatta and Rāya- Aıunadatta was the son of Mıgānka-</p>
+<p>See Ganaratnamahodadhi, p mukuta datta1 Mr Nalını Nath Das Gupta2 ın-</p>
+<p>119 cludes this commentary on the Astangahr-</p>
+<p>अरुणदत्त—Manusyālaya Candrikā, archi. daya among the Vardyaka works of Ben-</p>
+<p>Oppert 2658, 2942, 6108" gal in the Early Mediaeval Period and</p>
+<p>As Ujjvaladatla's Vrtti on the Unāobserves -"Probably to the early part disūtras of Pānini has been assigned by of the thirteenth century belonged Aru-</p>
+<p>Aufrecht2 to cuca 1250, Arunadatta, nadatta, son of Mrgānkadatta and the the lexicographer and grammarian must author of a learned commentary on the have flourished before A D 1250 Astāngahrdaya of Vāgbhata II</p>
+<p>The question of the identity of the commentary on the Susruta Samhitā is namesakes of Arunadatta is still a matter also ascribed to him (Cata of Sans MSS for investigation and the only fact about in the Private Libraries of the N.W.</p>
+<p>which we are certain is that three Prov Part I Benares, 1874, 586)</p>
+<p>persons of the same name viz</p>
+<p>Aruna- Arunadatta is found quoted, as a lexicodatta, wrote on four different subjects grapher and grammarian in Vrhaspati viz Midicine, Lexicography, grammar Rāyamukuta's commentary on the Amaand architecture rakos'a (1431 A. D) (R G Bhandar-</p>
+<p>The relative chronology of Arunadatta kar's Report on search of Sanskrit MSS, and two of his successors who were not 1 The colophons of the different chapters far removed from him in point of time of the commentary record the name म्याइदत्त has been given by Dr Hoernle3 on (cf श्रीमृगाड्कदत्तपुत्रश्रीमदरुणदत्तविरचिताया अष्टाङ्गहृदयटीकाया)</p>
+<p>evidence which is as follows — while in verse 3 of chapter I of his commentary he gives his father's name as Hulf -</p>
+<p>(1) Vācaspati wrote a commentary</p>
+<p>“श्रीमन्मृगाद्भुतनयष्टीकामष्टाङ्गहृदयस्य ।</p>
+<p>श्रीमानरुण कुरुते सम्यग्द्रष्टु पदार्थनोधाय ॥ ३ ॥</p>
+<p>1 Cata Catalogorum, Part I, p 30 2 See his article on "The Vardyaka Works of</p>
+<p>2 Belvalkar Systems of Sanskrit Grammar Bengal, in the early Medieval Period (Indian</p>
+<p>Poona, 1915, p 54 Culture, vol II, No 1, page 159)</p>
+<p>3 Osteology, Intro. p 17 the attainment of release, and offerings called Atanka Darpana (1 e Millor of to the dead</p>
+<p>This text is exceptionally Diseases) on the Nidāna (Pathology)</p>
+<p>11ch in Smrti citations in extenso of Mādhava</p>
+<p>Aufrecht1 makes the following entries (2) Vijayaraksita and his pupil S'rikanthadatta jointly wrote a comabout Hemādri and his works in his mentary called Madhukosa (Receptacle</p>
+<p>Catalogue — of Honey) on the Nidāna of Mādhava</p>
+<p>"हमाहि-Son of Kāmadeva, son of Vāsu- (3) Vācaspati states in verse 4 of his deva, son of Vāmana, lived under Introduction to the Atankadarpana that king Mahādeva (1260-71) of he consulted the Madhukosa for the</p>
+<p>Devagīri, son of Caitiapāla and purpose of writing his own commentary under his successor Rāmacandra (4) Vijayaraksita controverts a cer-</p>
+<p>(1271-1309) See Paris'esakha tain doctrine of Arunadatta regarding nda, 1, p 4 He is quoted for the structure of the eye (see Atanhathe first time by Vopadeva, then darpana, Uttarasthāna, chapter xu verse in the Kālamādhava and Mada-<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">3</a></sup><sup id="fnref:p86-2"><a class="footnote-ref" href="#fn:p86-2">4</a></sup><sup id="fnref:p86-3"><a class="footnote-ref" href="#fn:p86-3">5</a></sup><sup id="fnref:p86-4"><a class="footnote-ref" href="#fn:p86-4">6</a></sup><sup id="fnref:p86-5"><a class="footnote-ref" href="#fn:p86-5">7</a></sup></p>
+<p>than his work Caturvargacintāmani as darpana (commentary on the Raghuvamsa)^1 the latter is referred to in the former</p>
+<p>This reference gives us the relative A work called त्रिस्थलीविधि on dhanma chronology of the two works Prof by Hemādu (AK 437) has also been</p>
+<p>P V Kane1 assigns the composition of recorded by Aufrecht the Caturvargacintāmani to a period of In the commentary on the Astāngaten years (1260 and 1270 A D) because hrdaya viz the Ayurvedarasāyana, in the Caturvargacintāmani Hemādri Hemādu gives in the first nine verses is said to be the keeper of the state some information2 about himself records of Mahādeva, who reigned from calls himself Hemādri, the author of the</p>
+<p>1260-1271 A D Prof Kane further Caturva gacıntāmanı (v 2)</p>
+<p>For the abserves -- "There are contemporary re-proper performance of the vows etc cords available showing that Hemādri mentioned in the Caturiargacintāmani was in high favour not only with Mahāgood health is necessary and the commedeva but also with his successor Rāmantary Ayun vedarasāyana has been written candra " with a view to facilitate the attainment of such good health This commentary</p>
+<p>These remarks receive additional corroboration from the following two verses follows the views of earlier medical writers viz चरक, हारीत, सुश्रुत and others in the beginning of the Ayurvedarasā- (v 3) It does not repeat what has yana — already been said by commentators like</p>
+<p>‘‘देशअशभयाद्विचाल्य लयिन स्नेहैं प्रतापे पर हरिचन्द्र and others on Caraba and जेजजट</p>
+<p>प्रदाब्य प्रसतान् प्रवेश्य परितो दुर्गोदर दाक्तत । and others on Suśruta (v 4)</p>
+<p>Hemādri</p>
+<p>अर्ध्वाधोगति निर्गमच्य मदनैर्दन्लादिभिर्विद्विषो also mentions his relation with his patron</p>
+<p>दोषानद्रढि रामराज्यमगदङ्कारेण हेमाद्रिणा ॥ ५ ॥ kıng Rāmacandıa of Devagırı (verses 5</p>
+<p>हेमाद्रिनीम रामस्य राज्ञ. श्रीकरणेष्वधि । and 6)</p>
+<p>ननूमौ भगवन्निष्ठषाडुगुण्यकरणेष्ववि ॥ ६ ॥ It appears from the above account that</p>
+<p>The above verses clearly refer to the Hemādu's Āyurvedanasāyana is later eminent position Hemādii held under</p>
+<p>King Rāmacandra of Devagiri (1271- 1 See my note XV on the Date of Hemādri's</p>
+<p>1309 A. D.) Evidently the Ayurvedacommentary on the Raghuvams'a in the Annals of the Bhandarkar Institute, vol XIV, pp 126rasāyana must have been composed bet- 28 Bhatta Hemādri in his commentary on ween 1271-1309 A D when as a minis- Canto XIII, 52 and Canto VII, 37, 51 of the ter of Rāmacandra he strived for the Raghuvams'a, mentions the चतुर्वगचितामणि As Bhatta Hemādri quotes from Prakriyākaumudā erroneously to have introduced a form of current of Rāmacandra (between 1350 and 1400) his script, the Modi, from Ceylon and has given a commentary has been assigned by me to the first valuable historical sketch of his patron's dynasty half of the 15th century in the introduction to one of his books 2 See also Early History of India by nabla A</p>
+<p>1 History of Dharmas'āstra Literature, vol I, Smith (1924) p 452-"The celebrated Sanskrit</p>
+<p>1930, p 357-"The Thana plate of Rāmacandra writer Hemādri popularly known as Hemāda</p>
+<p>(Dated S'aka 1194 1 e 1272 A D) describes pant flourished during the reigns of Rāmacandra</p>
+<p>Hemādri as one who had attained a pre eminent and his predecessor Mahādeva He devoted position in the government through the favour himself chiefly to the systematic reduction of of Rāmacandra and as one who was in charge of Hindu religious practices and observances and all state records and was the foremost minister" with this object compiled important works upon solidarity of the kingdom</p>
+<p>(1) The present edition of the Astbar{a}n-</p>
+<p>The exact date of composition of the Ayurvedagahrdaya contains Hemādri's commentary not only on the Sūtrasthāna and rasāyana must, however, awart further investigation, because no MSS of the</p>
+<p>Kalpasthana but on some portion of the</p>
+<p>Cikitsästhäna and Nidänasthäna also, complete commentary of Hemādu on all the sthanas of the Astangahrdaya have though it is difficult to find MSS of the yet been made available to the editor of commentary for other sthanas Perhaps a thorough search for these MSS will the present edition of the Astāngahrdaya have to be made before concluding that For more information obout Hemādri</p>
+<p>Hemādu did not complete his commenand the Yādavas of Devagiri we have to invite the attention of our readers to tary on all the parts of the Astāngahrsection 87 of Prof Kane's History of</p>
+<p>Mr Kunte's statement was obvidaya Dharmasāstra vol I (pp 354-359) from ously made in 1880 on a partial survey which the following lines are noteworof MSS material for this commentary when Aufrecht's Catalogus Catalogo um thy -</p>
+<p>(1891-1903) was not available to him "Hemādri also wrote a commentary called Ayurvedarasāyana .. Altogether</p>
+<p>(2) As Arunadatta has been assigned Hemādu was a towering personality to about 1220 A D and as Hemādri His name is associated throughout the flourished between 1260 and 1309 A D. Maratha country with the construction the absence of any reference to Hemādri of numerous temples having a peculiar in Arunadatta's commentary pointed out style of architecture He is also credited by Mr Padhye is easily explained with having invented the Modī script"</p>
+<p>the contrary Hemādri mentions Aruna- Mr K. A Padhye has also published datta (vide p 136-"'मधु-क्षौद्रम् 'मार्दीकम्, इति his Life of Hemādri1 (in Marathi) which</p>
+<p>अरुणदत्त and 'मैरेयो 'खर्जुरासव, इति अरुणदत्त ) is replete with information about Hemādri and his times and can, therefore, be</p>
+<p>(3) The hypothesis of a learned physıcıan writing the bar{A} yurvedarasāyana for read with profit In particular chapter his patron Hemādri is contradicted by II which deals with Hemādri's literary productions will be found interesting In</p>
+<p>Hemādri's own statement in the introhis remarks about Ayurvedarasāyana ductory verses of Ayurvedarusāyana (1) Mr Padhye refers to Mr Kunte's published in the present edition (verses statement that Hemādri wrote a comme-</p>
+<p>2 and 8) wherein he clearly states that ntary on the Sūtrasthāna and Kalpa-</p>
+<p>Hemādri, the author of the Caturvargasthana and then (2) throws out a suggecintāmani composed this commentary on stion that some contemporary learned the Astāngahrdaya and if Mr Padhye physician patronized by Hemādii may does not doubt Hemādri's authorship of have written the Ayurvedaiasāyana his work on Dharmasāstra he cannot in (3) Mr Padhye also states that Arunafairness to the versatile intellect of datta in his commentary on the Astānga-</p>
+<p>Hemādı i doubt his authorship of a work hrdaya does not refer to Hemādrı With</p>
+<p>In addition to the stateon Vaidyaka regard to these remarks of Mr Padhye ment regarding authorship made in the we have to observe as follows - introductory verses we find the following verse at the end of his commentary on 1 Life of Hemädri, February 1931 (Bombay)</p>
+<p>Hilgenburg and Wilhbald Kufel, which verse 105 of chapter 6 of the Sūtrasthāna is being published in fascicules by the wherein two readings in the text are finm of E J Bull of Leiden (Holland) discussed quite in the style of a modern</p>
+<p>Up to now four fascicules ( pp 1 to 256 ) textual critic (page 108)</p>
+<p>have been published</p>
+<p>The Translators ‘बहुमि पट्यमानस्य पाठस्येय समर्थना । have given at times some Text-Critical हेमाद्रिणा कृता किन्तु तुण्टालुरिति पव्यताम् ॥”</p>
+<p>notes which may be useful for a Subse- Then again at the end of his commenquent Critical edition of the Samhitā.--- tary on different chapters of the text we</p>
+<p>The other work is The Ashtanga Hrifind the following statement repeated -- daya Kosha by K M Vaidya of Valapad</p>
+<p>‘‘इति हेमाद्रिटीकायामायुवेदरसायने etc ”</p>
+<p>(South Malbar) 1936</p>
+<p>This is a Dictionary of technical terms used in the -Since this Introduction was written text of the Astangahrdaya Samhita two publications pertaining to the Astā-</p>
+<p>(For a detailed notice of this Kośa vide ngahrdaya have been published</p>
+<p>One</p>
+<p>The Oriental Literary Digest, Poona of which is a German Translation of the</p>
+<p>(May 1938 issue) Columns 5-7 Astāngahrdaya Samhītā by Luise</p>
+<p>Vithobā Appā Gulve, Esq of Panvel It is a custom amongst Editors of Sanskiit procured from a known Vaidya of his city a works, to give a list of MSS on which their copy of the Nidānasthāna foi me</p>
+<p>I follow it</p>
+<p>The productions are besed present Edition of Vāgbhat is based on the</p>
+<p>Some of the well-known Vaidya Umāfollowing MSS - shankara Bhār of Nāsik, lent to me Hemādur's</p>
+<p>This was copied for me by Mi Bālāji commentary on the Sütrasthäna which has (alpha) Prabhākar Modak, First Assistant, Rajārām been consulted and whenever necessary foot-</p>
+<p>This was correct High School It was through the kindness of notes have been given Mādhavarāv Vāsudev Barve, Esq, State Kāi-</p>
+<p>The Joglekars of Trimbak near Nāsik bhārī, Kolhāpui, that I could get it</p>
+<p>I nm highly obliged to both the gentlemen</p>
+<p>The gave me a copy of Hemādu's commentary MS contained five Sthānas, the Sūtiasthāna on the Sūtiasihāna was inconnect, the rest tolerably connect, but</p>
+<p>The Kolhāpun State copy of Hemādn's contained many repetitions commentary was copied for me by Mi Bālāji</p>
+<p>This was kindly lent to me by Appā-</p>
+<p>Prabhākar of the Rājārām High School 1ão Vaidya of Poona who knows Vāgbhat very</p>
+<p>Except the last 14 chapters of the Sūtiawell</p>
+<p>A complete copy of the text lent to me by Appārāo Vaidya of Poona Very correct sthāna which were wanting, the MS was cor lect, except repetitions here and there</p>
+<p>This with interspersed foot and marginal notes formerly belonged to one *Nrisinha Bhatta</p>
+<p>A complete and correct copy of the The last page gives the date + Samvat 1544</p>
+<p>Astāngasangi aha fiom the Libiary of Vināyaka month Ashādha, the 12th of black half of the</p>
+<p>Dādobā Nāik Esq grandson of Käshinäth month, Bhauma day Wutten in Ahamedā-</p>
+<p>Mahādeva Nātk bād by Sāmal Bhatta in the leign of Mahomed who then leigned there</p>
+<p>A copy of Astangahridiya occasionally consulted in Kāyasthi togethei with the 4लक्मीनृसिहस्य सर्वशास्त्रार्थविद्भिषज इय टीका सर्वाझcommentary of Arunadatta bearing the date - सुन्दरा ।</p>
+<p>सवत् १५७६ आश्विन वद्य १३ गुरोर्दिने पुस्तक सपूर्ण जात। †सवत् १५४४ वर्षे आपाढमासे कृष्णपक्षे द्वादश्या तियौ भौमवासरे प्रबलरिपुदुलभुजङ्गमगरुडे निजभुजबलविकमपराजि- तानेकभूपालमौलिमालामांगिक्यप्रकरनीराजितचरणपीठपरिसरे</p>
+<p>संस्कृत पुस्तके गुद्ध करून छापणाऱ्या लोकाचा असा कम यवनकुलकैरवेन्दौ महाराजा विराजश्रीमन्महम्मूदमही भर्तरि गु-</p>
+<p>आहे की, ज्या पोथ्या पाहून आपण शुद्ध करून मथ छापतात जेरधरित्रीसाम्राज्यसुपभुजाने अहिमदाबादावुपयुजीत आ+यन्त</p>
+<p>ल्या पोश्याची यादी वाचकास वावी मोही ल्या कमाप्रमाणें ज्या रदीसाबालज्ञातीयमुखतिलकश्रीसामलसुतनैकराजश्रीवीरात्मकस्य</p>
+<p>पोथ्याच्या आधारानें हा वाग्मटाचा अष्टागहृदय या नावाचा पठित्वा पदारविन्दपरागसदृशानेककाव्यनाटकालङ्कारादि</p>
+<p>प्रय शुद्ध कहन छापवला आहे लाची यादी येणेप्रमाणें----</p>
+<p>Presented to me by Ambālāl Sākhai-</p>
+<p>(१) रा. रा बाळाजी प्रभाकर मोडक, कोल्हापुर येथील lāl Desāi M A, LL B, Judge, Navasāii</p>
+<p>राजाराम हायस्कूलचे उपगुरु, यांनीं हा प्रथ मजकरिता लिह-</p>
+<p>The MS 15 very old</p>
+<p>The Margins</p>
+<p>विला रावबहादुर माधवराव वासुदेव बर्वे, कोल्हापुरचे कारare serrated and the angles damaged</p>
+<p>The</p>
+<p>भारी, यानी मेहेरबानी करून तेथील छत्रपतींच्या प्रयालयातून first 98 leaves are readable and were used, and</p>
+<p>हा प्रथ लिहिण्यास देवविला या दोन्ही गृहस्थानीं मजवर फार occasionally consulted</p>
+<p>It was copied in Samvat 1735 on the first Mārgashirsha</p>
+<p>मेहेरबानी केली या पोथींत पाच स्थाने होतीं, सूत्रस्थान तर the top of the first leaf after some two effaced</p>
+<p>अतिशयित अशुद्ध होतें</p>
+<p>बाकीच्या स्थानात जरी द्विरुक्तीचे lines there is -</p>
+<p>प्रमाद होते तथापि तीं बरींच ग्रुद्ध होतीं</p>
+<p>कार वाग्भटस्य पौत्र सकलशास्त्रया</p>
+<p>स्य</p>
+<p>(२)वेदशास्त्रसपन्न रा आप्पाराव वैद्य पुणेंकर,ज्याना वाग्भट सिहगुप्तस्य पुत्र । सवत् १७३५ वर्षे मार्गशीर्ष वद्य ९ भौम '</p>
+<p>चागला येतो आहे त्यानी मेहेरबानी कहून आपली सटीक पोथी</p>
+<p>Bāla Shāstri Mātè, Esq of Poona, al-</p>
+<p>यात सूत्रस्थानातील शेवटचे चौदा अध्याय</p>
+<p>मला दिली lowed a portion of the Sūtiasthāna to be copied from his complete MS, the portion sent to</p>
+<p>कमती होते व जरी ठिकठिकाणीं द्विरुक्ती आहेत तथापि पोथी me was tolerably correct He also allowed</p>
+<p>ग्रुद्ध ही पूर्वी लक्ष्मीनृसिंह भट्ट याची पोयी व तिच्या शेवटी me to consult his MS now and then whenever I went to Poona</p>
+<p>खाली लिहिल्यात्रमाणे लेख आहे लक्ष्मीनृसिहस्य सर्वेशास्त्रार्थविद्भिषज इय टीका सर्वाह्रसुन्दरा</p>
+<p>Strange stories are told about his birth and parentage It is said that he is Dhanvantari सवत् १५४४ वर्षे आषाढमासे कृष्णपक्षे द्वादर्या तिथौ भौमhimself Some also identify him with one ofthe gems obtained when the ocean was वासरे प्रवलरिपुकुलभु जङ्गमगरुडे निजभुजबलविक्रमपराजिताने- chuned Others describe him as the great कभूपालमौलिमालामाणिक्यप्रकरनीराजितचरणपीठपरिसरे यsage of the Kalıyuga वनकुलकैरवेन्दी महाराजाधिराजश्रीमन्महम्मूदमहीभर्तरि गुर्जर-</p>
+<p>‘‘अत्रि कृतयुगे चैव द्वापरे सुश्रुतो मत । कलें। वाग्भटनामा धरित्रीसाम्राज्यसुपभुञ्जाने अहिमदाबादावुपयुज्जित आभ्यन्त-</p>
+<p>च॰।” आत्रेयसहिता। रदीसावालज्ञातीयमुखतिलकश्रीसामलसुतनैकराजश्रीवीरात्मकस्य</p>
+<p>Others, again, say that he was an incarnation पठित्वा पदारविन्दपरागसदगानेककाव्यनाटकालङ्कारादि of the great Gautama Buddha, He is described by some as a voluptuous Brahmana given (३) ही पोथी मला रा रा अबालाल साकरलाल देसाई, to all sorts of revelries and lost in love with a नवसरी येथील जजा यानी दिली low caste woman (४) ही तर फारच जुनी पोथी, हिचे कोनेकोपरे तर</p>
+<p>Mādhava, Shārangdhara, Chakradatta, and</p>
+<p>Bhāvamıshra, the celebrated author of the Bhā- फाटन गेलेले, पहिलीं अठ्याण्णव पाने वाचण्याजोगी असून vapiakāsha, look upon Vāgbhata as a gieat तीं उपयोगात आली हिच्या पहिल्याच पानावर याप्रमाणें लेख</p>
+<p>They have quoted him in them authouty</p>
+<p>कार वाग्भटस्य पौत्र सकल्शास्त्रया आहे</p>
+<p>This is one reason for the statement woiks स्य सिंहगुप्तस्य पुत्र । सवत् १७३५ वषे मार्गशीर्ष वद्य १ that Vāgbhata preceded these authors</p>
+<p>It is known that Mādhava 18 the great Mādhavā- मौम chāi ya, the brother of Sāyanāchāi ya, the well- ( ५ ) वेद्शास्त्रसपन्न बाळशास्त्री माटे पुणे कर याच्या पोथी- known commentator of the Rik-Samhitā वरून काहीं भाग लिहवून आणविला, व ज्या ज्या वेळेस मला dhava was the Plime Minister of the king of मदत लागे ला ला वेळेस लानीं आपली पोथी मला पाहाव-</p>
+<p>Vijayānagar, nine hundied years ago Hence</p>
+<p>¥āgbhata must have flourished at least 900 यास दिली years ago Vāgbhata's compendium of Medi- ( ६ ) निदानस्थानाची एक पोथी स रा विठोबा गुळवे cine has been commented upon by various well-known medical men I have in my poss- यानी पनचेलीहून पाठवून दिली ession a commentary on the Sütrasthäna by ( ७ ) प्रसिद्ध वैद्य उमाशकरभाई नाशिककर याची हेमा-</p>
+<p>Hemādu, the one now published with the text द्रोची टीकेसहित पोथी मेहेरवानी करून खानी आम्हास खा is by Alunadatta and known by the name of वेळेस दिली होती तिचा जेथे जेथे उपयोग पडला ला ला</p>
+<p>Saıvänga-Sundarā ठिकाणी खीकार केला आहे</p>
+<p>With respect to Vāgbhata's being a Bauddha, opinion is divided</p>
+<p>From the opening saluta- ( ८ ) नाशिकाजवळील ज्यबकेश्वर येथील श्रीमत जोगळेकर tions to each of his divisions of the Astangahri- याची हेमाद्रीची टीकेची पोथी daya, which are addressed either to Buddha or ( ९ ) छत्रपति कोल्हापुरकर याच्या प्रथालयातील हेमा- to some Bauddhistic emblem, it is inferred that द्रीची पोथी he was a Bauddha</p>
+<p>From the collection of manuscripts which once I had, I found nearly (१०) वे शा स आप्पाराव वैद्य याची मूलाची पोथी three fourths of them were addressed to Gajā- ( ११ ) अष्टागसग्रहाची रा रा काशीनाथ रामचद्र नाईक</p>
+<p>In one place Vāgbhata shows his avernan sion to the Bauddhas and says na chartyam याची पोथी gachchhet A chartya is described by the com- ( १२ ) अष्टागहृद्यसहिता कायस्थी लिपीमध्यें ज्याचे शेवmentary as Bauddha temple or the place of टचे पानावर खालीं लिहिल्याप्रमाणें लिहिलें आहे सवत् worship of the Bauddhas In his precepts for the preservation of health, he is a thorough १५७६ आश्विन वद्य १३ गुरोदिंने पुस्तक सपूर्ण जात ।</p>
+<p>Vedic Arya</p>
+<p>The Mantras that he recites are</p>
+<p>Vedic</p>
+<p>Hence there is not the least shadow of doubt that he hved more under the Vedic than Vāgbhata is known to all the medical men under Buddhistic or Brahmanical polity</p>
+<p>His</p>
+<p>His compendium of Medicine and of India own account about himself is given in the last Surgery (the Astāngahridaya) is studied in chapter of the Uttara Tantra of the Astänga- Western India by nearly all the well-known</p>
+<p>"My grandfather's name sangraha-samhitā medical practitioners, yet so little is known was Vāgbhata, I was given his name, my about him, that no body knows when and father was Sinha Gupta, I was born in the where he lived.</p>
+<p>country of the Sindhus" "भिषग्वरो वाग्भट इसमून्मे पितामहो नामधरोऽस्मि यस्य ।</p>
+<p>आहेत यावरून या प्रथकारान्या पूर्वींचे वाग्भट माधव म्ह-</p>
+<p>णजे माववाचार्य, सायनाचार्याचे बधु ज्यानी ऋकुसहितेचे भाष्य सतोऽभवत तस्य च सिंहगुप्तस्तस्याप्यह सिन्धुषु जातजन्मा ॥”</p>
+<p>केल आहे विजयनगरीचे राजाचे दिवाण माधवाचार्य ९०० व- The Sūtiasthāna of Vāgbhata or the princi-</p>
+<p>र्षापूर्वींचे होते या कमाने वाग्भट ९०० वर्षापूर्वींचे अनेक ples and plactice of medicine has been looked</p>
+<p>वैद्यानी अष्टागहृदयावर टीका केलेत्या आहेत upon as the masterpiece of the author</p>
+<p>The popular couplet describes his power and profi-</p>
+<p>आता माझ्याजवळ सूत्रस्थानागर हेमादीची टीका आहे ciency as follows -</p>
+<p>जी आता छापली आहे. तिच नाव सर्वागमुदरा अरुणदतकृत "निदाने माधव श्रेष्ठ सूत्रस्थाने तु वाग्भट । शारीरे</p>
+<p>वाग्भट हे बाह्मण किवा बौद्ध याविषयी मतमेद आहे स्रश्नत प्रोक्तश्वरकस्तु चिकित्सिते ॥”</p>
+<p>प्रलेक स्थानाला जे मगलाचरण आहे ते बुदास किंवा काहीं A work on the touc by the name of Vagbha</p>
+<p>तरी बुद्धपूज्य वस्तृस लक्षुन असल्यावरून मोणी म्हणतात कीं</p>
+<p>Also works by the tālankāta is well-known</p>
+<p>हे बौद्धधर्मानुयायी एक वेळेस मजजवळ अनेक पोथ्या होला names of Kavıkalpataru, Rasaratnasamuch-</p>
+<p>ल्यामव्ये बहुत ठिकाणी 'श्रीगणेशाय नम ' असे प्रारभी होते chaya are ascribed to him</p>
+<p>Vāgbhata, though</p>
+<p>एके ठिकाणी खत वाग्भट म्हणतात ‘न चैख व्रजेत्’ यावरून a Vedic Aiya, was influenced considerably by the teachings of Gautama Buddha</p>
+<p>He seems</p>
+<p>याना बौद्धाचा तिरस्कार असावा कारण टीकाकार चैख या to have flourished when Buddhism had assert-</p>
+<p>शब्दाचा अर्थ बौद्धालय असा करतात दिनचर्याध्यायामध्ये ed its power, while that of the Vedas had not</p>
+<p>वैदिकधर्मनियम प्रतिपादन केले आहेत व ज्या ज्या ठिकाणी</p>
+<p>On this subject I have totally declined</p>
+<p>यानी मत्र आपले पुस्तकात आणले आहेत ते सर्व वैदिक brought together all the internal evidence that</p>
+<p>आहेत या सर्व घोटाळ्यावरून असे निश्चित अनुमान निघते can be found in his own work</p>
+<p>The items of</p>
+<p>कीं छुद्ध बौद्ध किवा बाह्यण या धर्मास न चिकटता हे साधा- the evidence will interest the reader</p>
+<p>रण वैदिकधर्मानुयायी अष्टागसग्रहसहितेचे शेवटील अध्याया- हिदुस्थानातील सबे वेग लोकास श्रीमद् वाग्भट हे माहीत</p>
+<p>मध्ये वाग्भटाने आगल्याविषया येणप्रमाणे लिहिलें आहे आहेत पश्चिम हिदुस्थानात बहुतेक सर्व वैद्य हा प्रथ ज्ञिक-</p>
+<p>"भिषग्वरो वाग्भट इखभून्मे पितामहो नामधरोऽस्मि यस्य ।</p>
+<p>तथापि याची जन्मभूमिका व वास याविषयी कोणास तात</p>
+<p>सुतोSभवत्तस्य च सिहगुप्तस्तस्याग्यह सिन्धुषु जातजन्मा ॥” काहीं माहीत नाहीं याचे पूर्वेज व जन्म याविषयी विलक्षणच</p>
+<p>सर्वसूत्रस्थानामध्ये वाग्भटाचे सूत्रस्थान श्रेष्ठ मानलें आहे कथा आहेत कोणी म्हणतात हे खत बन्वतरी कोणी म्हण-</p>
+<p>लोकामध्ये लिहिलेला श्लोक महरूर आहे तात की समुद्रमथनातून जी चौदा रले निघाली खापैकी हे</p>
+<p>किलेक म्हणतात कीं, कलियुगामध्ये हे एक महामुनि</p>
+<p>‘‘निदाने मावव श्रेष्ठ सूत्रस्थाने तु वाग्भट. । शारीरे होऊन गेले</p>
+<p>मुश्रुत प्रोक्तश्वरकस्तु चिकित्सिते ॥” “अत्रि कृतयुगे चैव द्वापारे सुश्रुतो मत । कलौ वाग्भटना-</p>
+<p>अलंकारशास्त्रात 'वाग्मटालकार' असा एक प्रंथ प्रसिद्ध</p>
+<p>।” आंत्रेय सहिता मा च</p>
+<p>आहे कविकल्पतर व रसरत्नसमुचय हे याच प्रथकर्त्धान किसेक म्हणतात की गौतम बुद्धाचा हा एक अवतार व</p>
+<p>केलेले असें मानितात वाग्भट हा जरी वेदधर्मानयायी तथापि किसेक ठिकाणीं अशी एक विलक्षण गोष्ट सागतात की</p>
+<p>गौतम बुद्धाच्या धर्माचा याच्यावर बराच सरकार झाला वाग्भट हे कुलीन बाह्यण असून एका श्रद्ध स्त्रीशी लपट होऊन</p>
+<p>असावा बौद्धधर्म प्रबल व वैदिक धर्माची पडती कळा अशा नेहमी ऐषआरामात निमन्न असत</p>
+<p>सधीत वाग्भट होते. यासबंधी वाग्भटाच्या प्रथात जे जे सुदे माधव, शाईधर, चकदत्त व भावप्रकाशाचे नामाकित कर्ते</p>
+<p>सांपडतात ते भी काढिले आहेत. वाचकास हे सहज पुढे भावमिश्र यानी आपापल्या प्रथामध्ये वाग्भटाची मते घेतली</p>
+<p>दृष्टीस पडतील.</p>
+<p>0000000000 The Aryas having fallen out with the Mazaturous in their marches, and determined to dayasmans, who preferred the peaceful arts and carry every thing before them, they made an agricultural life to waitaie and adventures, and impression upon the aboriginal races wherever being compelled to leave their native country</p>
+<p>Gradually small Aryan* kingdoms they went in quest of new lands-turned their maich surrounded by the settlements of the aboutowards India * They moved with their famigines, were formed + Castles, in which the lies, with their cattle, with their servants, and</p>
+<p>Aryan ladies were protected from the sudden with such movable property as they possessed + imoads of the aboriginal wild tribes, were con- The conditions of this match cannot be sufficistructed The Ksatnyas went a-hunting the ently described in this sketch</p>
+<p>Exposed con-</p>
+<p>Vaishyas plied then trades and the slaves stantly to dangers from the wild tribes, who quietly ministered to the comforts and conopposed then march, and from wild animals § venience of their lords</p>
+<p>Alyan colonies were which lurked in the mountain-fastnesses</p>
+<p>The Aryas, though often annoved developed through which they descended into India, and by the abouginal laces, had settled, culconstantly pressed hard for want of sufficient food and good fresh water, they at length entivating lands, and working out a polity ‡</p>
+<p>The question is -were there physicians and tered the fertile and well-irrigated plain of the surgeons? When wounds were received, when</p>
+<p>The hordes of the Aryas, led by then Punjab adventurous Aryas fell down precipices, when warlike bards, settled upon the banks of the they were attacked by wild animals, when Indus, and of the Bias as fast as they could insufficient food or bad water injured their New hordes, which succeeded them, marchedsome into Sindh, some into the Himalayan health, and when children were born, and regions, and others, into the desert of Rajapuwhen their women had to be relieved in their</p>
+<p>Chivalious in their aspirations¶ adventānā labours, a physician or a surgeon was a necessity, and the physician § and the surgeon are * This will be apparent by a mere cursory mentioned in the Rik-Samhitā-a physician or glance at any of the sections of the Zendavesta a surgeon who associated with the opulent The Mazadayasmans characterized the Indian Aryas as Devas or adventurous, and the Indian</p>
+<p>* The country occupied by the Aryas was no Aryas characterized them as Asuras or those doubt peopled by various tribes and divided who clung to them homes into numerous principalities, e.g. king Bhāvya T Vide, (III 33) of the Rik Samhitā and see dwelt on the Indus - all the hymns in which such clans as Kanyas</p>
+<p>“अमन्दान् स्तोमान्प्रभरे मनीषा सिन्धा</p>
+<p>R V I 126, 1 and Gautamas are mentioned</p>
+<p>वधि क्षियतो भाव्यस्य । यो मे सहस्रममिमीत सवानतूर्तो राजा श्रव ‡ The depraved, base, of low colour, the cervile</p>
+<p>इच्छमान ॥' king Chitra and others on or near the people, without renown, men without religious</p>
+<p>Sarasvatī, “चित्र इद्राजा राजका इदन्यके यके सरस्वतीमनु ।’ worship, the non sacrificers, the lawless, the</p>
+<p>R V VIII 21 18 haters of prayers, the Anindras, the Black</p>
+<p>7 Fortified cities, stone built cities, and non coloured —are some of the names given to those wild tribes of the aborigines (the Dasyus)</p>
+<p>fortifications are mentioned - mathbf{R}</p>
+<p>R V IV 30 20 “शतमश्मन्मयीना पुरामिन्द्रो व्यास्यत्। V 1133, 1 I 131, 4 VI 14,3 X,22,7,8 X 105,8</p>
+<p>दिवोदासाय दाशुषे॥" and again in X 101 8 "पुर § Jackals and foxes (Krostri, Lopāsa), wolves</p>
+<p>कुणुध्वमायसी ।” (Vrika), Lions (Simha), boars (Varāha) &amp;c,</p>
+<p>‡ All these statements are made on the hymns R V X 28 4 I 116 16, X 28 4 VIII 66 10 scattered throughout the Rik Samhitā ¶ R V. VI 75 “जीमूतस्येव भवति प्रतीक यद्वमीं यातिसमदामुपस्थे। अनाविद्धया तन्वा जय त्व स त्वा वर्मणो महिमाषिपतुं।” * * The hymn praises the armour,bow and arrow, the war chariot, the skilledcharioteer, and the strong h</p>
+<p>Vide, for instance (III 33)</p>
+<p>Vide (I 90, 1)</p>
+<p>Vide ( V 53,9 )</p>
+<p>In R V IX, 112 The doctor in search of a shows the aspirations of the conquering Aryas patient is mentioned * * * रुत भिषक * *--- Baron or King, who cured an influential priest * leaders of society can be acquired only by dint of knowledge, uprightness and practical results or who accompanied a king in his expedition</p>
+<p>The physicians of the times soon distinguished His social status, under these circumstances, themselves Princes like Divod'āsa, * and baids could not but be high The season which and leaders of the tribe of the Anguas, admiushers in a new year's day, the time of plenty, of hilarity and festivity, was early personifiedas the god of health and of relief. The physinistered medicines and gloried in effecting cuics</p>
+<p>A skilled physician is distinctly defined cian was identified with the gods, he invoked as "one who lives in a place abounding with It is a special trait in the character of the medicinal plants, and who assiduously devotes ancient Aryas that they acted through them his time to the acquisition of knowledge'</p>
+<p>When they obtained success in a battle gods</p>
+<p>Thus growth of knowledge divided the functhey spoke of the prowess and triumph of them</p>
+<p>The followers of the tions of medical men</p>
+<p>When relief from disease was obtained, Indra</p>
+<p>As'vins were more surgeons than physicians the As'vins were praised Gods thus repre-</p>
+<p>The Bhisag † Anglias were more physicians sented social divisions and professions, the inthan surgeons The story of the As'vins is an fluence and action of which was focused in a hen-loom of the overline{A}_1 yans, S as they energized on sacrifice, and it is a significant fact that the As'vins were for some time excluded from a the banks of the Nile in Egypt or on the shores</p>
+<p>The medical profession share in a sacrifice + of the Giecian Aichipelago, when the physician or the surgeon afforded them relief and aid to this extent was considered to be inferior re-ligiously and socially But a profession, which</p>
+<p>The plains of the Punjāb, abounding in mediis pie-eminently useful and scientific, cannot cal Plants, I and surrounded by high mountains be ignored, though the whole priesthood be from which streams perpetually poured their opposed to it The As'vins were at length refreshing stores, varied climate, sturing avocaadmitted‡ to a share of sacrificial food—a fact tions of life, military expeditions planned and which undoubtedly discovers the progress which executed the means of luxury, abundance of the medical profession achieved in those days food, and the restraints of social customs ex- Such social elevation is an index of the power pressed by the sacrificial system -all these corwhich physicians or surgeons possessed, and tubuted to the development of the medical power under opposition from the religious</p>
+<p>We can present a chart to the profession * The sage Chyavana was restored to youth leader of the progress the Indian Aryans had made in the different branches of knowledge when he had grown old and was forsaken by</p>
+<p>R V I 117, 13 “युव च्यवानमश्विना everybody</p>
+<p>* In (I 112, 14) the As'vins are said to जरन्त पुनर्युवान चक्रथु शचीभि ।" Also R V V 74 5 have aided an Aryan prince called Divodāsa in † The hymns of the As'vins in which the overcoming an abouginal prince called Shambara</p>
+<p>The As'vins could have afforded him only Ashvins are mentioned, do not only illustrate the statements we have made, but throw a surgical aid, when Divodasa was actually in the battle field special light of the history of surgery and medi</p>
+<p>Read in this connection (X 97, 6) of the cine especially in connection with the religious</p>
+<p>"Yatraus'adhih samıgmata rāja-</p>
+<p>Rık-Samhıtā feeling of the age nah samitaviva i vipiah sa uchyaté bhisag raks'o- ‡ The story of As'vins replacing the head hāmıvachatánah" I The whole of this hymn is of Sacufice is always alluded to by teachers of important as it shows the importance attached</p>
+<p>Dhanvantari in his introductory Medicine to medical herbs and the knowledge the ancient lecture dwells on the importance of surgery,</p>
+<p>Aiyis possessed of them laying stress on the social elevation attained by</p>
+<p>] The Bhisag Atharvana of the tribe of Angisurgeons in the Vedic times</p>
+<p>"At one time,"</p>
+<p>ias distinctly states as follows -"Yasmaikiinoti says he, "surgeons were looked upon as unclean brāhmana stam rājan parayāması” and unfit to mix in respectable society, but the</p>
+<p>§ The story of the As'vins and of Æsculapius success gained by the As'vins in the case of have their counterpart in the mythology of the Yajna at once raised them in the estimation of</p>
+<p>Egyptians. all” (Vide Taittirīya Samhitā, VI 4-9 1 Satap</p>
+<p>¶ Bhisag Atharvana dwells at length on the</p>
+<p>Medicinal plants R V X 97 This hymn is Brāhman and Ait Br I 18) The As'vins have conferred an everlasting boon on the science of important for several reasons. In it a classisurgery In replacing the head of Sacrifice they fication of plants is attempted, both according received the As'vin libation to their external appearance as well as their</p>
+<p>Vide Sus'rut chap I. Sūtrasthāna medicinal virtues was artificially prepared, and a special appawhich surgeons and physicians cultivate-</p>
+<p>1 atus was constructed Being squeezed, and branches of knowledge which include a field of</p>
+<p>A particular process diluted, it was filtered research at once extensive and intricate</p>
+<p>The of squeezing* and filtering it enhanced its subtle action of food, water, and an upon the strength, imparted to it a taste, and created in intricate mechanism of the human body was it a sparkling appearance which moved the distinctly perceived by these early investigators and preparations, involving the use of a variety ancient Aiyas to shed tears of joy</p>
+<p>A vallety of medicaments, were made and administered of medicaments, + and then preparations are referred to by the Risis, the Vedic bards, on operations which necessitated an insight into physical nature, in her magnitude and subtlity, different occasions As time and means permit, and into human nature in its fickle variations the investigation of these medicaments; may</p>
+<p>The ancient As'vins and Bhi and infimities be taken up—an investigation that cannot fail to be of special interest at least to those whose sag Anguas accomplished their professional tasks in a way, and achieved imporant results</p>
+<p>We will illustrate this lot 15 cast 111 India statement by a quotation, perhaps of some in- Materia Medica could not but attract atten terest to an important section of society "I § tion at the earliest times The properties of dig this creeper, medically most powerful, by different vegetables,* which constitute the food of man could be easily noticed, and remember tions of Soma in its varieties and the apparatus</p>
+<p>Such knowledge, so far as essential to the used for preparing it-the filters, the vessels, and maintenance of his health and strength even reverberating furnace which produced musical when he is a savage hunter, is instinctively notes All these have a historical importance in</p>
+<p>Lower animals know instinctively connection with medicine acquired what constitutes then food and what is to be</p>
+<p>* Compare Sāmaveda Part II 1, 3 avoided as poisonous They also know what</p>
+<p>All wise (divinity), source of nourishment, the gives them relief when their stomachs achestreams of Juice which are extracted from thy Thus Materia Medica, however elementary, is putified essence, and which are desirous of union a necessity even in the earliest and simplest with the saciificial viands, flow down with the stage of civilization But the Indian Aiyas at celerity of horses, just broken loose from their the time, of which we are writing, had made a trammels, our fingers have repeatedly manifested great progress The properties of water + were a desire to handle the sweet distilled juice which</p>
+<p>The national beverage, the celeswell-known is stiained, clear through goat's hair stiainer and tial dunk, the punce of vegetables, the Somat the receiving vessel The Moon plant juice de scends into the liquid receiving ocean, the womb * "गोमिर्यंव न चर्ट्रषत् ।" (I, 23, 15)। "दाधार क्षेममोको of the gonuine spirit with alacrity that the new नरण्वो यवो न पको जेता जनानाम ।” (I 66 2)। “त ते यव calved cows return to their houses (Stevenson) यथा गोभि स्वादुमकर्म श्रीणन्त ।'। (1-2-3)। &amp;c mention</p>
+<p>7 Vide Rik Samhitā (I 24, 9) yava “स सोम आमिश्ठतम सुतो भूद्यसिन्पक्ति पच्यते सति</p>
+<p>The following धाना 1" (I 29, 4) 1 mentions dhana "प्राण्वते ते चरुमा in which one hundred and one thousand medica करम हरिवते हर्यश्वाय धाना ।" speaks of apupa and ments are mentioned, is remarkable</p>
+<p>"Shatante rājan bhisajah sahasramurvī gabhīrā sumatis'te dhana “वृक्ष पक फलमद्भीव धूनुहीन्द्र सपारण वसु।” phala or astu, i bādhasva dūre nirritim parāchaih kritam fuut “श न ओषधीवनिनो भवन्तु श नो रजसस्पतिरस्तु जिष्णु।”</p>
+<p>chidenah pra mumughayasmat " (III 45 4)। "ओषधी प्रतिमोद व पुष्पवती प्रसूबरा । अश्वा</p>
+<p>‡ Soma or the Moon plant (Sarcostema Vimi इव सजित्वरीवारुध पारयिष्णव ॥" (X 91 3)। "या फलिनीयाँ अफला अपुष्पा याश्च पुष्पिणी ।" (X 97 14)। speak of nalis) हारिद्रव which Prof Wilson wrongly calls</p>
+<p>Haritāla (1 50, 12) वीरुधामोषधीम् which Sāyana flowerless or cryptogamous plants and flowering or phanerogamous plants These distinctly show says 18 4151 or ambastá</p>
+<p>(Stephania Herandi the advancement of the times I am speaking of folia) पर्ण oi पलाश (Butea Frondosa) अश्वत्था</p>
+<p>(Ficus Religiosa) X 97 अरणि (Premna Spinosa) † The properties of water are often mentioned</p>
+<p>The Atharvaveda mentions a number of plants by the Risis and they speak even of medicinal and their uses in medicine Thus under its herbs growing in water See in this connection proper head hereafter (I 23, 19) of the Rik-Samhitä "Apsvam taia</p>
+<p>§ Vide of the Rik Samhitā (X 145, I ) Imām mritampsu bhesajamapāmuta prashastayedevā khanāmyos'adhım vii udham balavattamām i yayā bhavata vajinah”</p>
+<p>sapatnım bădhate yayā samvındate patım i Üttā- ‡ The whole of the ninth Mandala of the Rik napaine subhage devajute sahasvuti i sopatnim Samhitā teems with description of the prepara me paiā nharmapatnim me kėvalam kuru "</p>
+<p>to possess disinfectant power Curious flowerwhich (she) puts down a 11val mistress, and plants were grown in a garden surrounding a by which she obtains power over her husband dwelling house, and pleasant foot-paths were Oh creeper, that hast its leaves turned upwards (and exposed to the Sun)" The anconstructed</p>
+<p>The hymn in plaise of the tutelary god of a house* as such discovers that cient Arya, at least the opulent warnon who then sanitary arrangements were not inferior lived in a castle of his own and ruled over his to those of our houses Nourishing food and vassals and seifs, mained more than one wife pleasant breezes are often mentioned in the Blessed with luxuious ease and naturally jeal-</p>
+<p>Rik-samhita The properties of milk, curds, ous of one another, they adopted the means of obtaining exclusive power over them common butter, clarified butter, and the preparations of milk in which Soma juice was put, were well</p>
+<p>The aid of the physician was called husband</p>
+<p>Lnown</p>
+<p>He recommended a vegetable preparation which perhaps produced a fieshet in the cheeks,</p>
+<p>The basis of their system of Pathology was created a tendency to that ease of body which the theory of the three humours, correspondproduces dimples in the cheeks, and a smoothing to the three powerful natural agents ness of skin and enriches the whole system</p>
+<p>The sun't which glows intensely in India and with a grace at once attractive and overpowerhelps those secretion, which produce activity,</p>
+<p>The medicament is specified</p>
+<p>It had its ing hilarity and cheerfulness, is the deity which pre-leaves turned upwards, possessed a pleasant sides over Pitta, which, when in excess, causes taste, and was obtained from below the ground depression and disease The waters § or their When it is considered that agriculture had derty presides over all the watery secretions made great progress, that nice articles of food phlegmatic in their nature, and An T is the were cultivated, and dainties were preparedand that ladies of the zenana would think of</p>
+<p>* Vide the hymn of the Västospati medical preparations for enhancing their beauty</p>
+<p>1 The Three humours —the three disturbing and fascinations, the conclusion-that Mateelements in the human body are alluded to in - 11a Medica had made sufficient progress at</p>
+<p>त्रिनों अश्विना दिव्यानि भेषजा त्रि पाथिवानि त्रिरु दत्तगदभ्य । least four thousand years before the Christian</p>
+<p>ओमान शयोर्भमकाय सूनने त्रिधातु शर्म वहत शुभरपती॥” B V ela-can be wallanted</p>
+<p>1 34,6 Here the त्रिधातु झर्म वहन 1s put by siyan र The Surgeons, the representatives of the thus - त्रिधातु - वातपित्त श्रेष्मधातुत्रयशमनविषय सुख वहत । power of the Ashvins, were much esteemed</p>
+<p>The As'vins are connected strangely enough with Surgery could not be neglected</p>
+<p>In war legs a vallety of three acts three over</p>
+<p>R V I 34 were sometimes broken, and iron-legs* were</p>
+<p>1 The sun who illuminates the atmosphere and</p>
+<p>Eyest were plucked off or injured assumed all the regions of the earth, whose golden arms and the surgeons artificially helped the warnon are stretched out to bless and infuse energy into -surgeons who extracted the shafts of arrows all creatures R V II 38 2 ‘विश्वस्य हि श्रष्टये देव lodged in the body and diessed wounds which</p>
+<p>जन्व प्रबाहवा पृथुपाणि सिसति। आपश्चिदस्य व्रत आनिजुमा the ancient Aryas dreaded much, because be-</p>
+<p>अथ चिद्वातो रमते परिज्मन् ॥" Then again he impells fore they went to war, they donned coats of the four footed and the two footed to their avomail, culasses, and helmets cations and rouses each moving thing</p>
+<p>He 1s Therapeutics, hygiene and the general printhe lord of the vivifying power, Pūshah, the ciples of sanitation were understood</p>
+<p>Attention</p>
+<p>Nourisher Rigveda (IV 53, 3) to dietetics was paid</p>
+<p>Water t was considered</p>
+<p>“आ प्रा रजासि दिव्यानि पार्थिवा श्लोक देव कुणुते स्वाय धर्मणे। * Vide Rik Samhitā (I, 116, 15) where Aya-</p>
+<p>प्रबाहू अस्राक्सविता सवीमनि निवेशयन्प्रसुवन्नक्तभिर्जगत् ॥ * * sīm janghām or iron leg as given by the As'vins</p>
+<p>बृहत्सुम्न प्रमवीता निवेशनो जगत स्थातुरुभयस्य यो वशी । स नो is mentioned</p>
+<p>देव सविता इामें यच्छन् ॥” R V I 81, 2 I 124, 1</p>
+<p>§ The Apas with the God Varuna presiding f Vide Rik Samhitā (I 116, 16), where the over the oceans into which all the invers flow is following occurs “Tasmā aks'ī nāsatyā vichaks'a ādhattam dasrā bhis'ajavanarvan "</p>
+<p>sung in vii 49 2 and the three viz Agni Vāta and Varuna are thus put together in I 161 14 † Vide Rik Samhitā (X 9, 1) where the</p>
+<p>“दिवा यान्ति मरुतो भूम्याग्निरय वातो अन्तरिक्षेण याति । अद्भिर्याति</p>
+<p>“Āpo hi sthā may following deserve attention</p>
+<p>यरुण समुद्रैर्यु॰मां इच्छन्त रावसो नपात ॥” obhuvastāna ūrje dadhātana mahe ranāya chae'- are, yo vah shivatamo rasastasya bhājayate-</p>
+<p>¶ Hurricanes, storm waves, arched squalls, hanah, ushatırıva mātarah "</p>
+<p>whirlwinds, water spouts, the aspects of the derty of all the an that circulates in the lungs, the heart, " the stomach, the intestines,+</p>
+<p>Rāja-Yaksmā* or consumption, the kidneys, and the other viscera ‡ He human body difficult labour, the throwing off of after-buth, necessarily knew these parts, the knowledge indigestion, and general debility ;--all these of which he esteemed He speaks of his heart mentioned in the Rik-Samhitā show that the and of his other organs specially as affected general punciples of pathology could not but by good weather, § appreciates the influence of food upon his system, discriminates the be known power of heat in causing digestion, suspects The ancient-overline{mathbf{A}}_1 ya possessed a kind of knowthat vitality or life and pulsations are inseparledge of § Anatomy, and Physiology ¶ He killably connected ed the lower animals for his food, and, therefore, was able to distinguish || between the</p>
+<p>Thus the physician of the times possessed at least an elementary, if not an advenced Atomsphere in its disturbed condition, polar cur knowledge of the processes of digestion, and the rents, the trade winds, and the Monsoons its cuculation of gases generated in the human aspects in an undistuibed condition could not but system, and of the properties and functions of attract the attention of the Vedic Aryas</p>
+<p>Vāyu flesh, fat, muscles, tendons, ligaments and carand the Maruts, have several hymns alloted to tilages</p>
+<p>If this much be not admitted, such them in the Rik Samhitā Observing that in a hymns as describe the treatment of Rajastorm, the trees are rent, roaling thunder is</p>
+<p>Yaksmā could not be interpreted adequately heard and flashes of lightning are seen, in short,</p>
+<p>While positive knowledge of medicaments, and observing the fearful phenomenon which almost of human mechanism, as affected by nature appears to quake the mountains, the earth, or and its influence, was assiduously acquired and the Universe, as it were, the Arya exclaimed used by a physician, and while the surgeon “वपन्ति मरुतो मिह प्रवेपयन्ति पर्वतान् । यद्याम यान्ति वायुभि ।”</p>
+<p>used his instruments and afforded relief, the (R V VIII 7, 4) “विचिन्वन्ति वनस्पतीन्।” I 64 7 super-human¶ means were adopted in cases "सिहा इव नानदति" 1 64-8 "भयन्ते विश्वा भुवना मङ</p>
+<p>यकृत &amp;c as referred to in this hymn verify the</p>
+<p>* * * मरुद्ध VIII 7, 4 दभ्य ” 1-85, 8 वज्रहस्तै assertion above made While when there is calm the winds at regular</p>
+<p>* R. V v1 53, 8</p>
+<p>“तया समस्य हृदय मारिख किकिरा intervals (Monsoons) distribute rain clouds over</p>
+<p>For I" With that penetrate and tear the heart the world, watering the earth and aveiting heat, he said -- "उदीरयथा मरुत समुद्रतो यूय दृष्टि वर्षयय ।"</p>
+<p>of every such man * * * V 55, 5</p>
+<p>1 Jathara, udara, and kuks'r, refer to the all * Rāja yaksmā has a whole hymn devoted to mentary canal (stomach, intestines &amp;c) e g mathbf{R}</p>
+<p>V III 36 8 “हूदा इव कुक्षय सोमधाना।” VIII 1, 23 1t ge 163, in addition to others, in which the diffe rent organs of the human body are referred to</p>
+<p>“सरोन प्रास्युदरम्।” III 35 6 “दधिष्वेम जठर इन्दुमिन्द्र।” T In connection with delivery, see X 172</p>
+<p>‡ Let Vishnu developed the uterus (womb) and ‡ Amivah is the general name for disease, but</p>
+<p>Twastā, the distinction of sex &amp;c The whole of in several places it means indigestion and gene this hymn is so interesting so for as the theory of 1al nervous debility generation in general goes, that I quote it X 184</p>
+<p>“विष्णुर्योनि कल्पयतु त्वष्टा रूपाणि पिरातु । आसिञ्चतु प्रजाप- § When a reference of such a nature is made to the Rigveda the reader will understand that I</p>
+<p>तिर्धाता गर्भ दधातु ते ॥ १ ॥ गर्भ धेहि सिनीवालि गर्भ धेहि am not referring to a treatise on Descriptive of</p>
+<p>सरस्वति । गर्भ ते अश्विनौ देवावाधत्ता पुष्करस्रजा ॥ २ ॥ हिरण्यची Surgical Anatomy, noi to Physiology, Practical</p>
+<p>अरणीय निर्मन्थतो अश्विना। तते गर्भ इवामहे दशमे मासि and Theoretical, as are now taught in Medical</p>
+<p>सूतवे ॥ ३ ॥”</p>
+<p>When the Risi refere to the viscela of schools the body or to the function of the inspired air, he</p>
+<p>§ "Let Vāta, the wind, waft to his healing, does it in conformity with the general advance salutary, and auspicious, to our heart, May he ment of the age he lives in and is not expected prolong our lives 2, and Wind thou ait our to enter into details in his hymns father, our brother, and our friend, cause us to ¶ X 16 3 4 5 6 7</p>
+<p>Here the panchabhou-</p>
+<p>3 From the treasure of immortality which live tika origin of the human body is distinctly un is deposited yonder in thy house, O Vāta, give derstood, when the Risi addresses Agni, and us to live" R V X 186 says, "let his eye go to the sun, his breath to the wind, and to the sky and to earth according</p>
+<p>“वात आवातु मेषज शम्भुमयोभुनो हृदे।प्रण आयूषि तारिषत्॥१॥ to the nature of the several parts (of his body)</p>
+<p>उत वात पितासि न उत भ्रातोत न सखा। स नो जीवातवे कृथि॥२॥ and to the waters &amp;c "</p>
+<p>यददो वात ते गृहे मृतस्य निधिहित । ततो नो धेहि जीवसे ॥३॥” || R V X 163 छुबुक, मस्तिष्क, कीकसा, आत्र, गुद,</p>
+<p>¶ Agnı, Soma, Indra, Sūrya, Varuna, Vāyu, devotion, and then faith, performed then sacu-</p>
+<p>Initated teelings were assuagwhen required ed, fears were allayed, the power of evil spintsk fices themselves, because they were bards whose was checked or averted, and the peace of mind minds were stimed up by the circumstances was secured by means of incantations or by the of invasion and whose energies were called out</p>
+<p>What was sought by the invasion was accominvocations of their gods, who perpetually dwelt plished in the saciificial alter in the sanctum</p>
+<p>The cause ceased to operate</p>
+<p>The</p>
+<p>Aryas ceased to energize Society stagnited The period of the Biahamavadins is the</p>
+<p>Luxury and erse came in the place of energy peniod of prosperity, the gratifying effect of and agitation The warnors now knew noth which was enhanced by the feeling of triumph ing beyond hunting and sporting This was which the Risis had achieved over the aborigithe opportunity for those who cultivated intel-</p>
+<p>Small kingdoms were formed nes of India lectual pursuits</p>
+<p>Lambda priest hood came into wannors followed by them retainers marched</p>
+<p>The Brahmanas were separated existence in goigeous processions, and paraded then pofrom the Ksatriyas—the first signs of a conflict wer the prestige of the Aryas was establishbetween the two being apparent even in these ed they came in possession of so much wealth early times</p>
+<p>The Vais'yās formed in one sense that they lost the balance of then minds the proletariat</p>
+<p>The Sūdias were not includ- Intoxicated with success, and influenced by the ed in this society they were mere slaves</p>
+<p>Such a social constitution is sketched out in feeling of triumph which their intellectual, the Antareya Biāhmana moral, and material superiority to the aborigines fostered they began to perform sacrifices,</p>
+<p>‘विश्वरूपमवरुन्ध आत्मने च यजमानाय च।” He obtains for himself and the sacrificer every form Ait Br being under the influence of the religious no-</p>
+<p>“सपला विजिति विजयते य एव वेद ।” He who has such tions entertained and developed by the Risis, who attributed all then success, all then hapknowledge obtains victory, destroying all his enemies piness, and all they possessed to their gods and</p>
+<p>“प्राणान् यजमाने द्धाति । प्रजा च वाच च यजमाने दधाति । पश् to the means of pacifying and propinating</p>
+<p>न्यजमाने दंधाति । वृष्टिमन्नाच यजमाने दंधाति ।” Thus he puts them-their +sacrifices-and who, led by their vital airs in the sacrificer, he puts offspring and speech in the sacrificer He puts cattle dc Ait Br the Maruts, As'vins, and the other major deities</p>
+<p>“स्वस्त्येव होतोन्मुच्यते सर्वायु सवायुत्वाय।” The Holar of the Rigveda are often invoked in cases of death enjoys happiness (clears himself from all guilt) sickness, despair, attacks from the Dasyus and and attains the full length of his life "प्रजया पदा the wild animals The minor deities, Agnãeyī Va-</p>
+<p>मिर्य एव वेद।" He, who has such knowledge, is runānī, Rākā, Sınīvālı and Gangā are supplicated blessed with childern and cattle in cases of difficult labour, for progeny, and in pre</p>
+<p>"Indra thus became by means of this great in gnancy Vide II 32, X 184, 2 V 42, 12 augurating ceremony possessed of the power of obtaining anything wished for, as has been only * Evil spirit, &amp;c Vide X 87 (Rifer X 118 the prerogative of Piajāpati He won in all the रक्षोहा X 145. सपलिबाधन X 161 राजयक्ष्मझ X 162 various ways all possible conquests ind won all गर्भसस्रावे X 163 यक्ष्मझ X, 164, दु खझ X 165, कपो people " तोपहतौ प्रायश्चित्त । X 166 सपलघ</p>
+<p>“स य इच्छेदेत्रवित्क्षत्रियमय सर्वो चितीर्जयेताय सर्वान्लोका † “सर्वमायुरेति य एव विद्वानुष्णिहौ कुरुते।” He who ha-</p>
+<p>न्विन्देताय सर्वेषा राज्ञा श्रेष्ठथमप्रतिष्ठा परमता गच्छेय साम्राज्य ving used a knowledge uses the ten Uşnihas ar</p>
+<p>भौज्य स्वाराज्य वेराज्य पारमे8थ राज्य माहाराज्यमाधिपत्यमय rives at the age (of 100 years) Ait Br 1 5</p>
+<p>ममन्तपर्यायी स्यात्मार्वभौम सार्वायुप आन्तादापरार्धात्प्रथिव्येसमुद्रपर्यन्ताया एकराठिति * *।” ऐ बा ८ १५. “त्रिष्टुमौ भवत सेन्द्रियत्वाय।” “These verses are in</p>
+<p>With this ceremony Udamaya, the son of the Tristubha Metre, that the sacrificed may acq</p>
+<p>Atri, inaugurated Anga who went conquering uire the properties of Indra (vigour and strength)</p>
+<p>everywhere Ait Br I 22</p>
+<p>“एतेन ह वा ऐन्द्रेण महाभिषेकेणोडमय आत्रेयोऽङ्गमभिषिषेच "He who wishes for long life should repeat a</p>
+<p>तसाइड समन्त मवत पृथिवी जयन्परीयायाश्वेन च मेध्येनेजे।" hundred Verses" * * Secures to the sacrificer</p>
+<p>ऐ बा ८ २२ his full age, his (mental and bodily) powers and</p>
+<p>Tura, the son of Kavasha, inaugurated with his senses " Ait B II 17 the great ceremony, went conquering the earth up to its ends “आगन्देव इत्यन्वाहागतो हि स तर्हि भवत्यतुभिर्वर्धतु ।” The</p>
+<p>“पतेन ह वा ऐन्द्रण महाभिषेकेण तुर कावषेयो जनमेजय Hotar repeats, bar{a}gan deva (IV 53-7) "May the</p>
+<p>पारिक्षितमभिषिषेच तसादु जनमेजय पारिक्षित समन्त सर्वत. divine Savitā come with the seasons.” Ait. Br</p>
+<p>* * ।” ऐ बा ८ २१ dins believed that the performance of sacrifices Some overline{A}_1 yas had even now retained a love of adventure, and others carefully cultivated secured them health and wealth, they did not</p>
+<p>But opulence, the means of luxury, then land neglect the practical means A careful perusal and general prosperity afforded the Aryas an of the Biāhmana literature including the Aitaopportunity of making observations To us,</p>
+<p>1eya, Taittiiiya, Shatapatha, Gopatha and Tānthis side of their activity is interesting and imdya, discovers that real practical means were portant Settled in the valleys of the livers carefully adopted, and some sacrificial legends of the Punjab, and on the banks of the lower to justify them and to intionalize them were Indus and at the foot and on the slopes of the nativated An explanation is considered to Hımālayās between Peshāvai and Jālandhai, be rational when it satisfies the ideal a nation and having penetrated to some of the casis of has before it, whether the ideal is correct or not the Rajputānā deseit, the Biahmavādins ocit does not matter The Romans acted against cupied an extent of country, which afforded the means for the observation of climate, its chanthen traditions and then established polity, ges, the valiations of weather, the fauna and because then ideal of an empire was somehow the flora* of plans and mountains, the influsatisfied The ideal which the Ai yas of this period ence of water upon health, and the metals and had, was not many-sided They simply enjoyed minerals† that could be used in common life</p>
+<p>This was intionalized and spiritualized this life They always apprehended that they might away by connecting it and merging it into a vailose what they possessed-then fertile lands iety of complicated sacrifices Thus the sacrifice and settlements of them health</p>
+<p>Where special in its vallety ind complexity was co extensive anxiety for health exists, there the medical with the life of the Aiyas, who yet cherished</p>
+<p>While the Biahmavāprofession is encouraged the glory of then past and aspired after maintaining it in the future The sacrificial ground</p>
+<p>गुग्गुलु १ २८ ऐ बा Vide Ait Br II, 1 Here was a place of expressing their feelings and inthe Khadır, the Bılva, and the Palasa are dulging in their aspirations In the form of described In connection with Palasa it is said sacrificial dicta, legends and explanations, they here —As regards the Yūpa made of pilasa wood indicated to the assembly of intellectual leaders, ( there is further to be remarked ) that the Palasa and of wannors, the results of them observais the womb of all trees Thence they speak on occount of the Palāsam tions, as yet not systematized, as yet not generalized into principles, but directly connected (foliage) of the Palasa trees, of the Palasam with relief in special cases When Bhāradvājas, (foliage) of this or that the (i e they call the fohage of every tree Palāsam )</p>
+<p>Budilas, Shyāpainas energized, and devoted The Oleander, Ait Br II 6 Turmeric -Ait then whole life, if not more lives than one, to Br) III 7 the acquisition of knowledge and power over T सीस lead, Atharva Veda I 16 मणि Jewel A nature or man, when the As'vins or them V I 29 सुवर्णम् gold A V 1 55 हिरण्य A V 1 followers, the surgeons, though not required to extract the shafts of warmons, attended the 55 जहिंद A V II</p>
+<p>This is a precious stone which is called सहस्रवीर्थ, विश्वभेषज विषम् (A V IV luxuious ladies in their zenanas, and assisted 6 and A V IV 7 ) in these two hymns the them at the bith of a child, when the physicipoison referred to in the first is mineral and in ans were essential to give relief in cases of the second is vegetable ज्ञाख coral IV 10 पार्थिवानि diopsy oi dyspepsia-diseases perhaps insepai- रजासि VI 26 प्रतिसारो मणि । स्नावत्यो मणि VIII 5 able from the social condition which prosperity वरणो मणि X 3 हिरण्यस्रगय मणि X 6 मणिराग X, 6 and when Nārada vehemently produces, निधि a mine, occurs in several hymns, वस occurs pleached and protested against indolence,* and in several hymns fetur XIX 26 27 want of exercise in the open air, and the con- मणि क्षत्रस्य वर्धन XIX 28, 30 आैदुम्बरो मणि IX 31 sequences which indolence and luxury engender, जङ्गिड XIX 34, 35 सैन्धव XIX 38 दर्णामहा मणि the conclusion is-Medicine and Surgery could XIX. 36 not be neglected We will categorically pres- “अस्मिन्मणावेकशत नीर्याणि सहस्र प्राणा ” XIX, 40 mathbf{The} ent the results of the observations made by study of the Atharva Veda is of special importance the Biahmavädins in connection with Indian Medicine</p>
+<p>The above</p>
+<p>Materia Medica—During the Risi-period, imperfect list includes some of minerals, and metals mentioned in the Atharya Samhitā</p>
+<p>Vide Ant Br VII 13</p>
+<p>The method of anatomical investigation the general outlines of medicine and surgery was changed Meterials for comparison were wcie perceived, and necessitiated by the circum-</p>
+<p>The puncipal anatomicul brought together struces in which the Risi was placed, he adparts of the human body and of the lower aniapted organic and morganic preparations or mals are described, and the foundation of surgical operations to them Prosperity affordcomparative Anatomy was hud It may aped leisure and means, and these resulted in an pear to be of little or no importance to the enlarged observation of nature and an extenrender that the ancient Aryas possessed a little sive application of the medical and surgical elementery knowledge of Anatomy But hisprinciples tory notices with pleasure the struggles of man in observing, recording, and generalizing When they folled away in splendid carriages</p>
+<p>The Artareya Brāhmana natural phenomena</p>
+<p>A surgeon was a necesan accident occurred</p>
+<p>Surgery was in one sense divided accordcommends the scientific Aiya who demonstratsity ing as the followers of the As'vins treated eithed a correct division of a sacrificial animal*</p>
+<p>Physiology received + a new impulse from ogress in Anatomy The gastric fire or the</p>
+<p>Thus pure surgeons ei man oi a lowei inimal were distinguished from veterinary surgeons progress in Anatomy Surgical instrumentology was developed defied power of digestion in priticular is monsaw or a probe appears to be used In dressing tioned in connection with moderal knowledge wounds, honey appears to have been used</p>
+<p>The action of electricity § in the form of a But the department of Materia Medica seems lightning was particularly observed and applito have made a special progress</p>
+<p>Medicinal</p>
+<p>When embryology I had made a start by wines, to be distinguished from that intoxicathe minute observation of the development of ting beverage which was national and taken the child || in the womb, when it was known on all occasions, were administered</p>
+<p>A process</p>
+<p>* Vide Ait Br VII I for the different parts of preparing Soma without any fermentation"</p>
+<p>of the sacrificial animal amongst the priests was discovered, and the discovery is mentioned</p>
+<p>There was a particular way of dividing the in terms of commendation in the Aitareya organs &amp; visceia, this process was kept a societ</p>
+<p>This is an important historical Biāhmana</p>
+<p>Also notice the names, मस्तिष्क, जीकसा, वैकन, झोम,</p>
+<p>To know the conditions of fermentation, fact</p>
+<p>Ait Bi I 2 जराय, उत्त II 12 मेद which Siyana to be able to check them so as to prevent it, says 1s Vapā or the omentum सेवनी the medi in to be aware of the effects of fermented drinks, raphe of the perineum -III 37 and to value unfermented beverages-all these indicate a considerable scientifie progress</p>
+<p>The</p>
+<p>Occasional references to the function of the properties of special vegetables were investidiffement parts Ait Bi II 22 lho ghurma gated Substitutes for such dunks as the coremony</p>
+<p>The Vital Airs II 4 The process of Soma were discovered generation and the stiges of the developments of the focius T 2 Aphasia explained II 23</p>
+<p>The</p>
+<p>"He then said (invented) the method of</p>
+<p>Vapā oblation II 14 The same refers to the direct preparation of the Soma juice (anjahsava)</p>
+<p>several parts of the human body without intermediate fermentation after it is</p>
+<p>Vyāna or air circuliting in the body which in squeezed, ond carned it out under recital of the the later Sanskrit Medical works is said to pass four verses (1, 28, 5-8)"</p>
+<p>through the Dhamanis (from dhmā to blow) is “अथ हैत ग्रुन ग्रेपोऽअ सव an idea common to the western and eastein यचिदि त्व गृहे गृह इति।” ऐ बा ७, १७</p>
+<p>Medicine of early times This way of enjoying the Soma juice (by means</p>
+<p>† Vide the Taittinga Brāhmana (VIII 9 171) of a substitute) was told by Rāma Mārgaveya to where Agni, fire is identified with ill gods and by Vis'vantara, the son of Susadman means of all gods one is said to medicate another</p>
+<p>The king then after having been told it, said "we give thee</p>
+<p>§ Vide the Altareya Blahmana (VIII 28), a thousand cows, O Brāhmana Ait Br VII 34 on the subject of lightning, its appearance and In connection with this Vido VII 32 "where disappearance the symbolical meaning of the fruits of the</p>
+<p>Vide the Aitareya Brāhmana (II 32), (III Udumbara, As'vattha and Plaksha trees and</p>
+<p>2), (III 3) and (III 6) what implements are required for this guasi Soma</p>
+<p>"Because the embryos are lying in the womb feast of the king" are referred to with their heads turned downwards and thus “तमेवमेत भक्ष प्रोवाच रामो मार्गवेयो विश्वन्तराय सौषद्मनाय they are born (the head first coming out of the तसिन्होवाच प्रोक्ते सहस्रमु ह बाह्यण तुभ्य दद्म ।” ऐ बा ७, ३४ womb) that the eye is first formed in the human body, attracted attention and their scope was enlarged, and that the progressive processes from concep-</p>
+<p>Botany* was particularly studied The Vegetation of the slopes of the Himālayas in the provtion to generation are referred incidentally, we cannot but admine the energy and the insight inces of the upper Madia and Kurus could not but be so luxurant and present such a variety that of the ancient Aiyas botany or rather the properties + of vegetables Now the origin of mountain* or the even and constituting the local flora necessarily attracted uneven surface is explained scientifically, and attention, and being particularly observed, now the different + seasons of the year are desthen knowledge materially contributed to the</p>
+<p>The progress of these sciences does cribed success of a physician The seed, its developnot astonish a scientific historian, because the ment into a spiout, its ascending and descending social conditions necessitiated more knowledge axis or rather the ascending and descending The catalogue of general diseases is large—the growth peculiar to parts of tree, ‡ and such diseases being such as abundance of food, intrees as conduced to the salubrity of a locality§ dolent life, and unusual intercourse produce and aggravate Dropsy, ‡ jaundice, excessive</p>
+<p>Vide Taittiriya Brāhmana (II 5, 6, 4,) The agony S or uneasiness of the system, the diseases original is—yatte sujäte himavatsu bhesajam of the spleen, of the han, different kinds of</p>
+<p>† राज । २, ४ । Cannabis Sativa? itches,¶ white leprosy,∥ piemature grey han,</p>
+<p>“अघदिष्टा देवजाता वीरुच्छपथयोपनी।” अ वे २, ७ Pamunnatural discharges and dieams, and the cum Dactylon? consequent debility and consumption --such</p>
+<p>“बभ्रोरजुनकाण्डस्य यवस्य ते पलाल्या तिलस्य तिलपिक्थ्या ।’ अ general diseases naturally resulted in the</p>
+<p>ने २, ८ Sesamum oriental and Indian Bailey development of the medical profession</p>
+<p>Scien-</p>
+<p>दशनृक्ष मुख्रेम रक्षसो याह्या ।'' अ वे २,९ + * * In tific physicians and anatomists undertook the this hymn the celebrated Dasamūlas are alluded to investigation of special branches</p>
+<p>Hygiene,** medical specialities, ++ sanitation # necessarily</p>
+<p>“श नो देवी पृश्चिपर्ण्न श * * *” अ वे २,२५</p>
+<p>Hermionitis Cordifolid?</p>
+<p>Because the embryos have their hold</p>
+<p>"पाठामिन्द्रो जलाषभेषजम्।" अ वे २,२७ Clyper Herandıfolia in the middle of the womb"</p>
+<p>"गमेदिमा कुमारी सह नो भगेन।" Chitoria Jernatea? “तसात्परान्त्रो गर्भा धीयन्ते परान्त्र सम्भवन्ति । * * तसान्मध्ये</p>
+<p>“इद हिरण्य गुग्गुल्वयेमोक्षो अधो भग ।” अ वे २, ३६ गर्भाधृता।” ऐ जा २ १०</p>
+<p>Bdøllium</p>
+<p>Vide the Aitareya Brāhmana (VI 35)</p>
+<p>“यथाश्वत्थ निरभनोऽन्तर्महत्यर्णवे।” अ वे 3 6 The cele</p>
+<p>Vide Taitīrīya samhitā (II 6, 1, 1)</p>
+<p>brated As'vattha 1 Read the well known story of Harischandra</p>
+<p>“आविपर्णा कामराल्यमिषु सङ्कल्पकुल्मलाम् ।” अ वे ३, ३५ attacked by dropsy Ait Br 7 15</p>
+<p>“एहि जीव त्रायमाण पर्वतस्यास्यक्षम् । विश्वेभिर्देवैर्दत्त परिधिर्जी हार १ २ Saccharam Sara</p>
+<p>वनायकम्।” अ वे ४,९</p>
+<p>Vide the Altareya Brāhmana (VII 15) on</p>
+<p>“रोहिण्यसि रोहण्यासचिछन्नस रोहिणी।” अ वे ४,१२ The</p>
+<p>Vide Taittiriya samhitā the subject of dropsy plant that unites the broken ends of bones, ulcers,</p>
+<p>Vide Taittirīya Brāhmana (III 9, (II 3, 5, 2)</p>
+<p>and wounds 19, 3) on the subject of अतिच्याधि</p>
+<p>Vide the same</p>
+<p>अपामार्ग अ वे ४ १७, १८, १९, २०, Achyranthes (II 6, 4, 3) on the subject of the spleen On</p>
+<p>Aspera? The medicinal virtues of this plant the subject of dreams and discharges, see Tandya require a special investigation Brāhmana (V 10, 2)</p>
+<p>‘‘त्वया पूर्वमथर्वाणो जझू रक्षास्योषधे।’’ अ वे ४, ३७ ¶ “रजनि रजय किलास पलित च यत्।” अ वे १,२३</p>
+<p>“यो गिरिष्वजायया वीरुधा बलवत्तम।” अ वे ५,४ “आसुरी चके प्रथमेद किलासमेषजमिद किलासनाशनम्।” अ वे</p>
+<p>“सुपर्णस्त्वान्ववित्सूकरस्त्वास्वनन्नसा।” अ वे ५,१४ etc १ २४ Sinapis Racemosa</p>
+<p>“इय वीरुन्मधुजाता मधुना त्वा</p>
+<p>Vide Aitareya Brāhmana (VII 31) खनामसि।" अ वे १ ३४</p>
+<p>The roots of Abrus</p>
+<p>"Oh Breath who goest in (my body) keep Pterocal pus in (my body) the breath" Ait Br II 31 || Go away become infested with leprosy thou</p>
+<p>They cure a sick person by means of medica who hast murdered my speech-"अपेहालसो भ्यों मे ments, taken from the vegetable kingdom</p>
+<p>The वाचमवधी ।” ऐ बा ६ ३२.</p>
+<p>king Soma belongs to herbs, all the vegetable ** See on the subject of hygiene, Tyittiriya medicaments following the king Soma when Brāhmana (II 5, 8, 6)</p>
+<p>being bought †† Vide Taittiriya Brāhmana (I, 8, 6, 6) tt Vide the same (II 4, 1 8) The original</p>
+<p>“* * * औषधो वै सोमो राजौषधिभिस्त भिषज्यन्ति । य 1s—vāta avāt bhesajam</p>
+<p>भिषज्यन्ति सोममेव राजान कीयमाणमनु * * *"ऐ बा ३, ४० were characterized as sacred The exclamation-</p>
+<p>The Aryas had invaded India, had settled in it, and had developed those phases of civili- "Oh an, blow as a medicinal breeze and thou art indeed all medicine"*-are the essence of zation which are inseparable from continued and undistuibed prosperity what is now known as sanitation, sanitation</p>
+<p>The period of the</p>
+<p>Achāryas who followed the Rishis and the Biaagain was not divorced from correct and careful appreciation of the general principles of hmavādıns is the Augustan age of the Aiyan hygiene ----particulai food, such as the flesh of predominance in India</p>
+<p>The Aryas, who had alleady shown indomitable courage, and great sheep in a certain condition, preparations of perseverence, who had explored deserts and milk, and attention to nutrient properties But mountain-recesses, and who had turned the the prayer, "oh waters, I seek a medicine from channels of nivers,* succeeded in establishing</p>
+<p>And the fact—that kingdoms of their own</p>
+<p>A many-sided activity surgeonst travelled from place to place, dressing wounds, giving advice, and distributing was the necessary consequence—an activity which was specially provoked by the opposition medicines-shows that the medical profession of the aspiring non-Aryas, + half-Aryas or Aryas of the time of which I am writing was systemof mixed blood and Aryanized non-Aryas atized and its usefulness as a distinct and honorable section of society was recognized party consisting of all these classes had come The influence of the mind on general health into existence, and the prominent men had alor its power to afford relief was carefully ready acquired political ascendency Constantnoticed and psychological medicine was devely attacked by these classes who had been</p>
+<p>Incantations and amulets¶ were utiloped § persecuted into forests, and who had begun to</p>
+<p>Poisons were given to cause death and think for themselvest and to attempt an orgalized nization of their own, thieatening a dismemprobably forensic medicine was a necessity berment of the Aryan polity by civil disson- All these facts show that abundant materials sions, and scatterd in all parts of India betin different departments of knowledge were accumulated, that the observations on which ween the Indus, the Vindhyā mountains, the the statement and record of the materials were</p>
+<p>Hımālayas and the Rājmahāl hills, &amp; the genubased, were correct and careful and that the ine Aiyas could not but be compelled to ener- Aıyan community appreciated scientific re-g170</p>
+<p>They planned expedition into Southern</p>
+<p>The further development of which is search</p>
+<p>India¶ and established colonies at Maduiā, and to be marked in the Achārya period</p>
+<p>Thus the focus of observaperhaps in Ceylon tion was enlarged</p>
+<p>The conception of large "The reason, that he should take this Diksā plans is an index of mental grasp, and their during the two months of the dry season) because execution, an index of an organized polity and both the tame and wild animals are in these two adequate resources While Rama extended the months (for want of green foddor) very lean area of Aryan domination the literary, philosoand show only bones “तस्मादेतयोरेव शैशिरयोर्मासयोरागतयोर्थे चेव झाम्या पश्चवो</p>
+<p>Vide Sūtra of Panini (IV J, 174)</p>
+<p>The ये चारण्या अणिमाणमेव तत्परुषिमाण नियन्ति ।” ऐ बा ४, २६ original words are-Te tat rājah "Rico with small grains, with large grains,</p>
+<p>Vide the discussions between the Aryas priyañgu and barley VIII 16 Curds, honey, and Nisādas and the Upakrustas given in the clarified butter</p>
+<p>Kātyāyana Shrauta Sūtra and in the sixth * Vide Taittirīya-Brāhmana (II 4, 1, 7)</p>
+<p>chapter of the Pūrva mīmāmsā The original words are-Avāta vāhi bhesajam,</p>
+<p>The distinction between higher learning tvam hi vis'vabhesjan and lower learning-Parāvidyā and Aparāvidyā † Vide the Taittirīya Brāhmana (II 5, 8, 6)</p>
+<p>is made in the Upanisadas and this was the point The original words are—Apoyachhami bhesajam of difference between the Aranvaka thinkers and † See the S'atapatha Brāhmana (IV 1, 5, 8)</p>
+<p>the Brahmavädins</p>
+<p>The</p>
+<p>Aranyaka thinkers The original words are-As'vinau havā idam were not permitted to expound their doctrines in bhisajyantau cheratuh their houses § See in the connection the Gopatha Brāh</p>
+<p>§ See the description of the Aryavarta given mana (I 30)</p>
+<p>by Patañjalı ın the Mahābhāsya ¶ See the Taittirīya Samhitā (IV 2, 6, 2)</p>
+<p>See the description of Daksināpatha in the || See the Taittirīya Biāhmana (III 2, 9:2)</p>
+<p>Mahābhāsya of Paianjalı cuticism, and Charaka revels in scholasticism phical, and scientific Aryas were not idle The Rāmāyuna und the Mahābhānata-Epics and exegetics This is the medical department characteristic of this period present a picture of the Aiyan intellectual activity of this of the social, religious, philosophical, and scien-</p>
+<p>Medicine as contradistinguished from period t fic activities of the overline{A}_{1} yas</p>
+<p>The Guhyasūsurgery was engaged in collecting materials, tras give the lights and shades Powerful Eduand Dhanvantail allanges them in his Nighcational Institutions† existed, and society had antu corresponding to and occupying the same already passed from a patriaichal system and position as the Nighantu of Yāska oi iathei polity followed by the feadal polity into a the Nighantu on which Yāska bases his ciigeneral community of the Aiyas</p>
+<p>Ecclesiastitical commentary (Niukta), and the work cal and representative associations; engaged attributed to Sus'iuta consists of poetical pas-</p>
+<p>Numberless Achāry as systemthen attention sages and prose-the former being critical, and</p>
+<p>They registered and the latter merely exegetical atized and generalized recorded the observations already made by the</p>
+<p>The correspondence between the linguistic Biahmavādins departments and medical departments will The Achāiyas mentioned in the medical elicit the salient points of the development of medicine specially because the methods of inliterature are referred to by Pāmm, Kātyāyana and Patañjali and thus comoborative evidence vestigation were common to them in all res pects, and because in some cases, the same for the statements made is secured</p>
+<p>Bhā1advāscholar was a medical practitioner and theoloja, Anguas, Jamadagni, Atreya, Gautama, Agas tya, Vāmadev, Kapısthala, Ās'marathya, Bhārgical giammaiian gava, Kusıka, Kāpya, Kasyapa, Shaikaiāksi,</p>
+<p>Their treatises give an insight into and show Shaunaka, Maitieya, Maimatāyani, Agnives'a, progress in the different branches of know- Sushruta, Charaka The Epic literature and ledge connected with medicine and its practice the Upanisad literature mention Nārada, Pu-</p>
+<p>There are regular disquisitions on all the lastya, Asıta, Chyavana, Paıngī and Dhaumya following bianches-Materia Medica, Thera- Acquainted with a scientific method of investipeutics- Botany, Anatomy, Physiology, Pathogrin, imbued with that spirit of accurates logy, Surgery, Chemistry and Symptomology observation, critical examination, and grasping</p>
+<p>I think, my statements will be more worthy of generalization which constitute scientific ieacceptance if I offer my readers a translation search and unwearied in their assiduity, these fiom the work of Sus'ruta Achāryas created a medical literature, the representative authors of which are Atreya,</p>
+<p>"Now hereafter we shall explain the chapter Agnives'a, and Chaiaka, who are more physienumerating the different headings of the cians than surgeons and Dhanvantaii, and study [of the Science of Medicine] It has been mentioned before that a hundred and Sus'iuta, who were more-surgeons than physicians, investigated Materia Medica and subjects twenty chapters have been placed under five divisions Of these, the Sütrasthāna contains cognate to it</p>
+<p>The grammatical literature of this period is historically important, and it forty-six chapters, the Nidāna, sixteen, the shows three epochs to be demarkated-Fanm</p>
+<p>S'ārīra, ten, the Chikitsā, forty, and the Kalpa, and his method, characterize the epoch of the eight These are followed by sixty-six of the positive investigation, Kātyāyana that of criti-</p>
+<p>Uttaratantia cism and scholasticism, and Patañjali, exegetics</p>
+<p>Sūtrasthāna which contains forty-six chap- Medical writers of this period show a corresponding development The Samhitās corresters, is so called because it informs in the form of hints, it arianges in the form of aphonisms, pond to Sūtias, as that of Atreya Agnives'a and it connects by links, topics relating to lonseems to take stock of all this and to offer</p>
+<p>Chapter 1 Describes the descent of gevity</p>
+<p>See the Bhismaparva in this connection the knowledge of Medicine 2 Relates the † See the Mahābhāsya of Patañjalı where ceremony of the initiation of a pupil into the schools are frequently mentioned</p>
+<p>Science of Medicine 3 Enumerates the diff-</p>
+<p>These are the Charana and the parisad erent headings of the study of the Science of § See Prof. Kunte's lecture on</p>
+<p>"Indian</p>
+<p>Medicine 4 Dwells on the necessity of dis- Dialectics "</p>
+<p>cussions, interpretations, and explanations of</p>
+<p>45 On Lequids</p>
+<p>46 On Food and puigatives subjects studied 5 On pieliminary piepara-</p>
+<p>Beverages tions for surgical operations</p>
+<p>6 On seasons and then influence on health and diugs</p>
+<p>From then investigating the (pathological) Treats of blunt instruments</p>
+<p>8 Describes sharp causes and symptoms of diseases, they are instruments 9 On "Practical instructions forsurgical operations" 10 Dwells on the dutics called Nidānāni, and are sixteen in number</p>
+<p>1st Causes and symptoms of diseases caused of medical men (before and after) entering</p>
+<p>2nd Hemorrhoids 3rd Urmary Calby wind the sick 100m</p>
+<p>11 Pharmacy of alkalies (po-</p>
+<p>4th Fistulæ</p>
+<p>5th Diseases of skin culi</p>
+<p>6th</p>
+<p>12 On cauteries and the tential cauteries)</p>
+<p>Urethial discharges</p>
+<p>7th Abdominal tumovis</p>
+<p>13 On rules to be observed in their use</p>
+<p>8th Abortion and unnatural lobours</p>
+<p>9th</p>
+<p>14 On Leeches [how and which to use]</p>
+<p>10th Erysepalas and Carbunches</p>
+<p>Abscesses</p>
+<p>15 On the study of the development Blood</p>
+<p>11th Tumours</p>
+<p>12th Sciotal tumours</p>
+<p>13th and non-development of the humous, consti-</p>
+<p>Fractures (and dislocations) 14th Diseases tuents of the body and the exclements</p>
+<p>16 On of the male organ of generation crused by</p>
+<p>17 On how the ceremony of preicing the car</p>
+<p>S'ūka 1</p>
+<p>15th Minoi (and miscellaneous) to know supputating and non-supputating</p>
+<p>16 Diseases of the mouth diseases</p>
+<p>18 On diessings and bandages of swellings ulcers</p>
+<p>19 Management of patients with ulcers,</p>
+<p>The great sage has devoted ten chapters to</p>
+<p>20 On the saluratary and non-saluratary the subject of Anatomy, for Medical men and effects of regimen, &amp;c 21 On the decisive</p>
+<p>Contemplative Saintst to learn the component</p>
+<p>22 On modes in the treatment of soies, &amp;c parts of the human body</p>
+<p>They are — opening of abscesses, &amp;c 23 On general rules</p>
+<p>S'ūka - 15 moss, weeds, small insects and to be observed in the treatment of curable and water leeches, growing in stagnant water</p>
+<p>They incurable (surgical) diseases</p>
+<p>24 On the are covered with small bristles, hairt, or spicule nature of diseases in general 25 On the eight</p>
+<p>They correspond to cowhage, a leguminous plant ways of using sharp instruments 26 On the of genus, stizolobium, having crooked pods covered exploration of splinters lost (deep seated) in with sharp hair, which penctrating the skin cruse</p>
+<p>27 On the extraction of splinters the body irritation Medicines containing irritating ingre 28 On how to know favourable and unfavourdients of the above kind, seem to have been used able terminations in surgical diseases</p>
+<p>29 On for improving the verile power and were rubbed the favourable or untavourable prognosis in</p>
+<p>These ountmonts gave rise to eruptions, locally diseases as known hom messengers, omens and which were named Sükadoshani mitt ivyádhayah dieams</p>
+<p>30 On Prognosis from the perversion dis ases caused by the poisonous effects of S'ūka of the perception of the five objects of the</p>
+<p>The Madhukosa describes S'ūka thus — senses, &amp;c 31 Prognosis based on the altered</p>
+<p>शूको जल्शूक यस्तु विषजतुर्जलमङ्क स शूक । शूकप्रधानो condition of features, &amp;c 32 Prognosis based on the perversion of the external appearances</p>
+<p>वात्स्यायनायुक्तो योगो लिज्ञ रुद्धिकर स शूप्त उच्यते । सटीकनिदानम्</p>
+<p>Culcutta Edition p 280 Vede वात्म्यायनीय कामसूत्र ।</p>
+<p>33 On paliative treatment ofible 34 On the precautions to of the body vn, 2 diseases incurable</p>
+<p>I The word yoga is derived from 'yuj,' to join be taken (against the dangers, such as poison-</p>
+<p>It literally means junction or union Philosophiing of water, &amp;c ) by a medical man for the cally it means juction with the Supreme Being. satety of a king whose army is ready for mai-</p>
+<p>The state of a yogi is Jivanmukti, (absorption</p>
+<p>35 On clinical observations made by ching into the Supreme Being during life in which he is</p>
+<p>36 On miscellaneous subjects conphysicians in a spiritaul union with the Creator,) to whichhe has reached by "ascelic contemplation-" Patannected with the treatment of injuries and surgical diseases, such as soothing and healing jalı, the founder of the pra-tical Sänkhya system applications, tents, injections, lotions, &amp;c composed the Yoga Sūtias, embodied in four chap- On the examination of the soil for the selecters Yoga as practised now, has been divided into tion of the vegetable products growing on it used as medicines 38 Classification of drugs two schools The Hatha Yoga and the Rāja Yoga.</p>
+<p>The former is a particular made of abstract contemaccording to their (therapeutical) uses plation where the mind is shut away from external On (the two classes of) drugs which increase objects and is practised in a variety of ways - vigour (by evacuating bad humours,) and standing on one leg, holding up asingle arm, drugs which lower the tone of the unstated sitting amongst an number of buining piles, lookhumours 40 On drugs, then flavours, propering at the midday sun, &amp;c The Raja Yoga is a ties and maturity</p>
+<p>41 On properties of drugs mode of menial abstraction, consisting of contespecially considered 42 On flavours</p>
+<p>43 On mplation the Divine Spirit without any severe the choice of emetics, 44 On the choice of 1 bodily austerities.</p>
+<p>21 Diseases of the male geni-</p>
+<p>Minoi diseases Chapter 1 On Cosmology 2 Healthy (and tal organ caused by S'ūka 22 Diseases of the unhealthy) condition of the male and female mouth 23 Swellings 24 Prophylactic treat-</p>
+<p>4 On</p>
+<p>3 Development of the toetus geims ment, against diseases in general 25 Miscel- Analytical description of the foetus 5 Comlaneous diseases 26 Tonics for verile debility ponent parts of the body 6 Investigation of</p>
+<p>27 Tonics for general debility 28 Remedies each vital part 7 Description of the Veins, tor increasing mental powers 29 Remedies for 8 Venesection 9 On Arteries * 10 On Pre innate maladies 30 Means for removing worldgnancy (child-bith &amp;c, management of women ly distresses 31 Treatment of diseases where in child-birth and children)</p>
+<p>oleagmous substances are useful</p>
+<p>32 On The Division Therapeutics, includes ( amongst treatment by Diaphoretics</p>
+<p>33 Emetics and others) the modes of treating diseases by medi-</p>
+<p>Purgatives 34 Treatment for mishaps from cines, explatory celemonies, propitiatory liter the injudicious use of emetics 35 On nozzles and tranquillizing efforts</p>
+<p>Forty Chapters and pipes, and enema apparatus 36 Mishaps</p>
+<p>Chapter have been devoted to this division from the injudicious use of enemas</p>
+<p>37 Ene- 1 On the treatment of two valleties of ulcers mas and injetcions 38 Clysters 39 Treat- 2 Treatment of instant wounds (and ulcers re-ment of complications in general</p>
+<p>40 On</p>
+<p>3 Of Flactures (and dislosulting therefrom )</p>
+<p>inhalation, fumigations, gaigaiismata, &amp;c cations) 4 Of diseases of wind 5 Of givevous maladies caused by wind 6 Hemorihoids</p>
+<p>From their proposing remedies against poi- 7 Unnary calculi 8 Fistulæ 9 Skin diseases sons, they are called Kalpas, and are eight in 10 Gnevous skin diseases 11 Urethial disnumbei charges 12 Warts, pustules and sores caused</p>
+<p>1st Preservation of food 2nd Vegetable and by unethial discharges 13 Diabetes 14 Abinorganic poisons 31d Poisons from the animal</p>
+<p>15 Abortions and unnatural dominal tumours</p>
+<p>4th Poison of the Snake 5th Treatcreation labours</p>
+<p>16 Abscesses</p>
+<p>17 Erysepalas and ment for Snake-bites 6th Rat bite and its</p>
+<p>15 Tumours</p>
+<p>19 Scrotal tumours Carbuncles treatment 7th Emitting the sound of kettledrums against evil spirits 8th Antidotes and and diseases of the male genital organ treatment for stings of venomus insects A knowledge of the components of the body 1s</p>
+<p>Thus a synopsis of one hundred and twenty necessary for the Yogis, as they restrain the vital chapters has been given</p>
+<p>Now hereafter airs by a particular posture and drive it through the air carrying vessels into the cranial cavity, and follows the supplementary division called after thought living, are supposed to spend days, and its own name (Uttaia) month in a state of temporary trance</p>
+<p>The third</p>
+<p>The Chapter on sympathetic diseases is chapter of the Yoga Sūtras named vibhūti-( tran placed first, as this division has for its main scendental powers acquired by contemplation )</p>
+<p>object the description of such diseases and their "gives directions f ir bodily and mental exercises</p>
+<p>2 Diseases of the joinings (margins tieatment consisting of intensely profound meditation on</p>
+<p>3 Diseases of of the eyelids) of the eyeball special topics accompanied by the suppression of the breath and restraint of the senses, while stea eyelids 4 on the Seleiotic 5 On the Cornea dily maintianing the prescribed postures</p>
+<p>6 On the eyeball, as a whole</p>
+<p>7 Diseases of the pupil 8 Treatment of the eye diseases such exercises, the adept acquires the knowledge of everything past and future, remote and hidden,</p>
+<p>9 Prophylactic and curative treatment of wind he divines the thoughts of others, gains thestrength of the elephant, &amp;c" Vide Colebrooke's affections of the eye and ophthalmia 10 Treatment of Bile-affections of the eye and ophthal- Essays, vol 1, page 263 Thomson's Hagavad-</p>
+<p>11 Treatment of Phlegm affections of the mia gıtā,</p>
+<p>Introduction part iv Patañjali Yoga eye and ophthalmia 12 Treatment of blood Sūtra's Vibhūti affections of the eye 13 Treatment of affections * Some tubular vessels in the human body in which Scalification is needed 14 Treatment were named arteries by the older anatomists (of in which placentisis is needed 15 Treatment Europe) one the supposition that they contained be excisions</p>
+<p>16 Of Entroprum and Ectroprum air which circulated throughout the whole body</p>
+<p>17 Treatment of the diseases of the pupil and I have translated the word dhamani by its equive vision 18 General rules regarding ophthalmic lent "an artery" which etymologically means thecarrier of air It is not to be understood to ex medicine and surgery 19 Treatment of traumatic affections of the eye ball 20 General press a blood vessel carrying pure blood</p>
+<p>The signs and symptoms of ear diseases 21 Treatword dhamani is defined by Gayadasa and Jejjata, as a tubular vessel throbbing and full of air --- ment of ear diseases 22 Signs and symptoms</p>
+<p>५मानादनिल्पूणाद्धमनी of nose affections 23 Treatment of nose affec tions 24 Treatment of nasal catarrh 25 Signs being supplementary and as ornaments of this and symptoms of cianial diseases</p>
+<p>26 Treatdivision ment of carnial affections These (twentysix</p>
+<p>This last division, from its superiority over chapters) form the second of the eight divisions the others, the great sages have called the of Ayuveda, called S'ālākya excellent (uttaiam) Fiom the information it gives on varied subjects, it is called the best, Chapter 27 Signs of diseases caused by the</p>
+<p>28 Prophylactic treatment of the permanent and the last Navagrahas diseases caused by Skandha, 29 Treatment</p>
+<p>In this division, which is called the last, of convulsions caused by Skandha</p>
+<p>30 Treatthere are included four divisions (of the Ayur-</p>
+<p>31 Treatment of ment of Sakuni affections</p>
+<p>S'alākya, (treatment of diseases veda) viz Revati affections 32 Treatment of Pūtanā of parts situated above the clavicles) Tieatment of Andha Pūtanā</p>
+<p>34 Treatment</p>
+<p>Kaumārbhutyam (management of children)</p>
+<p>35 Treatment of of white (sita) Pūtanā</p>
+<p>Kāyachikitsā (general diseases) and 4 Mukhamandıkā 36 Tieatment of Naigames'as</p>
+<p>Bhūta-Vidyā (Demoniacal diseases) 37 Origin of the nine Grahas</p>
+<p>38 Diseases</p>
+<p>The division (named) Vājīkaianam (on of the Vagina (and) internal female genital the strengthening of verile power, &amp;c,) and</p>
+<p>These twelve chapters together with organs)</p>
+<p>Rasāyanam (remedies preserving vigour, &amp;c) what is included in (the last chapter of) the have been included in the (fourth) division division on anatomy, forms the fifth division</p>
+<p>( of this treatise ) called Chikitsā of Ayurveda called Kaumārabhrityam</p>
+<p>The doctrine of antidotes comes under the Chapter 39 On Fevers and their treatment head of Kalpa (of this treatise) and Shalyam 40 On Enteric Catarrh and its treatment</p>
+<p>(surgery) is treaced off in the Sütrasthāna</p>
+<p>42 Diseases Consumption and its treatment</p>
+<p>Thus, these are the eight limbs (divisions) of of abdominal glands and their treatment the Science of Medicine proclaimed (to the Diseases of the heart, &amp;c</p>
+<p>44 Anæmia and world) by the Creator Those who study allied diseases and then treatment</p>
+<p>45 text{ Hee}- them with due case and make use of the morrhagic affections and their treatment knowledge with caution shall preserve the Apoplectic diseases and their treatment lives of men on this earth Diseases from excessive drinking and thentreatment 48 Symptoms, causes, and treat-</p>
+<p>I can with propriety close this brief sketch ment of excessive thust 49 Causes, symptoms of the history of Indian Medicine presented to the reader in this introduction by indicating and treatment of vomiting</p>
+<p>50 causes, symp-</p>
+<p>51 Causes, the place of Vāgbhata, whose compendium toms and treatment of Hiccup covers an extensive field and embodies the symptoms and treatment of Dyspepsia Causes, symptoms and treatment of cough results of the researches of Indian Doctors of</p>
+<p>Medicine and Surgeons at once assiduous and 53 On Aphonia</p>
+<p>54 On Entozoa</p>
+<p>55 Causes, erudite, who elaborated scientific principles symptoms and treatment of retention of excrements</p>
+<p>56 Causes, symptoms and treatment and applied them as medical practitionel in of Dyspeptic and Choleric diainhea the long historical periods of the Brahmanical</p>
+<p>57 Anoievival, the Buddhistic revolution in itsdifferent epochs, of the Aiyan Achāryas, theBrahmavādins and the Risis, distinguishing</p>
+<p>58 Causes, symptoms rex1a and its treatment and treatment of cystic and urethral affections 59 Causes and treatment of urine diseases These (twenty chapters) describe the iemainbetween mental maladies and distempers and ing diseases of Kāyachikitsā, (which forms the diseases of the body, and examining them the third division of the Ayurveda)</p>
+<p>with a piecision and a scientific vision which excites of ought to excite admination in Chapter 60 Causes, symptoms and treatment modern medical men of diseases caused by superhuman powers Causes, symptoms and treatment of Epilepsy</p>
+<p>The period of Buddhism acquires a new 62 On mania, These (three chapters) form significance when I state that Vāgbhata was Bhūta-Vidyā, (the fourth division of the probably a Buddhist, and that his treatise now Ayurveda)</p>
+<p>presented to the public was probably written about the first or second century before Christ Chapter 63 on the different varieties of fla-</p>
+<p>In support of this statement I can produce vours 64 General rules for the preservation sufficient internal evidence which can be colof health 65 Deductions and inductions drawn lected to any extent but I categorically insist, from the texts and study of the Ayurveda 66 though with due diffidence on the following On the varieties of morbid elements (humours) These four chapters are to be understood as</p>
+<p>He refers to an extensive medical www.www.showww.www.howww.show</p>
+<p>(p) Even the flesh of a cow is prescribedliterature on which he bases his statea fact which ignores the Brāhmanical ments against it—a sentiment sentiment</p>
+<p>He recognizes the theory of the huwhich was predominant about the mours rather in its purity and simplifourth or the fifth century</p>
+<p>The first city—a fact which i emoves him from the peniod of Buddhism could tolerate epoch of gloss and rank Blähmanism animal food of the 5th and 6th centuries A D-the travelled</p>
+<p>Huanthsang time when</p>
+<p>(q) The loyal physician is mentioned</p>
+<p>The through India king was an Aiyan as distinguished fiom a S'ūdra (c) He recommends flesh as food—a fact which shows that genuine Aiyan feel-</p>
+<p>(1) Varnini or female ascetic was well-ing was not extinct in his time and known in the first period of Buddhism that popular Buddhistic antagonism to animal food was not recognized by</p>
+<p>(s) Charaka is mentioned</p>
+<p>Therefore Vāgbhata comes after Patañjalı scientific thinkers (d) He mentions the six rasas in the order</p>
+<p>The spirit of classification (scientific)</p>
+<p>of the Vais'esika-philosophy and as as developed in the first period of indicated in the Upanisads</p>
+<p>Buddhism pervades his system (e) He gives pre-eminence to mental dis-</p>
+<p>(u) I possess a manuscript copy of a comtempers which piedominated in the mentary 410 years old first epoch of Buddhism which inculcated Pessimism</p>
+<p>(v) The Asiatic botany of Vāgbhata is more advanced than that of any Vedic, or (f) Such ancient districts as Sauvua are</p>
+<p>Buddhistic work.</p>
+<p>mentioned</p>
+<p>(w) Hemādri wiote a commentary on the (g) Himsā, in the sense known to the</p>
+<p>Sūtrasthāna and Kalpasthāna</p>
+<p>Thus</p>
+<p>Vārtika-kāra Kātyāyana, is mentioned his chronology is thrown to earlier (h) Buddhistic benevolence is inculcated times (s) Such Buddhistic institutions as a chartya</p>
+<p>All these circumstances, which can be cumuare mentioned lated to any extent induce me to place Vāgbhata (1) Sus'ruta was known to Kātyāyana at least as early as the second centure befory and Vāgbhata flourished centuries after</p>
+<p>Chust, because about that period, the edicts of</p>
+<p>Sus'ruta</p>
+<p>Buddhistic rulers had consolidated Buddhistic (k) One is not to serve the non-Aryas (such polity, which specially forbade flesh as food as the Maurya-princes of the Gupta and which gave a new turn to popular feelings</p>
+<p>This is pre-Buddhistic feeldynasty)</p>
+<p>on the subject I have been able to collect ing, and particularly strong in the first from external evidence a little information period of Buddhism about the life of Vāgbhata which has already (1) S'rngavera, a town in the Daksmäpabeen placed before the reader tha, is mentioned, southern breezes be-</p>
+<p>A scientific history of Indian medicine caning specially recommended, at the time not be attempted in such an introduction as of Patañjali, the Daksmäpatha or the this, because it is a large subject embracing peninsular India was opened up a variety of the branches of knowledge con- (m) Surāpāna or drinking is commended nected with and allied to medicine and surgery freely and their practice I seek to present only a (n) The subduing of plinking is recommedbird's eye-view so that Vagbhata whom I ed-rather according to the Buddhistic introduce to the public, may be duly appreconception.</p>
+<p>ciated and his merits may be adequately adjudged, specially in the 19th century when (0) Such geography as was well-known in the first period of Buddhism is he has to compete with European science and refered to progress Bombay, June, 1880</p>
+<p><em>Scan pages 78–107 of the <a href="https://archive.org/details/Ashtanga.Hridaya.of.Vagbhata">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p80-1">
+<p>Is this in अष्टांगसग्रह or अष्टागहृदय? Mr Kuntesays it is in the अष्टांगहृदय Perhaps Mr GaneshSharma (1888) has based his remarks on Kunte's</p>
+<p>quity of the couplet quoted by Mr.</p>
+<p>mathbf{K}unte remarks of 1880.</p>
+<p>The colophons to the different chapters&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>Astāngasamgraha, Ed by Ganesh Sharma, Bombay 1888, p 420</p>
+<p>of the अष्टागहृदुयसंहिता of वाग्भट II are also&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>of 1st Ed Vol 11, p 516)</p>
+<p>napārijāta” (5) Vācaspati states in verse 5 of</p>
+<p>His works -(1) Ayurvedarasāyana. his Introduction that his father Pramoda</p>
+<p>(2) Kawalyadīpikā (Mukwas chief physician at the court of</p>
+<p>tāphalatīkā) Muhammad Hammīra who is identical</p>
+<p>(3) Caturvargacıntāmanı with the celebrated Muhamad Ghori who</p>
+<p>(4) comm on Saunaka's leigned in Delhi from 1193 to 1205</p>
+<p>Pranavahalpa</p>
+<p>(5) S'rāddhapaddhati (6) Vijayaraksita quotes Gunākara1</p>
+<p>(6) Hemādriprayoga who wrote the Yogaratnamālā in 1239</p>
+<p>(7) Nānāsāntayah (from A D (See verse 7 on page 68 of Jiva-</p>
+<p>S'antikhanda) nanda's Ed)</p>
+<p>This Hemādii is different from भट्टहेमादि On the basis of the above evidence</p>
+<p>son of ईश्वरसूरि, author of Raghuvamsa- Dr Hoernle concludes that—&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-2">
+<p>Catalogus Catalogosum, Part I, p 768 and (1) Arunadatta flourished about 1220A D</p>
+<p>Part III, p 52 (11) Vijayaraksita</p>
+<p>1240 mathrm{A} mathrm{D}&#160;<a class="footnote-backref" href="#fnref:p86-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-3">
+<p>Mr K A Padhye gives the following works (111) Vācaspati</p>
+<p>1260 A D</p>
+<p>as Hemādri's -</p>
+<p>Hemādri</p>
+<p>(1) Caturvargacıntāmanı</p>
+<p>(2) Kālanırnaya Hemādri's name is familiar to us on</p>
+<p>(3) Kālanırnaya Sanksepa account of his magnum opus viz. the</p>
+<p>(4) Tithinirnaya Caturvargacintāmani which Prof Keith2</p>
+<p>(5) Kaivalyadīpikā</p>
+<p>(6) Ayurvedarasāyana describes as "written between 1260 and</p>
+<p>(7) Dānavākyāvalı 1309 for Yādava princes" In this book</p>
+<p>(8) Parjanyaprayoga Hemādri "sets out in enormous detail</p>
+<p>(9) Pratisthā rules of vows and offerings, pilgrimages,</p>
+<p>(10) Laksanasamuccaya</p>
+<p>(11) Hemādrinibandha&#160;<a class="footnote-backref" href="#fnref:p86-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-4">
+<p>Peterson's Report 1886-92, p xxv1</p>
+<p>(12) Tristhalavidhi&#160;<a class="footnote-backref" href="#fnref:p86-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-5">
+<p>History of Sanskrit Literature, Oxford, 1928,</p>
+<p>(13) Arthakānda p. 448</p>
+<p>Vide Life of Hemādri (Bombay 1931) p 33 (“समस्त करणाधिपत्यमज्ञी कुर्वाणे च निर्जितझाटिमण्टले मन्नि Hindu sacred law He is alleged although चूडामणौ गुणरलरोहणाद्रौ हेमाद्रौ etc "&#160;<a class="footnote-backref" href="#fnref:p86-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: सूचिपत्रं प्रथमम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+सूचिपत्रं प्रथमम्
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: उपोद्धात">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+उपोद्धात
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

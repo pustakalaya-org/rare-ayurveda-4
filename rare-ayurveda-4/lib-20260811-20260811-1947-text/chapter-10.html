@@ -1,0 +1,719 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-20260811-20260811-1947-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. ব্রণ-শোথ-চিকিৎসা - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. ব্রণ-শোথ-চিকিৎসা
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্বেদ শিক্ষা (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-শিক্ষা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-শিক্ষা চতুর্থ খণ্ড
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রমেহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. গনোরিয়া বা ঔপসর্গিক মেহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. সোমরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. মূত্রকুচ্ছরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. মূত্রাঘাত-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. অশ্মরীরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. ব্রণ-শোথ-চিকিৎসা
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. ব্রণ-শোথ-চিকিৎসা
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 ব্রণ-শোথ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ত্রণরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. বিদ্রধি-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. বিসর্প-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. স্নায়ুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বিস্ফোটক-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. পিউকা-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ত্বকরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. মসূরিকা-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. রসন্থামসুরি-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. রোমান্দ্রী-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. কুষ্ঠরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. পিত্তরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. কফরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. শিরোরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. চক্ষুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. কর্ণরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. নাসারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. ওষ্ঠরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. দন্তরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. দন্ত-বেষ্টরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. জিহ্বারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. তালুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. গলরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. সর্ব্বসররোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. স্ত্রীরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. সূতিকারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. শিশুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. শয্যামূত্র-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. বিষ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. রসায়ন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. বাজীকরণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. বীর্য্যন্তন্ত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ধাতুদোর্ব্বল্য-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. কামোন্মাদ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. ক্লীবতা বা ধ্বজভঙ্গ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 ব্রণ-শোথ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-">Chapter 7: ব্রণ-শোথ-চিকিৎসা<a class="headerlink" href="#chapter-7-" title="Permanent link">&para;</a></h1>
+<h2 id="71-">7.1 ব্রণ-শোথ-চিকিৎসা<a class="headerlink" href="#71-" title="Permanent link">&para;</a></h2>
+<p>বেণ-শোথ-চি কিৎসা।</p>
+<p>৯৯৭ দেবন করিতে দিবে। প্রবেষ দোষ বিভ্তমান থাকিলে, তাহাও ইহাতে বিনই হয়। অষ্টাদশাঙ্গ লৌহ। প্রস্ত তবিধি ৯৬৮ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>অশ্বরীরোগে, কুলখকলায়, মুগ, মহুর বা ছোলার ডাইলের পাতলা যুষ, পটোল, ডুমুর, চালকুমড়া ও কুমড়ার ডাটা প্রভৃতির তরকারী, মাগুর, কই, ধলিসা, ছোট রুই প্রভৃতির ঝোল, অওজপ্রাণীর মাংসের যুষ, পুনর্ণবা শাক, শালপাণীশাক, আদা ও পুরাতন শালি তণ্ডলের অন্ন এবং প্রবল জ্বর বিশ্বমান থাকিলে হণ বালি, হয় ও খৈর মণ্ড পথ্য দিবে। কিস্মিস্, বেদানা, আক্লুর, ন্থুমিষ্ট কমলালেরু ও আনারস এবং তরল দ্রব্য স্থুপথ্য। জান সহায়ত, ঈশহয়ু জলে বা ঠাণ্ডা জলে করিতে দিবে। এই রোগে মৃত্র বা শুক্রের বেগধারণ, অমরসবিশিষ্ট দ্রব্য, রুক্ষ বা বায়ুবর্দ্ধক দ্রব্য, কঠিন দ্রব্য, গুরুপাক- দ্রব্য. সংযোগবিরুদ্ধ অন্ন ও পানীয় পরিতাজা।</p>
+<p>ব্রণ-শোথ-চিকিৎসা।</p>
+<p>( ইন্ফ্লামেশন ও য্যাব্দেদ্।)</p>
+<p>ত্রণ-শোথের সাধারণ লক্ষণ। ত্রণ উৎপন্ন হইবার পূর্ব্বে শরীরের কোন স্থান প্রদাহিত হুইয়া ফলিয়া উঠে।</p>
+<p>বাতিক ত্রণ-শোথের লক্ষণ। যে ত্রণ-শোথ পাতলা চর্দ্মবিশিষ্ট. রুঞ্চবর্ণ বা রক্তবর্ণ, যে শোপে কথনও বেদনাথাকে, কথনও বা থাকে না এবং টিপিলে যে শোধ ঢালু হয় ও হস্ত প্রদান করিলে কর্কশ ( ধসধসে ) বোধ হয়, তাহাকে বাতিক শোধ কহে।</p>
+<p>পৈত্তিক ত্রণ-শোথের লক্ষণ। যে ত্রণ-শোথ অতি কোমল অর্ধাৎ যে শোধে হন্ত প্রদান করিলে, নরম বোধ হয়, যাহা দেখিতে পীত বা রক্তবর্ণ দেখায় এবং উষণ, বেদনা ও দাহযুক্ত হয়, শীঘ শীঘ বাড়ে ও পাকিয়া উঠে, তাহাকে পৈত্তিক ব্ৰণ-শোধ কহে।</p>
+<p>আয়র্কেদ-শিক্ষা। 225</p>
+<p>শৈষ্মিক ত্রণ-শোথের লক্ষণ। যে ডণ শোগ উত্লবর্ণ বা লিম ( চক চকে), পাগুবর্ণ, কঠিন, শীতল, টিপিলে ঢালু হয় না, পরস্তু কণ্ডুযুক্ত এবং বিলম্বে রুদ্ধি প্রাপ্ত হয় ও পাকে, তাহাকে লৈগিক ত্রণ-শোথ কহে।</p>
+<p>সান্নিপাতিক ত্রণ শোথের লক্ষণ। যেত্রণ শোথে বাতিক, পৈত্রিক ও শৈষ্মিক এই ত্রিবিধ ত্রণ-নোথের লক্ষণ প্রকাশ পায়, তাহাকে সান্নিপাতিক ব্রণ-শোথ কতে।</p>
+<p>রক্তজ ত্রণ-শোথের লক্ষণ। রক্তজ ত্রণ-শোগ রক্তবর্ণ ও পৈত্তিক বণ শোগের লক্ষণবিশিষ্ঠ হটযা থাকে।</p>
+<p>আগস্তুক ব্রণ-শোথের লক্ষণ। অন্ত্র শত্রাদি দ্বারা কোনস্থান ক্ষত, ছিল, তিল বা আহত হইলে, যে শোগ জনে, তাহাকে অভিঘাতজ শোগ কহে। ভল্লাতকের রদ কিন্ধা শৃকশিন্ধীর ফল শরীরের কোন স্থানে লাগিলে, দেই স্থান লাল হট্যা অনেতিবিলম্বে ফুলিয়া উঠে। এই সকল আগস্থজ- শোধ গমন-শীল, উষ্ণ ও রক্তবর্ণ এবং পৈত্তিক শোগের লক্ষণবিশিষ্ট। বিষধর প্রাণী শরীরে বিচরণ করিলে অথবা তাহাদের মল, মত্র, শুক্র ও লালা কোন আকে লাগিলে অথবা নির্বিষ প্রাণীর নথ ও দক্ষাদিয়ায় কোন স্থান আহত হইলে বা তাহাদের মল, মৃত্র এবং শুক্রলিপ্ত বন্ত্র পরিধান করিশে অথবা বিষরক্ষাগত বায়ুর সংস্পর্শহেত কিম্বা বিষাক্ত চর্ণ গাত্রে লাগিলে, যে শোখ উৎপন্ন হয়, তাহাকে বিষণ্ধ শোখ বলা যায়। এই শোধ কোমল, গমনশীল, অধোগামী, শীঘ,সমুৎপন্ন এবং দাহও বেদনাবিশিষ্ট। অভিযাতজ ও বিষজ উতয় প্রকার শোগই আগস্কজ ব্রণ- শোগ-মধ্যে পরিগণিত।</p>
+<p>ত্রণ শোথের বিশেষ লক্ষণ। বাতিক ত্রণ শোগ অনিয়মিত সময়ে পাকে, লৈত্মিক ত্রণ শোথ বিলম্বে পাকে এবং পৈত্তিক রক্তরুও আগেন্তজ ত্তণ-শোগ শীঘ্ৰ পাকে।</p>
+<p>অপক ত্রণ শোথের লক্ষণ। অপৰু ত্রণ শোধ ঈষৎ উষ্ণ, অল্প শোধ ও আল্প বেদনাবিশিষ্ঠ, কঠিন এবং চতুর্দ্দিকস্থ চর্ম্মের স্থায় স্বাভাবিক বর্ণযুক্ত।</p>
+<p>পচ্যমান ত্রণ-শোথের লক্ষণ। ত্রণ শোধ পাকিবার সময়ে অগ্নি-</p>
+<p>বেণ-শোথ--চিকিৎসা।</p>
+<p>222 [ছারা দগ্ধবৎ, ক্ষারছারা পচ্যশনিবৎ, পিপীলিকা কর্তৃক দংশনের ভায় বা ছেদ- নের ক্লায়, অন্তবারা বিদারণবৎ, দগুরারা তাডনবৎ ও হন্তবারা পীডনবৎ বেদনা হয় এবং উহার মধ্যে স্ফীম্বারা বিদ্ধবৎ বেদনা উপস্থিত হইয়া থাকে। এতদ্যতীত উহার অভ্যস্তরে অত্যস্ত জ্বালা, চোষ ( পার্শবিষ্ঠত অগ্নিদারা তাপ- প্রদানের তায় বোধ), অঙ্গলিম্বারা পীড়নবৎ বেদনা, ত্রণ-শোথের চর্ম্বের বিবর্ণতা, শোধের চর্ম্ম সন্থচিত না হওয়া, বস্তির স্থায় ফুলিয়া উঠা, রোগী রশ্চিক কর্ত্তক দষ্ট ব্যক্তির ভায় শয়নে বা উপবেশনে কোন অবস্থায়ই শাস্তি- লাভ করিতে পারে না, পরস্ক জর, পিপাদা এবং অরুচি প্রভৃতি উপদর্গ বারা আক্রান্ত হটয়া থাকে।</p>
+<p>পক ত্রণ-শোথের লক্ষণ। ত্রণ-শোধ থাকিলে বেদনার ও দ্বাহ প্রভু- তির উপশম শোথ অল্ল ব্রক্তবর্ণ হয়, কিন্তু পচ্যমান শোধের অপেক্ষা বেশী উন্নত হয় না। উহার উপরিস্ত চর্দ্র শিথিলভাবাপন্ন হয়, সুতরাং অঙ্গুলিছারা টিপিলে অবনত হয় বা ঠোল খায়, পুনঃ পুনঃ স্ফটীবিদ্ধবৎ বেগনা বোধ হয় ও চুলকায়, জ্বরাদি উপদর্গ সমূহ প্রশমিত হয়, অঙ্গুলিম্বারা টিপিলে জলপুর্ণ থলি- যার জল যেমন অত্ত গমন করে, তদ্রপ পূঘ অত্ত গমন করে এবং রোগীর আহারের ইচ্চাহয়। ত্রণ-শোধ পাকিবার কালে ত্রিদোষের অঞ্চবন্ধ হয়. কারণ বায়ুর প্রকোপ ব্যতীত বেদনা হইতে পারে না, পিন্তের প্রকোপ ব্যতীত পাৰ্বিতে পারে না এবং শ্লেমার প্রকোপ ব্যতীত পূষোৎপন্তি হইতে পারে না।</p>
+<p>গস্তীরপাকী ত্রণ-শোথের লক্ষণ। দৈষিক ত্রণ-শোধ গস্তীরপাকী অর্ধাৎ অভ্যস্তরভাগ পাকে, কিন্তু বহির্ভাগে পাকের লব্দণ প্রকাশ পায় না, এই অবস্থায় শোধ শীতল, তাহার উপরিস্থ চর্ম্বের বর্ণ স্বাভাবিক, অল্প বেদনা- বিশিষ্ট, পাষাণের ক্সায় কঠিন ও স্পর্শ করিলে বেদনা বোধ হয়।</p>
+<p>ত্রণ-শোথ-চিকিৎসা-বিধি। যে কোন কারণে সর্বাঙ্গ বা শরীরের স্থানবিশেষ ফুলিয়া উঠিলে, তাহাকে শৌধ কহে, শোধ সাধারণতঃ নয় প্রকার এবং তাহারা যে সকল কারণে উৎপন্ন হয়, তাহা শোধ রোগেঁই উক্ত হইয়াছে। যে সমস্ত শোধ হইতে</p>
+<p>আয়র্কেদ-শিক্ষা। 2000 পরিণামে ত্রণ বা ক্ষত অর্থাৎ ঘা হইবার সন্তাবনা নাই, তাহাদের চিকিৎসাবিধিও শোধরোগে সন্নিবিষ্ট হইয়াছে, কিন্তু যে সমন্ত শোধ শত্রীবের ন্থান-বিশেধে সীমাবন্ধরূপে প্রকাশ পায় ও তাহা হইতে পরিণামে ত্রণ উৎপন্থ হইভে পারে, তাহার চিকিৎসা শোথরোগে বর্ণিত হয় নাই। সংস্কৃতে যাহাকে ত্রণ কহে. বাঙ্গালায় তাহাকেই সচরাচর ঘা বা ক্ষত বলা যায়। অনেকে ত্রণ- শোধকেই ত্রণ বলিয়া ধাকেন, কিন্তু প্রকৃতপক্ষে তাহা নহে। শোথ বা ফুলা, ত্রণ উৎপত্তির পূর্বারপ মাত্র, শোগ বিদীর্ণ হুইলে তাহা হুইতে যখন ক্ষত বা ঘা প্রকাশ পায়, তথনই উহা ত্রণ অর্থাৎ ঘা নামে অভিহিত হয়। শোধ- রোগের উৎপত্তির যে সকল নিদান বা কারণ ইতঃপুর্ব্বে উক্ত হইয়াছে, ত্রণ- শোপের উৎপত্তির কারণও তাহাই। নানা কারণে বায়ু, রক্ত, পিত, শ্লেমা স্বয়ং পরস্পর মিলিত হইয়া কোন স্থানে ত্বক ও মাংসভেদী যে স্থলগ্রস্থি বা গাঁটের ত্বায় উৎপাদন করে, তাহাকে ত্রণ-শোথ বলা যায়। ছোটবডভেদে ত্রণ-শোধের চলিত নাম স্ফোটক বা ফোডা। ত্রণ-শোথ সাধারণতঃ ছয় প্রকার। বাতিক, পৈত্তিক, শ্রৈত্বিক, সারিপাতিক, রক্তজ ও আগন্তজ।</p>
+<p>সাধারণতঃ যে সকল শোথ পাকিয়া ত্রণ বা ঘা-রূপে পরিণত হওয়ার সম্ভাবনা, তাহারাই ব্রণ-শোধ মধ্যে গণ্য, যেমন--নানাপ্রকার ছোট বড় ফোডা, ত্রন্ন অর্থাৎ বাগী, বিদ্রধি ও গুন-শোধ প্রভৃতি। 'ইহাদিগের মধ্যে কতকগুলি থক ও মাংস আশ্রয় করিয়া উৎপন্ন হয়, আর কতকগুলি রক্ত- বিরুতি বশতঃ অস্থি, মেদ প্রভৃতি গন্ধীর ধাতু আশ্র করিয়া উৎপন্ন হয়। ত্বক ও মাংসাশ্রয়ী সাধারণ-শোধের লক্ষণই এস্থলে বর্ণিত হইল, গন্ডীর ধাত্বাশ্রমী অর্থাৎ বিদ্রদি প্রভৃতির চিকিৎসা পৃথক বর্ণিত হইবে।</p>
+<p>ত্রণ-শোথ উৎপন্ন হইবামাত্র বসাইয়া দেওয়া উচিত, কিন্তু রক্তদোষ- জনিত অর্থাৎ ফিবন্গ প্রভতি রোগ হইতে যে ত্রণ-শোধ জন্মে, তাহা বসাইবার চেষ্টা না করিয়া পাকাইবে, যেহেতু বহির্গমনোন্মুথ হুষ্ট রক্ত বহির্গত হুইতে না পারিলে, মহান অনর্ধ সংঘটিত হয়। ত্রণ-শোথ বসাইবার জন্ত যে সকল ক্রিয়া করিতে হয়, তাহাকে বিশ্লাপন কহে। বিশ্লাপন শব্দে শোখ বিলয়নকর প্রলেপ ও পরিষেক প্রভৃতি বুঝায়, কিন্তু ইদানীং আয়ুর্ব্বেদ-মতে কেবল এক- মাত্র প্রলেপই প্রয়োগ হইয়া থাকে। ব্রণ-শোগ যেমন নানাপ্রকার, তাহার</p>
+<p>ত্রণ-শোথ-চিকিৎসা।</p>
+<p>2005 ওষণও তেমনি নানাপ্রকার। একই প্রকার ঔষণ প্রয়োগে সর্বপ্রকার ত্রণ- শোধ আরোগ্য হয় না। বাতাধিক ত্রণ-শোথে সিন্ধ অথচ উষ্ণগুক্ত ঔষধ, পিতাধিক ত্রণ শোথে পিত প্রশমক অথচ শীতল ঔষধ এবং শ্লেগ্নাধিক ত্রণ-শোথে রুক্ষ ও শোষক ঔষধ প্রশন্ত। অনেকস্থলে এইরপ বায়, পিত ও ধেয়ার ন্যুনাধিক্য বিচার পূর্ব্বক উষধ নির্ব্বাচন হয় না, স্নতরাং চিকিৎসায়ও সফলতা লাভ করা যায় না; বরং সময় সময় বিপরীত কল দর্শে। ধৃতুরার মূল ও আদা বাটিয়া ঈষৎ উষ্ণ করিয়া প্রলেপ দিলে, শ্লৈত্মিক ত্রণ-শোথ বসিয়া যায়, কিন্তু পৈত্তিক ব্রণ-শোধে ঐ প্রলেপ দিলে জ্বালা অত্যধিক বৃদ্ধি পায়, স্তরাং অগ্রে রোগের লক্ষণ দৃষ্টে ব্রণ-শোথ বাতজ, পিত্তজ কি শ্লেম্বজ, তাহা স্থির করিয়া ঔষধ নির্বাচন করা কর্ত্তব্য। ইতঃপূর্ব্বে ফিরঙ্গরোগে সাধারণতঃ ত্রধের প্রতীকারার্ধে যে প্রলেপাদি উক্ত হইয়াছে, ত্রণ-শোথের লক্ষণদ্বারা বাঙাদিন্ডেদে বোগ নির্ণয় করিয়া তাহাতেও সেই সকল ঔষধ প্রয়োগ করিবে। এইরপ ত্রগ্রেগেও এই সকল ঔষধ ব্যবহার্য। প্রলেপ প্রয়োগ করিতে হইলে. কয়েকটি নিয়ম প্রতিপালন করা আবগুরু। ব্রাত্রিকালে প্রলেপ প্রয়োগ করিবে না। ব্রাত্রিতে প্রয়োগ করিলে, প্রলেপের শৈত্যম্বারা ত্রণ-শোথের ঙাপ অবরুদ্ধ হয় ও তজ্জন্ত রোগ রদ্ধি পায়। বাসি প্রলেপ, অনেক ক্ষণের প্রস্তুত প্রদেশ বা রুদহীন শুক্ত প্রশেশ অথবা একবার যে প্রশেশ ব্যবহৃত হইয়াছে তাহা কিম্বা এক প্রলেপের উপর পুনর্বার প্রলেপ প্রয়োগ করিবে না। কারণ গাঢ়়ঃও ৬৯তা প্রযুক্ত ঐ প্রলেপ বীর্য্যহীন হওয়াতে জালাও বেদনা বর্দ্ধিত হয় : প্রলেপ শুষ্ক হইয়া আসিলে, ঈষৎ উষ্ণ জলে তাকড়া ভিজ্ঞাইয়া তদ্দারা আস্তে আস্তে প্রলেপ ভিজ্ঞাইয়া তুলিয়া ফেলিবে এবং পুন- র্মার টাট্কা প্রলেপ প্রস্তুত করিয়া লাগাইবে। প্রলেপ অধিক শুরু হাইলে, তুলিবার সময়ে রোগীর অত্যস্ত কষ্ট হয়, স্নতরাং শুকাইয়া আসিলেই অর্থাৎ একটু নরম থাকিতে তুলিয়া ফেলা কর্ত্তব্য। লোমযুক্ত স্থানে ফোড়া হুইলে, অগ্রে খুরের দ্বারা লোম কামাইয়া ফেলা কর্ত্তব্য, কারণ লোমের উপর প্রলেপ দিলে এবং উহা শুকাইয়া গেলে তুলিতে যেমন অনেক সময় নষ্ট হয়. তেমনি রোগীর ষষ্কণার সীমা থাকে না। প্রলেপের দ্রব্যগুলি সমভাগে মিলিত করিবে 🕳 এবং উত্তমরূপে পরিছার শিলে পরিষ্কার নোড়া ধারা বাটিয়া লইবে।</p>
+<p>আয়র্কেদ-শিক্ষা। 2002 ম্বরণ রাথা উচিত, শিল নোড়া অপরিষ্কার থাকিলে, হিতে বিপরীত হইতে পাবে। প্রলেপ প্রতিলোম ভাবে অর্থাৎ নিয়দিক হইতে আরম্ভ করিয় উপরের দিকে লাগাইবে। লোমের গতি প্রায়শঃ নিয়গামিনী, তজ্জ্য লোমকৃপসকলও নিয়মুখী; স্থতরাং নিয় হইতে উপরে প্রলেপ লাগাইলে, অতি সহজেই লোমকপদ্বারা রসবহা শিরার মধ্যে প্রবিষ্ট হইয়া ক্রিয়া করিতে সক্ষম হয়। প্রলেপ অন্ততঃ এক অঙ্গুলি পুরু হওয়া উচিত। ত্রণ-শোধের বেষ্থান উচ্চ, সেই স্থান হইতেই পুষরক্ত নির্গত হইবার সম্ভাবনা, অতএব দেই স্থানটুকু থালি রাথিয়া অত্যান্ত শোধস্থান ব্যাপিয়া প্রলেপ দেওয়া । তরীর্গ</p>
+<p>পাকাইবার ও ফাটাইবার জন্ম যে সকল প্রলেপ দেওয়া যায়, তাহা ম্বৃত মিশ্রিত করিবেনাবা শুস্ক হ'ইলেও তুলিয়া ফেলিবে না; কারণ হত মিশ্রিত করিলে, প্রলেপ স্নিদ্ধ থাকে, স্নতরাং উহা বেশী শুদ্ধ হইতে পারে মা. বেশী ওম্ক হাইতে পারে না বলিয়া ফোডাকে পীডন করিয়া বিদীর্ণ কবিতে পাবে না।</p>
+<p>অল্পবয়স্ক শিশু ও বালকবালিকাদিগের ফোড়া বসাইবার জন্ম চণ ও মধু মিশ্রিত করিয়া প্রলেপ দিবে, কিন্ধা মুরগীর ডিমের লালা ও মধু মিশ্রিত করিয়া প্রলেপ দিবে অধবা তোক্মারি বা ইসবগুলের পুলুটিসু প্রয়োগ করিবে। তোক্মারি ও ইসবগুল শিশু ও বালকবালিকাদিগের বিশেষতঃ ক্ষুদ্র ফোডার উৎকৃষ্ট ঔষধ।</p>
+<p>কোড়া বসাইবার জন্ত বাতিক ব্রণ-শোথে মাতুলুঙ্গ লেপ, শাংখাটক লেপ, भूनर्गता लभ, भक्षत्रक्ष्मलभ ना धुछत्रांति लभ आह्राग कत्रित । ट्रेभछिक, রক্তর ও আগন্তু ব্রণ-শোথে চন্দনাদিলেপ, দুর্বাদিলেপ, পঞ্চবঙ্কললেপ ও পঞ্চকীরলেপ, প্রশন্ত।</p>
+<p>দৈথিক ত্রণ-শোধে ধৃশুরাদিলেপ, পুনর্ণবাদিলেপ, কট্ফলাদিলেপ, শ্বরসাদিলেপ বা পঞ্চবরুল লেপ প্রয়োগ করিবে। সান্নিপাতিক ত্রণ-শোথে পঞ্চবঙললেপ প্রয়োগ করিবে। বাতিক, দ্রৈত্বিক বা সান্নিপাতিক ত্রণ- শোধে অত্যধিক বেদনা বা যন্ত্রণা প্রাকিলে, অগ্রে প্রলেপ দিয়া লোহার হাতা আগুণে গরম করিয়া তত্তপরি আন্তে আজি চাপিয়া ধরিবে। যাবৎ</p>
+<p>ব্রণ-শোথ-চিকিৎসা। ১০০৩ যদ্রণার লাঘব না হয়, তাক্ষ এইরপ করিবে। ইহাতে যদ্ধণার আগু লাঘব হয়, কিন্তু পৈত্তিক, রক্তজ বা আগন্তুক ব্রণ-শোখে সেক প্রদান করিবে না। বাতিক ও শৈষিক ত্রণ-শোথের প্রলেপের দ্রব্য হুকার কটজল অথবা আদার রস কিম্বা গোমত্রদারা বাটিয়া লইলে, অধিক ফলপ্রদ হয়। সান্নিপাতিক ত্রণ-শোধে বায়ু ও শ্লেমার লক্ষণ প্রকাশ পাইলেও ঐ প্রকার পদ্ধতি অবলম্বন করিবে। পৈত্তিক ত্রণ-শোথে অত্যস্ত দাহ এবং বাতজ শোথে অত্যস্ত বেদনা প্রকাশ পাইলে, কিম্বা সান্নিপাতিক ত্রণ শোধে দাহ ও বেদনা থাকিলে, তিললেপ লাগাইবে, ইহাতে ত্রণ-গোথের অসহ জ্ঞালা ও বেদনা সম্বর্ই প্রশমিত হয়। মরিচযোগ বা অহিফেণযোগ সক্ষপ্রকার ত্রণ- শোথে ব্যবস্থা করা যায় এবং পাকিবার উপক্রমে প্রয়োগ করিলেও ডোডা বসিয়া যায়। ত্রণ-শোথ ও তাহার বেদনা নিবারণার্থ জয়ন্ত্র্যাদি স্বেদ অভি উপকারী।</p>
+<p>আগন্তুক ব্রণ-শোথ নানাপ্রকার, স্নতরাং তাহার চিকিৎসাও নানা- প্রকার। শরীরের স্থান বিশেষে আঘাত লাগিয়া, শোথ উৎপন্ন হইলে. হলুদ চুণ ও নিমপাতা একত্র করিয়া আদার রদে বা হুকার কটুন্সলে বাটিয়া শোথের উপর পুনঃ পুনঃ প্রলেপ দিবে ; ইহাম্বারা ফুলা, বেদনা ও জ্ঞালার সন্ধর উপশম হয়। এইরপ আদা, পান ও পেঁয়াজ একত্র ছেচিয়া লাগাইলেও ফুলা ও বেদনা ভ্রাস হয়। প্রবল শোধে আদা, পান ও রতুন একত্র ছেচিয়া বান্ধিয়া রাখিলে, অতি শীঘ্র ফুলাও বেদনার উপশম হয়, কিন্তু কোমল অঙ্গে রস্থনের পরিমাণ অল্ল দেওয়া উচিত, বেশী হইলে, ফোস্কা পড়িবার সম্ভাবনা। এই সকল মুষ্টিযোগের আশ্চর্য্য শক্তি দেখিলে বিশ্বয়বিয়ুগ্ধ হইতে হয়।</p>
+<p>শরীরের কোনস্থানে অন্ত্রশন্ত্র কিন্ধা শল্য ও কণ্টকাদি বিদ্ধ হইয়া, শোধ উৎপন্ন হইলে, ফুলা ও বেদনা নিবারণার্থ উক্ত প্রলেপ ব্যবস্থা করা যায়, কিন্তু অধিক রক্তস্রাব হইলে, সর্বাগ্রে রক্তস্রাব বন্ধ করিয়া পশ্চাৎ প্রলেপ প্রয়োগ করিবে। শীতলঙ্গলে বা বরফঙ্গলে পরিষ্কার বস্ত্রখণ্ড ভিজাইয়া আহত ছান বান্ধিয়া রাখিলে শীভ্র রক্ত বন্ধ- হয় কিন্ধা কচিদুর্ব্বাঘাস পরিষ্কার শিলে • ছেচিয়া আছত স্থানে লাগাঁইয়া বান্ধিয়া রাখিলেও উদ্দেশ্যসিদ্ধ হয়। অনস্তর</p>
+<p>আয়ুর্ক্বেদ-শিক্ষা। 2008 রন্তস্রাব রোধ হইলে, ঐ প্রলেপের কোন একটি প্রয়োগ করিবে। ভল্লাতক অর্থাৎ ভেলার রস কোন অঙ্গে লাগিলে,শোথরোগোক্ত শালদলচূর্ণ বা তদভাবে নারিকেল তৈল ও কপূর্র একত্র মিশ্রিত করিয়া সেই স্থানে মালিশ করিবে। শৃকশিস্বীর ফল বা শূঁয়াপোকা কোন অপে লাগিলে এবং তাধার হুল্প মুধ কাঁটা বা হল বিদ্ধ হইলে, অগ্রে একটি ডুমুর পাতা আন্তে আন্তে সেই স্থানে বুলাইয়া কাঁটা বা হুল তুলিয়া ফেলিবে, পরে নারিকেল তৈল ও কপুর মিশ্রিত করিয়া মালিশ করিবে। উপেক্ষা করিলে অথবা কাটা কিন্ধা হল না তুলিলে, 'শোথ পাকিতে পারে। বিষধর প্রাণী শরীরে বিচরণ করিলে অথবা তাহাদের মল, মৃত্র, শুক্র ও লালা কোন অঙ্গে লাগিলে, সেইস্থান চুলুকাইতে চুলুকাইতে অচিরে লালবর্ণ হইয়া ফুলিয়া উঠে ও বেদনাযুক্ত হয়। এইরপ দুষীবিষ (এড়াবিষ) জনিত শোথ কখনও উপেক্ষা করা কওব্য নহে, উপেক্ষা করিলে, পরিণামে মহানু অনর্থ সংঘটিত হইতে পারে, এমন কি রোগীর অমনোযোগিতা, অচিকিৎসা বা কুচিকিৎসার ফলে হস্ত পদাদি অঙ্গ অন্ত্রদারা ছেদন করিয়া তাহার জীবন রক্ষা করিতে হই- য়াছে; এরপও দেখা গিয়াছে। শিরীষের মূল, ছাল, পাতা, পুপ্প ও বীজ ইহার মধ্যে যে কোন একটি গোমৃত্রদারা বাটিয়া পুনংপুনং প্রলেপ দিবে। এই প্রলেপের গুণে অনেকের হস্তপদাদি অঙ্গ রক্ষা পাইয়াছে, ছেদন করিতে হয় নাই। বিষাক্ত দ্রব্যের চুর্ণ গাত্রে লাগিয়া শোষ উৎপন্ন হইলেও এই প্রলেপ প্রয়োগ করা যায়। ভীমরুল, বোল্তা, মধুমক্ষিকা (মৌমাছি) বা অন্তকোন মক্ষিকা দংশন করিলে, সর্বাগ্রে তাহার হল চর্ম্মের সহিত সংলগ হইয়া ব্রহিয়াছে কি না, তাহা পরীক্ষা করিবে এবং সংলগ্ন হইয়া থাকিলে, তাহা তুলিয়া ফেলিবে। একটি ফাঁপা চাবি (বাক্সের) লইয়া তদ্ধুরা আন্তে আন্তে দইস্থান চাপিবে, এইরপ চাপ দিলে হুল বহির্গত হইবে। অনস্তর সহায তাক্ত উষ্ণ গোবর লাগাইবে অথবা উৎকৃষ্ট মধু আন্তে আন্তে মালিশ করিবে। জলসহ লবণ মিশ্রিত করিয়া আন্তে আন্তে মালিশ করিলেও উদ্দেশ্য সিদ্ধ হয়। নিশাদলও চুণ মিশ্রিত করিয়া লাগাইলে কিন্ধা কাঁটান’টের মূল চাউলধোয়া জলমারা বাটিয়া লাগাইলেও দাহ, শোপ ও বিষ নষ্ট হয়। খেতকরবীর মূল বা শিরীৰ হক্ষের মূলের ছাল বাটিয়া লাগাইলে, সর্প-</p>
+<p>ত্রণ-শোথ-চিকিৎসা।</p>
+<p>3000 দংশনজনিত শোথ বিনষ্ট হইয়াঁ থাকে। এসম্বন্ধে বিষ চিকিৎসায় বিস্তারিত বৰ্ণিত হইবে।</p>
+<p>ত্রণ-শোথ বসাইবার জন্ম যে সকল প্রলেপ উক্ত হইল, যদি উপযুৰ্গপরি হুই তিন দিন প্রয়োগ করিলেও, শোণ বসিয়া না যায়, তবে রোগীর রক্তদোষ ন্ধাছে কিনা এবং দাস্ত পরিষ্কার হয় কিনা, এই সকল বিষয়ে মনোযোগপ্রদান করা কর্ত্তবা, কারণ অনেক স্তলে ২০১ টি কাথ প্রয়োগের পরে দান্ত পরিষ্কার ও রক্তশুদ্ধি হওয়াতে শোধ বদিয়া যাইতে ও আন্মধন্দিক জ্বর বিনষ্ট হইতে দেখা গিয়াছে। এই অবস্থায় সাধারণতঃ কোষ্ঠ শোধক অথচ ব্লুক্তুদ্ধিকারক কার্থ প্রয়োগ করিলেই চলে। শীত পিত্ত-রোগোক্ত অনুতাদি কাথে কট কীচ্ব প্রক্ষেপ দিয়া কিম্বা উপদংশ ও ফিরঙ্গ রোগোক্ত পটোলাদি কাথ প্রযোগ করিবে। বাতরক্ত চিকিৎসোক্ত নবকার্যিক কাথ প্রয়োগ করিলেও চলে। ইহার যে কোন একটি কাথ পান করিতে দিবে এবং তৎসঙ্গে তিসি বা মসিনার পুলুটিসু পুনংগুনঃ প্রযোগ করিবে। আয়ুর্ব্বেদে উপনাহ ছেদের উল্লেখ আছে, বাজালায় তাহাকে পুলটিদ বলা যাইতে পারে। উপনাহ স্বেদ অপক-ত্রণ-শোধ বদে এবং পাকোগ্য ত্রণ-শোগ পাকে; স্থতরাং ত্রণ- শোথের হচনা হইতে যে পর্য্যন্ত উহা না পাকে, তাবৎ উপনাহ স্বেদ প্রয়োগ করা যাইতে পারে। পূর্ব্বোক্ত প্রলেপের ঔষধ সকল ছেচিয়া নরম কলার পাতায় বা ভেরেঁতার পাতায় রাখিয়া বস্ত্রখণ্ড দারা পুটুলী বান্ধিয়া আগুণে অল্প আল বা সহামত গরম করিয়া দেক দেওয়া যায়। এইরূপ বাতাদি দোষ- ভেদে ত্রণ-শোধ বসাইবার যে সকল প্রলেপ উক্ত হইয়াছে, সেই সকল দ্রব কুটিত করিয়া উপনাহস্বেদে প্রয়োগ করা যায়; কিন্তু সর্ব্বাপেক্ষা তিসির পুলটিসই অনায়াসলভ্য ও সহজ। তিসির পুলটিস্ প্রয়োগ কালে বাতাদি- (मायत প্রতি দৃষ্টি না রাখিলেও চলে, ইহা সর্বদা ব্যবহার্য্য ঔষধ। ত্রণ- শোথের হচনা হইতে যাবং না পাকে, তাবং প্রয়োগ করা যায়, প্রসিদ্ধ ডাক্তারেরা এই মতের সমর্থন করেন, এই সকল কারণে তিসির পুলুটিস্ই আৰুকাল অধিকাংশ স্থলে ব্যবহৃত হইয়। থাকে। আমরাও শত শত স্থলে প্রয়োগ করিয়া ইহার স্থফল প্রত্যক্ষ করিয়াছি। তিসির পুলুটিন যে কোন অবস্থায় লাগাইবামাত্র রোগী আরাম বোধ করে, প্রদাহ ও শোধ কমিয়া</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। 2003 যায়; তবে এ সম্বন্ধে অবগ্ৰই মতভেদ আছেঁ। আয়ুক্ষেণীয় চিকিৎস হ- গণের মধ্যে অনেকের বিখাদ নিগ্ধ বা তৈলাক্ত দ্রব্যের (তিসিও তিল প্রস্তির) পুল্টিদ্ বা প্রলেপ অপর ব্রণ-শোধে দিলে, উহা পাকিরা উঠে; বলা বাহুল্য আমরা এই মতের পক্ষণাতী নহি। আয়ুর্বেদে অপক ব্রণ-শোধ বগাইবার জন্স শোধের উপর বাতপিতাদি দোষ নাশক ঔষধ-পাচিত কাথ. তৈল ও ন্বত সিঞ্চনের ব্যবস্থা আছে, স্নতরাং সে হিসাবে শ্রেমানাশক মহা- দশমূল তৈল সিঞ্চনে গ্রৈয়িক ব্রণ-শোধ, বাতনাশক বিষ্ণুতেলাদি সিঞ্চনে বাতিক ব্রণশোধ ও পিত্তনাশক গুড় চ্যাদি তৈঙ্গ সিঞ্চনে পৈত্তিক ত্রণ শোধ বসিয়া যায়। পক্ষান্তরে অত্যধিক বেদনা ও দাহযুক্ত ত্রণ-শোধে তিল বা তিসি অল ভাব্দিয়া হন্ধে সিদ্ধ করিয়া প্রলেপ দেওয়াতে কিছক্ষণের মধ্যেই বেদনা ও আলোর উপশম হইতেও দেখা গিয়াছে; এই সকল কারণে আমাদের দৃঢ় বিখাস যে তিল ও তিসি প্রভৃতি দ্রব্যের ফোড়া বসাইবার ও পাকাইবার উভয় গুণই আছে। পুলটিন প্রয়োগে শীঘ ফল পাওয়া যায়, যেটি বদিবার বদে ও যেটি পাকিবার পাকে, স্নতরাং সত্বরই যন্ত্রণার লাঘব হয়, কিন্তু তথাপি প্রলেপের শক্তিও নিতান্ত অল্প নহে, তবে একটু বিবেচনার সহিত ব্যবস্থা করিতে হয়। পাকোনুথ ত্রগ-শোথে বদাইবার ঔষধ কদাপি ব্যবস্থা করা স্থাচান নহে, প্রলেপের উপকারিত। সম্বন্ধে আয়র্কেদে উক্ত হইয়াছে, যেরপ প্রজ্ঞলিত গৃহে জল সেচন করিলে, অর্থির বেগ সত্তরই প্রশমিত হয়, তদ্রণ প্রবেপ প্রয়োগ বারা অচিরে দাহ, বেদনা প্রভৃতি যত্নণা দায়ক উপদৰ্গ সমূহ প্ৰশমিত হইয়া থাকে। কাথ, তৈল ও ত্বত প্ৰস্তৃতি ত্রণ-শোধের উপর সেচন করিলে, এরপ ফল পাওয়া যায় ; আবার উপনাহ- স্বেদ সম্বন্ধেও শাস্তকারগণের ঐ প্রকার মত। তাঁহারা আরও বলেন উপনাহ- ষেদ প্রযোগে আম অর্ধাৎ অপক ত্রণ-শোথ বিলয় প্রাপ্ত হয় ও পাকোগুখ- ত্রণ-শোধ সম্বরই পাকিয়া উঠে। সর্বপ্রকার ত্রণ-শোধে পুলটিস্ ব্যবহার্য্য। আগন্তুক অর্ধাৎ অভিঘাতজ ও বিষঙ্গ শোধে কণ্টকাদি বিদ্ধ হইয়া ব্রহিলে পুলুটিসে শীঘ্ৰ পাকে ও পাকিলে কণ্টকাদি অক্লেশে বহিৰ্গত হইয়া যায়। তিসি বা মসিনার পুলুটিস্ যে প্রণালীতে 'প্রস্বত ক্রিতে হয়, তিলের পুলুটিস্ সেই নিয়মে প্রস্তুত করিবে। উপদংশ ও ফিরঙ্গরোগে পুলৃটিসের গুণ ও তাহার প্ররতপ্রণালী দ্রষ্ঠবা । বসাইখার, পাকাইবার ও ফাটাইবার এই ত্রিবিধ গুণ তিল বা তিসির আছে। কারণ ইহারা উভয়েই পিচ্ছিল পদার্থ। এইরপ অগ্রান্স পিছিল দ্রব্যেও ঐ ত্রিবিধ গুণ অল্পাধিক বিদ্যমান। যেমন,-মাধকলাই. শিষ্লছাল, লোধ, বেড়েলার পাতা, পুইপাতা, জ্বাফুল, তেলাকুচার পাতা প্রভৃতি। ইহাদের কোন একটি বাটিয়া একটু ন্বত মিশ্রিত করিয়া প্রলেপ দিলে ত্রণ-শোথ বসিয়া যায়, আবার উহার কোন একটি দ্রব্য বাটিয়া একটু তেঁতুল মিশ্রিত করিয়া প্রলেপ দিলে ব্রণ-শোধ অতি শীঘ্র পাকিয়া উঠে। পাকিয়া উঠিলে উহাদের সহিত ত্বত বা তেঁতুল মিশ্রিত করিবে না। তথন উহাদের কোন একটি দ্রব্য জল ম্বারা বাটিয়া পুরু করিয়া প্রলেপ দিবে এবং ৩ঙ্ক হইলেও শীঘ্ৰ প্ৰলেপ তুলিবে না; কারণ পিচ্ছিল দ্রব্য ৩ঙ্ক হইলেই পীড়ন করে ( চামডা টানিয়া ধরে ), স্নতরাং ত্রণ শোথ বিদীর্ণ হয়। অনেক স্থলে এইরপ প্রলেপ ধারাই ত্রণ-শোথ ফাটিয়া বা ফটিয়া যায়।</p>
+<p>ছোট ছোট ব্রণ শোথ ( ফোড়া ), মুখমণ্ডলের বা তদ্রপ অক্সান্স স্থকোমল ম্বঙ্গের ফোডা এবং বালক বালিকা বা শিশুদিগের ফোডার ফুচনা হইলেই ইগৰগুল বা তোকমারীর পুলটিস ( এই উভয় দ্রব্যই বেণে দোকানে পাওয়া- যায়)। লাগাইবে। এই উভয়প্রকার পুলটিসই ঐ সকল ত্রণ-শোথে মহোপ- কারী এবং ফোড়া বসাইতে, পাকাইতে ও ফাটাইতে সক্ষম। শত সহস্র- স্থলে ইহাদের গুণ প্রত্যক্ষ করা গিয়াছে। পুল্টিস্ প্রস্ততের নিয়ম এই— ফোড়ার আয়তন অন্ধুযায়ী বস্ত্রখণ্ড কাটিয়া লইবে এবং তহপরি তোকমারী সাজাইয়া ব্রাধিবে ও.আন্তে আন্তে তাহার উপর জল ছিটাইয়া দিবে। বেশী- জোরে জল ছিটাইবে না, ছিটাইলে বীজগুলি স্থানভ্রষ্ট হইয়া যাইবে। অনন্তর জল লাগিয়া বীজগুলি ফুলিয়া উঠিলে, একখানি লোহার হাতায় রাখিয়া ঈষৎ উষ্ণ করিয়া লাগাইবে। অন্তান্ত পিচ্ছিল দ্রব্যের ত্যায় ইহাও শুকাইয়া গেলে ত্লিতে রোগী একটু যন্ত্রণা বোধ করে, তঙ্জন্ত একটু দ্বত মিশ্রিত করিয়া লইবে। পাকাইবার সময়ে একটু তেঁতুল মিশ্রিত করিয়া লইবে। কিন্তু ফাটাইবার সময় ত্বত বা তেঁতুল মিশ্রিত করিবে না। এই নিয়মে তুলসী- বীজের পুল্টিদ প্রস্তুত করিয়া লাগান যায়। ফল একই প্রকার। রক্তদোষ জনিত ত্রণ-শোগ বা চুষ্টত্রণ-শোথ কিম্বা মচিকিৎসায় বা কুচিকিৎ-</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 2000. সায় যে সকল ত্রণ-শোধ না বসে কিম্বা পাকাইবার জন্স যে সকল ঔষধ উক্ত হইল, যদি তাহাতেও না পাকে, তাহা হইলে পাকাইবার জন্স নিম্নের প্রসিদ্ধ ঔষধ প্রয়োগ করিবে। যবের ছাতু জলে গুলিয়া লোহার হাতায় করিয়া আগুণে গরম করিবে, অনস্তর শীতল হইয়া না যায়, এইরপ ক্ষিপ্রহন্তে উহার সহিত কিঞ্চিৎ সর্যপতৈল মিশ্রিত করিয়া বাতিক ও শ্লৈত্মিক ব্রণ- শোথের ( ফোডার ) উপর লাগাইবে। এইরপ ন্নত মিশ্রিত করিয়া পৈত্রিক ও রক্তঙ্গ ব্রণ-শোথে লাগাইবে, সান্নিপাতিক ব্রণ-শোথে ব্লত ও তৈল উভয়- মিশ্রিত করিয়া লাগাইবে কিম্বা যবের ছাতু, তিল ও তিসি সমভাগে লইয়াজলে বাটিয়া প্রলেপ দিবে। প্রলেপের পরিবর্ত্তে পুলটিস দিলেও কার্য্যসিদ্ধি হয়। গমের ভূষি ও মসিনা একত্র কিস্বা পৃথক্ বাটিয়া প্রলেপ বা পুলটিস দিলেও চলে।</p>
+<p>পিচ্ছিল দ্রব্যের প্রলেপ বা পুল্টিস্ দ্বারা ত্রণ-শোথ স্বয়ং ফাটিরা যায়. ইহা পুর্ব্বেই উক্ত হইয়াছে, কিন্তু কোমল অঙ্গের ব্রণ শোধই প্রলেপ বা পুলটিন- দ্বারা বিদীর্ণ হইতে পারে। চামড়া পুরু হইলে, কেবলমাত্র প্রলেপ বা পুলুটিস্ ষারা ফোড়া বিণীর্ণ হয় না; স্নতরাং তখন ত্রণ-শোথের যে স্থান উচ্চ দৃষ্ট হইবে, সেই স্থান হইতে পুষ ৱক্তাদি নির্গত হইবার বিশেষ সন্থাবনা ব্রিয়া ত্রণ-শোথের চতুর্দ্দিকে পিচ্ছিল দ্রব্যের প্রলেপ দিয়া দেই উচ্চস্থানে একটি দিকি বা আধুলি পরিমিত স্থান ব্যাপিয়া বিদীর্ণ হওয়ার জ্রন্ত বিদারক ঔষণ প্রয়োগ করিবে। পায়রার বা শকুনির টাটুকা অর্থাৎ উষ্ণ বিষ্ঠা, গোরুর দাঁত-খসা, হরিণের শিং-খসা, চিতামূল বাটা, দন্তীমূল বাটা, সাঞ্জিমাটী ও সাবান ইহাদের যে কোন একটা দ্রব্য লাগাইলেও ফোডা বিদীর্ণ হয়। কিন্তু ষেষ্ঠলে এই সকল ঔষধ প্রয়োগেও বিদীর্ণ হয় না, সেম্বলে অন্ত্রচিকিৎসার প্রব্যোজন, অন্তথা পুষরক্তাদি বহির্গত হইতে বিলম্ব হইলে, নালী বা ( নাড়ী - ত্রণ) হইতে পারে। এক্ষণে বক্তব্য এই-যেস্থানে ত্রণ শোধ হইয়াছে, সেই স্থানের চামড়া পাতলা কিস্বা পুরু এবং কেবল প্রলেপ বা পুলটিদ ধারা ফোড়া বিদ্বীৰ্ণ হইবে কিনা অথবা মুখে স্বতন্ত্র বিদারক উষধ প্রয়োগ করিতে হইবে, কিন্ধা অস্ত্র চিকিৎসার প্রয়োজন; চিকিৎসকের সর্ব্বাগ্রে এই সকল বিবেচনা করা উচিত। অন্তথা একবার প্রলেপ, একবার বিদারক ঔষধ প্রয়োগ বা</p>
+<p>বণ-শোথ-চিকিৎসা।</p>
+<p>2000 তাহাতে রতকার্য্য না হইলে অন্ত্রপ্রয়োগ, এইরপে পুনঃপুনঃ চিকিৎদার পরিবর্ত্তন করিলে, রোগীর যন্ত্রণার সীমা থাকে না।</p>
+<p>বাগী, ফোড়া প্রভৃতি যে কোন প্রকার ত্রণ-শোথই হউক না কেন, পাকিয়া উঠিলেই তন্মধ্যস্থ হুষ্ট পূথরক্ত বাহির করিয়া দেওয়া উচিত, না দিলে বায়ধারা রদ্ধিপ্রাপ্ত অগ্নি যেমন তৃণকাষ্ঠাদি রচিত গৃহ দগ্ধ করিয়াথাকে, তদ্ধপ ঐ হুষ্ঠ পুষরক্ত ক্রমশঃ মাংস, শিরাও স্বায়ুসমূহ ধ্বংস করিতে থাকে, পরস্থ চুষ্ঠরক্ত সর্ব্বাঙ্গে সঞ্চরণ করিবার অবসর প্রাপ্ত হইয়া নানাপ্রকার রক্ত- বিকৃতি-জনিত রোগ উৎপাদন করিয়া থাকে। পৃযরক্ত বাহির করিবার উপায় নানাপ্রকার। যে উপায়ে পূযরক্ত বাহির করা যায়, আয়ুদের্দে তাহাকে পাটন কহে। ত্রণ-শোধ পাকিয়া উঠিলেই অন্ত্রধারা কাটিয়া, শন্ত্রধারা বিদ্ধ করিয়া কিন্ধা ঔষধ দ্বারা ফাটাইয়া পূখ রক্ত বাহির করা যায়। এক্ষণে প্রঃ এই—এ তিনটীর মধ্যে কোন উপায় প্রশন্ত ? ইহার উত্তরে এক কথায় বলা যাইতে পারে, অন্ত্রপ্ররোগই সর্ব্বাপেক্ষা শ্রেষ্ঠ, কারণ অন্ত্র প্রয়োগে মৃহুর্তু- মধ্যেই পৃষরক্ত বহির্গত ও রোগীর যন্ত্রণার লাখব হয়। শন্ত্রম্বারা বিদ্ধ করিলে রণের মুখ তাদৃশ রৃহৎ হয় না, স্নতরাং হক্ষ-মুখ দ্বারা যথোচিত পৃযরক্ত নির্গত হইতে পারে ন:, রোগীর যন্ত্রণার কতক লাঘব হইলেও একেবারে শেষ হয় না, পরস্ত নালী হওয়ার আশস্কা থাকে। বিদারক ঔষধ দ্বারা ফাটাইরা পুষ নিঃদারণ করিতে যাইলেও এরপ অবস্থা প্রায়শঃ ঘটিয়া থাকে, স্মতরাং ষত্রপ্রয়াগই সর্বাপেক্ষা প্রশস্ত, তবে—স্কুমার বালক, স্কুমারী বালিকা, কোমলাঙ্গী যুবতী, বৃদ্ধ, ক্ষীণ ও ভয়ার্ত্ত বা হুর্বল ব্যক্তির ত্রণ-শোথে অন্ত্র- প্রয়োগ কর্ত্তব্য নহে, উহাদিগের ত্রণ-শোথ বিদারক ঔষধ দ্বারা বিদীর্ণ করিবে। পরু ত্রণ-শোধ অবিলম্বে বিদারণ না করিলে যেপ্রকার অনিষ্ঠ সংঘটিত হইতে পারে, অপেক ত্রণ শোথ বিদারণ করিলে, তদপেক্ষা সহল্রগুণ অনিষ্ট হইতে পারে, একধা স্বরণ রাখা উচিত, এমন কি অপক ত্রণ-শোধে অন্ত্র-প্রয়োগ করাতে অকন্মাৎ রোগী মৃত্যুমুধে পতিত হইতে পারে।</p>
+<p>যে কোন প্রকার ত্রণ-শোধের যে কোন অবস্থায় অমৃতাদি কাথ ব্যবস্থা করা যায়। সর্ব্বপ্রকার ত্রণ-শোধ ও তদারুষঙ্গিক জ্বরে ইহা মহৌষণ। ত্রণ- রোগে অমৃতাদি কাথের প্রয়োগ ও প্রস্তুত প্রণালী দ্রষ্টব্য।</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 3030</p>
+<p>ত্রণ-শোগ্য-উষধ।</p>
+<p>মাতুলুঙ্গাদি-লেপ। বাতজ ব্রণ-শোথের লক্ষণ প্রকাশ পাইলে এবং তাহাতে টাটানি, শুলানি ও ছেচানি নানাপ্রকার বেদনা থাকিলে, এই প্রলেগ লাগাইবে। তিনবেলা অন্ততঃ তিনবার লাগান উচিত, কিন্তু রাত্রিকালে কিন্ধা ফোড়ার মুখে প্রলেপ লাগাইবে না। ইহা প্রয়োগে ফোড়া বসিয়া যায়। মাতৃলুঙ্গাদি লেপ। ছোলঙ্গ গাছের মূলের ছাল, কেলেকড়ার মূল, দেবদারু, রাশ্না এবং গণিয়ারী; এই সকল দ্রব্য সমভাগে লইয়া জলদ্বারা উত্তমরূপে বাটিংং. অনন্তর কলার পাতায় রাথিয়া ঈষ্চঞ্চ করিয়া প্রলেপ দিবে।</p>
+<p>শাথোটক লেপ। বাতিক ত্রণ-শোধের লক্ষণ প্রকাশ পাইলে, এই লেপ তাহাতে প্রয়োগ করিবে। ইহা প্রয়োগে ফোডা বসিয়া যায়। শাখোটকলেপ। শেওড়া রক্ষের মূলের ছাল কাঁজির খারা বাটিয়া উঞ্চ ক্রিয়া প্রলেপ দিবে।</p>
+<p>পুনর্ণবাদি লেপ। বাতিকও শ্লৈছিক ত্রণ-শোধের লক্ষণ প্রকাশ পাইলে, এবং তাহাতে বাতশৈগ্মিক নানাপ্রকার বেদনা থাকিলে, এই লেপ প্রযোগ করিবে। ইহা প্রয়োগে অতি কঠিন ত্রণ-শোখও অতি শীভ্র বসিয়া যায়।</p>
+<p>পুনর্ণবাদি লেপ। থেওপুনর্ণবা, শজিনামূলের ছাল, দেবদারু, বেলছাল, শোণাছাল, গান্তারীছাল, পারুলছাল, গণিরারীছাল, শালপাণী, চাকুলে, বৃহতী, কণ্টকারী, গোন্থুর ও ণ্ড ঠ; এই নকল দ্রব্য সমভাগে লইয়া জলে পেষণ পুর্ব্বক কলার পাতার রাখিয়া উষ্ণ করিয়া পন: পন: লেণ দিবে।</p>
+<p>পঞ্চবল্ধল লেপ। বাতিক, পৈত্তিক, শ্লৈম্বিক, সান্নিপাতিক, রক্তজ বা আগন্তুজ ব্রণ-শোধের যে কোন লকণ প্রকাশ পাইলে; এই প্রলেপ প্রয়োগ করিবে। ইহা সর্ব্বপ্রকার ত্রণ-শোপের মহৌষধ। অতি প্রবন্ধ- শোধ, এমন কি, ফিরঙ্গ জনিত হুষ্ট শোধ অর্ধাৎ বাগীও ইহারু প্রভাবে বসিয়া যায়। এই পাঁচটির মধ্যে কোন একটি বা চুইটির অভাব হইলে, যে কয়েকটি পাওয়া যায়, তদ্যারাই লেং দিবে। পৈতিক, রক্তজ ও আগন্তজ ত্রণ-শোধে প্রলেপ দিতে হটলে, কিঞ্চিৎ ত্বত মিশ্রিত করিয়া লাগাইবে এবং</p>
+<p>ত্রণ-শোথ-চিকিৎসা।</p>
+<p>2035 দ্রে কবিবে না। অন্তাক শশাথে উষ্ণ করিয়া লাগাইবে। বট, অখথ, ২৬৬ দুর, পাকুড ও অস্ত্রবেতস, এই পঞ্চরব্যের ছালকে পঞ্চবঙ্কল কহে। ত্রবরোগে পঞ্চবন্ধল প্রলেপ উক্ত হইয়াছে; কিন্তু সেধানে অমবেতসের পরিবর্ত্তে ভ্রমবশতঃ বকুল-ছাল লিখিত হইয়াছে। অস্নবেতসকে কোন কোন প্রদেশের লোকে থৈকল, কেহবা বনচালিতা কহিয়া থাকে, উহার অভাবে কৃষ্ণবেতের মূলও প্রয়োগ করা যায়। পঞ্চবজল লেপ। প্রস্তৃতবিধি ৭৯৫ পৃষ্ঠায় জ্লন্টবা।</p>
+<p>পঞ্চকীর (লপ। পঞ্চবরুল-লেপ যে যে ত্রণ শোথে যে যে অবস্থায় প্রযোগ করা যায়, পঞ্চ্ষীর-লেপও সেই সেই ব্রণ-শোথে সেই সেই অবস্থায় প্রযোজ্য। পাঁচটি ক্ষীরের অভাব হইলে, যে কয়েকটি পাওলা যাইবে. তাহাই কিম্বা একটি বা এইটির ক্ষীর প্রয়োগ করিলেও চলে। পক জীর লেপ। বট, অবেথ, যজ্ঞ ভূমুর, পারুড়েও অন্নবেতস এই পাঁচটি রুক্ষের ক্ষার সম্ভাগে লইয়া মিন্দ্রিত করিয়া প্রলেপ দিবে। গরম করিবার আবষ্ঠকতা নাই।</p>
+<p>ধুস্তূরাদি লেপ। বাতিক বা শ্লৈষ্মিক ত্রণ-শোধে এই লেপ প্রয়োগ করিবে। ইহাতে অতিশীন্ন ফলা ও বেদনা কমে এবং ফোডা বসিয়া যায়। ধুস্ত রাদি লেপ। ধৃ হুরাপাতা ও আদা সমান ভাগে লইয়া হুকার কটুজলদ্বারা বাটিবে এবং গরম করিয়া পুনঃপুনঃ লাগাইবে। ইহার স্থিত একভাগ শলিনার ছাল মিন্সিত করিলে আরও ফলপ্রদ ২য়। বাতিক ত্রণ-শোপে প্রলেপ দিতে ২ইলে, কিঞ্চিৎ ঘৃত বা তৎপরিবর্ত্তে একভাগ ভিল কিশ্বা ডিসি (মসিনা) মিশ্রিত করিলে মহোপকার দর্শে। কেবল শঞ্জিনার চাল তকার জলগারা বাটিয়া গর্য করিয়া লাগাইলেও অসীম উপ- কার তথ।</p>
+<p>চন্দনাদি লেপ। পৈত্তিক, ব্ৰক্তজ ও আগস্তজ ত্ৰণ-শোথে এই প্রলেপ প্রয়োগ করিবে। ইহারারা দাহ ও বেদনা প্রভৃতি উপসর্গ বিনষ্ট হয় এবং শোগ বসিয়া যায়। চন্দনাদি লেপ। প্রস্তুতবিধি ৭৯৫ পৃষ্ঠায় এইব্য।</p>
+<p>দুর্ব্বাদি লেপ। পৈত্তিক, রক্তজ ও আগস্তুর ত্রণ-শোথে অত্যধিক জ্ঞানা ও বেদনা থাকিলে, এঁই লেপ প্রয়োগ করিবে।</p>
+<p>আয়র্কেন-শিক্ষা। 3.52</p>
+<p>দুর্বাদি লেপ। কচি দুর্বাযাস, যষ্টমধু ও রক্তচলন সমভাগে লইয়া দুগ্ধসহ ৰাটিয়া প্রবেপ দিবে। কেবল দর্ব্বাথাস ও রক্তচন্দন বাটিয়া প্রবেপ দিলেও অসাধারণ উপকার হয়। ঙ্কাবশ্যকমত কিঞ্চিৎ ঘৃত মিশ্রিত করিয়া লওয়া যাইতে পারে।</p>
+<p>কটফলাদি লেপ। শৈষিক ত্রণ শোথে এই লেপ প্রয়োগ করিলে. শীন্দ্র শোগ বসিয়া থায়। চিকিৎসক শিরোমণি গঙ্গাপ্রসাদ সেন শ্লৈগ্নিক- ন্দোথে প্রায়নঃ এই যোগাট প্রয়োগ করিতেন। ব্যতিক শোধে প্রয়োগ করিতে হইলে, ইহার সহিত একভাগ তিল মিশ্রিত করিয়া লইবে।</p>
+<p>কটফলাদি লেপ। কটকল, কৃত, কৃষ্ণজারা ও গুঠ সমভাগে লইয়া হকার কটজলে বাটিয়া গরম করিয়া লাগাইবে।</p>
+<p>रात्रमानि (लभ। दिश्विक उग-लाथ कठिन, भाष्ट्रवर्ग, ठकठरक, नीउन ও ৰঙগুক্ত হইলে, অথবা সান্নিপাতিক ত্রণ-শোথে ঐসকল লক্ষণ প্রকাশ পাইলে, এই লেপ শোধস্থানে লাগাইবে। ইহাতে শোথ কোমল হয় ও শীঘ বসিয়া যায়। তুকার জল বা গোমুত্রের দ্বারা বাটিয়া গরম করিয়া লাগাইবে।</p>
+<p>সুরসাদিলেপ। প্রস্তুতবিধি ৭৯৫ পৃষ্ঠায় দ্রইব্য।</p>
+<p>তিললেপ। পৈত্তিক বণ শোথে অত্যস্ত দাহ ও বাতজ বণ-শোথে অত্যস্ত বেদনা থাকিলে, এই লেপ পুনঃ পুনঃ লাগাইবে। ইহা ত্রণ-শোথের জ্ঞালা ও বেদনা নিবারণের মহৌষধ। সাল্লিপাতিক শোথের বেদনা এবং জালাও ইহাৰাৱ। শীঘ্ৰ প্ৰশ্যিত হয়।</p>
+<p>তিললেশ। তিল খোলায় অভল ভাজিয়া অজ হুয়ে ফেলিবে, অনন্তর ঐ হয়য়গারা সেই তিল বাটিয়া লাগাইবে।</p>
+<p>মরিচাদি লেপ। বাতিক, পৈত্তিক, শ্বৈষিক ও সান্নিপাতিক ত্রণ-শোথে এই লেপ প্রয়োগ করিবে। মরিচাদিলেপ ৷ পোলমরিচ ও মুসব্বর সমভাগে লইয়া আদা ও ধৃতুরাপাতার রসে বাটিয়া লইবে। অথবা কেবল মুসকরে আদোবা ধুতুরাপাতার রসে বাটিয়া কিশ্বা পোলমরিচ যসিয়া লাগাইৰে, ইহাতে ত্ৰণ শোপ বসিয়া যায়।</p>
+<p>অহিফেণ লেপ। ব্ৰক্তজ ও জ্ঞাগন্তক ব্যতীত সৰ্ব্বপ্ৰকার ব্ৰণ-শোধ পাকিবার উপক্রমেও এই প্রলেপে বসিয়া যায়।</p>
+<p><em>Scan pages 131–146 of the <a href="https://archive.org/details/20260811_20260811_1947">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. অশ্মরীরোগ-চিকিৎসা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. অশ্মরীরোগ-চিকিৎসা
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. ত্রণরোগ-চিকিৎসা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. ত্রণরোগ-চিকিৎসা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

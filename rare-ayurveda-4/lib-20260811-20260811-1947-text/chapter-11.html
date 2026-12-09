@@ -1,0 +1,774 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-20260811-20260811-1947-text/chapter-11.html">
+<link rel="prev" href="chapter-10.html">
+<link rel="next" href="chapter-12.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. ত্রণরোগ-চিকিৎসা - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. ত্রণরোগ-চিকিৎসা
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্বেদ শিক্ষা (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-শিক্ষা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-শিক্ষা চতুর্থ খণ্ড
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রমেহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. গনোরিয়া বা ঔপসর্গিক মেহরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. সোমরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. মূত্রকুচ্ছরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. মূত্রাঘাত-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. অশ্মরীরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ব্রণ-শোথ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. ত্রণরোগ-চিকিৎসা
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-11.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. ত্রণরোগ-চিকিৎসা
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 ত্রণরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. বিদ্রধি-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. বিসর্প-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. স্নায়ুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বিস্ফোটক-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. পিউকা-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ত্বকরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. মসূরিকা-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. রসন্থামসুরি-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. রোমান্দ্রী-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. কুষ্ঠরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. পিত্তরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. কফরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. শিরোরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. চক্ষুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. কর্ণরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. নাসারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. ওষ্ঠরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. দন্তরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. দন্ত-বেষ্টরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. জিহ্বারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. তালুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. গলরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. সর্ব্বসররোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. স্ত্রীরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. সূতিকারোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. শিশুরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. শয্যামূত্র-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. বিষ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. রসায়ন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. বাজীকরণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. বীর্য্যন্তন্ত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ধাতুদোর্ব্বল্য-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. কামোন্মাদ-চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. ক্লীবতা বা ধ্বজভঙ্গ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 ত্রণরোগ-চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-">Chapter 8: ত্রণরোগ-চিকিৎসা<a class="headerlink" href="#chapter-8-" title="Permanent link">&para;</a></h1>
+<h2 id="81-">8.1 ত্রণরোগ-চিকিৎসা<a class="headerlink" href="#81-" title="Permanent link">&para;</a></h2>
+<p>ত্রণরোগ-চিকিৎসা।</p>
+<p>2020 অহিফেণ লেপ। অদা ৰা ধুতৃর। পাতার রসে আফিং গুলিয়া প্রলেপ দিবে।</p>
+<p>জয়ন্ত্যাদি স্বেদ। এণ-শোধে অধিক বেদনা ও ফুলা থাকিলে. এই স্বেদ পুনঃ পুনঃ প্রয়োগ করিবে। জয়স্ত্র্যাদি স্বেদ। জয়স্তীপাতা, শজিনার ছাল, নিশিন্দাপাতা ও ধৃতৃরাপাতা একত ছেচিয়া কলার বা ভেরেণ্ডার নরম পাতায় রাখিয়া বস্ত্রপণ্ডদারা পুটলী করিয়া আবিংগ গরম করিবে ।</p>
+<p>ত্রণ-শোথরোগে-পথ্যাপথ্য।</p>
+<p>পথ্য-জ্জের থাকিলে, বালি বা যবমণ্ড, তুগ্ধসহ পথ্য দিবে। যবের ছাতৃ, যবত গুল দারা বা ময়দার দারা প্রস্তুত খাদ্য, আটার রুটি অথবা লুচি, মাংসযুষ, ধৈর মণ্ড, দ্বত, অন্ড্হর ও যুগের দাইল, চিনি, মিঞী, বেগুণ, কাকুড, পটোল, হিঞ্চাশাক, নালিতাপাতা বা পাটশাক, করলা অথবা বেতের- ডগা বা নিমপাতার শুক্ত, কচিমূলা, সুযুনিশাক, শালিঞ্চশাক, নটেশাক, বেতোশাক, কাঁঠাল, মোচা, থোড, কাচকলা, ঠ'টেকলা, কিস্মিস্ এবং মধুরুরুদ ও তিক্তরদ্বিশিষ্ট দ্রব্য এই সকল দ্রব্য ব্রণ-শোগ, ব্রণ, নাডীব্রণ ( নালী-মা) ও সদ্যোত্রণ রোগে স্থপথ্য।</p>
+<p>অপথ্য।--- নৃতন তণ্ডলের অন্ন, তিলের প্রস্তত দ্রব্য, মটর, মাধকলাই, কুরুণী কলাই, ভুড়, শীতলজল, শাক, বিদাহি বা পিতত্বর্দ্ধক দ্রব্য, বিষ্টন্থি- দ্রব্য, গুরুদ্রব্য, কটু দ্রব্য, অমদ্রব্য, শীতলদ্রব্য, লবণরস্যুক্ত দ্রব্য; ব্রণ-শোথ ( ফোড়া ) রোগে এই সকল অপগ্য স্নতরাং তক্ষণ করা কর্ত্তব্য নহে।</p>
+<p>ব্রণরোগ-চিকিৎসা।</p>
+<p>( য়ৢৢাব দেস্ )।</p>
+<p>বাতিক ত্রণের লক্ষণ। বাতিক ত্রণ শ্যামবর্ণ, কখনও অধিক বেদনাযুক্ত কখনও বা অল্পবেদনাযুক্ত হয় এবং ত্রণের মধ্যে দপ্রপ করে।</p>
+<p>পৈত্তিক ত্রণের লক্ষণ। উপত্তিক ত্রণে রোগীর দাহ, মোহ, তৃষ্ণা ও মন্দ্র হয় এবং ত্রণ বিদীর্ণ হঁইয়া দুর্গন্ধযুক্ত পূয রক্ত নির্গত হইয়া থাকে।</p>
+<p>আয়র্ক্সেদ-শিক্ষা। 2028</p>
+<p>শ্রৈত্মিক ব্রেণের লক্ষণ। দৈষিক ব্রণে ব্রণ পিছিল, ভারবিশিষ্ট, ন্তিমিত ( ভিন্ধা ভিন্ধা ), লিগ্ধ ( চকচকে, তৈল বা ত্মত মাধাইলে যেরূপ দেখা যায়), পাণ্ডুবর্ণ, অল্প বেদনা ও আল্প ক্লেদবিশিষ্ট হয়, পরস্ত ত্রণের সমস্তাংশ এককালে পাকে না, ক্রমশঃ বা দীর্ঘকালে পাকিয়া থাকে।</p>
+<p>রক্তজনিত ত্রণের লক্ষণ। রক্তম্বনিত ত্রণে ত্রণ রক্তবর্ণ দৃষ্ট হয় এবং তাহা হইতে প্রষ বহির্গত না হইয়া তৎপরিবর্ত্তে রক্ত নির্গত হইয়া থাকে।</p>
+<p>সান্নিপাতিক ত্রণের লক্ষণ। সান্নিপাতিক ত্রণে বাতিক, পৈত্তিক ও শ্বৈশ্বিক এই দোষত্রয়ের লক্ষণ মিলিতভাবে প্রকাশ পায়।</p>
+<p>ব্রণের হুখ-সাধ্য লক্ষণ। তরুণ বঃস্ক ব্যক্তির মর্শস্থান ব্যতীত ষ্বন্ত স্থানে হৰু ও মাংস আশ্রয় করিয়া ত্রণ উৎপন্ন হইলে এবং তাহা দীর্ঘকাল- জাত না হইলে ও উপদ্রব (জর তৃষ্ণাদি) বিহীন হইলে, স্বর্খসাধ্য অর্থাৎ সহকে আবোগা হয়।</p>
+<p>ত্রণের কৃচ্ছ্ সাধ্য লক্ষণ। যে ত্রণ মর্শ্বস্থানে কিম্বা থক্ ও মাংগাদি- ব্যতীত গন্ধীর ধাতু আশ্র করিয়া উৎপত্ন হয় অথচ যাহাতে মারাত্মক উপদর্গ দিন্যান থাকে না কিম্বা ছই একটি বলবান উপসর্গ থাকিলেও, যে ব্রণ মর্শ্ব- স্থানোৎপন্ন বা গন্ধীর ধাবাশ্রয়ী নহে, তাহা কুদ্দ্রদাধ্য অর্থাৎ করে প্রশ- মিত হয়।</p>
+<p>ত্রণের অসাধ্য লক্ষণ। বলবান বা মারাত্মক উপসর্গবিশিষ্ট অথচ গন্থীর ধান্বাশ্রমী ত্রণরোগ হর্বল ব্যক্তির হইলে তাহা অসাধ্য।</p>
+<p>দুষ্ট ব্রণের লক্ষণ। দুষিত ত্রণ অতি ছর্গন্ধযুক্ত, শুদ্ধত্রণের বিপরীত লক্ষণবিশিষ্ট. দীর্ঘকাল স্থায়ী অর্থাৎ শীঘ আরোগ্য হয় না, পরস্তু ত্রণ হইতে স্বদ। পৃষ্যুক্ত, ত্র্ষিত রক্তস্রাব হয় ও ত্রণের মধ্যে গর্ত হইয়া থাকে ।</p>
+<p>শুদ্ধ ত্রণের লক্ষণ। ওদ্ধ ত্রণ জিহ্বার তল-দেশের ন্সায় বর্ণযুক্ত, কোমল, চক চকে ও অল্প বেদনাবিশিষ্ট হয় এবং ঐ ত্রণ হইতে চুষিত বা হুর্গন্ধ পুষ রক্তাদি আব হয় না, আবের পর্ধিমাণ হাস হয় এবং ঐ ব্রণের মধ্যে গর্ত দন্ত হয় না।</p>
+<p>ত্রণরোগ-চিকিৎসা।</p>
+<p>3030</p>
+<p>শুকাবস্থাপন ত্রণের লক্ষণ। ত্রণ ওচ্চ হইয়া আসিলে, তাহার অভ্যস্তরভাগ পাণ্ডু বা ধূমবর্ণ অথচ ক্লেদ অর্থাৎ পূষরক্তাদিশুরু দৃষ্ট হয়, ক্রমশঃ চতুৰ্দিক পুরিয়া উঠে, কোনস্থানে ফাট বা গর্ত্ত প্লাকে না, পরস্ত ত্রণে খামাচির ন্যায় ক্ষদ্র ক্ষদ্র পীডকা উৎপন্ন হইয়া থাকে।</p>
+<p>শুক্ষ ব্রেণের লক্ষণ। ব্রণ শুষ্ক হইলে সমতল অর্থাৎ উচ্চতা নির্ভা রহিত, কোমল অথচ বেদনা ও ভ্রাব রহিত এবং পার্শ্বর্ত্তী চর্ম্বের সমতল্য বর্ণযুক্ত হয়।</p>
+<p>ত্রণের অপর ক্বচ্ছ, সাধ্য লক্ষণ। কৃষ্ঠ, যন্মাও মধুমেহরোগাক্রান্ত- ব্যক্তির কিম্বা দুষী বিষাক্রান্ত ( এড়াবিষ দ্বারা পীড়িত ) রোগীর ত্রণ জলিলে, তাহা রুজ্ফ্যাধ্য অর্থাৎ কর্ত্তে আরোগ্য হয়, রণের উপরে ত্রণ উৎপন্ন হাইলে, তাহাও কুন্দুসাধ্য।</p>
+<p>ত্রণের সাধ্য ও অসাধ্য লক্ষণ। আগন্তুক ত্রণ বা সভোত্রণ হইতে বদা, মেদ, মজ্জা কিম্বা মস্তিষ্কের দি বহির্গত হইলেও ঐ ত্রণ সাধ্য, কিন্তু দোষোৎপন্ন ত্ৰণ হইতে ঐ সকল প্ৰাৰ হইলে, তাহা অসাধ্য।</p>
+<p>ত্রণরোগীর অরিষ্ট অর্থাৎ মৃত্যু-লক্ষণ। যে ব্যক্তির ত্রণ হইতে মদ্য, অগুরু, হুচ, চন্দন বাজাতী, পদ্ম, চাঁপা অথবা পারিজাত পুপের ক্লায় গন্ধ নির্গত হয়, তাহার জীবনের আশা পরিত্যাগ করিবে।</p>
+<p>ত্রণের অপর অসাধ্য লক্ষণ। দেহের মর্শ্বস্থানে ত্রণ জন্মিলে তাহাতে অন্ত্যন্ত বেদুনা থাকিলে ও সেই ব্রণ হইতে অত্যধিক পৃষরক্ত স্রাব रुटेल এবং তৎসঙ্গে রোগীর বলক্ষয়, মাংসক্ষয় ( শীর্ণতা, ), খাস, কাস, অরুচি প্রভৃতি উপসর্গ ধাকিলে, সেই ব্রণ রোগীকে পরিত্যাগ করিবে। এতম্বাতীত যে ত্রণ-রোগীর দেহের অভাস্তরে দাহ অথচ বহির্ভাগে শীতগতা কিম্বা অত্য- ন্তরে শীতলতা ও বাহিরে দাহ প্রকাশ পায়, পরস্ত নানাবিধ ঔষধ প্রয়োগেও উপকার হয় না, তাহার জীবনের আশা থাকে না।</p>
+<p>ত্রণরোগ-চিকিৎসা-বিধি। শরীরের স্থান-বিশেষ সীমাবদ্ধরূপে ফুলিয়া উঠিলে এবং তাহা হইতে পরিণামে ত্রণ জন্মিবার সন্তাবনা লক্ষিত হইলে, তাহাকে ত্রণ লোধ বল</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। 2033 যায়। ইংরাজিতে ত্রণ-শোথের প্রথম অবস্থাঁক ইনুক্লামেশন এবং পরবর্ত্তী অবস্থাকে য়্যাব সেস কহে। প্রদাহ অর্থাৎ জ্ঞালা যন্ত্রণার সহিত কোন স্থান ফুলিয়া উঠিলে, তাহাই ইনুক্লামেশন্ নামে অভিহিত, আর উক্ত প্রদাহিত স্থানে পুষ-সঞ্চয়ের প্রারস্ত হইতে ক্ষত প্রকাশ ও তাহা শুষ্ক না হওয়া পর্য্যস্ত য্যাব দেস বলা যায়। ত্রণ-শোধ যাবৎ আমাবস্থা (অপকাবস্থা) অতিক্রম করিয়া পর্কাবস্থা প্রাপ্ত ও বিদীর্ণ না হয়, তাবৎ উহা ত্রণ-শোধ নামে অভি- হিত; কিন্তু পাকিলে, যে কোন উপায়ে অর্থাৎ অন্ত্রদারা কাটিয়া, শস্ত্রদারা বিদ্ধিয়া কিম্বা বিদারক ঔষধন্বারা ফাটাইয়া পৃষরক্ত বাহির করিয়া দিতে হয়, পৃষরক্তাদি বাহির করিবার জন্ত যে ক্ষত অর্থাৎ থা প্রকাশ পায়, তাহাকে ব্রণ কহেন। সংস্কৃতে যাহাকে ব্রণ কহে, চলিত কথায় তাহাকেই ক্ষত বা ঘা কহে। ত্রণ-শোথে যে পর্যান্ত ক্ষত প্রকাশ না পায়, তাবং ত্রণ-শোথের চিকিৎসা করিবে, কিন্তু ক্ষত প্রকাশ পাইলে, ব্রণ-রোগের চিকিৎসা করিতে হয়। এণ সাধারণতঃ হুই প্রকার, শারীর এণ ও আগেরজ এগ। শারীর- ত্রণ দোষোৎপন্ন অর্থাৎ শরীরস্থ বায়ু, পিন্ত ও কফ ভুষিত হইরা ঐ ত্রণ উৎ- পাদন করে, যেমন ফিরঙ্গঞ্জনিত বাগী ও প্রমেহ পিডকা অর্ধাৎ বিদ্রধি প্রভৃতি। আর অন্ত্রে কোন অঙ্গ কাটিলে, কোন অঞ্চে অন্ত্র বিদ্ধ হইলে, আগুণে কোন অঙ্গ দগ্ধ হ'ইলে অথবা কোন অঙ্গে কোন কঠিন দ্রব্যের ঘর্ষণ বা আঘাত লাগিলে, ত্বক (চন্দ্র) ও মাংদের অবপচয় বশতঃ যে ক্ষতবা পাউৎপন্ন হয়, তাহাকে আগন্তুক ত্রণ কহে। অগন্তুক অর্ধাৎ অকস্থাৎ উৎপন্ন হয়, এঙ্গন্ত উহার নাম আগস্তুক ব্রণ। আগস্তুক ব্রণের অপর নাম সন্যো ব্রণ। আগস্তুক বা সভোত্রণে যাবৎ প্রয়াৎপত্তি না হয়, তাবৎ সন্তোত্রণের চিকিৎসা করিবে, প্রযোৎপন্তি হইলেই ব্রণরোগের চিকিৎসা-পদ্ধতি অবলম্বন করিবে।</p>
+<p>ত্রণ-শোধ যেমন নানাপ্রকার, ত্রণও তদ্রপ নানাপ্রকার। বাহু দুষ্টিতে (मथिल उग मरक दा वनायांत्र नाथादांग दलियां मरन रुव, किन्न वरुष हिंट দেখিলে অত্যস্ত কঠিন বলিয়া বোধ হইবে, বিশেষতঃ ব্ৰক্তদোষ বা প্ৰমেহজনিত<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">1</a></sup></p>
+<p>ত্রণরোগ-চিকিৎসা।</p>
+<p>1059</p>
+<p>পরু-ত্রণ-শোথ অস্তর্ষারা কাটিয়া দিলে কিম্বা ওঁষণের প্রভাবে বিদীর্ণ চটলে, ব্রণ-মধ্যস্থ পূয়ব্বক্ত সমস্ত নির্গত হয় না, কতক ভিতরে থাকিয়া যায়, একারণ রণের চতুর্দ্দিক চাপিয়া টিপিয়া বা ঔষধের সাহায্যে পৃষরক্তাদি বাহির করিয়া দিতে হয়। এইরপ চাপিয়া টিপিয়া অথবা উষ্ধ প্রয়োগ করিয়া প্ৰবন্ধকাদি বাহির করাকে সংস্কৃতে অবপীড়ন কহে। পরু শোধ বিদ্বীর্ণ- হইবা মাত্রই চাপিয়া টিপিয়া পৃথরক্তাদি বাহির করিয়া দিবে, অনন্তর অসময়ে ত্রণের মুখ অর্থাৎ পুষরক্ত নিংসরণের পথ বন্ধ হইয়া না যায়. তজ্জন্য তিল ও কচি নিমপাতা সমভাগে লইয়া হুগ্মদারা বাটিয়া এক বা চুই- অঙ্গুলি চওড়া ও প্রয়োজনমত লম্বা পরিষ্কার মিহি কাপড়ের ফালিতে মাধাইয়া উহা কাচলা নামক থাদের ডাঁটারম্বারা আন্তে আন্তে মায়ের মধ্যে প্রবেশ করাইয়া দিবে, ফলতঃ এরপ আকারের বস্ত্রখণ্ড লইবে, যেন তদ্বারা পৃষরক্তাদি নিঃস্ত হইবার জন্ত যে স্থানটা থালি হইয়াছে, তাহা পুর্ণ হইতে পারে। ক্ষত-মুখ সরু হইলে, তাহাতে এরপ কাপড়ের ফালি প্রবেশ করান যায় না, এমতাবস্থায় তিল ও কচি নিমপাতা সমভাপে লইয়া বাটিয়া এক টুক্রা কাপড়ে মাথাইয়া রৌদ্রে একটু শুদ্ধ করিয়া তদ্ধারা বর্ত্তি অর্থাৎ পলিতা প্রস্তুত করিয়া তাহাই ঘা-মুথে প্রবিষ্ট করাইয়া রাখিবে, এরপেতাবে প্রবিষ্ট করাইবে যেন ঐ পলিতার এক বা হুই অঙ্গুলি আন্দাজ ঘা মুথের বাহিরে থাকে এবং পরদিন ঐ পলিতা দরিয়া টানিলে বহির্গত হইয়া আইদে। অনন্তর পেঁজা তুলায় দ্বত মাধাইয়া ঘা-মুখে বিছাইয়া এবং ঘা-মুখের চঁতুর্দ্দিকে অবপীড়ন প্রলেপ ব্যাগাইয়া তদুপরি নরম কলার পাতা অথবা পান রাখিয়া কাপডের পটা জডাইয়া উত্তমরূপে বান্ধিয়া রাখিবে। অবপীড়ন প্রলেপ নানাপ্রকার ; গন্ধবিরজা, তিসি, তোকমারি, বেড়েলার পাতা ও শির্ল রক্ষের ছাল প্রভৃতি পিল্ছিলদ্রব্য মাত্রেই অবপীড়ন গুণবিশিষ্ঠ, ইহার কোন একটি- खरा 'छेख्यज्ञाल वाछित्र' उद्धादा अलल मिल्ले हाल, किन्न यायकनारे, यत- হর্ণ ও ময়দার অবপীড়ন সর্বাপেকা শ্রেষ্ঠ ও উপকারী। ঐ তিনটী দ্রব্য সমান ওজনে লইবে। প্রথমতঃ মাধকলাই ওজন করিয়াজলে ভিজাইয়া রাখিবে, পরে উহার সহিত যব-চুর্ণ ও ময়দা মিশ্রিত করিয়া বাটিয়া প্রলেপ 🔹 দিবে। এই প্রবেপ শুদ্ধ হুইলেও ক্ষতি নাই, উপকারই হয়, কারণ প্রবেপ</p>
+<p>আয়র্কেন-শিক্ষা। 3036 শুষ্ক হইবার সঙ্গে সঙ্গে ত্রণ অত্যধিক পীর্ডিত হয় ও ত্রণ-মধ্যস্থ পূযরক্তাদি অক্লেশে বাহির হইয়া আইদে। অবপীড়ন প্রলেপের উপরে কেহ কেহ পান বা কলার নরম পাতা বিছাইয়া তত্বপরি তিসির পুলটিস বসাইয়া বান্ধিয়া রাখেন এবং পুলটিস ঠাণ্ডা হইলে, পুনর্বার ঐ বন্ধন খুলিয়া নতন পুল- টিস লাগাইয়া বান্ধিয়া রাথেন, এই প্রণালীতে অধিক ফল পাওয়া যায়, তবে হুষ্টব্রণ ব্যতীত এতাদৃশ পরিশ্রম করিবার আবশ্যকতা নাই। ক্ষত ক্ষুদ্র হইলে, যা মুথে পলিতা বসাইয়া তাহার চতুর্দ্ধিকে তুলসীপাতা ও লবণ একত বাটিয়া তদ্যারা অবপীড়ন প্রলেপ দিবে। প্রথমতঃ ঘা-মুখ দ্বত- মাধান পেঁজা তুলাম্বারা এরপভাবে আরত করিয়া লইবে, যেন লবণ সংযুক্ত তুলসী পাতার রস খা মুখে না লাগে।</p>
+<p>কতন্ত্রান কদাপি থোলা রাখিবে না। খোলা রাখিলে, হাওয়া লাগিয়া খায়ের উপরিভাগ পাতলা পরদায়ারা আক্ষাদিত হয়, কিন্তু কখনও শুষ্ক হয় না, পরস্ত ঐ পর্দার নিয়ে অতি শীঘ্র অধিক পরিমাণে পচলা সঞ্চিত হইতে ধাকে এবং তদ্বারা ক্ষত ক্রমশঃ ব্লম্বিপ্রাপ্ত হইতে ধাকে, এমন কি ঐ অবস্থায় নালী হওয়ারও বিশেষ সম্ভাবনা।</p>
+<p>ক্ষত-স্থান উল্লিখিত উপায়ে যে দিন বান্ধিয়া রাখিবে, তৎপরদিন আবার বন্ধন থুলিয়া প্রথমতঃ ঈষৎ উষ্ণজলম্বারা ভিজাইয়া আন্তে আত্তে পেঁজা তুলা ও ত্রণ মধ্যন্থ পলিতা বা কাপড়ের ফালি থুলিবে, পরে নিমপাঁতা-সিদ্ধ জল বা নিমপাতা ও পল্তাসিদ্ধজলদ্বারা ক্ষত-স্থান ধুইয়া পরিষ্কার করিয়া পুনর্ব্বার পুর্বাদিনের নিয়মান্থযায়ী বান্ধিয়া রাখিবে ।</p>
+<p>তিল ও নিমপাতার গুণে পচলা দুরীভূত হইয়া ক্ষত পূর্ণ হয়। উহা যেমন ত্রণ-শোধক, তেমনি ত্রণপূরক ও রোপক। ধুইবার জন্ত ফল প্রস্তুতের নিয়ম- এই-নিমপাতা ২ তোলা, জল ৩২ তোলা, শেষ ১৬ তোলা অথবা নিমপাতা &gt; তোলা, পটোলপাতা &gt; তোলা, জন ৩২ তোলা, শেষ ১৬ তোলা। যে পৰ্য্যস্ত ক্ষত একেবারে শুদ্ধ না হয়, তাবৎ এই নিয়মে কার্য্য করিবে। ক্ষত-চিকিৎ- সার ইহাই সাধারণ নিয়ম; এই নিয়মে চিকিৎসা করিলে অধিকাংশ ‘ক্ষত পরিষ্কৃত ও পরিপূর্ণ হইয়া শুকাইয়া যায়, কিন্তু হুষ্ট ব্রণ উক্ত নিয়মে ঔষধ প্রায়াগ ছারাও শুদ্ধ হয় না, ঐ অবস্থায় ছুষ্ঠত্রণকে শুদ্ধ করিয়া লইতে</p>
+<p>ত্রণরোগ-চিকিৎসা।</p>
+<p>5033 হয়। ছষ্টব্রণের লক্ষণ প্রকাশ পাইলে, নিমপাতা সিদ্ধ জল বা পল্তাও নিম- পাতাসিদ্ধ জ্বলের পরিবর্ত্তে হরীতক্যাদি কাথম্বারা হুষ্টক্ষত ধৌত করিবে। এই কাথ ব্রণ-শোধন-কার্য্যে যে কত উপকারী,তাহা বলিয়া শেষ করা যায় না। যাঁহারা ডাক্তারী ঔষধের প্রশংসায় দিগ দিগস্ত প্রতিধ্বনিত করেন, তাঁহারা অন্ধুগ্রহপূর্বক এই কাথটি প্রয়োগ করিলে, ইহার আশ্চর্য্যগুণে নিশ্চয়ই মুগ্ধ হইবেন। ধৌত করিবার সময়ে প্রয়োজন মত ত্রণের অভ্যস্তর পরিষ্কার করি- বার জন্স ছোট বড পিচ কারী ব্যবহার করা যায়। হুপ্টব্রণ দিবসে অন্ততঃ চুই- বার ধৌত করা উচিত। কাথজল উত্তমরপে ছাকিয়া তদ্ধারা পিচ কারী পূর্ব করিয়া আস্তে আন্তে বা আবশ্যকমত একটু কোরে অভ্যন্তরভাগ ধৌত করিবে। ধুইয়া একখণ্ড মিহি পরিষ্কার কাপড্দারা ত্রণ-মধ্যস্থ জল মুছিয়া তৎ- পর তিলাইকলেপ,নিম্বপত্রাদি লেপ,কিম্বা হরিদ্রান্তলেপ ইহার যে কোন একটি প্রলেপ ক্ষত-স্থানে লাগাইয়া পূর্ব্বোক্ত প্রণালীমত বান্ধিয়া রাখিবে। খায়ে বেশী গচ্লা বা পচা মাংসাদি না থাকিলে, একমাত্র শারিবা লেপ প্রয়োগ করিলেও চলে। এতদ্বাতীত রক্ষ তিল ও যষ্টিমধু কিম্বা নিমপাতা ও তিল অধবা নিম- পাতা, তিল, যষ্টমধু একত্র বাটিয়া প্রলেপ দিলে কিন্ধা একমাত্র ছাতিম- গাছের ক্ষীর ( কস বা আঠা ) ক্ষতস্থানে লাগাইলে, চুটক্ষত অতি শীন্ত্র বিশুদ্ধ হয়। ক্ষত সমাক বিশুদ্ধ হ'ইলে, থায়ের উপরের পচ্লা উঠিয়া যায়, মধ্যস্থ গর্ত্ত পুরিয়া উঠে, বৈদনা কমে, রস, রক্ত ও পৃযের হুর্গন্ধ থাকে না অথচ স্রাবের পরিমাণ হ্রাস পায়, তথন রোপণ অর্থাৎ বা শুকাইবার ঔষধ প্রয়োগ করা উচিত। ক্ষত শুদ্ধ হওয়ার জন্স নিম্বন্নত প্রসিদ্ধ ঔষধ। একমাত্র নিম্বন্নত প্রয়োগে অধিকাংশ ক্ষত আরোগ্য হয়। কচি নিমপাতাও তিল একত্র বাটিয়া প্রলেপ দিলে কিন্ধা নিমপাতা, যটিমধু ও দারুহরিদ্রার ছাল একত্র বাটিয়া ম্বত মিশ্রিত করিয়া প্রলেপ দিলে ক্ষত শুরু হয়। নরাস্থিলেপ ক্ষত ওঙ্ক করণে অসাধারণ ঔষধ, কিন্তু অস্থি পুরাতন হওয়া চাই, নুতন লইবে না। ফিরঙ্গন্ধনিত ক্ষত বা অতি পুৱাতন ছণ্ঠ ক্ষতও উহা প্রয়োগে আরোগ্য হয়। এই প্রকার আরও একটি আশ্চর্য্য ঔষধ আছে, — পঞ্চবঙ্কল লেপ, ইহা প্রয়োগে গতি কইসাধ্য কত আরোগ্য হয়। এই সকল ঔষধ প্রয়োগ করিয়া ক্ষতস্থান দৰিতে যখন জিহ্বার তল-দৈশের ত্যায় বর্ণবিশিষ্ঠ দৃষ্ট হুইবে ও তাহাতে</p>
+<p>আয়ুর্ব্বেদ-শিক্ষা। 2020 ক্ষুদ্র দানাযুক্ত মাংসাস্থর উল্লাত হুইবে, এবং 'ক'ত পূর্ণ হুইয়া পার্শ্ববন্ধীস্থানের প্রায় সমতুল্য হইবে অথচ ঘায়ে জ্ঞালাযন্ত্রণা ও স্রাব থাকিবে না, তথন বুঞ্চিতে হুইবে যে, ক্ষত আরোগ্য হুইতে আর বিলম্ব নাই। এই অবস্থায় কেবলমাত্র শতধৌতদ্মত তুলায় মাধাইয়া ঐ তুলা লাগাইয়া রাখিলেই চলে।</p>
+<p>খায়ের মধ্যে গন্ত হওয়া হুষ্টত্রণের আর একটি লক্ষণ। গর্ত হইলে একদিক উচ্চ হয়,—যে স্থান উচ্চ হয়. সে স্থানকে সমতল করিয়া লইতে হয়. নচেৎ ক্ষত শীঘ্ৰ শুষ্ক হয় না। ঐ সকল ত্রণ-শোধক ঔষধে প্রায়শঃ এই উদ্দেশ্য সিদ্ধ হয়, কিন্তু যদি বিলম্ব হয়, তবে একখণ্ড কাঁচা তুতিয়া জলে ডুবাইয়া চিমটা মারাধরিয়া আন্তে আন্তে মায়ের উচ্চ স্থানের উপর বুলাইয়া মানিবে, হুই একবার বুলাইয়া আনিলেই ঐ স্থান একটু সাদা হইবে, তখন উহাতে ব্রণ- শোধক লেপ প্রয়োগ করিবে। বেশা বলাইলে জ্ঞালা করিতে পারে। ইহাতে উচ্চস্তান বিনা জ্ঞালা যন্ত্রণায় সমতল হয়। ডাক্তারখানায় এই নিয়মে চিকিৎসা করা হয়। ক্ষত ধৌত না করিলে উহাতে কাঁট বা পোকা জন্মে, এই অবস্থায় অগ্রে ঐ পোঁকা বিনষ্ট করিয়া পশ্চাৎ ত্রণ শোধক প্রলেপ লাগাইবে। পোকা বিনষ্ট করিবার জন্স নিমপাতা,নিশিন্দাপাতা ও ডহর করঞ্জার পাতা সমভাগে একত্র বাটিয়া কিম্বা তদভাবে কেবলমাত্র রস্থন বাটিয়া ক্ষতমধ্যে প্রলেপ দিবে।</p>
+<p>সূক্ষমুখ-রণ।</p>
+<p>এক প্রকার ব্রণ বা ক্ষত আছে, তাহার মুখ স্থন্ন অর্থাৎ সরু, অর্থচ ভিতরের আয়তন বৃহৎ, এইরপ ত্রণ হইতে পৃষরস্ত মধোচিতরপে নির্মত হইতে পারে না, স্থতরাং ভিতরে আবদ্ধ রহিয়া প্রথমতঃ স্বীয় বাস্ত ধ্বংগ করে, পশ্চাৎ পার্শ্ববর্ত্তী শিরা, স্নায়ু ও মাংদ বিনষ্ট করিয়া বিষম অনিষ্ট সংঘটন করে। এই অবস্থায় ঐ ত্রণে ঔষধ প্রয়োগ করা যায়না, ঔষধ প্রয়োগ করিতে হইলে, ত্রণের মুখ বড় করিয়া লইতে হয়। নিমপাতা বাটিয়া খা মুধে লাগাইয়া বান্ধিয়া রাখিলে, খা-মুখ বড় হয়। আপালের পাতাও দৈল্ধবলবণ<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">2</a></sup></p>
+<p>ত্রণবোগ-চিকিৎসা।</p>
+<p>2022 করিতেন, বলা বাহল্য, এখনও উহা বহুপ্রচলিত। এই ঔষধটি স্থা-মুখ- ত্রণে ও নালী-ম্বায়ে প্রয়োগ করিলে,ভিতরের হুষিত পৃযরস্তাদি আকর্ষণ করিয়া বাহির করে, স্তন্ধ-মুখত্রণে অগ্রে এই ঔষণটি প্রয়োগ করিয়া পশ্চাৎ নিমপাতা- বাটা খা-মুখে দিলে, খা-মুখ বড় হয়। ইহা বহুপরীক্ষিত এবং বিখ্যাত 🕏 বধ। ঔষধ প্রয়োগের নিয়ম এই—হিঞ্চে বা হেলেঞ্চা নামক প্রসিদ্ধ তিক্তরসবিশিষ্ট জলঙ শাকের শিকড় জলে ধুইয়া কুচি কুচি করিয়া কাটিয়া ছায়ায় গুকাইয়া লইবে, কিন্ধ ছেচিবে না, ছেচিলে, রস বাহির হইয়া যাইবে। পরে ফোডার আয়তন অপেক্ষা কিছু বড চারি ধানি কলার নরম পাতা উপযুৰ্গপরি সাজাইয়া হক্ষমধ লোহার শলাকাম্বারা উহা বহু ছিদ্রযুক্ত করিবে। এইরপে ছিদ্রবিশিষ্ট হুইখানি পাতা উপয়াপরি সাজাইয়া তহপরি ঐ কুচিগুলি রাখিয়া ফোড়ার উপরে বসাইবে এবং অন্ত ছিদ্রযুক্ত কলার পাতা হুইখানি তাহার উপরে রাখিয়া ঢাকা দিয়া কাপডের পটী দিরা জডাইয়া বান্ধিয়া রাখিবে। এরপভাবে বান্ধিবে যেন বান্ধন না নডে অথবা ঢিলা হইয়া স্বিয়ানা যায়। এইরপে গই দিন গুই রাত্রি অতীত হইয়৷ যাইলে বান্ধন খুলিলেই দেখা যাইবে, ভিতরের পৃষরক্ত সমস্ত বহির্গত হইয়া' পটা ভিঞ্চিয়া গিয়াছে, তথন নিমপাতা- দিদ্ধ জল ছারা ক্ষত ধুইয়া নিমপাতাবাটা ঘা মুখে লাগাইয়া পুনর্বার বান্ধিয়া রাধিবে, এইরপভাবে ছই তিন দিন ঔষৰ লাগাইলে, দেখা যাইবে যে ঘা-মুখ বেশ বড় এবং খা লালবর্ণ হইয়াছে, তখন খা-গুকাইবার জন্ত নিম্বত্বত প্রয়োগ করিলেই চলে।</p>
+<p>ঘা-মুখ বড় করিবার আরও একটি ভাল ঔষ্ধ আছে। বিশুদ্ধ সীক্ষের ক্ষীর এক তোলা ও এক আনা তৃতিয়া ভস্ম উত্তমরূপে পেষণ করিয়া একধানি রটিং কাগজে মাথাইয়া রৌদ্রে শুকাইয়া লইবে। ঐ কাগজ কাঁচি দ্বারা একটা হুয়ানির পরিমাণ কাটিয়া ক্ষতমুখে লাগাইবে। তুতিয়ার পরিমাণ বেশী হইলে, জ্ঞালা করে। কেহ কেহ কাগজ্ঞধানিকে লাল করিবার নিমিত্ত ঐ সঙ্গে একটু মেঞ্চেণ্টার রং মিশ্রিত করিয়া থাকেন।</p>
+<p>পুরাতন চুন্টক্ষত।</p>
+<p>একপ্রকার পুরাতন দৃষিত বা আছে, ত্রণ-শোধক ঔষধাদি প্রয়োগেও তাহার বিশেষ উপকার হয় না, উপরে সর্বদা ময়লা বা পচ লা সঞ্চিত থাকে,</p>
+<p>আয়র্বেন-শিক্ষা। 2022 ভিতরে সর্বদা শুড় শুড় করে, যেন পোকা অনিয়াছে বলিয়া বোধ হয়। বেশী বেদনা বা আলাযন্ত্রণা থাকে না.এরপ ঘায়ের একটি আশ্চর্য্য ঔষধ নিয়ে লিধিত হইল। খায়ের আয়তন অপেকা কিছ ছোট একধানি ছাগলের মাংগ মায়ের উপর এরপভাবে বসাইবে, যেন ক্ষতস্থান বেশ চাপা পড়ে এবং যেন ষায়ের কোন অংশ খালি না থাকে। এইরপে বদাইয়া তত্বপরি কলার নরম পাতা বা ক্ষত ছোট হইলে, পান ব্রাধিয়া কাপড়ের পটী জড়াইরা বান্ধিয়া রাখিবে, একদিন এক রাত্রি এইরপে বন্ধন রাখিবে, পরে খুলিয়া যদি দেখা ষায়, থা বেশ পরিষ্ঠার হইয়া শুদ্ধ ত্রণের লক্ষণ প্রকাশ পাইয়াছে, তবে নিমপাতাসিদ্ধ জলে ধুইয়া রোপক অর্থাৎ ঘা শুকাইবার ঔষধ লাগাইবে। আর যদি ভাল পরিষ্কার হয় নাই বলিয়া বোধ হয়, তবে পুনর্ব্বার আর একখণ্ড টাটুকা মাংস লাগাইয়া এরপ বান্ধিয়া একদিন একরাত্রি রাখিবে। প্রায়শ: ছুই তিনবারের বেশী মাংস লাগাইতে হয় না।</p>
+<p>নাড়ীত্রণ বা নালী ঘা। ( সাইনাস )</p>
+<p>অপৰু ত্ৰণ-শোধ বা পৰু ত্ৰণ-শোধ উপেক্ষা করিলে, দুষিত পূষ ও রক্তাদি বহির্গত হইতে না পারিয়া নিকটবর্ত্তী ত্বক্ মাংসাদি বিদীর্ণ করিয়া অন্তঃচ্ছিদ্র- যক্ত লতার স্বায় যে ক্ষত প্রকাশ করে, তাহাকে সংস্কৃতে নাড়ীব্রণ ও চলিত- ৰুধায় নাঙ্গী খা বা শোষ কহে। ইংৱাজীতে ইহাকে সাইনাস কহে। ব্ৰণশোগ প্রকাশ পাইবামাত্র, তাহাকে বসাইবার অথবা পাকাইবার চেষ্টা না করিলে, তন্মধ্যস্থ দুখিত রক্ত, মাংসাদি ভেদ করিয়া নালী উৎপাদন করে। আবার ছেদন করিয়াই হউক বা অন্য যে উপায়েই হউক, পক ত্রণ-শোধের মধ্যস্থপিয় বাহির করিয়া না দিলেও,চর্ম্ম মাংসাদি ভেদ করিয়া নালী উৎপাদন করে। অপর সন্ধোত্রণ বা আগস্তুক ত্রণ হইতেও ঐ উভয় কারণে নালী হইতে পারে। আবার কোন অঙ্গের কোন হানে কণ্টক বা শল্যাদি প্রবিষ্ট হইলে যদি তাহা সময়ে বাহির করা না যায়, কিম্বা কিয়দংশ ভিতরে রহিয়া যায়, তাহা হইলে তাহা হইতেও নালী হইতে পারে। নালী প্রকাশ পাইলে, ভগন্দর রোগোক্ত সুহাদি বর্ত্তি প্রয়োগ করিবে এবং প্রত্যহ একবার করিয়া নিমপাতাসিদ্ধ ললে কত-স্থান ধৌত করিবে, এইরপ প্রত্যহ রীত্মিত ধৌত</p>
+<p>ব্রণরোগ-চিকিৎসা।</p>
+<p>2020 ও বর্ত্তি প্রয়োগ করিলে ক্ষত পরিষ্কার ও নালীর আকার বড় হইয়া আসিবে, এই ঔষধ প্রয়োগেই অনেক নালী দা আরোগ্য হয়, কিন্তু যদি উহাতেও আরোগ্য না হয়, তাহা হইলে, স্নন্থ ব্রণোক্ত প্রণালী অন্ধুসারে হিঞ্চার শিকড অথবা ব্রটিং কাগজ লাগাইবে, কিম্বা ক্ষতান্তক মলম বা ক্ষতকলান্তক- মলম প্রয়োগ করিবে, এই মলম চুইটি পূর্দ্ববঙ্গের বরিশাল, ফরিদপুর প্রস্তুতি- মঞ্চলে সমধিক ব্যবহৃত হয় এবং উহাতে অসাধারণ উপকার পাওয়া যায়।</p>
+<p>সদ্যোত্তণ বা আগস্কজ ত্রণ।</p>
+<p>কোন অঙ্গ আগুণে পুড়িলে বা অস্ত্রে কাটিলে অথবা কোন অঙ্গে শস্ত্র বিশ্বিলে. যে ক্ষত উৎপন্ন হয়, তাহাকে সদ্যোত্রণ বা আগস্তুজ ত্রণ কহে।</p>
+<p>হাতে, পায়ে বা অস্থলিতে অগ্নির উত্তাপ লাগিলে, তৎক্ষণাৎ ঐ স্থানে একট মধু ঢালিয়া দিলে কিম্বা তদভাবে হিং জ্বলে ঘসিয়া নাৱিকেল বা তিল- তেলের সহিত মিশ্রিত করিয়া লাগাইলে, তৎক্ষণাৎ জ্ঞালা নিবৃত্তি হয় ও দোষা পডে না, কিন্তু বেশী পুড়িলে ও চামড়া উণ্টাইয়া ক্ষত প্রকাশ পাইলে, হিং প্রয়োগ নিষেষ। এতম্যতীত উত্তাপ লাগিবামাত্রই সেই স্থানে পুনর্বার যাওণের উত্তাপ সহমত লাগাইবে, অবগ্য পুনর্কার আগুণের তাপ লাগাইলে একটু বেশী জ্বালা করিবেই, কিন্তু তাহা সহু করিয়া থাকিতে পারিলে উত্তাপ দিতে দিতে জ্বালা কমিয়া আইদে, ইহাকেই বলে বিধে- বিষ-ক্ষয়। অধিক স্থান দন্ধ হইলে, এইরপ উত্তাপ লাগাইতে অত্যস্ত কণ্ঠ হয়।</p>
+<p>কোন অঙ্গ পুর্টিয়া গেলে তৎক্ষণাৎ চণের স্বচ্ছ জল ও নারিকেল তৈল বা তিল তৈজ একদলে ফেনাইয়া মাধনের মত হইলে, সেই স্থানে লাগাইবে। অনন্তর জীরকাদি তৈল বা কিঞ্চলুক তৈল হুন্দ্র পরিষ্কার বন্ত্রবণ্ডে ভিজাইয়া লাগাইবে ও ততুপরি কলার নরম পাতা রাধিয়া উত্তমরূপে বান্ধিয়। রাখিবে। প্রত্যহ একবার করিয়া বন্ধন খুলিবে ও নিমপাতা সিদ্ধজ্ঞল দারা ধৌত করিয়া উক্ত তৈল-সিক্ত বস্তুখণ্ড লাগাইয়া পুনর্ব্বার বান্ধিয়া রাখিবে। জীরকাদি তৈল প্রযোগে যে ক্ষত শুষ্ক না হয়, তাহা কিঞ্চলুক তৈল প্রযোগে শীঘ্র শুষ্ক হয়। কিঞ্লুক তৈলটি অগ্নিদগ্ধ খায়ের উৎকট ঔষধ। এতম্যতীত শৃতধোত হত ও নিমপাতা বাটা লাগাইলেও কত ওছ হয়। শতগোত মৃত প্রস্তাবে নিয়ম-</p>
+<p>আয়র্কেন-শিক্ষা। 3.28 এই-পুরাতন হইলেই ভাল হয়, কিন্তু পুরাতন অভাবে নুতন গ্নত হইলেও চলে। ঐ হত আবশ্বকষত গ্রহণ করিয়া একটি জল-পূর্ণ বাটীর মধ্যে হাত ভূবাইয়া অঙ্গুলিমারা ন্নত ছানিবে, ছানিতে ছানিতে কিয়দংশ বিচ্ছিন্ন হইয়া ভাসিবে, সেই তাসমান বিচ্ছিন্ন অংশ একত্র করিয়া ঐ জ্ঞলে ফেলিয়া নুতন জ্বল লইয়া তাহার মধ্যে আবার ঐ প্রণালীমত ছানিবে, এইরপ একশত বার করিলে তাহাকে শতধীত হুত কহে। এই হুত নানাপ্রকার দুষিত গ বিশুদ্ধ ও শুক করিবার জন্ম প্রয়োগ করা যায়। অগ্রিদন্ধ স্থান অতি ৰত্নে রক্ষা করা উচিত। যাহাতে ফোস্কা পড়িতে ও দা হইতে না পারে, তৎপ্রতি মনঃসংযোগ করিবে, কারণ অগ্নিদগ্ধ ক্ষত হইতে খেতকুষ্ঠ উৎপন্ন হইতে পারে।</p>
+<p>অন্ত্রে কোন অঙ্গের কোন অংশ কাটিলে, কর্ত্তিত বা কাটা অংশ প্রায়ই ছই তিন বা তদদিক ভাগে বিভক্ত হইয়া পড়ে, এ অবস্থায় প্রথমতঃ বিভক্ত- অংশগুলি যথাস্থানে অর্থাং স্বাভাবিক অবস্থায় যে স্থানে যেরপ ভাবে ছিল, তদ্ধপ স্থাপন করিয়া হস্তম্বার। চাপিয়া ধরিবে এবং প্রচর পরিমাণে শীতল জল সেচন করিবে। কিছুকাল এইরপ জল সেচন করিলে, প্রায়ই রক্ত আব বন্ধ হইয়া যায়, শীতল জলের পরিবর্ত্তে বরফ জল সেচন করিলেও উদ্দেশ্র সিদ্ধ হয়। ?ক্ত বন্ধ করিবার সাধারণ নিয়ম কথিত হইল, কিন্তু শীতল জল বা বরফ জল- দারা অধিকাংশ ছলেই রক্ত বন্ধ হইলেও সর্বত্রই বন্ধ হয় না। স্থূল ধমনী ৰাটিয়া গেলে শীতল জল বা বরফ জলে কার্য্যসিদ্ধি অর্থাৎ রক্ত বন্ধ হয় না, ঐ অবস্থায় অবিলম্বে কচি দুর্ব্বাঘাস টিচিয়া ক্ষতস্থানে লাগাঁইবে, যদি তাহাতেও রক্তরোধ না হয়, তাহা হইলে আপাঙ্গের পাতা বা বিশল্যকরণী ( আয়াপান) ইহার যে কোন একটি দ্রব্যের পাতার রস সেচন করিবে, তাহাতেও রক্ত বন্ধ না হইলে, অবিলম্বে উপযুক্ত চিকিৎসকের আশ্রয় গ্রহণ করিবে।</p>
+<p>রক্ত বন্ধ হইলে, কত স্থানে কপূ´রচুর্ণ ছড়াইয়া আকান্দীপাতা বা বিস্তাড়- কের পাতা ক্ষতমুখে লাগাইয়া কাপড়ের পটীদ্বারা উপত্তমরূপে বান্ধিয়া রাখিবে। আকান্দীপাতা ও লতার রক্তরোধের ক্ষমতাও যেমন আছে, মাংগ ভূড়িবার শক্তিও তদ্রপ আছে, উক্ত উভন্নপ্রকার পাতার অভাবে পান বা নরম কলার পাতা ক্ষতন্থানে লাগাইয়া পটী বান্ধিবে। কপুরি ছুড়াইলে ক্ষতন্থানে</p>
+<p>ত্রণরোগ-চিকিৎসা।</p>
+<p>2020 त्यमना द्य ना रा कछ्डान भारक ना। এই काल त्य मिन राक्षिया दाया इटेर. তাহার চুইদিন পরে অর্থাৎ ততীয় দিনে উক্ত বান্ধন খুলিবে এবং নিমপাতা- সিদ্ধঙ্গল দ্বারা ক্ষত ধৌত করিয়া নিম্বন্থত মাখান কাপডের ফালি দ্বারা ক্ষত- হান আজ্ঞালিত করিয়া বান্ধিয়া রাখিবে। হুই চারি দিন যদি এক্সপ ঔষধ প্রযোগে শুদ্ধ ব্রণের লক্ষণ প্রকাশ পায়, তাহা হইলে, ব্যিতে হইবে, এ নিম্বন্নত প্রয়োগেই বা শুষ্ক হইবে, কিন্তু যদি বায়ের পচলা বা ময়লা না কমে, তাহা হইলে ব্রনশোধক নিম্নপত্র।দিলেপ প্রযোগ করিয়া ব্রণ ণ্ডদ্ধ করিয়া নিম্বত্নত প্রয়োগ করিবে। আগস্তুক বা সন্থোব্রণে প্রযোৎপত্তি হইলেই শারীর ত্রণোক্ত বিধান অন্ধযায়ী তাহার চিকিৎসা করিবে। অঙ্গে শন্ত্র বা কণ্টকাদি বিদ্ধ হাইলে যে ক্ষত হয়, তাহার রক্তবন্ধ করিবার জন্মও উক্ত প্রণালী অবলম্বন করিবে। অবশ্র আগ্রে বিদ্ধ কণ্টক বা শস্তাদি ক্ষিগ্রহন্তে বাহির করিয়া পশ্চাৎ রক্ত বন্ধ করিবে, পরে ক্ষতস্থানে কপুঁরচুর্ণ ছড়াইয়া উক্ত প্রণালীমত বান্ধিয়া রাখিবে। কোন অঙ্গে কণ্টকাদি বিদ্ধ হইলে, সেই স্থানে একটু সরিষার তৈল লাগাইয়া রাখিবে, যদি তাহাতে না পাকে, তাহা হইলে ত্রণ পাকাইবার ঔষধ প্রয়োগ করিয়া পাকাইবে, পাকিলে কটকাদি আপনা হইতেই বহির্গত হঁইয়া যায়।</p>
+<p>কোন কঠিন দ্রব্যের যথা লাগিয়া কোন অঙ্গে ক্ষত হইলে, অর্ধ্রে শীতল- জলে বস্ত্রখণ্ড ভিদ্রাইয়া তত্বপরি লাপাইবে এবং জল শুরু হইলে, পুনঃপুন: শিতল জল দেচন করিবে, এইরপে রক্তস্রাব ও বেধনার নিরুত্তি হইলে, রক্ত চন্দন ঘষা কিন্ধা পুরাতনন্থত কলার পাতায় বা পানে মাথাইয়া তত্ত্বারা ক্ষত বান্ধিয়া বান্ধিয়ে।</p>
+<p>শূকরদংষ্ট্রক। এইরোগে শরীরের বক্ স্থানে ত্থানে পাকিয়া ক্ষত হয় এবং তত্বপরি কণ্ডু উলাত হয়, দেখিতে ঐ ক্ষতের প্রান্ততাগ রক্তবর্ণ দৃষ্ট হয় এবং তাহাতে বেদনা অনুভূত হইয়া থাকে, এই রোগকে বরাহদংষ্ট্র বা শুকরদংষ্ট কহে। চলিত কথায় উহাকে বরাহদাড় কহে। এই রোগে রোগীর জর হয়। ইহা বিসর্পের ন্যায় পমনশীল।</p>
+<p>চিকিৎসা। রোগ প্রকাশ পাইবামাত্র হলুদ ও ভীমরান্দের মূল বাটিয়া</p>
+<p>আয়র্কেন-শিক্ষা। 3026 প্রলেপ দিবে। ইহাতে রোগ সঞ্চরণের গতিরোধ হয় এবং পুনঃ পুনঃ প্রলেপ দিলে রোগও প্রশমিত হয়। ইহাতে অনুতাদি কাথ প্রয়োগ করিবে।</p>
+<p>ব্রষণকচহ। যথারীতি লান ও গাত্র মার্জনানা করিলে, অওকোষে- ময়লা সঞ্চিত হয় ও ক্রমশঃ সেই ময়লা হইতে কণ্ডু অর্থাৎ চুলকনা উৎপন্ন হয়, পরে উহা চুলুকাইতে চুলুকাইতে ক্ষত প্রকাশ পায় ও তাহা হুইতে রস নির্গত হুইতে থাকে। এই রোগকে রুষণকজ্ঞ কহে। ইহা কফ ও রক্ত-দোষে- উৎপন্ন হয়।</p>
+<p>চিকিৎসা। চাউল মুগরার তৈল দারা রসাঞ্জন ঘসিয়া পুনঃপুনঃ লাগাঁটবে ৷</p>
+<p>অহিপ্রতন। বালক বালিকাদিগকে মান না করাইলে বা তাহাদের মলম্বার, মৃত্রম্বার ও যোনিম্বার ধুইয়া মুছিয়া না দিলে, ঐ সকল স্থানে ময়লা সঞ্চিত হইয়া একপ্রকার কণ্ড উপাত হয় ও তাহা চুলুকাইতে চুলুকাইতে পাকিয়া উঠে ওক্ষত প্রকাশ পায় এবং রস রক্ত ও পৃয নির্গত হইতে থাকে। অনস্তর ক্রমশঃ সমস্ত ক্ষতগুলি পরস্পর মিলিত হইয়া খোরদর্শন বৃহৎ একটি- ক্ষততে পরিণত হয়। শিশুদিগের ইহা স্নৃতি কঠিন রোগ। এই রোগ প্রকাশ পাইবামাত্র চিকিৎসকের প্রয়োজন, উপেক্ষা করিলে মহানু অনর্থ সঙ্গটিত হয়।</p>
+<p>চিকিৎসা। রোগ প্রকাশ পাইবামাত্র রসাঞ্জন চা'উলমুগরার তৈলে খুঁশিয়া পুনঃ পুনঃ লাগাইবে ও যথাৱীতি ক্ষতস্থান বান্ধিরা রাঁথিবে। ক্ষতস্থান খয়ের ও নিমপাতার কাব বারা দিবদের মধ্যে তিনবার ধৌত করিবে।</p>
+<p>আরুংষিকা। ইহা এক প্রকার ক্ষতরোগ, মন্তকের উপরিভাগে জন্ম। প্রথমতঃ মস্তকের উপরে স্থানে স্থানে কতকগুলি স্ফোটক উলাত হয়, তন্মধ্য কতকগুলি পাকে ও ক্ষততে পরিণত হয়, কতকগুলি পাকিতে আরম্ভ করে ও ক্ষত স্থানের আয়তন বর্দ্ধিত করে, আবার কতকগুলি নৃতন উলাত হয়, এইরপে ক্রমশঃ বহুমুথ ও অত্যধিক ক্লেদযুক্ত ক্ষত সমস্ত মস্তক পরিব্যাও হইয়া পড়ে। ইহা হইতে অধিক ক্লেদ নির্গত হয়।</p>
+<p>চিকিৎসা। অরুংষিকার ক্ষত প্রকাশ পাইবামাত্র খয়ের ও কচি নিম- পাতার কাথ ছারা ক্ষত-স্থান ধুইয়া আপ্তে আন্তে একখানি কাপড় বুলাইয়া মুছিয়া ফেলিবে, অনস্তর কুড়কাষ্ঠ ( বেণে লোকানে পাওয়া যায়) খণ্ড থণ্ড</p>
+<p>বেণবোগ-চিকিৎসা।</p>
+<p>2029 করিয়া কাটিয়া লোহার হাতায় করিয়া ভন্ম করিবে। সাবধান, যেন পুড়িয়া মাদা না হয়। যখন পুম রহিত হইবে অথচ কাল ধাকিবে, তখন নামাইয়া চুর্ণ করিবে, এই চুর্ণ তিলতৈলের সহিত মর্দন করিয়া লাগাইলে অতি সত্তর রোগ প্রশমিত হয়। দিবসের মধ্যে তিন চারিবার ধৃইবে ও ওঁষণ লাগাইবে। এই রোগে বসন্ত রোশোক্র থদিরাইক কাথ বা নিম্বাদি রাথ পানের ব্যবস্থা করিবে।</p>
+<p>শর্করার্ব্ব দ। প্রকৃপিত বায় ও কফ মাংস, শিরা, সায় ও মেদ দূষিত করিয়া ত্বকের উপর এক প্রকার গ্রন্থি উৎপাদন করে। ঐ গ্রন্থি পাকে ও বিদীর্ণ হয় এবং বিদীর্ণ হইলে তাহা হইতে গ্নত, মধুও বসার ন্যায় অথচ অধিক পরিমাণে স্রাব হয় এবং অত্যধিক স্রাব হেতৃ ধাতৃক্ষয় বশতঃ বায় অত্যধিক রদ্ধি প্রাপ্ত হইয়া অভ্যন্তরস্থ মাংসকে শোষণ পূর্বক শর্করার ক্তায় কঠিন গ্রস্থি উৎপাদন করিয়া তত্মধ্যস্থ শিরা সমূহ দ্বার। পচা অধচ হর্গস্কবিশিষ্ট নানা বর্ণের ক্লে নিঃদারিত করে, কথনওবা উহা হইতে অকস্মাৎ রক্তস্রাব হয়।</p>
+<p>চিকিৎসা। রোগের প্রথমাবস্থার অর্ধাদরোগোক্ত বিকঙ্কতাদি- প্রলেপ বা শঙ্খাদিচুর্ণ প্রয়োগ করিবে। ইহাতে বসিয়া যায়। পাকিলে দস্যাদিলেপ প্রয়োগ করিরা ফাটাইবে। ক্ষত হইলে নিমপাতাসিদ্ধ জল দ্বারা ক্ষত বৌত করিবে ও ব্রণরোগের তায় চিকিংসা করিবে। সেবনের জত্ত হর্ম দরোগোক্ত কাঞ্চনার ওগ ওলু ব্যবস্থা কর। কর্ত্তব্য।</p>
+<p>ত্রণরোগে—ঔষধ।</p>
+<p>হুরীতক্যাদি কাথ। বাতিক, পৈত্তিক, শ্বৈশ্বিক, সান্নপাতিক ও রক্তজ্ব-ত্রপে ঔষধ প্রয়োগদয়েও ক্ষত শুষ্ক না হইলে এবং চুঠব্রণের লক্ষণ প্রকাশ পাইলে, এই কাথজল ছাকিয়া ক্ষত ধৌত করিবে। দিবসে অন্ততঃ হইবার ধৌত করা প্রয়োজন 🕈 হরীতকাাদি কাথ। হরীতকী, আমলকী, বহেড়া, খমের, দারুহরিদ্রা, বটহাল, যজ্ঞমুর- হাল, অধধ-ছাল, কদদ-ছাল, পাকুড়-ছাল, অসমেতস-ছাল, করবীফুলের গাছের ছাল, ৰাকন্দ-মূলের ছাল, কুড়চিছাল, নিমপাতা ও কুলপাতা; এই সকল দ্রব্য সমভাগে ৰিলিত ২ তোলা, জল ১২ তোলা, শেষ ৮ তোলা। ছাকিয়া লইবে ।</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 2026</p>
+<p>তিলাফ্টক-লেপ। বাতিক, পৈত্তিক, খৈগ্মিক, সান্নিপাতিক ও ব্ৰক্তজ্ব- ক্ষত নিম্বন্নত প্রয়োগে আরোগ্য না হইলে অথচ ঐ সকল ত্রণে চুষ্টব্রণের লক্ষণ অর্থাৎ ত্রণের উপরে নানাবর্ণের ময়লা সঞ্চিত হইলে, হরীতক্যাদি কাগবারা ক্ষত ধৌত করিয়া এই লেপ খাঁয়ের উপরে লাগাইবে। ইহা প্রয়োগে ব্রণের বেদনা ক্লেদ, আব, আলা, রক্তস্রাব, টাটানি, শুলানি, দপ, দপ, করা প্রভৃতি উপদৰ্গ দুৱীভূত হইয়া ত্ৰণ বিশুদ্ধ হয় এবং কিছুদিন প্ৰয়োগে শুদ্ধ হইয়া থাকে। ইহাতে লবণ আছে, স্নতরাং লাগাইবামাত্র একটু ধরে অর্থাৎ জ্ঞালা করে,কিন্তু একট সহিয়া থাকিলেই চুইচারি মিনিট পরে বেদনা প্রশমিত হয়। তিলাইক-লেপ। কৃষ্ণিতলের শাস, সৈদ্ধব লবণ, হরিদ্রা, দাকুহরিন্তা, তেউডীমল, হুড, ৰষ্টিৰধু ও নিৰপাতা : এই সকল হৰ্য প্ৰত্যেকে সমভাগ, জল বা হুগ্ধে মৰ্দন করিবে। বাটিয়া খবাচন্দনের স্থায় করিবে। অগ্রে অস্থান্স দ্রব্য বাটিরা পশ্চাৎ ঘুত মিশাইবে।</p>
+<p>নিম্বপত্রাদি লেপ। বাতিক, পৈত্তিক, শ্লৈখ্যিক, সান্নিপাতিক ও রক্তজ-ব্রণে দাহ, বেদনা ও হুর্গন্ধযুক্ত আব থাকিলে, অথচ চুপ্টব্রণের লক্ষণ প্রকাশ পাইলে, এই প্রলেপ ত্রণে লাগাইবে। ইহাতে ত্রণ শুদ্ধ ও শুদ্ধ হইয়া থাকে। ইহাতেও লবণ আছে, তজ্জ্ঞ লাগাইবামাত্র একটু জ্ঞালা করে, কিস্ত কিছক্ষণ পরেই শীতল হয়। নিম্বপত্রাদি লেপ। কচি নিমপাতা, কুফাঁতল, দন্তীযুলের ছাল, তেউডীযুলের ছাল. সৈক্ষবলবণ ও মধু, প্রত্যেকে সমতাগ, চুন্ধে মন্দিন। অন্তাত্য দ্বা অংগ্র বনাচন্দনের তায় ৰাটিয়া পশ্চাৎ মধু মিশ্ৰিত করিবে।</p>
+<p>শারিবা লেপ। বাতিক, পৈত্তিক, শ্লৈখিক, স্নারিপাতিক ও রক্তজ ত্রণে বেশী ক্লেদ বা আব নাথাকিলে, অথচ ক্ষত শুষ্ক হইতে বিলম্ব হইলে, এই উষধ বাটিয়া ঘারে লাগাইবে। ইহা ত্রণ-শোধক ও রোপক। শারিবা লেপ। অনস্তমুল ভগ্ধহারা বাটিরা প্রলেপ দিবে।</p>
+<p>হরিদোদ্য লেপ। হা বেশের লক্ষণ একাশ পাইলে এবং তাহাতে দাহ, বেদনা, ময়লা যা পচ্লা ও রস্তন্দ্রাব থাকিলে হরিতক্যাদি কাথ হারা ক্ষত ধৌত করিয়া এই প্রবেপ খায়ে লাগাইবে। ইহা প্রয়োগে জালা করে না। হরিস্ত্রাদ্য লেপ। হরিত্রা; দারহরিত্রা, নির্বণাতা, দন্তীমূল, তেউড়ীমূল, যষ্টিমধু, কুঞ্চতিল ও পল্তা প্রত্যেকে সমন্তাগ। হলে পেষণ।</p>
+<p>বেণাবোগ-চিকিৎসা।</p>
+<p>5023</p>
+<p>কুষ্ঠাদি লেপ। বাতিক, পৈত্তিক, শ্লৈমিক, সান্নিপাতিক ও রক্তজ- রণ নিম্বন্থত প্রয়োগে আরোগ্য না হইলে এবং ঐ সকল ব্রণের উপরে পচলা সঞ্চিত থাকিলে, বিশেষতঃ তলদেশ অসমতল বা উচ্চ নীচ দৃষ্ট হইলে, হুরী- তক্যাদি কাৰ দ্বারা ক্ষতস্থান ধৌত করিয়া এই লেপ লাগাইবে। যে পর্যস্ত দায়ের অবস্থা পরিবর্ত্তন হইয়া শুদ্ধ ব্রণের লক্ষণ প্রকাশ না পায়, তাবৎ প্রত্যহ ছই বেলা ছই বার করিয়া ধোঁত করিবে ও প্রলেপ লাগাইবে। কুষ্ঠাদি লেপ। প্রস্তুতবিধি ৮৯৭ পুষ্ঠায় দ্রইব্য।</p>
+<p>ক্ষতকুলান্তক মলম। নিম্বন্থত প্রযোগে যে ক্ষত আয়োগ্য নাহয়, এই মলমে সেই ক্ষত আরোগ্য হয়। ইহা নালী ঘায়েরও মহৌষধ। যে নালী খায়ের মুখ নিতান্ত হুন্দ্র বা সরু নহে, অনায়াদে ঔষধ প্রবিষ্ট হয়. সেই সকল নালী পা এই মলমে শীঘ্ৰ আরোগ্য হইয়া থাকে। স্থন্ন মুখ ব্রণে অগ্রে হিঞ্চার শিকড প্রয়োগ করিয়া ঘা-মুখ বড হইলে, ইহা প্রয়োগ করিবে। দিৱস্বজনিত বাগীতে কিন্ধা অগ্রে ফোডা হইয়া পশ্চাং তন্মধ্যে নালী হইলে, ইহা প্রযোগে রোগ আবোগা হয়।. ক্ষতকুলান্তুক মলম। নারিকেল তৈল ২০ তোলা, মনসাসীজের পাতার রস ১০ তোলা, আপাকের পাতার রস ১০ তোলা, নিষপাতার রস ১০ তোলা, গাঁজা চর্ণ অর্দ্ধতোলা, মন্তা- শথ চৰ্ণ অৰ্দ্ধ তোলা, বিশুদ্ধ গন্ধকচৰ্ণ অৰ্দ্ধ তোলা ও ততিয়াজন্ম চাগি আনা। সমস্ত একত করিয়া আলে দিবে। জল রহিত হইলে, তৈল নামাইবে। ছুই চারি কোঁটা তৈল আগুণে ফেলিয়া দিবে এবং চটুপটু শব্দ না হইলে, নামাইবে। মনসাসীদের পাতা নিধু ম অঞ্চারাগ্লিতে উভপ্ত করিয়া নিঙ্গ ড়াইয়া রস লইবে।</p>
+<p>ক্ষতান্ত্রক মলম। ইহা নালী থায়ের মহৌধ। নালী থারে এই মলম যদি কোনপ্রকারে প্রবিষ্ট করিয়া দেওয়া যায়, তাহা হইলে, ক্ষত আরোগ্য- সম্বন্ধে আর কোন সন্দেহ থাকে না। যে কোন প্রকার নালী খায়ে ইহা প্রয়োগ করা যায়। নালী খায়ের মুথ সন্ধ হইলে, সুহাদি বর্ত্তি প্রয়োগ করিয়া মূখ বড় করিয়া লইবে, অথবা হিঞ্চার শিকড় ছেচিয়া লাগাইবে, কিন্ধা নিমপাতা বাটা লাগাইয়া মুখ বড় করিয়া এই ঔষধ লাগাইবে। ক্ষতাত্তক মলম। কোমল শাঁদ ছইয়াছে, এরপ একটি ডাব নারিকেলের মুখ কাটিয়া মুখটিখানা পৃথক করিয়া রাখিবে ও জল ফেলিয়া দিবে। পরে ঐ ডাবের উপরের কতকাংশ</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 3000 চাছিয়া ডাবটি বেশ হালকা করিবে। অনস্তর ঐ ডাবের মধ্যে মাধন ১০ তোলা, আপালের পাতার রস ২॥• তোলা, খোসা ছাড়ান ও ঘাটা পেঁয়াজ ২॥০ তোলা ও গাঁজা চুর্ণ চারি আনা, এই সকল দ্রব্য রাথিয়া মুখটিখানি পূর্ব্বে যেমন ছিল, ঠিক তদ্রপ করিয়া লইবে, তৎপরে স্নতাম্বারা বান্ধিয়া কাপড় জড়াইয়া মাটীর লেপ দিয়া রৌন্দ্রে গুরু করিবে এবং ঘুটের আগুণে পাক করিবে। পাক করিতে করিতে যখন শোঁ শোঁশন্দ রহিত হইবে, তথন অর্থাৎ জন রহিত হইলেই নারিকেল উঠাইবে। পাক ঠিক হইয়াছে কি না, বুঝিতে না পারিলে, মুখটিখানা উঠাইয়া দেখিবে, যদি জাল থাকে, তাহা হইলে পুনৰ্ববাৱ মুখটি ঢাকা দিয়া জ্বান দিৰে। একট ঔষধ আগুণে ফেলিয়া দিলে যদি শব্দ না হয়, তাহা হইলে, পাক ঠিক হইরাছে, বুনিতে হইবে। ঘুটিয়ার অভাবে কাঠের আগুণে জাল দিবে।</p>
+<p>স্নৃহ্যাদি বর্ত্তি। যে কোন প্রকার ত্রণে ( মায়ে ) নালী অর্ধাৎ শোষ হইলে, এই বর্ত্তি প্রশ্নোগ করা যায়, অনেক নালী এই বর্ত্তি প্রয়োগেই আরোগ্য হয়, আবার যে নালী আরোগ্য না হয়, তাহারও আয়তন ও মুখ বড় হয়, সুতরাং অন্য ঔষধ অক্রেশে প্রযোগ করা যায়।</p>
+<p>স ফাদিবর্তি। প্রস্তুতবিধি ৮৯৭ পৃষ্ঠায় জটুবা।</p>
+<p>নরাস্থি-লেপ। অত্যক উষধে ক্ষত স্তর না হইলে, এই উষধ ক্ষত. স্থানে লাগাইলে, অতি শীঘ্ৰ ক্ষত ওক্ষ হয়।</p>
+<p>নরান্থিলেপ। মন্ডুয়োর কপালের পুরাতন অস্থি, ত্রিফলার কাথ বা জলখারা শিলায় থবিয়া কন্তস্থানে লাগাইবে।</p>
+<p>পঞ্চবল্কল-লেপ। হর্গন্ধ পৃষরক্ত আবযুক্ত যে সকল হষ্ট ক্ষত অন্তান্ত ঔষধে আরোগ্য হয় না, এই লেপ প্রয়োগে তাহা অবিলম্বে আরোগ্য হয়। ইহা প্রয়োগে ব্রণ শুদ্ধ হইয়া শুদ্ধ হয়।</p>
+<p>পঞ্চবজললেপ। প্রজ্ঞতবিধি ৭৯৫ পৃষ্ঠায় দ্রষ্টব্য।</p>
+<p>অমৃতাদি কাথ। বাতিক, পৈত্তিক, শ্লৈখিক, সান্নিপাতিক, বক্তৰ এবং আগন্তক ত্রণরোগীর ত্রণে বেদনা, ত্রণ হইতে ক্লেদ পৃথানি নিংসরণ, জন্নজ্ঞার ও কাস প্রস্তৃতি উপদ্রব থাকিলে, তাহাকে এই ঔষধ সেবন করিতে দিবে। ত্রণ-শোথ এবং নানাবিধ ত্রণরোগে ইহার ত্যায় শক্তিশালী ঔষধ আর নাই বলিলেই হয়। দুযী বিষ জনিত কিন্ধা অভাৱ বণ-শোধ, ছষ্ট ব্ৰণ, বীগৰ্প, বিদ্ৰধি, সৰ্ব্ববিধ স্ফোটক ও নালী ঘা প্ৰভৃতি যে প্ৰকারই হুউক না কেন, ইহা</p>
+<p>ত্রণরোগ-চিকিৎসা।</p>
+<p>1005 নির্বিচারে প্রয়োগ করা যায়। তৎসংস্ট জ্বরেও ইহা মহোষণ। বসস্ত ও হাম প্রভতি রোগেও ইহা সমধিক উপকারী। ইহা সর্বনা ব্যবহার্য্য, স্থতরাং বহু- পরীক্ষিত। জণশোধের প্রারন্তে ইহা প্রয়োগ করিলে, ত্রণ পাকিবার ও তাহা চটতে ক্ষতপ্রকাশ পাইবার সন্থাবনা থাকে না ৷ কাঠিন্ত থাকিলে. তেউডীচর্ণ অথবা ক্যাষ্টর অয়েল মিশাইয়া দিবে।</p>
+<p>অন্তাদি কাৰ। প্ৰায়তে বিশি ৮২০ পুঠায় জটব্য।</p>
+<p>প্রাটালাদিকাথ। অনুতাদি কাথের তায় ইহাও সর্বপ্রকার ব্রণরোগে প্রযোগ করা যায়।</p>
+<p>পটোলাদি কাথ। পলতা, গুলঞ্চ, বাসকছাল, মুথা, চুরালভা, চিরতা, কটকী, কেৎ- গাপ ডা, নিমছাল, হরিজা ও দারুহরিজা; ইহাদের প্রত্যেক সমভাপে মিলিত ২ তোলা, ছল ২২ তোলা, শেষ ৮ তোলা।</p>
+<p>সপ্তবিংশতিক গুগ গুলু। বাতিক, পৈত্তিক, শ্লৈত্মিক, সান্নিপাতিক, রক্তর ও সন্ধোত্রণ-রোগীর ত্রণে বেদনা, ত্রণ হইতে ছর্গন্ধ ক্লেদ বা পুযাদি- নির্গমন এবং তৎসঙ্গে অল্লজর ও কাস, বিশেষতঃ কোষ্ঠবদ্ধতা থাকিলে, তাহাকে এই ঔষধ সেবন করিতে দিবে। অস্থপান---গরম হন্ধ। স গ্রবিংশতিক গুণু ওলু। এক্ততবিধি ৮৯৮ পৃষ্ঠায় জটব্য।</p>
+<p>নবকার্যিক গুগৃগুলু। বাতিক, পৈত্তিক, ধৈত্মিক, সারিপাতিক, রক্তদ্ধ ও সন্তোব্রণে বোগীর অণ হইতে ক্লেদ নির্গমন, ত্রণে অত্যস্ত বেদনা, গাত্রবেদনা, অল্প জন্ন ও কোষ্ঠবন্ধতা প্রকাশ পাইলে, তাহাকে এই ঔষধ দেবন করিতে দিবে। অরুপান---গরমজল বা গব্যহয়। नवकार्विक खन खन्। वाद्य छविधि ५३३ भूष्ठीय खटेवा।</p>
+<p>ব্রণগজান্ধুশ রস। বাতিক, পৈত্তিক, শ্বৈশ্বিক, সান্নিপাতিক ও রন্তজ- ত্রণে পূষোৎপত্তি হইলে ও তক্ষ্ম রোগীর জ্বর, গাত্রবেদনা, কাস, মাথাধরা ও ষালস্য প্রভৃতি উপসর্গ প্রকাশ পাইলে, এই ঔষধ রোগীকে বৈকালে সেবন করিতে দিবে। অন্থপান-মধু। ত্রণগৰ্জাঙ্কুশ রন। প্রস্তৃতবিধি ৮৯৯ পৃষ্ঠায় দ্রষ্টব্য</p>
+<p>পঞ্চতিক্তন্মত গুগ গুলু। বাতিক, পৈত্তিক, গৈগ্নিক প্রন্থতি যে কোন প্রকার ক্ষত পুরাতন হইলে শুবং অক্সান্ত ঔষধে তাহা আরোগ্য না হইলে,</p>
+<p>আয়র্ক্বেদ-শিক্ষা। 50.02 বিশেষতঃ ফিরঙ্গ ও বিদ্রধি বা অন্তান্ত হুষ্টক্ষতরোগে রোগীর রক্ত পরিষ্কারের জন্ত এই হৃত প্রয়োগ করিবে। ত্রণের পুরাতন অবস্থায় রোগীর জীর্ণজর থাকিলে, তাহাও ইহাতে বিনষ্ট হইয়া থাকে, বিশেষতঃ ইহাতে কোষ্ঠকাঠিৰ দুরীভূত হইয়া থাকে। অন্তুর্ণান—পঞ্চন্দ্র।</p>
+<p>পঞ্চতিকত্ত গুগুগুলু। প্রস্তবিধি ১০৮ পৃষ্ঠায় জাইবা।</p>
+<p>মহাতিক্তক ঘ্নত। বাতিক, পৈত্তিক, সান্নিপাতিক ও রক্তৰ ত্রণ এবং সন্ধোত্রণ পুরাতন হইলে ও তজ্জন্স রোগীর রক্তঃষ্ঠির লক্ষণ প্রকাশ পাইলে কিন্ধা ক্ষত আরোগ্য না হইলে, এই ঘুত প্রয়োগ করিবে। ইহা ব্রু শোধক ও ত্রণ-শোধক, পরস্ক বাত বা পিত্তাধিক্য শরীরে অতি উপকারী। প্রাতন- বাতপিত্তাধিক্য জীৰ্ণজ্বর ও তজ্জত চক্ষ হাত পা জ্বালা এবং অনিদ্রা প্রভতি উপদর্গ থাকিলে. তাহাও ইহা প্রয়োগে বিনষ্ট হয়।</p>
+<p>মহাতিক্তক মৃত। এক্সতবিধি ৪১৭ পৃষ্ঠায় ক্লষ্টব্য।</p>
+<p>বিষ্যানন্দন তৈল। এণ বা ক্ষতরোগের পুরাতন অবস্থায় এণ হইতে অধিক কেদ নির্গত অথচ ত্রণের ক্ষত গভীর হইলে, এই তৈল ক্ষতস্থানে লাগাইবে। ইহা ছণ্টক্ষতশোধক, পুরক ও রোপক। বিষ্যনন্দন তৈল। এল্ডতবিবি ১০০ পৃষ্ঠায় জাইবা।</p>
+<p>সোমরাজী তৈল। বাতিক, পৈত্তিক বা সন্ধ যে প্রকার ক্ষতই হউক না কেন, পুৱাতন হইলে এবং তাহাতে নালী হইলে, কিম্বা ক্ষত শুদ্ধ না হইলে বা ৩ক হইতে বিলম্ব হইলে, এই তৈল ক্ষতন্থানে লাগাইবে। ইহা ত্রণশোধক, পূরক ও রোপক। সোমরাজী তৈল। এক্ততবিধি ৯০০ পৃষ্ঠায় জ্ঞইবা।</p>
+<p>রহৎ সোমরাজী তৈল। ক্ষতরোগের পুরাতন অবস্থায় ক্ষত শুষ ছইতে বিলম্ব হইলে বা নাগী হইলে. এই তৈল ক্ষতস্থানে প্রয়োগ করিবে। তৈৰে তুলা বা নেকড়া ভিদ্ধাইয়া লাগাইবে। বৃহৎ সোমরাজী তৈল। প্রস্তৃতবিধি ১০১ পৃষ্ঠায় স্নষ্টব্য।</p>
+<p>জীরকাদি তৈল। আগুণে কোন অঙ্গ পুড়িলে ও তজ্জ্য ক্ষত ( খা) হইলে, এই তৈলে নেৰড়া বা তুলা ভিজাইয়া কঠ-স্থানে লাগাইবে।</p>
+<p><em>Scan pages 147–166 of the <a href="https://archive.org/details/20260811_20260811_1947">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p150-1">
+<p>ত্রণ অর্থাৎ পীড়কা কষ্টসাধ্য, তন্মধ্যে আবার মধুমেহন্দনিত ত্রণ অর্থাৎ কার্ব্বঙ্কল প্ৰভৃতি অতি কণ্ঠগাধ্য ব্যাধি, এমন কিঁ বিদ্ৰধিকে অসাধ্য বলিলেও অত্যুক্তি হয় না। বিদ্রধি-চিকিৎসা অতংপর স্বতন্ত্র বর্ণিত হইবে।&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>একত্র বাটিয়া শা-মুথের চতুর্দ্দিকে প্রলেপ দিলে, উক্ত প্রলেপের স্থান ফাটিয়া পুৰরক্ত নিঃহত হইতে থাকে। ভিতরের প্র্যায়ক্ত নিঃসরণের আর একটি আশ্চর্য্য ঔষধ ৰয়িশালের অন্তর্গত চাঁদসীর বিখ্যাত চিকিৎসক স্বর্গীয় পদ্মডান্তারপ্রয়োগ&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-10.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. ব্রণ-শোথ-চিকিৎসা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. ব্রণ-শোথ-চিকিৎসা
+</div>
+</div>
+</a>
+<a href="chapter-12.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. বিদ্রধি-চিকিৎসা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. বিদ্রধি-চিকিৎসা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
