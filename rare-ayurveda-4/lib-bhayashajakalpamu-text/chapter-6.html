@@ -1,0 +1,672 @@
+
+<!doctype html>
+<html lang="te" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-4/rare-ayurveda-4/lib-bhayashajakalpamu-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b6155de3b8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. ద్వి తీయా శ్వాసము. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. ద్వి తీయా శ్వాసము.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bhayashaja Kalpamu (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ayurvedasrama-series-8-beshajakalpa.html" class="md-nav__link">
+<span class="md-ellipsis">
+Ayurvedasrama Series-8. / BESHAJAKALPA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+భేషజకల్ప ము.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ప్ రీ క్.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+వ్యాఖ్యానము.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+విషయాను కృమణిక.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ఆ న్ల తాత్పర్య సహిత్యు.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. ద్వి తీయా శ్వాసము.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. ద్వి తీయా శ్వాసము.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ద్వి తీయా శ్వాసము.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. తృ తీ మూ శ్వాసము.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. చతు ర్థా శ్వాసము.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+తప్పాప్పలను దెలుపు పట్టిక.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ద్వి తీయా శ్వాసము.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: ద్వి తీయా శ్వాసము.<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 ద్వి తీయా శ్వాసము.<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>ై యా శ్వాసమున నోపడులకు సంబంధించిన ఔషయముల వివరించి యట్టి యోచధుల నాషధములయం దుపయోగించునపుడు మానజ్ఞాన మావశ్యిక మగుటచే నామానవిభాగముల నీయాశ్వాసమున జూ పుచున్నాడు.</p>
+<p>క¶ 1శ్రీృమహసీయ పయోద</p>
+<p>శ్వామల కోమలశరీర సర్వసుపర్వ 1</p>
+<p>క్షేమంకర శంకరము</p>
+<p>ఖ్యా మోదవిలాస వేంకటాచలవాసా ။</p>
+<p>O parallel</p>
+<p>స్။ అవధరింపుము శీత మహాచ లేం ద</p>
+<p>నందనికి నిల్లు బల్కె బాలేందుమాలి 1</p>
+<p>వినుము పరిమాణములు సీకు విశదపడగ</p>
+<p>ేజేతు హరిముఖసురవర్దగీత దుర్గ</p>
+<p>తా ఇందాదిదేవతలచే స్తులింపబడు నోదుగ్గా? తూనికలను కొలత లను సీకెరింగంతు వినుమని చందక కొవతం సుండగు పర మేశ్వరుడు పార్వతి కిట్లనియోను.</p>
+<p>___ మాన, పశింస. }___</p>
+<p>క్ 1 షమితుల సేమెఱుగక వి</p>
+<p>ఘము జేయు సుగుణ మండల</p>
+<p>మమల 1 కమామొదవ చెప్పు డచలకుమారీ။</p>
+<p>తా ။ పరిమాణము లెరుగక కిరుద్ధ కమమగు పరిమాణముల నాషధము గూర్పందగదు. అట్లు జేసిన నాయాషధములు తమ సుగుణములను క్రమముగ నీయ బాలవు.</p>
+<p>--- ¿ పల్స పశంస. / ---</p>
+<p>క్‼ వెలయు పరిమాణములలో</p>
+<p>పలె మెరిగిన 1 కిందుమాదు పరిమాణంబుల్ 1</p>
+<p>చెలియగ నచ్చును విక-చో</p>
+<p>త్పలలో చన స్కామంగ బల్కైద దరుణి ။</p>
+<p>311</p>
+<p>తా॥ ఓతరుణీ! ఒప్పచుండెడి పరిమాణము లన్ని టిలో పలపరిమా ణము సౌఱింగిన దానికంట కొన్నియు గొప్పయునగు పరిమాణముల</p>
+<p>చెలియ వచ్చు. గావున నానాని సెరింగించెద.</p>
+<p>___ (దవ్యమానము. } ___</p>
+<p>సీ။ కొద్దికన్న కొద్ది గొప్పకన్నను గొప్ప</p>
+<p>చెప్ప దగుచు మాన మొప్పచుండు 1</p>
+<p>సర్ష పంబు మేను నెలరాజము లక్యు</p>
+<p>మై దనర్పు జగలి మందగనున॥</p>
+<p>లా జునామున కొద్దికంటే కొద్దయు గాప్పకంటే గాప్పయు సాగు పడుచుండును. ఇందు ఆనగింజయు మేరుపర్వతమును లస్త్ర్యములై యుండును.</p>
+<p>అసా లోకంబున మిగుల కొద్దిగ నగుపడు నావగింజకం టెకొడ్డ పదార్థములును గొప్పరిగ శగుపోను మేరుపర్పతముకం కె ొప్పపడార్థము లును కనుపడుచుండుటే మానశిపయయున నాద్యంత నియమము లేదని తాత్ఫర్యము.</p>
+<p>___ పలమా నఓవరణము. / ___</p>
+<p>క ။ పలుగతుల శా(స్ర్రేవే త్రలు</p>
+<p>పలి కెదరు పల్చమాణ పద్ధతినరుస్కా !</p>
+<p>బరికెద దెలివిగ వినుమ</p>
+<p>బ్బలితంబగు మార్గములను పంకజాన్ తా 🛚</p>
+<p>ال_ع</p>
+<p>లా॥ పలముయొక్క సమాణమునుగురించి కాస్రైవే త్రైలేనిక కిధముల జెస్పెదరు. ఆమాన్ల ముల ఇన్ని టిని నీళు జెస్పెద విచయ.</p>
+<p>క 🛚 చదునెనిమిది ముప్పాతిక</p>
+<p>హదిరెండున్నర పదారు హదియు నరాలు౯ I</p>
+<p>పదపడి యా యెత్తులచే</p>
+<p>బాదువుచు నాల్గుపకారముల పలమొప్పుకా 🛚</p>
+<p>S II</p>
+<p>లె॥ పదుసెనిమిదిమ్ము ప్పాతిక (౧రరుం) వరహాయెత్తు పండాంగున్న ర (౧౨౺ం) వరహాయెత్తు పదునారు వరహాల (౧౬) యెత్తు పది (౧ం) వరహాల యెత్తునని పలము నాలుగుపధములనుండును.</p>
+<p>కి పదినిమ్ ంబులు పలమగు</p>
+<p>పదిరెండగునిష్కములును పలనుగునట యె 1</p>
+<p>న్నిది నిష్కములును షలమగు</p>
+<p>పదపడి నిష్కంబులైదు పలమగు ధారితికా ။</p>
+<p>తా ။ పదినిష్కు ములయెత్తు ప్రడెండునిష్కు ములయెత్తు యొనిమిదినిష్కు ములయెత్తు అయిదునివ్క_ములయెత్తు ననియును పలమునాల్లువిధములనుండును.</p>
+<p>ఇచ్చట జూపబడిన పలమాన్ పశంసకు మూల పెట్టున్న దని విచారించగ నొక్క బ్రామాన దిట్లు గుపడు చున్న ది. “ పలా నాంచ్ లిధామాన ము శ్రామాధను మధ్యమమ్ 1 వరంపోడశనిష్కంతు మధ్యంద్వాదశనిష్క్రకమ్ 1 కేచిస్టాళకమి చ్చంతి ప లేనిప్కూ-ప్రకంపెద కి!’’ దీనినను సరించి అయినునిష్కు ముల పరిమితిగల పలమునుచేర్చి పడానారునిప్ర చుల పరిమితిగల పలమునుతీసి వైచి యిచ్చట ానెనిమిదవపద్యమున చూపబడిన పలవివరణము చేయబడినది. ఏడవపద్యమున కనుపరచిన వరహాల మొత్తములచే ేనేగ్పడు పలములయొక్కి వివరణమునకు మూలవుగుపడడు. కావున నయ్యది యాప్పటిలోక వ్యవహారము నమసరించిచేయ బడిన విభాగముగ కన్పట్టుచున్నది. మరియు తరువాత లొప్పిదవపద్యమున చెప్పబడిన (పలిజ్ఞ వనా సరించి చేయబడిన మానవివరణయున నిప్రాములును పల ములును అయిదువిధములుగ చూచబడినవి.</p>
+<p>1. అవిరెండు పలము నిచ్చాము</p>
+<p>ల విషోడశ సంఖ్యదగుచు నలరారు భువికౌ (౨-ఆ. ౧ర .. ప.) 2, శాణదశక మైన సర£పలము</p>
+<p>ఆలరు సియు నూటయరువది వరిగింజ</p>
+<p>లెత్తు నిష్క నువియు సెనిమిజైను</p>
+<p>(౨-ఆ. ౨ం-ప) 3. చశాపణం జానిష్టముక్ నిష్టముల్ ।</p>
+<p>రస బెన్నెండయానం బలంబు</p>
+<p>(౨-ఆ. ౨౨-ప.)<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">1</a></sup> యూలమునకును (పలిజ్ఞకును వ్యాలిరిక్తముగ నుండునట్లగుపడుచున్న యవి ఈ విషయమగు విమన్భము నాయా పద్యములయందు చూశురుగాక.</p>
+<p>___ నిష్క్రామాన విభాగము. }___</p>
+<p>క 🛚 నిష్ణములు నాల్లురీతుల</p>
+<p>నిష్కర్షము నుందువాని నెలవుల నీకా 1</p>
+<p>విషాగార మొదన బలెగాద</p>
+<p>పుష్కల సంగతుల నానుపూర్విక మొప్పక్ "</p>
+<p>8-11</p>
+<p>తా ॥ నిష్క_ములు నాలుగువిధము లై యుండును వాని వివరమంతయు (కమముగ నీకు వివరించి చెెప్పదను.</p>
+<p>___ డాన్యామానము. }___</p>
+<p>క్ ఆవు సౌకమరీచి యా రం</p>
+<p>శువు లారుమరీచు లైన-చో సర్థప మా ।</p>
+<p>నవి యొనిమిది వరిగింజగు</p>
+<p>నవి రెండును ధాన్యమాష యవమవి రెండుకా။ cap O parallel</p>
+<p>కి గాలుగు యవలుం గూడిన</p>
+<p>ేళ్ల నండిక మటంచు వెలయును నవియుక్ ।</p>
+<p>నాలుగు గూడిన చోట్</p>
+<p>మేలగు మాపం బటంచు మేదిని దనరు్∥</p>
+<p>റവി</p>
+<p>సీ။ మాపక థాన్య హేమములు మాషాఖ్య లె</p>
+<p>యవిరెండు శాణమే యవియు నాల్లు 1</p>
+<p>ವ್ಷತಲಂಬಹು ವ್ಯಾತಿತಲಂಬುಲು</p>
+<p>నాలు గూడిన ముష్టి నాలుముష్టు !</p>
+<p>ైలైన-బో కుడవంబు నవినాలు ప్రస్థమా</p>
+<p>ననునాల్లు (పస్థంబు లాఫికంబు 1</p>
+<p>నాలుగాఢకము లెస్నగ గదోణమానంబు</p>
+<p>గొలమాన మిదిదూని కలకు వినుము။</p>
+<p>తా ఆరంశువులు ఒకమరీచి, ఆరుమరీచు లొక సన్ష పము, ఎనిమిది న్స్త పయు లొక వరిగింజ, రెండువరిగింజ లొక ధాన్యమాషము, రెండు ధాన్యమా షము లొకయవము, నాలుగుయవములు ఒకయండికము, (దీనికె నాడికమని నాయాంతరము.) నాలుగండికములు ఒకమాషము, దీనికే మాషకమనియు ధాన్యమనియు ేహామమనియు పేర్లుగలవు. రెండుమాషము లొక శాణము, నాలుగుశాణము లొకపాణితలము, నాలుగు పాణితలము లొకముష్టియగు నాల్గుముప్పు లొకకుడేవంబగు, నాలుగునుడేవంబు లొక్రపస్థమగు, నాలుగు ్రప్థము లొకయా సేకము, నాలు గా సేకము లొక్టదో అమగును. ఇది ధాన్యము మొదలగువానిని కొలుచుట శుపయోగించు మానము. ఇక దూనికలమానము జె ప్పెద</p>
+<p>___ తులామానము. }___</p>
+<p>వటకమగు శాణయుగళంబు పటక నామ</p>
+<p>ఉయాములు గోల బదరముల్ దృగ్భ మనగ ।</p>
+<p>నటక ములు రెంపుగూడిన వాసి కెక్కు</p>
+<p>నకు మను బేర డబ్బై త్తనంగ నదియె။</p>
+<p>గీ။ కర్షము సువర్ణమును తిందుకము బిడాల</p>
+<p>పదము కబళ్గ సూము పిచు పాణితలము 1</p>
+<p>అకుముం బాణిమానిక లన్నదగును</p>
+<p>అశుమున కాఖ్యలైనూన మఱయుచోటి</p>
+<p>031</p>
+<p>కి అవిరెండు నరచలం బగు</p>
+<p>వివరించగ నదియశు క్రీ కేరొ స్పెడు న 1</p>
+<p>య్య విరోగిను పలము నిష్కము 1</p>
+<p>లవి షాడశే సంఖ్య దగుచు నలరారు భువిక్ 🛚</p>
+<p>తా 🛛 రెండ కాణము లాక చటకను దీనికే కోలము, బదరము, దృ గ్మాము, అని ేపర్లుగలవు. రెండువటకములాకయకుమగు, ఈయక్షమునకు డాబ్బెత్తు, కన్నము, సువస్థము, లిండుకము, బిడాలపదము, కబశ్రసాము, పిదువు, పాణితలము, అక్షము, పాణిమానిక యను పేర్లుగలవు.</p>
+<p>యా మాత్యులు రెండగూ చేన నరపలంబగు దీనికే శుక్రియాని చేరు గలదు. ెర్డర్ పలము (శుక్తు) లొక పలము, పలమునకు పదునారు నిష్ణములు</p>
+<p>సీ။ పలములు రెంక్లైన స్థాసృతంబు నయ్యవి</p>
+<p>ె రెం ్ ైన కుడవార్దరీతి నవియు ।</p>
+<p>యుగమైన కుడవంబు దగుకుండి కుండము</p>
+<p>లంజలి యని దాని కాహ్వయములు !</p>
+<p>కుడవద్వయం ఔన కుంభం బనందగు</p>
+<p>షరికింపగ పదారు పలము లగును I</p>
+<p>అవి నాలు 🗟 న చో నాఢకంబగు కంస</p>
+<p>భాజన శుభ ముఖ వాద్య పాత్ర</p>
+<p>కలశ చషక సముదాఫకంబులనగ</p>
+<p>నాఫి కాఖ్యలు పదిదగు నాఫికములు।</p>
+<p>రెండు శివమను శివములు సెండు 1దోణ</p>
+<p>సంజ్ఞ సెందును తన్నాను సరణి వినుము။</p>
+<p>న్జ్ స్ కుంభ శివ ద్వయోన్నానిన కలశ</p>
+<p>చ్చక నల్పణములు దోణ సంజ్ఞలమరు 1</p>
+<p>ఖారియాస్ దోణములు రెండు ఖారి చేరు</p>
+<p>శూర్పమగు శూర్పయుగళంబు గూర్ప మూషి ౧౬ి</p>
+<p>కం ఆరయ గోణిక మూచకు</p>
+<p>ేవరగు పలములు శేతంబు బెంచిన తులసూ ।</p>
+<p>భారం బిరువది తులములు</p>
+<p>ఖారితయమనును శాస్త్రగతి కొన్ని ంట్</p>
+<p>NSO</p>
+<p>తా గారం మహలము లాక్ పనృతము, రెండు ప్రస్తుతము లాకయగ్ర శుడవము, రెండ్సా కుడనము లొక కుడవము, దీనికే కుండి,కుండము, అంజలీయను ేపర్లుగలవు. రెండు కుడవములు జేరిన యొక కుంభంబగు. (దీనికే ప్రస్థమనియు ేపరుగలచు). యీవుంభమునకు పలములా పడునారగును. నాలుగు కుంభంబు లాకయా హాకము దీనికి కంసము, భాజనము, శుభము, ముఖము, వాద్యము, పాత్రాము, కలశాము, చామకము, సముద్రము, ఆఫికములను పదిాపేర్లుగలవు. రెంగా ఢకము లాకశివము, రెండుశివము లాకనా )ణము, దీనికి దా )ాము, కుంభము, శివద్వయము, ఊన్మానము, కలశము, చెక్రము, నల్పణము నను పేర్లు గలవు. ారండుదో)ణము లాక ఖార్యగును దీనికి శూర్పమనియును ేవరుగలను. రెండుశూర్పము లొక మూషమగును. దీనికి గోణికమనియు చేరుగలదు,</p>
+<p>నూరుపలము లొకతులమగు కొన్ని r_{2}్లు)ముల పస్టరిననుసరించిన భారమున కిరువదితులములు. కొందరిమతేమున మూడుభారు లాక భారమగును</p>
+<p>ఇచ్చట పదియవపద్యము మొదలు మూడు పద్యయులు థాన్యమాన బోధకములుగను పదమూడివ పద్యము మొదలు పదు నేడవ పద్యమువరకు నుండు పద్యములు ఆరును తులామాన బోధకములుగను విభజింపబడినపి, ఇట్రి విభాగము సంస్కృతమున గానరాడు. అయినను మూలమున వంశిము దలు ఘటమువరకు మానమను జెప్పి తిరిగి యీమాన్ పణాళిలో చేరిన శాణమును ాముదలుచేసి భారాంతమగు మానముళు చెప్పటచే శాణపర్యంతమగు మానము రెంటికిని సమాశమనియు అచ్చటినుండి ధాన్యతులామాశములకు భేదముగల దగియు సూచింపబడుచుండుటేతను మానస్వభావమునుబట్టియు నామపద్దలి ననుసరించియు గంథక గ్రాయట్లు విభజించినట్లు గుపడుచున్న యది మరియు సంస్కృతమున గదోణంఘటశ్చకమశః ఔజానీయాచ్చతుర్ధుణమ్’’ఆని ధాన్య మానాంతమున నాల్గుదోణములాకఘటమని చెప్పబడినది. ఇచ్చట ధాన్యమా నము ౖదోణముతో నిలుపబడినది. ౖ పధమపరిమాణము సంస్కృతమున ‘‘వంశి’’ య్యాయు నిచట ఆంశువు’’ అనియు వాడబడినది.</p>
+<p>అది గాక యిచ్చట పద్యమున ఆవిరెండుపలము నిప్రము, లవిషోడశ సంఖ్యదగుచు నలరారుభువిక్’’ అను భౌగముచే ఆవి (శుక్తులు) రెండైనపల మనియు, అవి (పలములు) పడునారైన నిష్కుమగుననియు యేన్పడుచున్నది. ఇట్టి విభౌగము మూలమునకును స్థుతిజ్ఞకును ఇతరములగు మానవిభౌగములకు వ్యతిరి క్రముగనుండుటచే క్లిష్రమైనను తాత్పన్యమున చూపబడిన తెరంగున ఆవి (శుక్తులు) రెండు చేరిన పలమగును. నిష్కరు షోడిశాసంఖ్యదగుచు అవి (పల ములు) ఆలరారుశు అని యార్థము చేయుట యు క్రముగనగుపడుచున్న ది.</p>
+<p>క॥ ఇదిమొక మతాంతరమునా</p>
+<p>మదికలరిన భంగిశాస్త్ర మర్యాదలనే।</p>
+<p>వదలక దెల్సితి నిక జె</p>
+<p>ెప్పద నుక్కమతాంతరంబు జవియ మానముల్ 11 గారి</p>
+<p>తా ఒకమతము నమసరించి యీమానమును నీకు జెప్పిలి. మరియొక మతము నన సరించెదరు మానము చెప్పెద.</p>
+<p>___ వు తాంతరము. }___</p>
+<p>సీ။ జాలాంతరము భాస్కర కరాంతర్లత</p>
+<p>హరామాణువులు జూడబడక బారు 1</p>
+<p>నవి యెన్సిదైన-పో నగు తసేరణువు</p>
+<p>నయ్యవి గథ రేణు వష్టుకంబు 1</p>
+<p>నెనిమిది యవి దూడికొన దదస్తుకము నా</p>
+<p>వాలాగంబు నవి యెన్ని 🗟 న గునుకు ।</p>
+<p>విత్తవి యెన్నిది జెలయు తిలంబని</p>
+<p>లిలకింప కాకిణి తిలలు రెండు 1</p>
+<p>్రవీహి నాలుగు కాకిణుల్ ్రీహి యుగము</p>
+<p>విదళ మగురెండు విదళముల్ వెలయు గుంజ।</p>
+<p>జెల్లు గుంజలు రెండు మంజిష్ఠి. యనగ</p>
+<p>జెలగు పాదాఖ్య నైదు మంజిష్గులైన నీ။ మూడు పాదకములు గూడ్ శాణం బగు</p>
+<p>శాణ దశేక మైన సరవి పలము।</p>
+<p>అలరు నదియు నూటయరువది వరిగింజ</p>
+<p>లెత్తు నిష్క మవియు నెనిమిదే సు క ။ పలములు నూరె న తులం</p>
+<p>బలరు ననుచు తెల్పు నొక మతాంతర మిది ని ।</p>
+<p>చ్చల గొన్ని శా(స్త) రీతులు</p>
+<p>దెలియ నొక మతాంతరంబు దెలిపెద సరణికా॥ ్రం။</p>
+<p>తా గవాకు రంధ) ములనుండి (పసరించు సూర్య కిరణములయందు సరమాణువులు కండ్లకనుబడక పరు గెత్తు చుండును. అట్టి పరమాణువు లెగిమిడి నూ ౩ిన నొకత్రసరేణువగు. అట్టి త్రసరేణువు లెనిమిదియైన నొకరధరేణువు, ఎనిమిడి రధ రేణువు లాక దూడికొన, ఎనిమిడి దూడికొన లాక వాలా గము, ఎనిమిదివాలాగ్రాము లొక గునుకువిత్తు, (తృశాధాన్యవిశేషము) ఆవిత్తు లెనిమి దిచేరిన యొకతిల, రెండుతిల లొక కాకిణి, నాలుగు కాకిణు లొక (బీహి, రెండు వీహు లాకవిదళము, రెండుపిదళము లాక గుంజ, రెండుగుంజ లాక మంజిస్టి, అయిదుమంజిష్టు లొకపాదము, మూడుపాదము లొకశాణము, పదిశాణము లొకపలము. ఈపలము నూటయరువది వరిగింజల యెత్తుండును.</p>
+<p>ఎనిమిడిపలము లొకనిష్కుము. నూరుపలము లొకతులము.ఇది యొకమ తము ననుగరించిన మానముగ శా.స్ర్రైవేత్తలు పలికెదరు. మరియొకమతము నను నరించిన తూనమును జెస్పెద.</p>
+<p>ఇచ్చట గీతమునకు ైన్ జెప్పబడివ యగ్ధము స్ఫుటముగా నగుపడు చున్నది. దీనికి సరిమైన సంస్కృతభాగ మిట్లున్న యాది. “మంజిప్రా, పంచ తాం పాదం శాణం పాదత్రమం భవేత్ । శతషష్టి ప్రమాణంతు (వీహిణాం నిష్కవూచ్యతే ၊ అష్టనిష్కం పలంపో) క్రం పలానాంతు శతంతులా 11 దీనిని బట్టి చూచినచో నయిడుమంజిస్తయ లొక పాదమనియు మూడుపాదము లొక శాణమనియు నూటయపది (వీహు లొకనిష్టమనియు నెనిమిది నిష్టము లాక పలమనియు నూరుపలము లాకతులమనియు మాన మేర్పడుచున్న ది. ఇందు పదిశాణము లొకి పలమను విషయ మగుపడక పోవుటయేగాక తక్కిన గందర్భమంతేయు మిగుల జేదించుచున్న యది. కావున మూలము ననుసరించు శట్లు గీశమున కర్ధము నిట్లు నిశ్చయించుట యుక్తమని తోచు చున్నది. ఆరాణ దశక మైన సరవి పలయు ” ఈవిషయాయి పాఠాంతిరములనుండి (గహింపబడి యుండవచ్చును. తరువాత "నూటయరువది వరిగింజలెత్తు నిష్కము" "అవి యు’’ ఆనిష్కములును ‘‘యొనిమిదైన’’ ‘ఆదియు’’ ఆపలమును ‘‘అలరుకా’’ ఒప్పచుండును.</p>
+<p>--- ఎ మరియొక మతేము. }--- మ। తసేణుల్ గలయంగ నైదు పదు లొందుక్ గాకిణి సంజ్ఞ</p>
+<p>ముక్ 1 వెసనా గాకిణులుం జతుష్టయముచే ప్రహిప్రధం</p>
+<p>జెందునా। ప్రస్థిహుల్ పణ మిర్పదై దశపణంజా నిష్క</p>
+<p>ముక్ నిష్కముల్ Iరసబెన్నం డయినక్ బలం బదియు</p>
+<p>జాల౯ గుంజలు౯ యేబదె "</p>
+<p>ااو و_</p>
+<p>తా ఏబది తసరేణువులుగూడిన నొకకాకిణియగు నాలుగుకోకిణు లాక బీహియగు. ఇరువది బీహు లాకపణమగు. పదిపణము లాకనిష్రము పండెండునిష్కుము లొకపలము. ఈపలము యేబదిగురిగింజల యెత్తుండును.</p>
+<p>ఇచ్చట మూలమున విశేషము కలదు. ఎట్లన్న ? “పణానిదశనిష్కం స్యా తై ద్వాదశవశాప్రభి: 1 కేచిత్నలం లిధారాహు: శ్రీమధ్యా ధమ الا الا الا الا الا المعنوي الحمية المعنون الحمية المعنون المعنون الحمية المعنون المعنون المعنون المعنون المعنون المعنون المعنون المعنون المعنون المعنون المعنون المعنون المعنون المعنون المعنون المعنون المعنون المعنون المع హణము లొక నిష్క_మనియు ఆట్రినిష్క_ములు పండ్ండు గాని, పది గాని రెటని మిది గాని చేరి యొక పలమై శ్రోస్థము మధ్యమయు ఆధమమునని పలము మూడు విధముల నుండుననియు ఈయూడువిధములగు పలములును (కమముగ (హబలు లును మధ్యబలులును దుర్భలులునునగు మనుజుల కుపయోగింప నర్హ్హములనియు దెలియదగియున్న ది.</p>
+<p>___ ఇంకొక మతము. /___</p>
+<p>సీ။ ఇదియొక్క మతము దెల్పెద నింకనాక మత</p>
+<p>గతి కాకిణి రాజికంబు లొకటి।</p>
+<p>కాకిణుల్ నాలుగు గలసిన దో (వీహి</p>
+<p>1వీహులు నాలుగు వెలయు గుంజ ।</p>
+<p>నాల్లు నుంజలను పణంబు నుంజలు రెండు</p>
+<p>దగి పణద్వతయంబు ధానకంబు 1</p>
+<p>ధానకంబులు మూడు దగు శాణమన శాణ</p>
+<p>ములు రెండు నిష్కంబు పలమ్నలేదు ।</p>
+<p>లా ။ మఱియొక మతము ననుసరించి కాకిణియు రాజకంబు నొక్కా టియ. అట్టికాకిణులు నాలుగైన నొక్రవీహియగు. నాలుగుర్రీహు లొకగుంజ, నాలుగుగుంజ లాకపణంబు. రెండుపణంబులును రెండుగుంజలను (రెండు న్న గ2rac{1}{2} పణములు) ఒక ధానకము. మూడుధానకము లొకశాణము. రెండు శాణము లొకనిష్టము. అయిదునిష్టము లొక పలముగనాండును.</p>
+<p>“ ధానకా నాంత్రయం శాణం నిష్కం స్యాత్రచ్చతుప్రయామ్ ’’ అను టచే మూలమున మూడు ధానకములు శాణమనియు నాల్లుశాణములు నిష్క మనియుజెప్పి ముగించియుండగా నిచ్చట ‘‘ ధానకంబులు మూడు దగుశాణ మనశాణ ములు రెండునిష్రంబు పలములైదు’’ అని రెండుశాణములు మా త్రేపు నిష్కమనియు అట్టి నిష్కము లైదైన నొక పామనియు బిశేష మగు పడు చున్న యది.</p>
+<p>___ జౌరభి మత్యు. ____</p>
+<p>హుజియోక మతంబు నిరుగుంజ మాప మాప</p>
+<p>లిరువదైనను నిష్కంబు నరయ నిష్క ।</p>
+<p>ములు బదే నను పలము యాపలములు బది</p>
+<p>తుల మనుచు గొన్ని శాస్త్రిరీతులు వచించు"</p>
+<p>_93I</p>
+<p>తా ఇంకనాక మతమునను నరించినచో రెండు గుంజ లాకమాచము. ఇరువదిమాసము లొకనిష్టము. పదినిష్టము లొక పలము పదిపలము లోక తులమని మాన మేర్పనును.</p>
+<p>··దశినిష్క_ం పలం పోక్తం పలా నాంతుశేతం తులా’’ ఆని నూరుపల ములు తులమని మూలమున నుండి నిచ్చట ఆయాపలములు పది తులమనుదు గొన్ని శా. స్థ్రీరీతులు వచించు’’నని పదిపలములు తులముగ జెప్పబడియున్న ది.</p>
+<p>--- 2 దౌగ్ల ్యమానము. 2---</p>
+<p>క భవ్య పకారముగసి</p>
+<p>గదవ్వంబున కగ్గుపమాణ తెలిచెల్పిలిబా ।</p>
+<p>దవ్యంబిక వచియింతుకా</p>
+<p>గవ్యూతి ప్రముఖమాన గతుల౯ వరుస౯॥</p>
+<p>తా ॥ ఇంతవరకు చివ్యమానము సెరింగించితి నిక లెలియదగిళ గవ్యూతి మొదలగు డ్రైగ్యమానమును దెలిషెదను.</p>
+<p>సి။ అస్త్రవాలాగంబులగు యూక తద్యూక</p>
+<p>ములు గజసంఖ్య రాజలు యవంబు 1</p>
+<p>యవము లెనిమిది గూడనంగుళీయగు నంగు</p>
+<p>ళము లారునూడ నరత్ని యాసను 1</p>
+<p>అవిజోచుగూడ నెుయ్యన విత స్త్రి దినేశ</p>
+<p>సంఖ్యాంగుళంబులు సంఘటించు 1</p>
+<p>నవిజతుష్ట్రయము ఔంపవు గిష్కూలవి రెండు</p>
+<p>ధనునని వర్ర్హింప దగుచు నవియు।</p>
+<p>వేయిగూర్చిన కోశంబు వెలయు నదియు</p>
+<p>రెట్టిజేసిన గఫ్యూతి మట్టు నవియు 1</p>
+<p>నాలు 🗟 నను దగు యోజనం బనంగ</p>
+<p>సెనిమిది ధనుస్సహ్ సంబు లెసగుపొడవు။</p>
+<p>లా ఎనిమిది వాలా గంబు లొకయూకమగును. ఎనిమిది యూకము లాకయవము. ఎనిమిదియవము లాకయంగుశి. ఆరంగుళు లాకయరస్ని. రెం డరత్ను లాకవిత్సి. దీని కంగుళు ుపండెండు. నాలుగువితగ్గు లాక కిష్కువు. రెండుకిష్కు వు లొకధనువు. వేయిధనువు లొక్రోశము. రెండు ్రోశము లొకగవ్యూలి. నాలుగుగవ్యూతు లొకయోజనంబు. ఇది యొనిమిది ోవల ధనువుల పొడవుండును. (పరమాణువు మొదలు వాలా గపర్యంతంబగు గూనము దవ్యమానమున చెప్పబడియున్నది. దాని నే యిచ్చటగూడ చేర్చు కొనవచ్చును.) ఇచ్చట సంస్కృతముళ పరమాణువు మొదలుగ మానమునుజె<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">2</a></sup></p>
+<p>మరియు “ ఆంగళిస్స్యా ద్యవాశ్చాహ్లో పాదారల్ని ష్టడంగు ళి 1 న్వావి స్తీత్వరల్ని స్పాన్ ద్విత స్థిన్నాదశాంగుళి 1 చతుర్విత స్థికి స్కు స్ప్యాత్’’ అను గంథముచే నెనిమిదియావము లాకయంగుళియనియు ఆరంగుళములు పాదారత్నియనియు పండడెండుగుళములు విత్రస్థియనియు రెండువిశస్తులాక యరల్ని యనియు నాలుగువితస్తులు కిష్కూ వనియు నీమొ దలగు చూన మేన్పను చుండాగా నిచ్చట ఆయవ ము లెనిమిదిగూడా నంగుళియాగు నంగు ళయలారుగూడ నరల్ని యగుళు అవిజోడుగూడ సొయ్య నవిత_స్థిది నేశ సంఖ్యాంగుళంబులు సంఘటించు’’ నను (గంథముచే ఆరంగుళము లరల్ని య నియు రెండరత్నులు విత్రస్తియనియు మాననిగ్ణయము జేయుటకు తగిన మా లము మృగ్యముగనున్న యాడి. ఈమాన మితర్పగంథముల పర్షతికిని సరిపడిలేదు. అంగుళమానము విపయమున మూలమునందు మతాంతరమునకు చేరిన కొన్ని విశేషములు కనుబడుచున్నవి. అని ఇచ్చట వివరింపబడును. ఆలిర్యగ్యవోదరా ణ్య షా ఊద్దాన్న వాట్రీహాయ్ స్థ్రీ ను కి 1 ప్రమాణమంగుళంటి క్రం’’ అడ్డము గా నుంచబడిన యవధాన్యముల యెనిమిది మధ్యభాగముల పరిమితిగాని నిడుపుగా నుంచబడిన మూడుయవధాన్యముల పరిమితిగాని అంగళమగును.</p>
+<p>మరియు “నరస్యమంధ్యమం సర్వ మధ్యమాంగుళిసంభవమ్ 1 మానాం గుళవులిఖ్యాతం ద్వియవస్సర్వమధ్యమమ్” మనజాని నడిమి వేలుయొక్క నడిమి కణుపు మానాంగుళపరిమితమగాను. అయ్యది రెండుయవముల పరిమాణము కలిగియండును.</p>
+<p>స్తుకృతము మనము వ్యవహారమున జూచు దుండు అంగుళమానము సేకు ైన్సైగంథమున చుదాహృతమగు అంగుళమానమునకుచు నెట్రిభేదము గానంబ డదు, గాన నీయంగుళమానము ననుసరించి తక్కిన గవ్యూతి మొదలగు మాన ములకును శబ్ద భేదములే గాని పరిమితి భేదము లుండవని దెలి సెడిని.</p>
+<p>మరియు ఆమానంతుపరమాణ్వాది యోజనాంతంయదీరితమ్ 1 త ద్దేశ్రత విభాగాదా వైస్టి స్తాది కేత ధా ’’ యని పరమాయిను మొదలు యోజనము వరకు జెప్పబడిన యాడ్లైస్ల భూనమంతయు నాలుకాది యంత్రములకు కావ లయు భూవిభాగములయొక్రయు వ్రీయంత్రుయొక్ర నేత్రము మొద లగువానియొక్రయం కొలతల కీశాస్త్రమున నుపయోగింపబడుని మాన్య యోజనము చూపబడిగది. వ။ తిలద్వయంబు కాకిణియగు కాకిణీచతుస్థయంబు (వీహి</p>
+<p>యగు ప్రహిద్వయంబు విదళంబు పిదళద్వయంబు గుంజ</p>
+<p>గుంజాద్వయంబు మంజిస్త్ర మంజిప్లా సంచకంబు చాదంబు</p>
+<p>పాదచతుప్రయంబు శాణంబు శాణంబన నిష్కంబున్</p>
+<p>సమానార్థ కంబు శాణద్వయంబు కోలంబు కోలద్వయంబు</p>
+<p>సువర్హంబు సునర్హద్వయంబు శు క్రి శు క్రిద్వయంబు సలంబు</p>
+<p>పలద్వయంబు ప్రసృతంబు డ్రాసృతద్వయంబు కుడవంబు</p>
+<p>కుడవ చతుస్తయంబు ఆఢకంబు ఆఢకద్వయంబు శివంబు</p>
+<p>ခ်ိဳဆင်္ကလာလာ၊ ကြီးမောက္က ကြီးမောက္လာလာ၊ နစ္စန္နဲ့တာက နစ္စန္နဲ့</p>
+<p>ద్వయంబు వహం బనంబడు, పలశేతంబు తులంబను. తులా</p>
+<p>పింశేతి భారం బగునని జెప్పిన။</p>
+<p>తా။ రెండులిలలాకకాకిణి నాలుగుకాకిణు లాక్రవీహి రెండు(వీహు లాకవిదళము రెండువిదళము లొకగుంజ రెండుగుంజము లొకమంజిస్థ అయిదు మంజిష్ఠము లొకపాదంబు నాలుగుపాదము లొకశాణము. శాణమును నిష్కా మును సమానములు, రెండుశాణము లొక కోలము, రెండుకోలములు సువగ్లము, రెండుసువర్హము లాకశు క్రి, రెండుశుక్తులాకపలము, రెండుపలము లాక్రపస్ప తంబు, రెండు బాస్పతేము లాక్ కుడివంబు, నాలుగుకుడినము లాకయాఢికము, రెండాఢకము లొకశివము, రెండుశివము లొకదో)ణము, రెండడో)ణములు కలశము, రెండుక్ళములు వహము, నూరుపలములు తులము,యిరువది తులము లాక భారమని యిట్లు ఈశ్వరుడు చెప్పగా;</p>
+<p>ఈవచనములోని మానవిభాగమునకు మూల మగుపడడు. ఇది వెనుక చూ హబడిన మానము లన్ని టిల తరచి వ్యవహారమున కుపయో గించునట్లు గ్రంథ క గ్రామే సేగ్పరుపబడిన విభాగముగ గన్పట్టు చున్న ది.</p>
+<p>క 🛚 విని సర్వమహిమ పర్వత</p>
+<p>తనయారత్నంబు చం1దధరునిక్ నుతు లొ 1</p>
+<p>య్యన గావింపుచు కౌతుక</p>
+<p>మున నవ్వలి తత్ప్రకారముల నడుగుటయ్ 🗉</p>
+<p>اSو_</p>
+<p>__ జశ్వాసాంతము. }___ మ జలదశ్యా మలగాత చందరవిచంచన్నేత హస్తోన్నతో 1</p>
+<p>జులగ్ త స్పురమాణభూరికరుణా సారైక పాత్ర పభా ١</p>
+<p>కలనానిర్లితోపార్తి విఫుల్ మోత సిహాదేకగో 1</p>
+<p>ဖြ ပလဲသျှဝန် နည့် နို မျွန်း မည်စာ ဆိုဝန်မာ ခိုနိုင္ တာ။ ၁၁။ మ။ నిర్ణ రాధిపమ్రాళిభోగమణి ప్రభావిలసత్ప దా ।</p>
+<p>సిర్హి తామరలోక శాతనసిరదాసితవి గహా ١</p>
+<p>భర్హి తాఖలపాపజాలక పాలితామరవల్ల భా ١</p>
+<p>గర్హితాగివిరామపూరితకామ వేంకటనాయకా။</p>
+<p>--- &gt; ్రామతాత్వరగర్భిత చతుర్విధ కందము. &gt;---</p>
+<p>క 🛚 రమణీయ చంగద వద నా</p>
+<p>రమణావరణీయరూపరససంభరితా 1</p>
+<p>కమానీయ కాంతిపద స</p>
+<p>త్ర మలాసర సాంతరంగ కరుణావరణా။</p>
+<p>301 మాలిని పదయుతకృతగంగా భాస్వదంభోముగంగా ١</p>
+<p>సదహిరిపుతురంగా స్పమోదాంతరంగా 1</p>
+<p>మదదితిసుతభంగా మావిలాసాభిషంగా 1</p>
+<p>301</p>
+<p>సదశశిఖరిశృంగా సజ్ఞనాంభోజభృంగా။ గద్య ။ ఇది శ్రీ వేంక కేశ్వర వర్మ పినాదలబ్దో భయవిధక వితార సా</p>
+<p>మోదశుక బహాంపాదకులకలశోజలధిశీతపాద శరణ్య</p>
+<p>పాదనందన వేంకటాచార్యవిరచితంబగు భేషజకల్పం</p>
+<p>బను వైద్యశాస్త్రమునందు పరిమాణనిర్ణయం బన్నది</p>
+<p>ద్వితియాశ్వాసము పరిసమా స్థము.</p>
+<p>తా జాసర్వ మహిమలుగల షార్వతీ దేవి ఈశ్వరుని పొగడుచు ఉత్సా హముతో నావరిపదతుల నమగా. ఇలి శ్రీమన్మహేశూర మహారాజధానీ మధ్యవిద్యాతమాన సర్వతోళ్రద దివ్య రత్న సింహాసనాధీశ్వర శ్రీమ్రదాజాధి రాజేత్యాది బిరుదావళీ విరాజమాన</p>
+<p>్రీకృష్ణరాజసార్వభౌమ సంస్థానాస్థానాయంర్వేద విద్వద్దై వద్య</p>
+<p>(పకాణ్ణ (శీమ్యదాజకీయ సంస్కృత మహాపాఠశాలాయు ర్వేద</p>
+<p>మహోపాధ్యాయ అగరం. పుట్టస్వామికాట్రి చరణారవిన్లాసం సే</p>
+<p>వాసమాసాదితాయు ర్వేదవిద్యా సత్సం (పదాయ గౌతమగో త</p>
+<p>విరాజమాన దీవ్యన్వవాయ (శికృష్ణమాచార్యపౌత్ కోదండ</p>
+<p>రామాధ్వరి దౌహిత రామకృష్ణార్య రాజ్యలక్ష్యమ్నా</p>
+<p>తనూ భవ సకల సహృదయ వి ధేయ (శీమత్పంచమజార్జి</p>
+<p>చ్రకవ_ర్తి (పద్రత్త “వైద్యరత్న ” బిరుదావళీ విరాజ</p>
+<p>మాన “ ఆయుర్వేదమార్తాండ ” భిషజ్మణి,</p>
+<p>పండిత గోపాలాచార్య</p>
+<p>“ప్రకాశిక” యన భేషజకల్పంధ9</p>
+<p>తాత్పర్యమున ద్వితీయాశ్వాసము</p>
+<p>స మా ౖఫౖ ముు</p>
+<p><em>Scan pages 54–71 of the <a href="https://archive.org/details/BhayashajaKalpamu">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p57-1">
+<p>ములు రెండు నిష్కంబు పలములైదు</p>
+<p>లిరువ దైనను నిష్కంబు నరయ నిష్క</p>
+<p>ములు బదైనను పలము. ... ...</p>
+<p>ఇట్లు ప్రతిజ్ఞకు భిన్న ముగ ైనైదుకి ఫముల పల్యుల రూపించుటకును కొన్ని టియందు నిష్కమాశము పెద్దడిగను కొన్ని టియందు పలమానము పెద్దది గను (వాయుటకును కాగణ మగుపడడు. మరియు నీ పద్యభాగము లన్ని యు&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>ప్వచు ‘‘తులాగ్రంస్యాంద్న వేస్టి కౌతదప్పకమ్’’ అని వాలాగ్రశబ్దయయొక్కా స్థానమున లిష్ శిజ్రాయను ప్రయోగించి లిక్షుకును వాలా గమునకు నేకాగత ຂານພະລະດີ.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. ఆ న్ల తాత్పర్య సహిత్యు.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. ఆ న్ల తాత్పర్య సహిత్యు.
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. తృ తీ మూ శ్వాసము.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. తృ తీ మూ శ్వాసము.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
